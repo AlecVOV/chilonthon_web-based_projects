@@ -1,0 +1,1853 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24114022,
+ "lesson_name": "[CD3-DT&LT] Exercise 7 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24113876,
+ "group_name": "CHUYÊN ĐỀ 3: DANH TỪ & LƯỢNG TỪ (NOUNS AND QUANTIFIERS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24114022",
+ "captured_at": "2026-12-08T11:08:32.833Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 50,
+ "keyCount": 50,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. How ________ money do you have in your wallet?"
+  },
+  {
+   "t": "A.\nmany\nB.\nmuch\nC.\nsome\nD.\na lot of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572580]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ - \"money\" là danh từ không đếm được => sử dụng cấu trúc \"How much\"  - How much + danh từ không đếm được + động từ khuyết thiếu / trợ động từ (chia theo thì) + S + have...?: Có bao nhiêu...? Tạm dịch: Bạn có bao nhiêu tiền trong ví?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. She needs to buy ________ bread from the bakery."
+  },
+  {
+   "t": "A.\nsome\nB.\nmuch\nC.\nmany\nD.\nfew",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572581]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ A. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít B. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều C. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  D. few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có => \"bread\" là danh từ không đếm được và dùng trong câu khẳng định nên sử dụng lượng từ \"some\".  Tạm dịch: Cô ấy cần mua một vài chiếc bánh mì từ tiệm bánh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. There’s not _________ time left."
+  },
+  {
+   "t": "A.\nmuch\nB.\nmany\nC.\nsome\nD.\na lot of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572582]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. a lot of + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định): nhiều => \"time\" là danh từ không đếm được và dùng trong câu phủ định nên sử dụng lượng từ \"much\". Tạm dịch: Không còn nhiều thời gian nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. He is so thirsty but there isn’t ________ water in the house."
+  },
+  {
+   "t": "A.\nsome\nB.\nmany\nC.\nmuch\nD.\nany",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572583]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít B. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  C. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều D. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì  => \"water\" là danh từ không đếm được và dùng trong câu phủ định. Dựa trên dịch nghĩa, ta chọn đáp án D.  Tạm dịch: Anh ấy khát lắm nhưng trong nhà lại không có nước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. She has _______ friends in her new school. Sometimes she feels so lonely."
+  },
+  {
+   "t": "A.\nfew\nB.\na few\nC.\nlittle\nD.\na little",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572584]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A.  few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có B. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng C. little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có D. a little + danh từ không đếm được: ít nhưng vẫn đủ dùng  => \"friends\" là danh từ đếm được số nhiều. Dựa trên dịch nghĩa, ta chọn đáp án A.  Tạm dịch: Cô ấy có rất ít bạn ở trường mới. Đôi khi cô ấy cảm thấy rất cô đơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. Mr. Black has been a client of this company for _______ years."
+  },
+  {
+   "t": "A.\nlittle\nB.\nmuch\nC.\nmany\nD.\nsome",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572585]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có B. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều C. many + danh từ đếm được số nhiều (dùng trong câu khẳng định, câu nghi vấn): nhiều  D. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít => \"years\" là danh từ đếm được số nhiều. Dựa trên dịch nghĩa, ta chọn đáp án C.  Tạm dịch: Ông Black đã là khách hàng của công ty này trong nhiều năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. ________ people know the answer to that question."
+  },
+  {
+   "t": "A.\nMuch\nB.\nMany\nC.\nLittle\nD.\nAny",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572586]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ A. Much + danh từ không đếm được: nhiều B. Many + danh từ đếm được số nhiều: nhiều  C. Little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có D. Any + danh từ đếm được số nhiều/ danh từ không đếm được: bất kì  => \"people\" là danh từ đếm được số nhiều. Dựa trên dịch nghĩa, ta chọn đáp án B.  Tạm dịch: Nhiều người biết đáp án cho câu hỏi đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. The children never eat _______, but they seem healthy."
+  },
+  {
+   "t": "A.\nfew\nB.\nany\nC.\nsome\nD.\nmuch",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572587]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. few + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có B. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì  C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều => \"much\" được dùng khi nói về danh từ không đếm được, trong trường hợp này là \"food\" (thức ăn). Mặc dù từ \"food\" không xuất hiện trong câu, ngữ cảnh ngầm hiểu rằng \"eat much\" có nghĩa là ăn nhiều thức ăn. Tạm dịch: Bọn trẻ không bao giờ ăn nhiều, nhưng chúng trông vẫn khỏe mạnh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. \"Is there _______ more soup?\" - \"No, I'm afraid there isn't.\""
+  },
+  {
+   "t": "A.\nany\nB.\nsome\nC.\nmany\nD.\nlittle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572588]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì  B. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít C. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  D.  little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có => \"soup\" là danh từ không đếm được, dùng trong câu nghi vấn. Dựa trên dịch nghĩa , ta chọn đáp án A.  Tạm dịch: \"Còn súp nữa không?\" - \"Không, tôi e là hết rồi.\""
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. She was my _______ sister and I took care of her."
+  },
+  {
+   "t": "A.\nmany\nB.\nmuch\nC.\nlittle\nD.\nany",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572589]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm từ - little sister (n): em gái  Tạm dịch: Cô ấy là em gái nhỏ của tôi và tôi đã chăm sóc cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. This is a very difficult piece of music to play – it requires _______ concentration."
+  },
+  {
+   "t": "A.\nmuch\nB.\na lot\nC.\nlots of\nD.\nmany",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572590]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. không có cụm \"a lot\" C. lots of + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định): nhiều D. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  => \"concentration\" là danh từ không đếm được, dùng trong câu khẳng định nên sử dụng lượng từ \"lots of\".  Tạm dịch: Đây là một tác phẩm âm nhạc rất khó để chơi – nó đòi hỏi nhiều sự tập trung."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. I don’t have ________ friends who live abroad."
+  },
+  {
+   "t": "A.\nmuch\nB.\nany\nC.\nsome\nD.\na lot",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572591]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì  C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời: một vài, một ít D. không có cụm \"a lot\"  => \"friends\" là danh từ đếm được số nhiều, dùng trong câu phủ định nên sử dụng lượng từ \"any\".  Tạm dịch: Tôi không có người bạn nào sống ở nước ngoài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. There isn't __________ paint left so we need to buy some more."
+  },
+  {
+   "t": "A.\nsome\nB.\nlittle\nC.\nmany\nD.\nany",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572592]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về trọng âm A. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, câu nghi vấn): một vài, một ít B. little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có C. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  D. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì  => \"paint\" là danh từ không đếm được, dùng trong câu phủ định nên sử dụng lượng từ \"any\".  Tạm dịch: Không còn sơn nữa nên chúng ta cần mua thêm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. We have _______ time before the movie starts, let's grab popcorn."
+  },
+  {
+   "t": "A.\nfew\nB.\na few\nC.\nlittle\nD.\na little",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572593]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  Kiến thức về lượng từ  A. few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có B. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng C. little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có D. a little + danh từ không đếm được: ít nhưng vẫn đủ dùng  => \"time\" là danh từ không đếm được. Dựa trên dịch nghĩa, ta chọn đáp án D. Tạm dịch: Chúng ta còn một chút thời gian trước khi phim bắt đầu, hãy đi lấy bắp rang bơ nhé."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. There is _______ sugar left. We must buy another packet."
+  },
+  {
+   "t": "A.\nany\nB.\nsome\nC.\nno\nD.\nmuch",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572594]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì   B. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít C. no + danh từ đếm được/ danh từ không đếp được: không  D. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều => \"sugar\" là danh từ không đếm được. Dựa trên dịch nghĩa, ta chọn đáp án C.  Tạm dịch: Không còn chút đường nào. Chúng ta phải mua gói khác."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. Would you like to have _______ tea?"
+  },
+  {
+   "t": "A.\nmuch\nB.\nsome\nC.\na lot of\nD.\na plenty of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572595]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít C. a lot of + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định): nhiều D. không có cụm \"a plenty of\" => \"tea\" là danh từ không đếm được, dùng trong lời mời nên sử dụng lượng từ \"some\".  Tạm dịch: Bạn có muốn uống trà không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. Alex made too ________ mistakes in his writing essay."
+  },
+  {
+   "t": "A.\nmany\nB.\nmuch\nC.\na lot of\nD.\nlittle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572596]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ A. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  B. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều C. a lot of + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định): nhiều D. little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có => \"mistakes\" là danh từ đếm được số nhiều nên đáp án B, D SAI. => Không có cụm \"too a lot of\" nên đáp án C SAI.  Tạm dịch: Alex đã mắc quá nhiều lỗi trong bài viết luận của anh ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. I feel happy for her. She has _______ friends but they are kind."
+  },
+  {
+   "t": "A.\na little\nB.\na few\nC.\nfew\nD.\nlittle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572597]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. a little + danh từ không đếm được: ít nhưng vẫn đủ dùng   B. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng C. few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có  D. little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có => \"friends\" là danh từ đếm được số nhiều. Dựa trên dịch nghĩa, ta chọn đáp án B.  Tạm dịch: Tôi thấy mừng cho cô ấy. Cô ấy có ít bạn nhưng họ rất tốt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. __________ of my parents likes my boyfriend. They think he’s too childish."
+  },
+  {
+   "t": "A.\nNeither\nB.\nEither\nC.\nBoth\nD.\nNo",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572598]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. Neither: không cái nào trong hai B. Either: một trong hai cái C. Both: cả hai D. No: không  => Dựa trên dịch nghĩa, ta chọn đáp án A.  Tạm dịch: Cả bố mẹ tôi đều không thích bạn trai của tôi. Họ nghĩ anh ấy quá trẻ con."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. _______ the shops in the city center open at 8 AM in the morning."
+  },
+  {
+   "t": "A.\nMuch\nB.\nMuch of\nC.\nMost of\nD.\nSome",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572599]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. Much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. Much of + từ hạn định + danh từ không đếm được: phần lớn, nhiều C. Most of + từ hạn định + danh từ không đếm được/ danh từ đếm được: phần lớn, hầu hết D. Some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít. => \"shops\" là danh từ đếm được số nhiều, dùng sau mạo từ \"the\" nên sử dụng \"Most of\".  Tạm dịch: Hầu hết các cửa hàng ở trung tâm thành phố mở cửa lúc 8 giờ sáng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. Lily has spent _______ time and money on watching TikTok videos."
+  },
+  {
+   "t": "A.\na number of\nB.\na few of\nC.\na great deal of\nD.\nmany of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572600]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. a number of + danh từ đếm được số nhiều: một số  B. a few of + từ hạn định + danh từ đếm được số nhiều: một vài trong số | C. a great deal of + danh từ không đếm được: nhiều D. many of + từ hạn định + danh từ đếm được số nhiều: nhiều => \"time\" là danh từ không đếm được nên sử dụng \"a great deal of\" Tạm dịch: Lily đã dành rất nhiều thời gian và tiền bạc để xem video trên TikTok."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. ______ students enjoyed the field trip."
+  },
+  {
+   "t": "A.\neach\nB.\nall\nC.\nevery\nD.\nmuch",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572601]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. each + danh từ số ít: mỗi, từng (mang tính độc lập, đơn lẻ) B. all + danh từ số nhiều: tất cả  C. every + danh từ số ít: mọi (chỉ những đối tượng theo nhóm và có số lượng lớn) D. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều => \"students\" là danh từ đếm được số nhiều nên sử dụng lượng từ \"all\" Tạm dịch: Tất cả học sinh đều thích chuyến đi thực tế."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. There was ____ sugar left in the jar."
+  },
+  {
+   "t": "A.\nneither\nB.\neither\nC.\nboth\nD.\nno",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572602]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. neither: không cái nào trong hai  B. either: một trong hai cái  C. both: cả hai D. no: không => Dựa trên dịch nghĩa, ta chọn đáp án D.  Tạm dịch: Không còn đường trong hũ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. __________ of the students enjoyed the field trip."
+  },
+  {
+   "t": "A.\nMost\nB.\nMuch\nC.\nAny\nD.\nEvery",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572603]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. Most of + từ hạn định + danh từ đếm được/ danh từ không đếm được: phần lớn, hầu hết B. Much of + từ hạn định + danh từ không đếm được: phần lớn, nhiều C. Any of + danh từ đếm được/ danh từ không đếm được (thường dùng trong câu phủ định, câu nghi vấn): bất kỳ trong số D. Không có cụm \"every of\" => \"students\" là danh từ đếm được số nhiều nên đáp án B SAI. Dựa trên dịch nghĩa, ta chọn đáp án A.  Tạm dịch: Hầu hết học sinh thích chuyến đi thực địa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. She doesn't have _______ money to buy a new car."
+  },
+  {
+   "t": "A.\nmany\nB.\nmuch\nC.\nsome\nD.\nfew",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572604]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  B. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có => \"money\" là danh từ không đếm được, dùng trong câu phủ định nên sử dụng lượng từ \"much\"  Tạm dịch: Cô ấy không có nhiều tiền để mua một chiếc ô tô mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "26. There are _______ apples left in the basket."
+  },
+  {
+   "t": "A.\nall\nB.\nevery\nC.\nfew\nD.\nmuch",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572605]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. all + danh từ số nhiều: tất cả  B. every + danh từ số ít: mọi (chỉ những đối tượng theo nhóm và có số lượng lớn) C. few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có D. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều  => \"apples\" là danh từ đếm được số nhiều nên đáp án B, D SAI. Dựa trên dịch nghĩa, ta chọn đáp án C.  Tạm dịch: Còn lại ít táo trong giỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "27. Peter only speaks _______ English so it is very difficult to communicate with him."
+  },
+  {
+   "t": "A.\nfew\nB.\nmuch\nC.\na few\nD.\nlittle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572606]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có B. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều C. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng D. little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có => \"English\" là danh từ không đếm được => đáp án A, C SAI. Dựa trên dịch nghĩa, ta chọn đáp án D.  Tạm dịch: Peter chỉ nói một chút tiếng Anh nên rất khó để giao tiếp với anh ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "28. \"Do you prefer pork or beef?\" \"I don't like ___________.\""
+  },
+  {
+   "t": "A.\neither\nB.\nneither\nC.\nnone\nD.\nmany",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572607]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. either: một trong hai cái B. neither: không cái nào trong hai  C. none: tất cả đều không (nhóm từ 3 người hoặc vật trở lên) D. many: nhiều  => Dựa trên dịch nghĩa, ta chọn đáp án A.  Tạm dịch: \"Bạn thích thịt lợn hay thịt bò?\" \"Tôi không thích cái nào cả.\""
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "29. There aren't ________ people at the party."
+  },
+  {
+   "t": "A.\nmuch\nB.\nmany\nC.\nsome\nD.\na few",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572608]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng => \"people\" là danh từ số nhiều, dùng trong câu phủ định nên sử dụng lượng từ \"many\"  Tạm dịch: Không có nhiều người ở bữa tiệc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "30. There were __________ mistakes in the report."
+  },
+  {
+   "t": "A.\na lot\nB.\nmuch\nC.\na few\nD.\nany",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572609]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ A. không có cụm \"a lot\"  B. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều C. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng D. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì  => \"mistakes\" là danh từ số nhiều, dùng trong câu khẳng định Tạm dịch: Có một vài lỗi trong báo cáo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "31. Would you like __________ tea?"
+  },
+  {
+   "t": "A.\nany\nB.\nmany\nC.\nfew\nD.\nsome",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572610]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì  B. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  C. few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có D. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít => \"tea\" là danh từ không đếm được, dùng trong lời mời  Tạm dịch: Bạn có muốn uống trà không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "32. We need ________ information before making a decision."
+  },
+  {
+   "t": "A.\nmuch\nB.\nmany\nC.\nsome\nD.\na few",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572611]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng => \"information\" là danh từ không đếm được, dùng trong câu khẳng định nên sử dụng lượng từ \"some Tạm dịch: Chúng tôi cần vài thông tin trước khi đưa ra quyết định."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "33. How ________ brothers and sisters do you have?"
+  },
+  {
+   "t": "A.\nmuch\nB.\nmany\nC.\nsome\nD.\na few",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572612]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ - \"brothers\" là danh từ số nhiều => sử dụng cấu trúc \"How many\"  - How many + danh từ số nhiều + động từ khuyết thiếu / trợ động từ (chia theo thì) + S + have...?: Có bao nhiêu...? Tạm dịch: Bạn có bao nhiêu anh trai và chị gái?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "34. ________ of the students passed the test so they must take another one next week."
+  },
+  {
+   "t": "A.\nNo\nB.\nNone\nC.\nEither\nD.\nNeither",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572613]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. không có cụm \"No of\" B. None of: tất cả đều không (nhóm từ 3 người hoặc vật trở lên) C. Either of: một trong hai cái D. Neither of: không cái nào trong hai => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Không sinh viên nào trong số họ đã vượt qua bài kiểm tra, vì vậy họ phải thi lại vào tuần tới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "35. __________ days of the week are good for me, except Monday."
+  },
+  {
+   "t": "A.\nAnother\nB.\nOther\nC.\nThe other\nD.\nOthers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572614]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. Another + danh từ số ít: một cái nữa/một cái khác B. Other + danh từ số nhiều/ danh từ không đếm được: những cái khác C. The other + danh từ số ít: cái còn lại trong hai cái The other + danh từ số nhiều: những cái còn lại D. Others (= other + danh từ số nhiều): những cái khác => \"days\" là danh từ số nhiều nên đáp án A, D SAI. Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Những ngày trong tuần đều tốt cho tôi, ngoại trừ thứ Hai."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "36. She has ________ of time to finish the assignment."
+  },
+  {
+   "t": "A.\nenough\nB.\na plenty\nC.\na lot\nD.\nlittle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572615]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. enough of + từ hạn định + danh từ số nhiều/ danh từ không đếm được: đủ  B. không có cụm \"a plenty of\" C. a lot of + danh từ không đếm được/ danh từ số nhiều (dùng trong câu khẳng định): nhiều D. little of + từ hạn định + danh từ không đếm được: rất ít trong số (gần như không có, mang nghĩa phủ định) => \"time\" là danh từ không đếm được, trước nó không có từ hạn định nên chọn đáp án C Tạm dịch: Cô ấy có nhiều thời gian để hoàn thành bài tập."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "37. She has ________ difficulty understanding the lesson."
+  },
+  {
+   "t": "A.\nmuch\nB.\nmany\nC.\nsome\nD.\na few",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572616]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng => \"difficulty\" là danh từ không đếm được, dùng trong câu khẳng định nên sử dụng lượng từ \"some\".  Tạm dịch: Cô ấy gặp một vài khó khăn trong việc hiểu bài học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "38. There aren't ________ good movies playing at the cinema."
+  },
+  {
+   "t": "A.\nmuch\nB.\nmany\nC.\nsome\nD.\na few",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572617]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. a few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng => \"movies\" là danh từ số nhiều, dùng trong câu phủ định nên đáp án A, C SAI. Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Không có nhiều bộ phim hay đang chiếu ở rạp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "39. Please pass me __________ book; I finished reading this one."
+  },
+  {
+   "t": "A.\nanother\nB.\nother\nC.\nthe other\nD.\nthe others",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572618]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. Another + danh từ số ít: một cái nữa/một cái khác B. Other + danh từ số nhiều/ danh từ không đếm được: những cái khác C. The other + danh từ số ít: cái còn lại trong hai cái The other + danh từ số nhiều: những cái còn lại D. The others (=the other + danh từ số nhiều): những cái còn lại => \"book\" là danh từ số ít, dựa trên dịch nghĩa, ta chọn đáp án A  Tạm dịch: Xin hãy đưa cho tôi một cuốn sách khác; tôi đã đọc xong cuốn này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "40. There were __________ people in Cairo who would believe it."
+  },
+  {
+   "t": "A.\na large number of\nB.\na large amount of\nC.\na great deal of\nD.\na plenty of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572619]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. a large number of + danh từ số nhiều: số lượng lớn  B. a large amount of + danh từ không đếm được: số lượng lớn  C. a great deal of + danh từ không đếm được: số lượng lớn  D. không có cụm \"a plenty of\" => \"people\" là danh từ số nhiều nên ta chọn đáp án A Tạm dịch: Có nhiều người ở Cairo tin rằng điều đó là đúng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "41. Sadly, ___________ of the house was destroyed by fire in 1828."
+  },
+  {
+   "t": "A.\nboth\nB.\neach\nC.\nmost\nD.\nnone",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572620]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. both:cả hai  B. each: mỗi  C. most: phần lớn D. none: tất cả đều không (nhóm từ 3 người hoặc vật trở lên) => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Thật tiếc, hầu hết ngôi nhà đã bị hủy hoại bởi lửa vào năm 1828."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "42. Why do _________ people live longer than other people?"
+  },
+  {
+   "t": "A.\nany\nB.\nmuch\nC.\nsome\nD.\nall",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572621]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. any + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): bất kì  B. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. all + danh từ số nhiều: tất cả  => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Vì sao một vài người sống lâu hơn những người khác?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "43. __________ of the students in the class passed the exam."
+  },
+  {
+   "t": "A.\nMuch\nB.\nEach\nC.\nEvery\nD.\nAll",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572622]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "A. Much of + từ hạn định + danh từ không đếm được: phần lớn, nhiều B. Each of + từ hạn định + danh từ số nhiều: mỗi C. không có cụm \"every of\" D. All of + từ hạn định + danh từ đếm được/ danh từ không đếm được: toàn bộ, tất cả => \"students\" là danh từ số nhiều nên đáp án A SAI Tạm dịch: Tất cả học sinh trong lớp đã đỗ kì thi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "44. Both candidates tried their best but __________ was selected for the job."
+  },
+  {
+   "t": "A.\nboth\nB.\neither\nC.\nneither\nD.\nany",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572623]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. both: cả hai B. either: một trong hai C. neither: không ai/ cái nào trong hai D. any: bất kì  => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Cả hai ứng cử viên đều cố gắng hết sức nhưng không ai được chọn cho công việc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "45. I saw __________ movies last weekend."
+  },
+  {
+   "t": "A.\nmuch\nB.\nmany\nC.\nsome\nD.\nlittle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572624]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ A. much + danh từ không đếm được (dùng trong câu phủ định, câu nghi vấn): nhiều B. many + danh từ đếm được số nhiều (dùng trong câu phủ định, câu nghi vấn): nhiều  C. some + danh từ đếm được số nhiều/ danh từ không đếm được (dùng trong câu khẳng định, lời mời): một vài, một ít D. little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có => \"movies\" là danh từ số nhiều, dùng trong câu khẳng định nên dùng lượng từ \"some\" Tạm dịch: Tôi xem vài bộ phim cuối tuần trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "46. His mom was at __________ side of the street."
+  },
+  {
+   "t": "A.\nother\nB.\nthe other\nC.\nanother\nD.\nothers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572625]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ A. other + danh từ số nhiều/ danh từ không đếm được: những cái khác  B. the other + danh từ số ít: cái còn lại trong hai cái C. another + danh từ số ít: một cái nữa/một cái khác D. others (= other + danh từ số nhiều): những cái khác => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Mẹ anh ấy ở bên kia đường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "47. Children need to be taught to have respect for _________ people's belongings."
+  },
+  {
+   "t": "A.\nothers\nB.\nother\nC.\nanother\nD.\nthe others",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572626]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ A. others (= other + danh từ số nhiều): những cái khác B. other + danh từ số nhiều/ danh từ không đếm được: những cái khác C. another + danh từ số ít: một cái nữa/một cái khác D. the others (=the other + danh từ số nhiều): những cái còn lại => \"people\" là danh từ số nhiều nên chọn đáp án B Tạm dịch: Trẻ em cần được dạy phải tôn trọng đồ vật của người khác."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "48. __________ people understand the difference, so Mr. Brown has to explain it one more time."
+  },
+  {
+   "t": "A.\nLittle\nB.\nA little\nC.\nFew\nD.\nA few",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572627]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ  A. Little + danh từ không đếm được: (thường mang nghĩa phủ định): rất ít, hầu như không có B. A little + danh từ không đếm được: ít nhưng vẫn đủ dùng C. Few  + danh từ đếm được số nhiều (thường mang nghĩa phủ định): rất ít, hầu như không có D. A few + danh từ đếm được số nhiều: ít nhưng vẫn đủ dùng => \"people\" là danh từ số nhiều nên đáp án A, B SAI. Dựa trên dịch nghĩa, ta chọn đáp án C. Tạm dịch: Rất ít người hiểu sự khác biệt, vì vậy ông Brown phải giải thích lại một lần nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "49. You can have __________ cake; they're both delicious."
+  },
+  {
+   "t": "A.\neither\nB.\nsome\nC.\nboth\nD.\nneither",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572628]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ: A. either: một trong hai cái B. some: một vài  C. both: cả hai D. neither: không cái nào trong hai  => \"cake\" là danh từ số ít nên đáp án B, C SAI. Dựa trên dịch nghĩa, ta chọn đáp án A.  Tạm dịch: Bạn có thể chọn bất kỳ chiếc bánh nào; chúng đều rất ngon."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "50. __________ of the students passed the exam with flying colors."
+  },
+  {
+   "t": "A.\nBoth\nB.\nEvery\nC.\nAny\nD.\nMuch",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572629]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về lượng từ A. Both of + từ hạn định + danh từ số nhiều: cả hai B. không có cụm \"every of\" C. Any of + từ hạn định + danh từ số nhiều (dùng trong câu phủ định, câu nghi vấn): bất kì ai/ cái gì trong số D. Much of + từ hạn định + danh từ không đếm được: phần lớn, nhiều => \"students\" là danh từ số nhiều, dùng trong câu khẳng định nên chọn đáp án A Tạm dịch: Cả hai học sinh đã đỗ kì thi với điểm số cao."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD3-DT&LT] Exercise 7 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. D",
+   "r": "button"
+  },
+  {
+   "t": "9. A",
+   "r": "button"
+  },
+  {
+   "t": "10. C",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. B",
+   "r": "button"
+  },
+  {
+   "t": "13. D",
+   "r": "button"
+  },
+  {
+   "t": "14. D",
+   "r": "button"
+  },
+  {
+   "t": "15. C",
+   "r": "button"
+  },
+  {
+   "t": "16. B",
+   "r": "button"
+  },
+  {
+   "t": "17. A",
+   "r": "button"
+  },
+  {
+   "t": "18. B",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. C",
+   "r": "button"
+  },
+  {
+   "t": "21. C",
+   "r": "button"
+  },
+  {
+   "t": "22. B",
+   "r": "button"
+  },
+  {
+   "t": "23. D",
+   "r": "button"
+  },
+  {
+   "t": "24. A",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. C",
+   "r": "button"
+  },
+  {
+   "t": "27. D",
+   "r": "button"
+  },
+  {
+   "t": "28. A",
+   "r": "button"
+  },
+  {
+   "t": "29. B",
+   "r": "button"
+  },
+  {
+   "t": "30. C",
+   "r": "button"
+  },
+  {
+   "t": "31. D",
+   "r": "button"
+  },
+  {
+   "t": "32. C",
+   "r": "button"
+  },
+  {
+   "t": "33. B",
+   "r": "button"
+  },
+  {
+   "t": "34. B",
+   "r": "button"
+  },
+  {
+   "t": "35. C",
+   "r": "button"
+  },
+  {
+   "t": "36. C",
+   "r": "button"
+  },
+  {
+   "t": "37. C",
+   "r": "button"
+  },
+  {
+   "t": "38. B",
+   "r": "button"
+  },
+  {
+   "t": "39. A",
+   "r": "button"
+  },
+  {
+   "t": "40. A",
+   "r": "button"
+  },
+  {
+   "t": "41. C",
+   "r": "button"
+  },
+  {
+   "t": "42. C",
+   "r": "button"
+  },
+  {
+   "t": "43. D",
+   "r": "button"
+  },
+  {
+   "t": "44. C",
+   "r": "button"
+  },
+  {
+   "t": "45. C",
+   "r": "button"
+  },
+  {
+   "t": "46. B",
+   "r": "button"
+  },
+  {
+   "t": "47. B",
+   "r": "button"
+  },
+  {
+   "t": "48. C",
+   "r": "button"
+  },
+  {
+   "t": "49. A",
+   "r": "button"
+  },
+  {
+   "t": "50. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

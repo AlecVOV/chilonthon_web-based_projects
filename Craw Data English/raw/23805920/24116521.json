@@ -1,0 +1,613 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116521,
+ "lesson_name": "[CD8-MĐQH] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114422,
+ "group_name": "CHUYÊN ĐỀ 8: MỆNH ĐỀ QUAN HỆ (RELATIVE CLAUSES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116521",
+ "captured_at": "2026-12-08T11:42:02.610Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Choose the letter A, B, C or D to indicate the sentence that best made from the given cues in each of the following questions."
+  },
+  {
+   "t": "1. The boy / who / fix / the bike / live / next door."
+  },
+  {
+   "t": "A.\nThe boy who fix the bike live next door.\nB.\nThe boy who fixes the bike lives next door.\nC.\nThe boy who fix the bike lives next door.\nD.\nThe boy who fixes the bike live next door.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035497]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "Ta có đại từ quan hệ \"who\" thay cho \"the boy\", đóng vai trò làm chủ ngữ của mệnh đề quan hệ"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The boy who fix the bike live next door."
+  },
+  {
+   "t": "=> Sai vì động từ \"fix\" cần thêm \"es\" và \"live\" cần thêm \"s\" vì chủ ngữ là \"the boy\""
+  },
+  {
+   "t": "B. The boy who fixes the bike lives next door. (Cậu bé người mà sửa xe đạp sống ở nhà bên cạnh)"
+  },
+  {
+   "t": "=> Đúng cấu trúc, \"fixes\" và động từ \"lives\" đều thêm \"s/es\" vì chủ ngữ là số ít \"the boy\""
+  },
+  {
+   "t": "C. The boy who fix the bike lives next door."
+  },
+  {
+   "t": "=> Sai vì \"fix\" cần thêm đuôi \"es\" vì chủ ngữ là \"the boy\""
+  },
+  {
+   "t": "D. The boy who fixes the bike live next door."
+  },
+  {
+   "t": "=>  Sai vì \"live\" cần thêm đuôi \"s\" vì chủ ngữ là \"the boy\""
+  },
+  {
+   "t": "Chọn B"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The girls / who / play / the piano / be / my sisters."
+  },
+  {
+   "t": "A.\nThe girls who play the piano is my sisters.\nB.\nThe girls who plays the piano is my sisters.\nC.\nThe girls, who play the piano, are my sisters.\nD.\nThe girls who play the piano are my sisters.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035498]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "Đại từ quan hệ \"who\" thay cho \"the girls\", đóng vai trò làm chủ ngữ trong mệnh đề quan hệ. Động từ chính chia là \"are\" vì chủ ngữ là danh từ số nhiều \"the girls\". Đây là mệnh đề quan hệ xác định (không có dấu phẩy) để làm rõ thông tin cho danh từ \"the girls\"."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. The girls who play the piano is my sisters."
+  },
+  {
+   "t": "→ Sai động từ \"is\" (phải là are)"
+  },
+  {
+   "t": "B. The girls who plays the piano is my sisters."
+  },
+  {
+   "t": "→ Sai  động từ \"plays\" và \"is\" (phải là play và are)"
+  },
+  {
+   "t": "C. The girls, who play the piano, are my sisters."
+  },
+  {
+   "t": "→ Sai vì cần mệnh đề quan hệ xác định nên không có dấu phẩy"
+  },
+  {
+   "t": "D. The girls who play the piano are my sisters."
+  },
+  {
+   "t": "→ Đúng  => Chọn D Tạm dịch: Những cô gái mà chơi piano là chị gái của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The books / that / lie / on the table / belong / to the teacher."
+  },
+  {
+   "t": "A.\nThe books, that lie on the table, belong to the teacher.\nB.\nThe books that lie on the table belong to the teacher.\nC.\nThe books, which lie on the table, belongs to the teacher.\nD.\nThe books, that lie on the table, belongs to the teacher.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035499]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "Ta có đại từ quan hệ that/which thay cho the books, đóng vai trò làm chủ ngữ của mệnh đề quan hệ."
+  },
+  {
+   "t": "Chủ ngữ chính là the books → số nhiều → động từ chia \"lie\", \"belong\" (không thêm s)."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The books, that lie on the table, belong to the teacher."
+  },
+  {
+   "t": "=> Sai vì “that” không được dùng trong mệnh đề quan hệ không xác định (có dấu phẩy). Phải dùng which."
+  },
+  {
+   "t": "B. The books that lie on the table belong to the teacher."
+  },
+  {
+   "t": "=> Đúng cấu trúc. Đây là mệnh đề quan hệ xác định, dùng that, động từ lie và belong chia số nhiều theo books."
+  },
+  {
+   "t": "(Tạm dịch: Những quyển sách mà nằm trên bàn thuộc về giáo viên.)"
+  },
+  {
+   "t": "C. The books, which lie on the table, belongs to the teacher."
+  },
+  {
+   "t": "=> Sai vì động từ belongs chia sai. Chủ ngữ books là số nhiều → phải là belong."
+  },
+  {
+   "t": "D. The books, that lie on the table, belongs to the teacher."
+  },
+  {
+   "t": "=> Sai vì dùng that không dùng sau dấu phẩy, và động từ belongs chia sai phair sửa thành \"belong\""
+  },
+  {
+   "t": "Chọn B"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Ms. My / who / teach / us English / be / very strict."
+  },
+  {
+   "t": "A.\nMs. My, who teaches us English, is very strict.\nB.\nMs. My who teaches us English is very strict.\nC.\nMs. My who teach us English is very strict.\nD.\nMs. My, who teach us English, is very strict.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035500]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "Đại từ quan hệ \"who\" thay cho Ms. My, làm chủ ngữ mệnh đề quan hệ. Chủ ngữ Ms. My là số ít → động từ chia là \"teaches\" và \"is\""
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Ms. My, who teaches us English, is very strict. (Cô My, người dạy Tiếng Anh cho chúng tôi, rất nghiêm khắc.)  → Đúng. Đây là mệnh đề không xác định, ngăn cách bởi dấu phẩy."
+  },
+  {
+   "t": "B. Ms. My who teaches us English is very strict. → Sai vì thiếu dấu phẩy (mệnh đề không xác định nên cần)."
+  },
+  {
+   "t": "C. Ms. My who teach us English is very strict. → Sai vì teach không chia đúng (phải là teaches)."
+  },
+  {
+   "t": "D. Ms. My, who teach us English, is very strict. → Sai vì teach không chia đúng (phải là teaches)."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The volunteers / who / help / clean up / the beach / be / very enthusiastic."
+  },
+  {
+   "t": "A.\nThe volunteers who help clean up the beach are very enthusiastic.\nB.\nThe volunteers, who help clean up the beach, is very enthusiastic.\nC.\nThe volunteers, who helps clean up the beach, are very enthusiastic.\nD.\nThe volunteers who helps clean up the beach is very enthusiastic.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035501]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "\"who\" thay cho the volunteers (số nhiều) nên động từ cần chia là \"help\" và \"are\""
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The volunteers who help clean up the beach are very enthusiastic. → Đúng. Đây là mệnh đề xác định. Động từ  chia là \"help\" và \"are\" phù hợp với chủ ngữ \"the volunteers\""
+  },
+  {
+   "t": "B. The volunteers, who help clean up the beach, is very enthusiastic. → Sai vì is (phải là are)."
+  },
+  {
+   "t": "C. The volunteers, who helps clean up the beach, are very enthusiastic. → Sai vì helps (phải là help)."
+  },
+  {
+   "t": "D. The volunteers who helps clean up the beach is very enthusiastic. → Sai vì cả helps và is (phải là hekp và are)"
+  },
+  {
+   "t": "=> Chọn A Tạm dịch: Những tình nguyện viên, những người giúp dọn sạch bãi biển, rất nhiệt tình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. My father / who / be / an engineer / work / for an international company."
+  },
+  {
+   "t": "A.\nMy father who is an engineer works for an international company.\nB.\nMy father, who is an engineer, works for an international company.\nC.\nMy father who is an engineer work for an international company.\nD.\nMy father, who be an engineer, works for an international company.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035502]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "Đại từ quan hệ \"who\" thay cho my father (số ít) → động từ phải chia số ít: is và works. Đây là mệnh đề quan hệ không xác định (cần dấu phẩy) vì chủ ngữ \"my father\" đã xác định rồi."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. My father who is an engineer works for an international company. → Sai vì đây là mệnh đê quan hệ không xác định nên cần dấu phẩy"
+  },
+  {
+   "t": "B. My father, who is an engineer, works for an international company. → Đúng. Đây là mệnh đề không xác định (dùng để thêm thông tin) nên có dấu phẩy ngăn cách"
+  },
+  {
+   "t": "C. My father who is an engineer work for an international company.  → Sai, “work” thiếu “-s”."
+  },
+  {
+   "t": "D. My father, who be an engineer, works for an international company.  → Sai, “be” cần sửa thành \"is\""
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch: Bố tôi, người là kỹ sư, làm việc cho một công ty quốc tế."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The contestant/who/guess/ the secret words / stay/in front of the board."
+  },
+  {
+   "t": "A.\nThe contestant who guess the secret words stay in front of the board.\nB.\nThe contestant who guesses the secret words stay in front of the board.\nC.\nThe contestant who guesses the secret words stays in front of the board.\nD.\nThe contestant who guess the secret words stays in front of the board.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035503]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "Đại từ quan hệ \"who\" thay cho \"the contestant\" (số ít) => Nên động từ cần chia: guesses và stays."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The contestant who guess the secret words stay in front of the board. → Sai vì cả guess và stay chưa chia đúng."
+  },
+  {
+   "t": "B. The contestant who guesses the secret words stay in front of the board. → Sai vì stay chưa chia đúng."
+  },
+  {
+   "t": "C. The contestant who guesses the secret words stays in front of the board. → Đúng. Cả hai động từ đều chia phù hợp với chủ ngữ số ít \"the contestant\"."
+  },
+  {
+   "t": "D. The contestant who guess the secret words stays in front of the board. → Sai vì guess chưa chia đúng."
+  },
+  {
+   "t": "=> Chọn C Tạm dịch: Thí sinh đoán được từ bí mật đứng phía trước bảng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. The day / I / meet / her / be / unforgettable."
+  },
+  {
+   "t": "A.\nThe day, when I met her, is unforgettable.\nB.\nThe day when I met her is unforgettable.\nC.\nThe day which I met her is unforgettable.\nD.\nThe day, which I met her, is unforgettable.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035504]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "Trạng từ quan hệ \"when\" dùng thay cho thời gian \"the day\". Câu này cần dùng mệnh đề quan hệ xác định (có dấu phẩy), giúp xác định rõ danh từ phía trước \"the day\"."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The day, when I met her, is unforgettable. → Sai, when không đi kèm dấu phẩy trong mệnh đề  quan hệ xác định."
+  },
+  {
+   "t": "B. The day when I met her is unforgettable. → Đúng. Dùng when thay cho thời gian và dùng mệnh đề quan hệ xác định (không có dấu phẩy)"
+  },
+  {
+   "t": "C. The day which I met her is unforgettable. → Sai vì which không dùng cho thời gian."
+  },
+  {
+   "t": "D. The day, which I met her, is unforgettable. → Sai vì which không dùng cho thời gian."
+  },
+  {
+   "t": "=> Chọn B Tạm dịch: Cái ngày mà tôi gặp cô ấy thì không thể quên được."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. The woman / whom / you / see / at the gate / be / our new neighbor."
+  },
+  {
+   "t": "A.\nThe woman whom you see at the gate are our new neighbor.\nB.\nThe woman who you see at the gate is our new neighbor.\nC.\nThe woman which you see at the gate is our new neighbor.\nD.\nThe woman, whom you see at the gate, is our new neighbor.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035505]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ Cần dùng \"whom\" hoặc \"who\" thay cho \"the woman\" và thay cho tân ngữ trong mệnh đề quan hệ. Xét các đáp án:"
+  },
+  {
+   "t": "A. The woman whom you see at the gate are our new neighbor. → Sai vì \"are\" phải thành \"is\""
+  },
+  {
+   "t": "B. The woman who you see at the gate is our new neighbor. → Đúng vì \"who\" thay được cho tân ngữ và người"
+  },
+  {
+   "t": "C. The woman which you see at the gate is our new neighbor. → Sai vì which không dùng cho người."
+  },
+  {
+   "t": "D. The woman, whom you see at the gate, is our new neighbor. → Sai vì cần mệnh đề quan hệ xác định nên không có dấu phẩy"
+  },
+  {
+   "t": "=> Đáp án B"
+  },
+  {
+   "t": "Tạm dịch: Người phụ nữ mà bạn gặp ở cổng là hàng xóm mới của chúng tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. The house / I / was born / be / over 100 years old."
+  },
+  {
+   "t": "A.\nThe house where I was born is over 100 years old.\nB.\nThe house, that I was born, be over 100 years old.\nC.\nThe house which I was born is over 100 years old.\nD.\nThe house, where I was born is over 100 years old.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035506]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mệnh đề quan hệ"
+  },
+  {
+   "t": "The house → dùng trạng từ quan hệ \"where\" để chỉ nơi chốn. Động từ chính chia là is vì chủ ngữ là danh từ số ít \"the house\""
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The house where I was born is over 100 years old. → Đúng."
+  },
+  {
+   "t": "B. The house, that I was born, be over 100 years old. → Sai, that không đi kèm dấu phẩy, và be chia sai."
+  },
+  {
+   "t": "C. The house which I was born is over 100 years old. → Sai, phải là \"where\" hoặc \"in which\" vì thay cho nơi chốn."
+  },
+  {
+   "t": "D. The house, where I was born is over 100 years old. → Sai vì đây là mệnh đề quan hệ xác định nên không cần dấu phẩy để ngăn cách."
+  },
+  {
+   "t": "=> Chọn A. Tạm dịch: Ngôi nhà nơi mà tôi sinh ra đã hơn 100 tuổi đời."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD8-MĐQH] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. B",
+   "r": "button"
+  },
+  {
+   "t": "7. C",
+   "r": "button"
+  },
+  {
+   "t": "8. B",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

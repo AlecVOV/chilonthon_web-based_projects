@@ -1,0 +1,319 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705906,
+ "lesson_name": "Passage 5",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340101,
+ "panel_name": "[Dạng 2] - Passage 1-5. Đọc điền nhiều vế câu/ câu (mỗi câu hỏi gồm 4 lựa chọn)",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705906",
+ "captured_at": "2026-12-08T09:32:15.409Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "Sardinia is the second largest island in Italy. It is famous for (1) _____. One of the crafts that makes the island well-known is basket weaving. This is considered one of the most remarkable handicrafts on the island because it combines manual skills and natural resources. Baskets are usually woven by Sardinian women. (2) _____.The shapes and dimensions of the baskets are different according to the technique, the area of production, and the kind of material used. (3) _____. In the past, people hung the baskets on the walls of their houses or displayed them on shelves like artwork. Today the baskets are used in homes or used for decorative purposes. People really appreciate the craft because nowadays it is increasingly rare to find good quality baskets like these. Sardinian people believe that (4) _____."
+  },
+  {
+   "t": "Adapted from Global Success 9"
+  },
+  {
+   "t": "Ta có bài hoàn chỉnh:"
+  },
+  {
+   "t": "Sardinia is the second largest island in Italy. It is famous for its beautiful nature and ancient crafts. One of the crafts that makes the island well-known is basket weaving. This is considered one of the most remarkable handicrafts on the island because it combines manual skills and natural resources."
+  },
+  {
+   "t": "Baskets are usually woven by Sardinian women. They have handed down the techniques from generation to generation. The shapes and dimensions of the baskets are different according to the technique, the area of production, and the kind of material used. They use various natural materials such as willow, palm, straw, and hay."
+  },
+  {
+   "t": "In the past, people hung the baskets on the walls of their houses or displayed them on shelves like artwork. Today the baskets are used in homes or used for decorative purposes. People really appreciate the craft because nowadays it is increasingly rare to find good quality baskets like these. Sardinian people believe that basket weaving is a dying skill and they hope to preserve it in the future."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sardinia là hòn đảo lớn thứ hai ở Ý. Nơi đây nổi tiếng với vẻ đẹp thiên nhiên và các nghề thủ công cổ xưa. Một trong những nghề thủ công làm nên tên tuổi của đảo là nghề đan rổ. Đây được coi là một trong những nghề thủ công đáng chú ý nhất trên đảo vì nó kết hợp giữa kỹ năng thủ công và nguồn tài nguyên thiên nhiên."
+  },
+  {
+   "t": "Rổ thường được đan bởi phụ nữ Sardinia. Họ đã truyền lại kỹ thuật này từ thế hệ này sang thế hệ khác. Hình dạng và kích thước của rổ khác nhau tùy thuộc vào kỹ thuật, khu vực sản xuất và loại nguyên liệu được sử dụng. Họ sử dụng các nguyên liệu tự nhiên như liễu, cọ, rơm và cỏ khô."
+  },
+  {
+   "t": "Trong quá khứ, người ta treo rổ lên tường nhà hoặc trưng bày chúng trên kệ như những tác phẩm nghệ thuật. Ngày nay, rổ được sử dụng trong gia đình hoặc làm đồ trang trí. Mọi người rất trân trọng nghề thủ công này vì ngày nay ngày càng hiếm khi tìm thấy những chiếc rổ chất lượng tốt như thế. Người dân Sardinia tin rằng nghề đan rổ đang dần mai một và họ hy vọng có thể bảo tồn nó trong tương lai."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nhaving beautiful and ancient\nB.\nbeing beautiful nature and ancient crafts\nC.\nits beautiful nature and ancient crafts\nD.\nit long-standing history",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. having beautiful and ancient:"
+  },
+  {
+   "t": "-> loại vì sau \"have\" phải là danh từ"
+  },
+  {
+   "t": "B. being beautiful nature and ancient crafts: là vẻ đẹp thiên nhiên và các nghề thủ công cổ xưa"
+  },
+  {
+   "t": "-> loại vì không hợp nghĩa, thay \"being\" bằng \"having\""
+  },
+  {
+   "t": "C. its beautiful nature and ancient crafts: vẻ đẹp thiên nhiên và các nghề thủ công cổ xưa của nó"
+  },
+  {
+   "t": "-> chọn vì hợp cấu trúc và nghĩa"
+  },
+  {
+   "t": "D. it long-standing history: lịch sử lâu đời của nó"
+  },
+  {
+   "t": "-> loại vì cần tính từ sở hữu \"its\" trước cụm danh từ \"long-standing history\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sardinia is the second largest island in Italy. It is famous for its beautiful nature and ancient crafts."
+  },
+  {
+   "t": "(Sardinia là hòn đảo lớn thứ hai ở Ý. Nơi đây nổi tiếng với vẻ đẹp thiên nhiên và các nghề thủ công cổ xưa.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nThey have handed down the techniques from generation to generation\nB.\nTechniques will hand down to the next generations\nC.\nWithout handing down the techniques, their next generations have its techniques\nD.\nHanding down the important techniques to the next generations.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> Vị trí cần điền là một câu"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. They have handed down the techniques from generation to generation: họ đã truyền lại các kỹ thuật từ thế hệ này sang thế hệ khác -> chọn vì hợp nghĩa"
+  },
+  {
+   "t": "B. Techniques will hand down to the next generations: Các kỹ thuật sẽ truyền lại cho các thế hệ sau"
+  },
+  {
+   "t": "-> loại vì phải dùng thể bị động (chủ ngữ là vật \"techniques\")"
+  },
+  {
+   "t": "C. Without handing down the techniques, their next generations have its techniques: nếu không truyền lại các kỹ thuật, thế hệ sau của họ sẽ có các kỹ thuật đó"
+  },
+  {
+   "t": "-> loại vì không hợp nghĩa"
+  },
+  {
+   "t": "D. Handing down the important techniques to the next generations: truyền lại các kỹ thuật quan trọng cho các thế hệ sau"
+  },
+  {
+   "t": "-> loại vì không phải là một câu hoàn chỉnh"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Baskets are usually woven by Sardinian women. They have handed down the techniques from generation to generation."
+  },
+  {
+   "t": "(Rổ thường được đan bởi phụ nữ Sardinia. Họ đã truyền lại kỹ thuật này từ thế hệ này sang thế hệ khác.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nThey appreciate basket weaving a lot\nB.\nEveryone in the village helps to create a basket\nC.\nThey use various natural materials such as willow, palm, straw, and hay\nD.\nThe newest kind of material will be applied next year",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. They appreciate basket weaving a lot: Họ rất trân trọng nghề đan rổ"
+  },
+  {
+   "t": "B. Everyone in the village helps to create a basket: Mọi người trong làng cùng giúp tạo ra một chiếc rổ"
+  },
+  {
+   "t": "C. They use various natural materials such as willow, palm, straw, and hay: Họ sử dụng nhiều loại nguyên liệu tự nhiên như liễu, cọ, rơm và cỏ khô"
+  },
+  {
+   "t": "D. The newest kind of material will be applied next year: Loại nguyên liệu mới nhất sẽ được áp dụng vào năm tới"
+  },
+  {
+   "t": "=> Chọn C vì phù hợp nghĩa, làm rõ các loại nguyên liệu được sử dụng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The shapes and dimensions of the baskets are different according to the technique, the area of production, and the kind of material used. They use various natural materials such as willow, palm, straw, and hay."
+  },
+  {
+   "t": "(Hình dạng và kích thước của rổ khác nhau tùy thuộc vào kỹ thuật, khu vực sản xuất và loại nguyên liệu được sử dụng. Họ sử dụng các nguyên liệu tự nhiên như liễu, cọ, rơm và cỏ khô.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nthere’s nothing to worry about preserving basket weaving\nB.\nbasket weaving is a dying skill and they hope to preserve it in the future\nC.\npeople should weave more to protect this tradition\nD.\nweave baskets will become a more popular product",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. there’s nothing to worry about preserving basket weaving: không có gì phải lo lắng về việc bảo tồn nghề đan rổ"
+  },
+  {
+   "t": "B. basket weaving is a dying skill and they hope to preserve it in the future: ghề đan rổ là một kỹ năng đang mai một và họ hy vọng có thể bảo tồn nó trong tương lai"
+  },
+  {
+   "t": "C. people should weave more to protect this tradition: mọi người nên đan nhiều hơn để bảo vệ truyền thống này"
+  },
+  {
+   "t": "D. weave baskets will become a more popular product: đan rổ sẽ trở thành sản phẩm phổ biến hơn"
+  },
+  {
+   "t": "=> Chọn B vì đoạn văn nói rõ rằng nghề đan rổ là một kỹ năng đang mai một và người dân Sardinia hy vọng bảo tồn nó trong tương lai"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "People really appreciate the craft because nowadays it is increasingly rare to find good quality baskets like these. Sardinian people believe that basket weaving is a dying skill and they hope to preserve it in the future."
+  },
+  {
+   "t": "(Mọi người rất trân trọng nghề thủ công này vì ngày nay ngày càng hiếm khi tìm thấy những chiếc rổ chất lượng tốt như thế. Người dân Sardinia tin rằng nghề đan rổ đang dần mai một và họ hy vọng có thể bảo tồn nó trong tương lai.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 5"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

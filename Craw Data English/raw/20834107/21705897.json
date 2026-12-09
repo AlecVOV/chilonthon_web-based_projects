@@ -1,0 +1,411 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705897,
+ "lesson_name": "Passage 2",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340101,
+ "panel_name": "[Dạng 2] - Passage 1-5. Đọc điền nhiều vế câu/ câu (mỗi câu hỏi gồm 4 lựa chọn)",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705897",
+ "captured_at": "2026-12-08T09:31:31.524Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "A balanced diet is essential for good health. Eating different kinds of food is important so that (1) ______. A good diet includes many different foods. Eating well helps us feel energetic and strong. Fruits and vegetables should be a big part of our meals. It’s vitamins and minerals (2) ______. For example, carrots are good for our eyes, and oranges are full of vitamin C, which helps our immune system. Carbohydrates are also important. They provide the energy we need for daily activities. While foods like (3) ______, whole grains are a better choice because they contain more fiber, which is good for digestion. (4) ______, protein is crucial for our bodies. We can find protein in foods such as chicken, fish, and nuts. It helps our muscles grow and repair after exercise. Lastly, staying hydrated is key to a balanced diet. (5) ______, drinking enough water keeps our bodies functioning properly and helps us feel our best."
+  },
+  {
+   "t": "Ta có bài hoàn chỉnh:"
+  },
+  {
+   "t": "A balanced diet is essential for good health. Eating different kinds of food is important so that our bodies get the nutrients they need. A good diet includes many different foods. Eating well helps us feel energetic and strong."
+  },
+  {
+   "t": "Fruits and vegetables should be a big part of our meals. It’s vitamins and minerals that we need for our daily routine. For example, carrots are good for our eyes, and oranges are full of vitamin C, which helps our immune system."
+  },
+  {
+   "t": "Carbohydrates are also important. They provide the energy we need for daily activities."
+  },
+  {
+   "t": "While foods like rice and white bread taste good, whole grains are a better choice because they contain more fiber, which is good for digestion."
+  },
+  {
+   "t": "In addition to fruits, vegetables, and carbohydrates, protein is crucial for our bodies. We can find protein in foods such as chicken, fish, and nuts. It helps our muscles grow and repair after exercise."
+  },
+  {
+   "t": "Lastly, staying hydrated is key to a balanced diet. Unlike drinking soft drinks, drinking enough water keeps our bodies functioning properly and helps us feel our best."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Một chế độ ăn cân đối là rất cần thiết cho sức khỏe tốt. Việc ăn nhiều loại thực phẩm khác nhau rất quan trọng để cơ thể chúng ta nhận được các chất dinh dưỡng cần thiết. Một chế độ ăn uống tốt bao gồm nhiều loại thực phẩm khác nhau. Ăn uống lành mạnh giúp chúng ta cảm thấy tràn đầy năng lượng và mạnh mẽ."
+  },
+  {
+   "t": "Trái cây và rau củ nên chiếm phần lớn trong bữa ăn của chúng ta. Đây là nguồn cung cấp các vitamin và khoáng chất cái mà chúng ta cần cho các hoạt động hàng ngày. Ví dụ, cà rốt rất tốt cho mắt, còn cam chứa nhiều vitamin C giúp tăng cường hệ miễn dịch."
+  },
+  {
+   "t": "Carbohydrate cũng rất quan trọng. Chúng cung cấp năng lượng cần thiết cho các hoạt động hàng ngày."
+  },
+  {
+   "t": "Mặc dù những thực phẩm như cơm trắng và bánh mì trắng rất ngon, nhưng ngũ cốc nguyên hạt lại là lựa chọn tốt hơn vì chúng chứa nhiều chất xơ, tốt cho hệ tiêu hóa."
+  },
+  {
+   "t": "Ngoài trái cây, rau củ và carbohydrate, protein cũng đóng vai trò quan trọng đối với cơ thể chúng ta. Chúng ta có thể tìm thấy protein trong các thực phẩm như thịt gà, cá và các loại hạt. Protein giúp cơ bắp phát triển và phục hồi sau khi tập luyện."
+  },
+  {
+   "t": "Cuối cùng, duy trì cơ thể đủ nước là yếu tố then chốt trong một chế độ ăn cân đối. Không giống như các loại nước ngọt, uống đủ nước giúp cơ thể hoạt động tốt và chúng ta cảm thấy khỏe khoắn hơn."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nour bodies get the nutrients they need\nB.\ndeveloping sources of nutrition\nC.\nwe should only eat fruits and vegetables\nD.\nimportant to avoid fats and sugars",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. our bodies get the nutrients they need: cơ thể chúng ta nhận được các chất dinh dưỡng mà nó cần"
+  },
+  {
+   "t": "B. developing sources of nutrition: phát triển các nguồn dinh dưỡng"
+  },
+  {
+   "t": "C. we should only eat fruits and vegetables: chúng ta chỉ nên ăn trái cây và rau củ"
+  },
+  {
+   "t": "D. important to avoid fats and sugars: quan trọng để tránh chất béo và đường"
+  },
+  {
+   "t": "=> Chọn A vì cần một mệnh đề sau \"so that\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "A balanced diet is essential for good health. Eating different kinds of food is important so that our bodies get the nutrients they need. A good diet includes many different foods. Eating well helps us feel energetic and strong."
+  },
+  {
+   "t": "(Một chế độ ăn cân đối là rất cần thiết cho sức khỏe tốt. Việc ăn nhiều loại thực phẩm khác nhau rất quan trọng để cơ thể chúng ta nhận được các chất dinh dưỡng cần thiết. Một chế độ ăn uống tốt bao gồm nhiều loại thực phẩm khác nhau. Ăn uống lành mạnh giúp chúng ta cảm thấy tràn đầy năng lượng và mạnh mẽ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nthat we need for our daily routine\nB.\neating a variety of them is beneficial\nC.\nyou can find them in fast food\nD.\nfor which are very tasty",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. that we need for our daily routine: mà chúng ta cần cho các hoạt động hàng ngày"
+  },
+  {
+   "t": "-> chọn vì vị trí cần điền là một mệnh đề quan hệ, \"that\" thay cho \"vitamins and minerals\""
+  },
+  {
+   "t": "B. eating a variety of them is beneficial: ăn đa dạng các loại thực phẩm này có lợi"
+  },
+  {
+   "t": "-> loại vì trong câu đã có mệnh đề chính"
+  },
+  {
+   "t": "C. you can find them in fast food: bạn có thể tìm thấy chúng trong thức ăn nhanh"
+  },
+  {
+   "t": "-> loại vì trong câu đã có mệnh đề chính"
+  },
+  {
+   "t": "D. for which are very tasty:"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, \"for which\" không thể làm chủ ngữ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Fruits and vegetables should be a big part of our meals. It’s vitamins and minerals that we need for our daily routine. For example, carrots are good for our eyes, and oranges are full of vitamin C, which helps our immune system."
+  },
+  {
+   "t": "(Trái cây và rau củ nên chiếm phần lớn trong bữa ăn của chúng ta. Đây là nguồn cung cấp các vitamin và khoáng chất cái mà chúng ta cần cho các hoạt động hàng ngày. Ví dụ, cà rốt rất tốt cho mắt, còn cam chứa nhiều vitamin C giúp tăng cường hệ miễn dịch.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ndelicious fruits and sweets\nB.\nrice and white bread taste good\nC.\nchocolate and chips taste\nD.\nice cream and cakes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> Sau while cần một mệnh đề"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. delicious fruits and sweets: trái cây ngon và đồ ngọt"
+  },
+  {
+   "t": "-> loại vì thiếu động từ"
+  },
+  {
+   "t": "B. rice and white bread taste good: cơm và bánh mì trắng có vị ngon"
+  },
+  {
+   "t": "-> chọn vì có động từ chính \"taste\""
+  },
+  {
+   "t": "C. chocolate and chips taste: sô cô la và khoai tây có vị"
+  },
+  {
+   "t": "-> loại vì theo sau \"taste\" phải có một tính từ"
+  },
+  {
+   "t": "D. ice cream and cakes: kem và bánh ngọt"
+  },
+  {
+   "t": "-> loại vì thiếu động từ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "While foods like rice and white bread taste good, whole grains are a better choice because they contain more fiber, which is good for digestion."
+  },
+  {
+   "t": "(Mặc dù những thực phẩm như cơm trắng và bánh mì trắng rất ngon, nhưng ngũ cốc nguyên hạt lại là lựa chọn tốt hơn vì chúng chứa nhiều chất xơ, tốt cho hệ tiêu hóa.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nAlthough vegetables and fruits are good for our bodies,\nB.\nContained many nutrients,\nC.\nIn addition to fruits, vegetables, and carbohydrates,\nD.\nContrary to vegetables and fruits,",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Although vegetables and fruits are good to our body: mặc dù rau và trái cây tốt cho cơ thể chúng ta"
+  },
+  {
+   "t": "-> loại vì sai về nghĩa"
+  },
+  {
+   "t": "B. Contained many nutrients: có chứa nhiều chất dinh dưỡng"
+  },
+  {
+   "t": "-> loại vì câu này không dùng rút gọn mệnh đề quan hệ dạng bị động"
+  },
+  {
+   "t": "C. In addition to fruits, vegetables, and carbohydrates: ngoài trái cây, rau và carbohydrate"
+  },
+  {
+   "t": "-> chọn vì phù hợp về nghĩa"
+  },
+  {
+   "t": "D. Contrary to vegetables and fruits: trái ngược với rau và trái cây"
+  },
+  {
+   "t": "-> loại vì sai về nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "In addition to fruits, vegetables, and carbohydrates, protein is crucial for our bodies. We can find protein in foods such as chicken, fish, and nuts. It helps our muscles grow and repair after exercise."
+  },
+  {
+   "t": "(Ngoài trái cây, rau củ và carbohydrate, protein cũng đóng vai trò quan trọng đối với cơ thể chúng ta. Chúng ta có thể tìm thấy protein trong các thực phẩm như thịt gà, cá và các loại hạt. Protein giúp cơ bắp phát triển và phục hồi sau khi tập luyện.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nInstead drinking soda\nB.\nWater is very useful\nC.\nUnlike drinking soft drinks\nD.\nJuice is a nice option",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Instead drinking soda: thay vì uống nước ngọt có ga"
+  },
+  {
+   "t": "-> sai cụm từ, instead thiếu \"of\" (instead of + N: thay vì)"
+  },
+  {
+   "t": "B. Water is very useful: nước rất có lợi"
+  },
+  {
+   "t": "-> loại vì không có liên từ nối hai mệnh đề"
+  },
+  {
+   "t": "C. Unlike drinking soft drinks: không giống như uống nước ngọt"
+  },
+  {
+   "t": "-> chọn vì phù hợp về nghĩa"
+  },
+  {
+   "t": "D. Juice is a nice option: nước ép là một lựa chọn tốt"
+  },
+  {
+   "t": "-> loại vì không có liên từ nối hai mệnh đề"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Lastly, staying hydrated is key to a balanced diet. Unlike drinking soft drinks, drinking enough water keeps our bodies functioning properly and helps us feel our best."
+  },
+  {
+   "t": "(Cuối cùng, duy trì cơ thể đủ nước là yếu tố then chốt trong một chế độ ăn cân đối. Không giống như các loại nước ngọt, uống đủ nước giúp cơ thể hoạt động tốt và chúng ta cảm thấy khỏe khoắn hơn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 2"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,306 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116486,
+ "lesson_name": "[TOPIC 7-NWOTW] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114415,
+ "group_name": "TOPIC 7: NATURAl WONDERS OF THE WORLD",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116486",
+ "captured_at": "2026-12-08T11:39:53.587Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 9,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 5. Using the correct form of “used to”. You may have to use some negative forms."
+  },
+  {
+   "t": "1. When John was a child, he __________ (PLAY) soccer every weekend with his friends."
+  },
+  {
+   "t": "When John was a child, he used to play soccer every weekend with his friends"
+  },
+  {
+   "t": "Đáp án When John was a child, he used to play soccer every weekend with his friends"
+  },
+  {
+   "t": "ID [574035]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "When John was a child, he used to play soccer every weekend with his friends."
+  },
+  {
+   "t": "=> Ta có cấu trúc:"
+  },
+  {
+   "t": "Used to + Vo: đã từng làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi John là một đứa trẻ, anh ấy đã từng chơi đá bóng vào mỗi cuối tuần với bạn của anh ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. My grandmother __________ (BUY) clothes for all of us when we were younger."
+  },
+  {
+   "t": "My grandmother used to buy clothes for all of us when we were younger"
+  },
+  {
+   "t": "Đáp án My grandmother used to buy clothes for all of us when we were younger"
+  },
+  {
+   "t": "ID [574036]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "My grandmother used to buy clothes for all of us when we were younger."
+  },
+  {
+   "t": "=> Ta có cấu trúc:"
+  },
+  {
+   "t": "Used to + Vo: đã từng làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bà tôi đã từng mua quần áo cho tất cả chúng tôi khi chúng tôi còn nhỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Before she got her new job, Sarah __________ (NOT WORK) late nights at the office."
+  },
+  {
+   "t": "Before she got her new job, Sarah didn't use to work / never used to work late nights at the office."
+  },
+  {
+   "t": "Đáp án Before she got her new job, Sarah didn't use to work / never used to work late nights at the office."
+  },
+  {
+   "t": "ID [574037]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "Before she got her new job, Sarah didn't use to work / never used to work late nights at the office."
+  },
+  {
+   "t": "=> Ta có cấu trúc:"
+  },
+  {
+   "t": "didn't use to/ never used to + Vo: chưa từng làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trước khi cô ấy có công việc mới, Sarah đã chưa từng làm việc đêm muộn tại văn phòng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. ________they __________ (GO) camping in the mountains?"
+  },
+  {
+   "t": "(1)"
+  },
+  {
+   "t": "(2)"
+  },
+  {
+   "t": "(3)"
+  },
+  {
+   "t": "(4)"
+  },
+  {
+   "t": "ID [574038]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "Did they use to go camping in the mountains?"
+  },
+  {
+   "t": "=> Ta có cấu trúc:"
+  },
+  {
+   "t": "Did + S + use to + Vo? ai đó đã từng làm gì chưa?"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Họ đã từng đi cắm trại trong núi bao giờ chưa?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. He __________ (SMOKE) cigarettes, but he quit five years ago."
+  },
+  {
+   "t": "He used to smoke cigarettes, but he quit five years ago"
+  },
+  {
+   "t": "Đáp án He used to smoke cigarettes, but he quit five years ago"
+  },
+  {
+   "t": "ID [574039]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "He used to smoke cigarettes, but he quit five years ago."
+  },
+  {
+   "t": "=> Ta có cấu trúc:"
+  },
+  {
+   "t": "Used to + Vo: đã từng làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Anh ấy đã từng hút thuốc, nhưng anh ấy bỏ 5 năm trước rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 7-NWOTW] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 When John ...",
+   "r": "button"
+  },
+  {
+   "t": "2 My grandmo...",
+   "r": "button"
+  },
+  {
+   "t": "3 Before she...",
+   "r": "button"
+  },
+  {
+   "t": "4 -",
+   "r": "button"
+  },
+  {
+   "t": "5 He used to...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

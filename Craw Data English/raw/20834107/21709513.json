@@ -1,0 +1,207 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709513,
+ "lesson_name": "Passage 48",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706585,
+ "panel_name": "Passage 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709513",
+ "captured_at": "2026-12-08T10:23:05.257Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Hey Charlie! Lots to do here! Happy to help. Do you like sports? We have (1) _____ local sports teams you could join. I'm on a soccer team, and we usually have games every weekend during the season. I love it because it's great to spend time outdoors (2) _____ with new friends at the same time. Or do you like other kinds of outdoor activities? Hiking? Rafting? I know there are some groups that get together to do these kinds of activities once a month. And they're free! Or don't (3) _____ too much. Do you like art? There are social clubs (4) ______ you can meet people to paint or draw, or to visit galleries or museums. The museums here are cheap, so you can usually get (5) _____ pretty good deal! Good luck and have fun!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nmuch\nB.\nlots of\nC.\nanother\nD.\nfew",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. We have (1) lots of local sports teams you could join. Xét các đáp án: A. much + danh từ không đếm được: nhiều  B. lots of + danh từ số nhiều/ danh từ không đếm được: nhiều C. another + danh từ số ít: một cái khác  D. few + danh từ số nhiều: ít, không đủ lượng làm gì (mang nghĩa phủ định) => \"Lots of\" phù hợp với danh từ số nhiều \"teams,\" và mang nghĩa \"nhiều đội thể thao địa phương.\" Tạm dịch: Chúng tôi có nhiều đội thể thao địa phương mà bạn có thể tham gia."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nto hang out\nB.\nto move out\nC.\nhanging out\nD.\nmoving out",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. I love it because it's great to spend time outdoors (2) hanging out with new friends at the same time. Giải thích: - spend + time + (on) + V-ing: dành thời gian làm gì  Tạm dịch: Tôi thích điều này vì vừa được ở ngoài trời vừa có thể đi chơi với những người bạn mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nprice\nB.\ncost\nC.\ncostly\nD.\npricey",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. I know there are some groups that get together to do these kinds of activities once a month. And they'refree! Or don't (3) cost too much. Xét các đáp án: A. price (n) /praɪs/: giá cả B. cost (v/n) /kɒst/: tốn (v), chi phí (n) C. costly (adj) /ˈkɒstli/: đắt đỏ D. pricey (adj) /ˈpraɪsi/: đắt đỏ => Vị trí cần điền là một động từ dạng nguyên thể (sau \"don't\"), mang nghĩa \"tốn\" Tạm dịch: Tôi biết có vài nhóm tụ họp để làm những hoạt động này mỗi tháng một lần. Và hoàn toàn miễn phí hoặc không tốn quá nhiều tiền."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nwhere\nB.\nwhich\nC.\nwhen\nD.\nwho",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. There are social clubs (4) where you can meet people to paint or draw, or to visit galleries or museums. Xét các đáp án: A. where: nơi mà (trạng từ quan hệ chỉ nơi chốn)  B. cái mà (đại từ quan hệ chỉ vật)  C. when: khi mà (trạng từ quan hệ chỉ thời gian) D. who: người mà (đại từ quan hệ chỉ người) => Vị trí cần điền là trạng từ quan hệ thay thế danh từ chỉ nơi chốn (\"social clubs\") nên đáp án A là đáp án phù hợp  Tạm dịch: Có những câu lạc bộ xã hội nơi bạn có thể gặp mọi người để vẽ tranh, hoặc đi thăm các phòng trưng bày hoặc bảo tàng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. The museums here are cheap, so you can usually get (5) a pretty good deal! Giải thích:  - \"pretty good deal\" là danh từ số ít chưa xác định, bắt đầu bằng một phụ âm nên cần dùng mạo từ \"a\" Tạm dịch: Bảo tàng ở đây rẻ, nên bạn thường có thể nhận được một món hời khá tốt! Dịch đoạn văn: Hey Charlie! Lots to do here! Happy to help. Do you like sports? We have (1) lots of local sports teams you could join. I'm on a soccer team, and we usually have games every weekend during the season. I love it because it's great to spend time outdoors (2) hanging out with new friends at the same time. Or do you like other kinds of outdoor activities? Hiking? Rafting? I know there are some groups that get together to do these kinds of activities once a month. And they're free! Or don't (3) cost too much. Do you like art? There are social clubs (4) where you can meet people to paint or draw, or to visit galleries or museums. The museums here are cheap, so you can usually get (5) a pretty good deal! Good luck and have fun! \"Hey Charlie! Rất nhiều thứ thú vị ở đây! Rất vui được giúp bạn. Bạn có thích thể thao không? Chúng tôi có nhiều đội thể thao địa phương mà bạn có thể tham gia. Tôi tham gia một đội bóng đá, và chúng tôi thường có các trận đấu vào cuối tuần trong suốt mùa giải. Tôi thích điều này vì vừa được ở ngoài trời vừa có thể đi chơi với những người bạn mới. Hoặc bạn có thích các hoạt động ngoài trời khác không? Đi bộ đường dài? Chèo thuyền? Tôi biết có vài nhóm tụ họp để làm những hoạt động này mỗi tháng một lần. Và hoàn toàn miễn phí hoặc không tốn quá nhiều. Bạn có thích nghệ thuật không? Có những câu lạc bộ xã hội nơi bạn có thể gặp mọi người để vẽ tranh, hoặc đi thăm các phòng trưng bày hoặc bảo tàng. Bảo tàng ở đây rẻ, nên bạn thường có thể nhận được một món hời khá tốt! Chúc bạn may mắn và vui vẻ nhé!\""
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 48"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

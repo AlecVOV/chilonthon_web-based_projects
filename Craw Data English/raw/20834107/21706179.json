@@ -1,0 +1,212 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706179,
+ "lesson_name": "Exercise 46: Coffee morning",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706177,
+ "panel_name": "Exercise 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706179",
+ "captured_at": "2026-12-08T09:15:19.494Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "COFFEE MORNING"
+  },
+  {
+   "t": "New to town? Come and (1) _____ new friends and practice your English. We meet (2) _____ the first Saturday of each month, at 10 a.m in school coffee Remember (3) _____ your favorite book so we can talk about it."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: New to town? Come and make new friends and practice your English. We meet on the first Saturday of each month, at 10 a.m in school coffee Remember to bring your favorite book so we can talk about it. => Tạm dịch: Bạn mới đến thị trấn? Hãy đến và kết bạn mới cũng như rèn luyện tiếng Anh của bạn. Chúng tôi gặp nhau vào thứ Bảy đầu tiên mỗi tháng, lúc 10 giờ sáng tại quán cà phê của trường. Nhớ mang theo cuốn sách yêu thích của bạn để chúng ta cùng nói về nó."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nkeep\nB.\ncreate\nC.\nmake\nD.\ndo",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ cố định:"
+  },
+  {
+   "t": "- make friends /meɪk frɛndz/: kết bạn"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Come and make new friends and practice your English."
+  },
+  {
+   "t": "(Hãy đến và kết bạn mới cũng như rèn luyện tiếng Anh của bạn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nin\nB.\non\nC.\nat\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. in (dùng cho tháng, năm, buổi, mùa và khoảng thời gian dài)"
+  },
+  {
+   "t": "B. on (dùng cho thứ, ngày tháng cụ thể)"
+  },
+  {
+   "t": "C. at (dùng cho giờ)"
+  },
+  {
+   "t": "D. for (chỉ mục đích hoặc khoảng thời gian)"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We meet on the first Saturday of each month, at 10 a.m in school coffee"
+  },
+  {
+   "t": "(Chúng tôi gặp nhau vào thứ Bảy đầu tiên của mỗi tháng, lúc 10 giờ sáng tại quán cà phê trong trường.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nto bring\nB.\nbringing\nC.\nbrought\nD.\nbring",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- remember /rɪˈmɛmbər/ (v) nhớ, ghi nhớ"
+  },
+  {
+   "t": "=> Cấu trúc:"
+  },
+  {
+   "t": "- remember + to V: nhớ phải làm gì"
+  },
+  {
+   "t": "- remember + Ving: nhớ đã làm gì trong quá khứ"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Remember to bring your favorite book so we can talk about it."
+  },
+  {
+   "t": "(Hãy nhớ mang cuốn sách yêu thích của bạn để chúng ta có thể nói về nó.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 46: Coffee morning"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

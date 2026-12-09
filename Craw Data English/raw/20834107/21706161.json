@@ -1,0 +1,221 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706161,
+ "lesson_name": "Exercise 44: Summer capm helper",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706146,
+ "panel_name": "Exersice 41-45",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706161",
+ "captured_at": "2026-12-08T09:14:54.959Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "SUMMER CAMP HELPER"
+  },
+  {
+   "t": "We need a (1) _____ , hard-working person to work at our summer camp in Oxford for children aged 5 to 12 from around the world. Your job will include teaching (2) _____ sports and taking children on trips. Please (3) _____ in 8 Lincoln Drive"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: We need a reliable, hard-working person to work at our summer camp in Oxford for children aged 5 to 12 from around the world. Your job will include teaching sports and taking children on trips. Please apply in 8 Lincoln Drive => Tạm dịch: Chúng tôi cần một người đáng tin cậy và chăm chỉ làm việc tại trại hè ở Oxford dành cho trẻ em từ 5 đến 12 tuổi đến từ khắp nơi trên thế giới. Công việc của bạn sẽ bao gồm dạy thể thao và đưa trẻ em đi dã ngoại. Vui lòng nộp đơn tại số 8 Lincoln Drive."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nrely\nB.\nreliable\nC.\nreliably\nD.\nreliance",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. rely /rɪˈlaɪ/ (v): dựa vào, tin tưởng vào"
+  },
+  {
+   "t": "B. reliable /rɪˈlaɪəbl/ (adj): đáng tin cậy"
+  },
+  {
+   "t": "C. reliably /rɪˈlaɪəbli/ (adv): một cách đáng tin cậy"
+  },
+  {
+   "t": "D. reliance /rɪˈlaɪəns/ (n): sự tin tưởng, sự phụ thuộc vào"
+  },
+  {
+   "t": "=> Chọn B vì cần một tính từ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We need a reliable, hard-working person to work at our summer camp in Oxford for children age 5 to 12 from around the world."
+  },
+  {
+   "t": "(Chúng tôi cần một người đáng tin cậy và chăm chỉ để làm việc tại trại hè của chúng tôi ở Oxford cho trẻ em từ 5 đến 12 tuổi đến từ khắp nơi trên thế giới.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- a: đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "- an: đi với danh từ số ít bắt đầu bằng nguyên âm"
+  },
+  {
+   "t": "- the: đi với các danh từ cụ thể, đã xác định, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "=> \"sports\" là danh từ số nhiều và không xác định nên không cần mạo từ"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Your job will include teaching sports and taking children on trips."
+  },
+  {
+   "t": "(Công việc của bạn sẽ bao gồm việc dạy thể thao và đưa trẻ em đi dã ngoại.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nrecruit\nB.\napply\nC.\nhire\nD.\ncompete",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. recruit /rɪˈkruːt/ (v): tuyển dụng"
+  },
+  {
+   "t": "B. apply /əˈplaɪ/ (v): nộp đơn, xin việc"
+  },
+  {
+   "t": "C. hire /haɪər/ (v): thuê (người, dịch vụ)"
+  },
+  {
+   "t": "D. compete /kəmˈpiːt/ (v): cạnh tranh, thi đấu"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Please apply in 8 Lincoln Drive"
+  },
+  {
+   "t": "(Làm ơn nộp đơn tại số 8 Lincoln drive.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 44: Summer capm helper"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

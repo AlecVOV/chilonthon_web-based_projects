@@ -1,0 +1,1856 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24115054,
+ "lesson_name": "[CD4-MT] Exercise 1 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114345,
+ "group_name": "CHUYÊN ĐỀ 4: MẠO TỪ (ARTICLES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24115054",
+ "captured_at": "2026-12-08T11:13:39.780Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 50,
+ "keyCount": 50,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. ______ dog chased the cat up the tree."
+  },
+  {
+   "t": "A.\nThe\nB.\nA\nC.\nAn\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572805]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"the\" trước danh từ mang ý nghĩa cụ thể (đã được đề cập trước đó hoặc ai cũng biết). Trong trường hợp này, \"con chó\" đã được xác định là đối tượng cụ thể. Tạm dịch: Con chó đã đuổi con mèo lên cây."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. ________ Earth is the third planet from the sun in our solar system."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572806]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"the\" với danh từ chỉ một đối tượng duy nhất Tạm dịch: Trái Đất là hành tinh thứ ba tính từ mặt trời trong hệ mặt trời của chúng ta."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. I need to buy ______ new laptop for work."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572807]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"a\" được dùng khi nói về một vật không cụ thể, lần đầu tiên được đề cập. Ở đây, người nói cần một chiếc laptop mới nhưng không đề cập đến chiếc laptop nào cụ thể. Tạm dịch: Tôi cần mua một chiếc laptop mới để làm việc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. She's going to ______ university in September. She’s going to study there."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572808]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm từ - go to university: học đại học  Tạm dịch: Cô ấy sẽ vào học đại học vào tháng Chín. Cô ấy sẽ học ở đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. _____ Mount Everest is the tallest mountain in the world."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572809]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Các ngọn núi khi được nhắc đến một cách đơn lẻ hoặc trong tên đã có ‘Mount’ thì không đi với mạo từ. Tạm dịch: Núi Everest là ngọn núi cao nhất trên thế giới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. He lives in ______ apartment on the 10th floor."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572810]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"an\" được dùng khi nói về một vật không cụ thể, lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một nguyên âm. Tạm dịch: Anh ấy sống trong một căn hộ ở tầng 10."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. She's an artist, but she's also ______ skilled musician."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572811]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"a\" trước danh từ chỉ nghề nghiệp mà bắt đầu bằng phụ âm, trong trường hợp này là \"skilled musician\". Tạm dịch: Cô ấy là một nghệ sĩ, nhưng cô ấy cũng là một nhạc sĩ tài năng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. I want to become ______ teacher when I grow up."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572812]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"a\" trước danh từ chỉ nghề nghiệp mà bắt đầu bằng phụ âm, trong trường hợp này là \"teacher\". Tạm dịch: Tôi muốn trở thành một giáo viên khi tôi lớn lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. She bought _______ bread from the bakery yesterday."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572813]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Không dùng mạo từ với danh từ không đếm được mang ý nghĩa chung, trong trường hợp này là \"bread\" Tạm dịch: Cô ấy đã mua bánh mì từ tiệm bánh hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. I have ______ appointment with the dentist this afternoon."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572814]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"an\" được dùng khi nói về một vật không cụ thể,  lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một nguyên âm. Tạm dịch: Tôi có một cuộc hẹn với nha sĩ vào chiều nay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. We visited _______ Louvre Museum during our trip to Paris."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572815]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"the\" được dùng với tên của các bảo tàng, công trình kiến trúc nổi tiếng, sông, biển, v.v. \"Louvre Museum\" là một bảo tàng nổi tiếng và duy nhất Tạm dịch: Chúng tôi đã ghé thăm Bảo tàng Louvre trong chuyến đi Paris."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. She wants to buy ________ car before ________ end of the year."
+  },
+  {
+   "t": "A.\nthe/the\nB.\na/the\nC.\nthe/an\nD.\na/Ø",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572816]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): Dùng mạo từ \"a\" khi nói về một chiếc xe không xác định cụ thể - Chỗ trống (2): Dùng mạo từ \"the\" cho \"end of the year\" vì nó là thời điểm cụ thể Tạm dịch: Cô ấy muốn mua một chiếc xe trước cuối năm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. She's allergic to ________ peanuts."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572817]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Không dùng mạo từ với danh từ số nhiều mang ý nghĩa chung, trong trường hợp này là \"peanuts\". Tạm dịch: Cô ấy bị dị ứng với đậu phộng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. He wants to become ________ astronaut when he grows up."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572818]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ - Dùng mạo từ \"an\" trước danh từ chỉ nghề nghiệp mà bắt đầu bằng nguyên âm, trong trường hợp này là \"astronaut\". Tạm dịch: Anh ấy muốn trở thành một phi hành gia khi lớn lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. She's wearing ________ necklace that her grandmother gave her."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572819]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"the\" được dùng để chỉ vật cụ thể, trong trường hợp này là chiếc vòng cổ mà bà của cô ấy đã tặng. Tạm dịch: Cô ấy đang đeo chiếc vòng cổ mà bà cô ấy tặng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. Coli is reading ________ book I recommended."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572820]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức mạo từ:"
+  },
+  {
+   "t": "- a: dùng trước danh từ số ít bắt đầu bằng một phụ âm"
+  },
+  {
+   "t": "- an: dùng trước danh từ số ít bắt đầu bằng một nguyên âm"
+  },
+  {
+   "t": "- the: dùng trước danh từ đã xác định hoặc được nhắc đến trước đó, danh từ chỉ vật duy nhất, hoặc danh từ được cả người nói và người nghe đều biết."
+  },
+  {
+   "t": "-> Chọn A vì ở đây chỉ đối tượng đã được xác định, đó là quyển sách mà người nói đã giới thiệu"
+  },
+  {
+   "t": "Tạm dịch: Coli đang đọc cuốn sách mà tôi đã giới thiệu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. We went to ________ Italian restaurant for dinner last night."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572821]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"an\" được dùng khi nói về một vật không cụ thể,  lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một nguyên âm. Tạm dịch: Chúng tôi đã đến một nhà hàng Ý ăn tối tối qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. They're planning to buy ________ house in the suburbs.\""
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572822]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"a\" được dùng khi nói về một vật không cụ thể,  lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một phụ âm. Tạm dịch: Họ đang lên kế hoạch mua một căn nhà ở vùng ngoại ô."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. He's learning to play ________ guitar."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572823]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"the\" trước danh từ chỉ nhạc cụ  Tạm dịch: Anh ấy đang học chơi đàn guitar."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. He was sent to ________ prison for shoplifting. Do you want to go to ________ prison to see him?"
+  },
+  {
+   "t": "A.\nthe/the\nB.\nØ/the\nC.\nthe/Ø\nD.\na/the",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572824]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): be sent to prison: bị giam vào tù  - Chỗ trống (2): go to the prison: đến nhà tù (để thăm viếng, làm việc) Tạm dịch: Anh ấy bị đưa vào tù vì tội ăn cắp vặt. Bạn có muốn đến nhà tù để thăm anh ấy không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. Jennie is studying ________ Portuguese this semester."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572825]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Không dùng mạo từ trước tên môn học Tạm dịch: Jennie đang học tiếng Bồ Đào Nha trong học kỳ này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. ________ Dong Nai River is ________ longest river in Southeast Asia."
+  },
+  {
+   "t": "A.\nthe/the\nB.\na/the\nC.\nØ/the\nD.\nthe/Ø",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572826]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): Dùng mạo từ \"the\" với núi, dãy núi, quần đảo, sông, biển, đại dương, hồ, sa mạc. (\"the Dong Nai River\") - Chỗ trống (2): Dùng mạo từ \"the\" trước so sánh nhất (\"the longest\") Tạm dịch: Sông Đồng Nai là con sông dài nhất ở Đông Nam Á"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. Please close ________ door."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572827]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"the\" được dùng khi nói về một đối tượng cụ thể đã được biết đến, ở đây là \"cửa\". Tạm dịch: Vui lòng đóng cửa lại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. My daughter is learning to play ________ violin at ________ school."
+  },
+  {
+   "t": "A.\nthe/a\nB.\na/a\nC.\nthe/Ø\nD.\nØ/Ø",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572828]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ - Chỗ trống (1): Dùng mạo từ \"the\" trước tên nhạc cụ  - Chỗ trống (2): \"school\" không cần mạo từ khi nói về việc học chung chung Tạm dịch: Con gái tôi đang học chơi đàn violin ở trường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. My mom usually travels to work by ________ train."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572829]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Không dùng mạo từ với phương tiện giao thông đi sau ‘by’ Tạm dịch: Mẹ tôi thường đi làm bằng tàu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "26. We might be able to catch ________ last train if we hurried."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572830]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"the\" với số thứ tự (\"the last\")  Tạm dịch: Chúng ta có thể kịp chuyến tàu cuối cùng nếu nhanh lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "27. Levi worked as _________ photographer in ________ 2000s."
+  },
+  {
+   "t": "A.\nthe/the\nB.\na/Ø\nC.\nthe/Ø\nD.\na/the",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572831]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): Dùng mạo từ \"a\" trước danh từ chỉ nghề nghiệp mà bắt đầu bằng phụ âm, trong trường hợp này là \"photographer\" - Chỗ trống (2): \"the\" được dùng trước năm, thường là tròn chục, và có đuôi ‘s’ (\"the 2000s\") Tạm dịch:  Levi làm nhiếp ảnh gia trong những năm 2000."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "28. ________ moon affects the movement of the tide."
+  },
+  {
+   "t": "A.\nA\nB.\nThe\nC.\nAn\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572832]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"the\" với những thứ mọi người đều biết vì nó là duy nhất. (\"the moon\") Tạm dịch: Mặt trăng ảnh hưởng đến chuyển động của thủy triều."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "29. ________ internet has become a vital part of our daily lives."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572833]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"the\" với những thứ mọi người đều biết vì nó là duy nhất. (\"the internet\") Tạm dịch: Internet đã trở thành một phần thiết yếu của cuộc sống hàng ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "30. ________ elephants, ________ largest land mammal, are known for its distinctive long trunk and large ears."
+  },
+  {
+   "t": "A.\nthe/the\nB.\nan/Ø\nC.\nan/the\nD.\nØ/the",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572834]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): Không dùng mạo từ trước danh từ mang nghĩa chung chung  - Chỗ trống (2): Dùng mạo từ \"the\" trước so sánh nhất (\"the largest\")  Tạm dịch: Con voi, loài động vật có vú lớn nhất trên cạn, được biết đến với chiếc vòi dài đặc trưng và đôi tai to."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "31. I need to buy ________ new pair of shoes because my old ones are worn out."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572835]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"a\" trước danh từ chỉ đối tượng không xác định, bắt đầu bằng phụ âm (\"new pair of shoes\") Tạm dịch: Tôi cần mua một đôi giày mới vì đôi cũ đã mòn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "32. He lives in ________ apartment on ________ fifth floor of the building."
+  },
+  {
+   "t": "A.\nthe/a\nB.\nan/the\nC.\nan/a\nD.\nthe/the",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572836]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): Dùng mạo từ \"an\" trước danh từ chỉ đối tượng không xác định, bắt đầu bằng nguyên âm (\"apartment\") - Chỗ trống (2): Dùng mạo từ \"the\" trước số thứ tự (\"the fifth\") Tạm dịch: Anh ấy sống trong một căn hộ trên tầng năm của tòa nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "33. He wants to buy ________ new car with ________ advanced safety features."
+  },
+  {
+   "t": "A.\na/an\nB.\nthe/an\nC.\na/Ø\nD.\nthe/an",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572837]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"a\" trước danh từ chỉ đối tượng không xác định, bắt đầu bằng phụ âm (\"new car\") - Không dùng mạo từ trước danh từ số nhiều mang nghĩa chung chung (\"advanced safety features\") Tạm dịch: Anh ấy muốn mua một chiếc xe mới với các tính năng an toàn tiên tiến."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "34. He's ________ honest man; you can always trust what he says."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572838]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"an\" trước danh từ chỉ đối tượng không xác định, bắt đầu bằng nguyên âm (\"honest man\") Tạm dịch: Anh ấy là một người đàn ông trung thực; bạn có thể luôn tin tưởng những gì anh ấy nói."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "35. ________ pizza he ordered for lunch is from ________ Italian restaurant down the street."
+  },
+  {
+   "t": "A.\nThe/an\nB.\nThe/the\nC.\nA/the\nD.\nA/an",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572839]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): Mạo từ \"the\" được dùng trước danh từ chỉ một đối tượng đã được xác định (\"the pizza he ordered\") - Chỗ trống (2): Mạo từ \"an\" được dùng khi nói về một vật không cụ thể,  lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một nguyên âm (\"an Italian restaurant\") Tạm dịch: Cái pizza anh ấy gọi cho bữa trưa là từ một nhà hàng Ý ở cuối con phố."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "36. Vong, ________ small village in Hanoi, is famous for a specialty food: com."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572840]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"a\" được dùng khi nói về một vật không cụ thể,  lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một phụ âm (\"a small village\") Tạm dịch: Vòng, một ngôi làng nhỏ ở Hà Nội, nổi tiếng với món đặc sản: cốm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "37. Can you lend me ________ book you borrowed from ________ library last week?"
+  },
+  {
+   "t": "A.\nthe/the\nB.\na/a\nC.\nthe/a\nD.\na/the",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572841]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - \"The\" được dùng trước danh từ đã xác định rõ (\"the book\", \"the library\"). Tạm dịch: Bạn có thể cho tôi mượn cuốn sách bạn đã mượn từ thư viện tuần trước không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "38. My parents say ________ students of our age need to sleep at least 8 hours a day."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572842]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Không dùng mạo từ trước danh từ số nhiều mang nghĩa chung chung (\"students of our age\") Tạm dịch: Bố mẹ tôi nói rằng sinh viên ở độ tuổi của chúng ta cần ngủ ít nhất 8 tiếng mỗi ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "39. ________ earliest fish and chip shop was opened in London in ________ 1985."
+  },
+  {
+   "t": "A.\nThe/the\nB.\nThe/Ø\nC.\nAn/the\nD.\nAn/Ø",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572843]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): Dùng mạo từ \"the\" trước so sánh nhất (\"the earliest\") - Chỗ trống (2): Không dùng mạo từ trước tháng, năm (\"in 1985\") Tạm dịch: Quán cá và khoai tây chiên đầu tiên được mở ở London vào năm 1985."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "40. We rode ________ jeep to ________ top of the mountain."
+  },
+  {
+   "t": "A.\nan/the\nB.\na/Ø\nC.\na/the\nD.\nthe/Ø",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572844]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): Mạo từ \"a\" được dùng khi nói về một vật không cụ thể,  lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một phụ âm (\"a jeep\") - Chỗ trống (2): Dùng mạo từ \"the\" trước địa điểm cụ thể, đã được xác định (\"the top of the mountain\") Tạm dịch: Chúng tôi đã lái một chiếc jeep lên đỉnh núi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "41. ________ children in the past played ________ lot of traditional outdoor games such as hide-and-seek, tug of war, and marbles."
+  },
+  {
+   "t": "A.\nThe/a\nB.\na/a\nC.\nØ/a\nD.\nØ/the",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572845]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): không dùng mạo từ trước danh từ số nhiều mang nghĩa chung chung (\"children\") - Chỗ trống (2): a lot of: nhiều  Tạm dịch: Trẻ em ngày xưa chơi nhiều trò chơi ngoài trời truyền thống như trốn tìm, kéo co và bắn bi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "42. Jake loves having ________ adventurous life."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572846]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"an\" được dùng khi nói về một vật không cụ thể,  lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một nguyên âm (\"an adventurous life\") Tạm dịch: Jake thích sống một cuộc đời phiêu lưu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "43. Our train arrives in Ha Noi at _____ four o’clock in ____ afternoon."
+  },
+  {
+   "t": "A.\nthe/the\nB.\nØ/an\nC.\nØ/the\nD.\nthe/Ø",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572847]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Chỗ trống (1): không dùng mạo từ trước mốc giờ cụ thể (\"four o'clock\") - Chỗ trống (2): dùng mạo từ \"the\" trước các buổi trong ngày (\"in the afternoon\") Tạm dịch: Tàu của chúng tôi đến Hà Nội lúc bốn giờ vào buổi chiều."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "44. Benjamin is ________ Filipino. He comes from ________ Philippines."
+  },
+  {
+   "t": "A.\nØ/a\nB.\nthe/the\nC.\na/the\nD.\na/Ø",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572848]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"a\" trước danh từ chỉ quốc tịch (\"a Filipino\") - Dùng mạo từ \"the\" trước tên 1 số quốc gia (\"the Philippines\") Tạm dịch: Benjamin là người Philippines. Anh ấy đến từ Philippines."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "45. I would like to live by _____ sea."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572849]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng “the” với tên đại dương, biển, sông, kênh đào, sa mạc (\"the sea\") Tạm dịch: Tôi muốn sống gần biển."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "46. Mrs. Anderson went to ______ school to meet her daughter's teacher."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572850]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - go to the school: đến trường nhưng không để học mà để làm một việc khác Tạm dịch: Bà Anderson đã đến trường để gặp giáo viên của con gái mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "47. ________ disabled are supported by many young volunteers."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572851]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Dùng mạo từ \"the\" với tính từ để chỉ một bộ phận người trong xã hội (\"the disabled\") Tạm dịch: Những người khuyết tật được hỗ trợ bởi nhiều tình nguyện viên trẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "48. Did______ police find ______ person who stole your bicycle?"
+  },
+  {
+   "t": "A.\nthe/the\nB.\na/the\nC.\na/Ø\nD.\nØ/a",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572852]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - \"The police\" và \"the person\" đều đã được xác định rõ ràng trong ngữ cảnh. Tạm dịch: Cảnh sát có tìm thấy người đã trộm xe đạp của bạn không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "49. Applying to ________ university includes many steps."
+  },
+  {
+   "t": "A.\nthe\nB.\na\nC.\nan\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572853]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - Mạo từ \"a\" được dùng khi nói về một vật không cụ thể,  lần đầu tiên được đề cập, theo sau bởi danh từ bắt đầu bằng một phụ âm (\"a university\") Tạm dịch: Việc nộp đơn vào một trường đại học bao gồm nhiều bước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "50. _________ songs which are played by this band on ________ radio are very popular with teenagers."
+  },
+  {
+   "t": "A.\nØ/a\nB.\nthe/Ø\nC.\nthe/the\nD.\nØ/the",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572854]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ  - \"The songs\" và \"the radio\" đều đã được xác định rõ ràng trong ngữ cảnh. Tạm dịch: Những bài hát mà ban nhạc này chơi trên radio rất được giới trẻ yêu thích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD4-MT] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. B",
+   "r": "button"
+  },
+  {
+   "t": "9. D",
+   "r": "button"
+  },
+  {
+   "t": "10. C",
+   "r": "button"
+  },
+  {
+   "t": "11. A",
+   "r": "button"
+  },
+  {
+   "t": "12. B",
+   "r": "button"
+  },
+  {
+   "t": "13. D",
+   "r": "button"
+  },
+  {
+   "t": "14. C",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "16. A",
+   "r": "button"
+  },
+  {
+   "t": "17. C",
+   "r": "button"
+  },
+  {
+   "t": "18. B",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. B",
+   "r": "button"
+  },
+  {
+   "t": "21. D",
+   "r": "button"
+  },
+  {
+   "t": "22. A",
+   "r": "button"
+  },
+  {
+   "t": "23. A",
+   "r": "button"
+  },
+  {
+   "t": "24. C",
+   "r": "button"
+  },
+  {
+   "t": "25. D",
+   "r": "button"
+  },
+  {
+   "t": "26. A",
+   "r": "button"
+  },
+  {
+   "t": "27. D",
+   "r": "button"
+  },
+  {
+   "t": "28. B",
+   "r": "button"
+  },
+  {
+   "t": "29. A",
+   "r": "button"
+  },
+  {
+   "t": "30. D",
+   "r": "button"
+  },
+  {
+   "t": "31. B",
+   "r": "button"
+  },
+  {
+   "t": "32. B",
+   "r": "button"
+  },
+  {
+   "t": "33. C",
+   "r": "button"
+  },
+  {
+   "t": "34. C",
+   "r": "button"
+  },
+  {
+   "t": "35. A",
+   "r": "button"
+  },
+  {
+   "t": "36. B",
+   "r": "button"
+  },
+  {
+   "t": "37. A",
+   "r": "button"
+  },
+  {
+   "t": "38. D",
+   "r": "button"
+  },
+  {
+   "t": "39. B",
+   "r": "button"
+  },
+  {
+   "t": "40. C",
+   "r": "button"
+  },
+  {
+   "t": "41. C",
+   "r": "button"
+  },
+  {
+   "t": "42. C",
+   "r": "button"
+  },
+  {
+   "t": "43. C",
+   "r": "button"
+  },
+  {
+   "t": "44. C",
+   "r": "button"
+  },
+  {
+   "t": "45. A",
+   "r": "button"
+  },
+  {
+   "t": "46. A",
+   "r": "button"
+  },
+  {
+   "t": "47. A",
+   "r": "button"
+  },
+  {
+   "t": "48. A",
+   "r": "button"
+  },
+  {
+   "t": "49. B",
+   "r": "button"
+  },
+  {
+   "t": "50. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

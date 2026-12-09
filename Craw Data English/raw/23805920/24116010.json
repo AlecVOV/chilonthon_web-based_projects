@@ -1,0 +1,1001 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116010,
+ "lesson_name": "[TOPIC 5-OE] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114406,
+ "group_name": "TOPIC 5: OUR EXPERIENCES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116010",
+ "captured_at": "2026-12-08T11:26:09.117Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 20,
+ "keyCount": 20,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Circle the best correct answer (A, B, C or D) for each of the following questions."
+  },
+  {
+   "t": "1. During the adventure trip, Lan used a ________ when she jumped from the plane."
+  },
+  {
+   "t": "A.\nhelmet\nB.\nparachute\nC.\nbackpack\nD.\npaddle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184127]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Hành động ở vế sau là \"jumped from the plane\" (nhảy từ trên máy bay xuống - nhảy dù), do đó cần một danh từ chỉ vật dụng cần cho việc nhảy dù."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. helmet /ˈhel.mət/ (n): mũ bảo hiểm"
+  },
+  {
+   "t": "B. parachute /ˈpær.ə.ʃuːt/ (n): dù nhảy -> Chọn"
+  },
+  {
+   "t": "C. backpack /ˈbæk.pæk/ (n): ba lô"
+  },
+  {
+   "t": "D. paddle /ˈpæd.əl/ (n): mái chèo"
+  },
+  {
+   "t": "Tạm dịch: Trong chuyến đi phiêu lưu, Lan đã sử dụng một chiếc dù khi cô ấy nhảy xuống từ máy bay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. My brother and I often ________ about which experience was more unforgettable: skydiving or scuba diving."
+  },
+  {
+   "t": "A.\nargue\nB.\nrepair\nC.\nplant\nD.\ncollect",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184128]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Hai anh em đưa ra hai quan điểm khác nhau về việc trải nghiệm nào \"more unforgettable\" (đáng nhớ hơn) giữa nhảy dù (skydiving) và lặn biển (scuba diving)."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. argue /ˈɑːɡ.juː/ (v): tranh luận, tranh cãi -> Chọn"
+  },
+  {
+   "t": "B. repair /rɪˈpeər/ (v): sửa chữa"
+  },
+  {
+   "t": "C. plant /plɑːnt/ (v): trồng (cây)"
+  },
+  {
+   "t": "D. collect /kəˈlekt/ (v): sưu tầm"
+  },
+  {
+   "t": "Tạm dịch: Anh trai tôi và tôi thường tranh luận về việc trải nghiệm nào đáng nhớ hơn: nhảy dù hay lặn có bình khí."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. I had the ________ to try bungee jumping for the first time during our holiday."
+  },
+  {
+   "t": "A.\nchance\nB.\nreason\nC.\ntrouble\nD.\nhabit",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184129]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Câu đề cập tới việc được chơi trò nhảy bungee \"for the first time during our holiday\" (lần đầu tiên trong kỳ nghỉ)."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. chance /tʃɑːns/ (n): cơ hội -> Chọn"
+  },
+  {
+   "t": "B. reason /ˈriː.zən/ (n): lý do"
+  },
+  {
+   "t": "C. trouble /ˈtrʌb.əl/ (n): rắc rối"
+  },
+  {
+   "t": "D. habit /ˈhæb.ɪt/ (n): thói quen"
+  },
+  {
+   "t": "Tạm dịch: Tôi đã có cơ hội thử nhảy bungee lần đầu tiên trong kỳ nghỉ của chúng tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. We walked around the university ________ and visited many modern buildings."
+  },
+  {
+   "t": "A.\nfactory\nB.\nvillage\nC.\nisland\nD.\ncampus",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184130]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một danh từ phù hợp đi với \"university\" để chỉ toàn bộ khu vực bãi đất, sân bãi và các tòa nhà thuộc trường đại học."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. factory /ˈfæk.tər.i/ (n): nhà máy"
+  },
+  {
+   "t": "B. village /ˈvɪl.ɪdʒ/ (n): ngôi làng"
+  },
+  {
+   "t": "C. island /ˈaɪ.lənd/ (n): hòn đảo"
+  },
+  {
+   "t": "D. campus /ˈkæm.pəs/ (n): khuôn viên trường -> Chọn"
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã đi dạo quanh khuôn viên trường đại học và tham quan nhiều tòa nhà hiện đại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. They found a beautiful hidden beach ________ chance while exploring the island."
+  },
+  {
+   "t": "A.\nat\nB.\nin\nC.\nby\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184131]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Cấu trúc: by chance: tình cờ, ngẫu nhiên"
+  },
+  {
+   "t": "Tạm dịch: Họ đã tình cờ tìm thấy một bãi biển ẩn mình tuyệt đẹp trong khi đang khám phá hòn đảo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. The road to the campsite was so ________ that everyone bounced in the bus."
+  },
+  {
+   "t": "A.\nmodern\nB.\nsmooth\nC.\nquiet\nD.\nbumpy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184132]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vế sau đề cập đến việc \"everyone bounced in the bus\" (mọi người đều bị nảy lên trên xe buýt), do đó cần một tính từ mô tả tính chất của con đường dẫn đến kết quả đó."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. modern /ˈmɒd.ən/ (adj): hiện đại"
+  },
+  {
+   "t": "B. smooth /smuːð/ (adj): mượt mà, bằng phẳng"
+  },
+  {
+   "t": "C. quiet /ˈkwaɪ.ət/ (adj): yên tĩnh"
+  },
+  {
+   "t": "D. bumpy /ˈbʌm.pi/ (adj): gập ghềnh -> Chọn"
+  },
+  {
+   "t": "Tạm dịch: Con đường dẫn đến khu cắm trại gập ghềnh đến mức mọi người đều bị nảy lên trên xe buýt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. After hearing the hospital’s message, many volunteers decided to ________ blood to help patients."
+  },
+  {
+   "t": "A.\ndonate\nB.\nwaste\nC.\nborrow\nD.\ncollect",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184133]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một động từ đi kèm danh từ \"blood\" (máu) trong các hoạt động nhân đạo để giúp đỡ bệnh nhân."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. donate /dəʊˈneɪt/ (v): hiến tặng, quyên góp -> Chọn"
+  },
+  {
+   "t": "B. waste /weɪst/ (v): lãng phí"
+  },
+  {
+   "t": "C. borrow /ˈbɒr.əʊ/ (v): vay, mượn"
+  },
+  {
+   "t": "D. collect /kəˈlekt/ (v): thu gom"
+  },
+  {
+   "t": "Tạm dịch: Sau khi nghe thông báo của bệnh viện, nhiều tình nguyện viên đã quyết định hiến máu để giúp đỡ các bệnh nhân."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Although he was busy, Nam still ________ his promise to join us on the hiking trip."
+  },
+  {
+   "t": "A.\nbroke\nB.\nkept\nC.\ncaught\nD.\nmissed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184134]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Cấu trúc: keep one's promise: giữ lời hứa >< break a promise: thất hứa"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Ta thấy câu có \"Although\" chỉ sự nhượng bộ: Mặc dù bận rộn nhưng Nam vẫn thực hiện đúng lời hứa."
+  },
+  {
+   "t": "Tạm dịch: Mặc dù bận rộn, Nam vẫn giữ lời hứa tham gia chuyến đi bộ đường dài cùng chúng tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Before the heavy rain started, our group managed to ________ the tent near the lake."
+  },
+  {
+   "t": "A.\nbreak down\nB.\nturn on\nC.\ngive away\nD.\nput up",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184135]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Cụm động từ: put up tent: dựng lều"
+  },
+  {
+   "t": "Tạm dịch: Trước khi trận mưa lớn bắt đầu, nhóm chúng tôi đã kịp dựng lều ở gần hồ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Joining the nursing home helped me ________ my comfort zone and become more confident."
+  },
+  {
+   "t": "A.\nleave\nB.\nenter\nC.\nbuild\nD.\nprotect",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184136]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Cụm từ: leave one's comfort zone: bước ra khỏi vùng an toàn"
+  },
+  {
+   "t": "Tạm dịch: Tham gia hoạt động tại viện dưỡng lão đã giúp tôi bước ra khỏi vùng an toàn của mình và trở nên tự tin hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. Reaching the top of the mountain after hours of climbing was a(n) ________ experience for the whole team."
+  },
+  {
+   "t": "A.\ndisappointing\nB.\npainful\nC.\nexhilarating\nD.\nsilent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184137]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một tính từ miêu tả trải nghiệm \"reaching the top of the mountain\" (leo đến đỉnh núi) sau nhiều giờ."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. disappointing /ˌdɪs.əˈpɔɪn.tɪŋ/ (adj): gây thất vọng"
+  },
+  {
+   "t": "B. painful /ˈpeɪn.fəl/ (adj): đau đớn"
+  },
+  {
+   "t": "C. exhilarating /ɪɡˈzɪl.ə.reɪ.tɪŋ/ (adj): phấn khích, vui sướng -> Chọn"
+  },
+  {
+   "t": "D. silent /ˈsaɪ.lənt/ (adj): im lặng"
+  },
+  {
+   "t": "Tạm dịch: Lên đến đỉnh núi sau nhiều giờ leo trèo là một trải nghiệm đầy phấn khích đối với cả đội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. Instead of understanding the ideas, he preferred to learn everything by ________ for the test."
+  },
+  {
+   "t": "A.\nrisk\nB.\nchance\nC.\nrote\nD.\nheart",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184138]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vế trước nói \"Instead of understanding the ideas\" (Thay vì hiểu các ý tưởng) -> Cần một cụm từ trái nghĩa với việc học thuộc lòng."
+  },
+  {
+   "t": "Ta có: learn by rote: học vẹt >< learn by heart: học thuộc lòng (hiểu)"
+  },
+  {
+   "t": "Tạm dịch: Thay vì hiểu các ý tưởng, cậu ấy lại thích học vẹt mọi thứ để chuẩn bị cho bài kiểm tra."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. Students completed ________-like courses with ropes, walls, and physical challenges to stay away from electronic devices this summer."
+  },
+  {
+   "t": "A.\nbully\nB.\nartist\nC.\narmy\nD.\ntribe",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184139]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Các khóa học có đặc điểm \"with ropes, walls, and physical challenges\" (với dây thừng, bức tường và các thử thách thể chất) thường mang rèn luyện tính kỷ luật, sức khỏe giống như trong môi trường quân đội."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. bully /ˈbʊl.i/ (n): kẻ bắt nạt"
+  },
+  {
+   "t": "B. artist /ˈɑː.tɪst/ (n): nghệ sĩ"
+  },
+  {
+   "t": "C. army /ˈɑː.mi/ (n): quân đội -> Chọn"
+  },
+  {
+   "t": "D. tribe /traɪb/ (n): bộ lạc"
+  },
+  {
+   "t": "Tạm dịch: Các học sinh đã hoàn thành các khóa học như trong quân đội với dây thừng, tường chắn và các thử thách thể chất để tránh xa các thiết bị điện tử trong mùa hè này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. As soon as the teacher asked me a difficult question, my mind went ________ and I could not answer."
+  },
+  {
+   "t": "A.\nsilent\nB.\nblank\nC.\nactive\nD.\nopen",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184140]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Cấu trúc: (mind) go blank: đầu óc trống rỗng (quên)"
+  },
+  {
+   "t": "Tạm dịch: Ngay khi giáo viên hỏi tôi một câu hỏi khó, đầu óc tôi bỗng trống rỗng và tôi không thể trả lời được."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. Visiting the ancient temple and seeing it with my own ________ was far more impressive than looking at photos online."
+  },
+  {
+   "t": "A.\neyes\nB.\nhands\nC.\nears\nD.\nfeet",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184141]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Thành ngữ: see sth with one's own eyes: tận mắt chứng kiến cái gì"
+  },
+  {
+   "t": "Tạm dịch: Ghé thăm ngôi đền cổ kính và tận mắt nhìn thấy nó ấn tượng hơn nhiều so với việc ngắm nhìn những bức ảnh trên mạng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. In the phrase eco-tour, the word eco is short for ________."
+  },
+  {
+   "t": "A.\necosystem\nB.\neconomy\nC.\necho\nD.\necology",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184142]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Tiền tố \"eco-\" trong các từ như eco-tour (du lịch sinh thái), eco-friendly (thân thiện với môi trường) là dạng viết tắt của từ ecology (sinh thái học) hoặc liên quan đến môi trường tự nhiên."
+  },
+  {
+   "t": "Tạm dịch: Trong cụm từ \"eco-tour\", từ \"eco\" là viết tắt của từ \"ecology\"."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. Many students need support to deal ________ cyberbullying on social media."
+  },
+  {
+   "t": "A.\nat\nB.\non\nC.\nwith\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184143]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Cấu trúc: deal with sth: giải quyết"
+  },
+  {
+   "t": "Tạm dịch: Nhiều học sinh cần sự hỗ trợ để đối phó với nạn bắt nạt trên mạng trên mạng xã hội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. Joining the volunteer trip gave me a great ________ to learn new soft skills and make friends."
+  },
+  {
+   "t": "A.\nopportunity\nB.\nargument\nC.\ndanger\nD.\nperformance",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184144]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một danh từ chung chỉ những điều tốt đẹp \"to learn new soft skills and make friends\" (để học các kỹ năng mềm mới và kết bạn)."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. opportunity /ˌɒp.əˈtʃuː.nə.ti/ (n): cơ hội -> Chọn"
+  },
+  {
+   "t": "B. argument /ˈɑːɡ.jə.mənt/ (n): sự tranh luận"
+  },
+  {
+   "t": "C. danger /ˈdeɪn.dʒər/ (n): sự nguy hiểm"
+  },
+  {
+   "t": "D. performance /pəˈfɔː.məns/ (n): buổi biểu diễn, hiệu suất"
+  },
+  {
+   "t": "Tạm dịch: Tham gia chuyến đi tình nguyện đã mang lại cho tôi một cơ hội tuyệt vời để học các kỹ năng mềm mới và kết bạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. While travelling in the mountain range, we stayed with a remote ________ and experienced their unique way of life."
+  },
+  {
+   "t": "A.\ntribe\nB.\nbranch\nC.\ntunnel\nD.\nmachine",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184145]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Câu cần một danh từ đi kèm với tính từ \"remote\" chỉ một cộng đồng người."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. tribe /traɪb/ (n): bộ lạc, bộ tộc -> Chọn"
+  },
+  {
+   "t": "B. branch /brɑːntʃ/ (n): chi nhánh, cành cây"
+  },
+  {
+   "t": "C. tunnel /ˈtʌn.əl/ (n): đường hầm"
+  },
+  {
+   "t": "D. machine /məˈʃiːn/ (n): máy móc"
+  },
+  {
+   "t": "Tạm dịch: Trong khi đi du lịch ở dãy núi, chúng tôi đã ở lại với một bộ lạc hẻo lánh và trải nghiệm lối sống độc đáo của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. The young ________ travelled through the jungle to discover new places and study wildlife."
+  },
+  {
+   "t": "A.\nengineer\nB.\nexplorer\nC.\ncustomer\nD.\npassenger",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184146]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một danh từ chỉ nghề nghiệp liên quan đến khám phá, học tập những điều mới."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. engineer /ˌen.dʒɪˈnɪər/ (n): kỹ sư"
+  },
+  {
+   "t": "B. explorer /ɪkˈsplɔː.rər/ (n): nhà thám hiểm -> Chọn"
+  },
+  {
+   "t": "C. customer /ˈkʌs.tə.mər/ (n): khách hàng"
+  },
+  {
+   "t": "D. passenger /ˈpæs.ən.dʒər/ (n): hành khách"
+  },
+  {
+   "t": "Tạm dịch: Nhà thám hiểm trẻ tuổi đã hành trình xuyên qua rừng rậm để khám phá những vùng đất mới và nghiên cứu động vật hoang dã."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 5-OE] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  },
+  {
+   "t": "7. A",
+   "r": "button"
+  },
+  {
+   "t": "8. B",
+   "r": "button"
+  },
+  {
+   "t": "9. D",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. C",
+   "r": "button"
+  },
+  {
+   "t": "13. C",
+   "r": "button"
+  },
+  {
+   "t": "14. B",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "16. D",
+   "r": "button"
+  },
+  {
+   "t": "17. C",
+   "r": "button"
+  },
+  {
+   "t": "18. A",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

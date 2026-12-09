@@ -1,0 +1,360 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116875,
+ "lesson_name": "[TOPIC 11-ED] Exercise 7 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114531,
+ "group_name": "TOPIC 11: ELECTRONIC DEVICES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116875",
+ "captured_at": "2026-12-08T12:06:18.968Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 7. Rewrite the following sentences using the given word."
+  },
+  {
+   "t": "1. “You mustn’t use your phone during the exam,” the teacher said to us. (WARNED) → _______________________________________________________________."
+  },
+  {
+   "t": "The teacher warned us not to use our phone during"
+  },
+  {
+   "t": "Đáp án The teacher warned us not to use our phone during"
+  },
+  {
+   "t": "ID [1035266]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: “Bạn không được sử dụng điện thoại trong suốt kỳ thi,” thầy giáo nói với chúng tôi. Cấu trúc: \"You mustn't…” = S + advise O + not to V: Khuyên ai không làm gì => Đáp án: The teacher  warned us not to use our phone during the exam. Tạm dịch: Thầy giáo cảnh báo chúng tôi không được sử dụng điện thoại trong suốt kỳ thi"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. “Let’s have a video call tonight,” he said to her. (SUGGESTED) → ________________________________________________________________."
+  },
+  {
+   "t": "He suggested having a video call that night"
+  },
+  {
+   "t": "Đáp án He suggested having a video call that night"
+  },
+  {
+   "t": "ID [1035267]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: “Chúng ta hãy gọi video tối nay,” anh ấy nói với cô ấy. Cấu trúc: Let’s + V = S + suggest + V-ing: Đề nghị làm gì => Đáp án: He suggested having a video call that night. Tạm dịch: Anh ấy đề nghị có cuộc gọi video tối hôm đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. “Yes, I will fix your laptop for you,” Tom said to me. (PROMISED) → ________________________________________________________________."
+  },
+  {
+   "t": "Tom promised to fix my laptop for me."
+  },
+  {
+   "t": "Đáp án Tom promised to fix my laptop for me."
+  },
+  {
+   "t": "ID [1035268]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: “Vâng, tôi sẽ sửa máy tính cho bạn,” Tom nói với tôi. Cấu trúc: S + promise + to V: Hứa làm gì => Đáp án: Tom promised to fix my laptop for me. Tạm dịch: Tom đã hứa sẽ sửa máy tính cho tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. “Don’t forget to unplug the computer,” Mom said to me. (REMINDED) → ________________________________________________________________."
+  },
+  {
+   "t": "Mom reminded me to unplug the computer"
+  },
+  {
+   "t": "Đáp án Mom reminded me to unplug the computer"
+  },
+  {
+   "t": "ID [1035269]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: “Đừng quên rút phích cắm máy tính,” mẹ tôi nói với tôi. Cấu trúc: S + remind O + to V: Nhắc nhở ai làm gì => Đáp án: Mom reminded me to unplug the computer Tạm dịch: Mẹ nhắc nhở tôi nhớ rút phích cắm máy tính."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. “It’s a good idea to install an antivirus program,” my friend said. (ADVISED) → _________________________________________________________________."
+  },
+  {
+   "t": "My friend advised me to install an antivirus progr"
+  },
+  {
+   "t": "Đáp án My friend advised me to install an antivirus progr"
+  },
+  {
+   "t": "ID [1035270]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: “Nên cài đặt phần mềm diệt virus,” bạn tôi nói. Cấu trúc: S + advise O + to V: Khuyên ai làm gì => Đáp án: My friend advised me to install an antivirus program. Tạm dịch: Bạn tôi khuyên tôi nên cài đặt phần mềm diệt virus."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. “Please don’t touch any buttons on the control panel,” the technician said. (TOLD) → _________________________________________________________________."
+  },
+  {
+   "t": "The technician told me not to touch any buttons on"
+  },
+  {
+   "t": "Đáp án The technician told me not to touch any buttons on"
+  },
+  {
+   "t": "ID [1035271]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: “Làm ơn đừng chạm vào bất kỳ nút nào trên bảng điều khiển,” kỹ thuật viên nói. Cấu trúc: S + told O + not to V: Bảo ai không làm gì => Đáp án: The technician told me not to touch any buttons on the control panel. Tạm dịch: Kỹ thuật viên bảo tôi không chạm vào bất kỳ nút nào trên bảng điều khiển."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. This table is 100% wood. (MADE) → _________________________________________________________________."
+  },
+  {
+   "t": "This table is made of 100% wood."
+  },
+  {
+   "t": "Đáp án This table is made of 100% wood."
+  },
+  {
+   "t": "ID [1035272]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: Cái bàn này hoàn toàn là gỗ. Cấu trúc: S + be + made of + N: Được làm từ => Đáp án: This table is made of 100% wood. Tạm dịch: Cái bàn này được làm hoàn toàn từ gỗ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. They are thinking about installing a new security camera. (CONSIDERING) → _________________________________________________________________."
+  },
+  {
+   "t": "They are considering installing a new security cam"
+  },
+  {
+   "t": "Đáp án They are considering installing a new security cam"
+  },
+  {
+   "t": "ID [1035273]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: Họ đang suy nghĩ về việc lắp đặt một camera an ninh mới. Cấu trúc: S + be + considering + V-ing: Đang cân nhắc làm gì => Đáp án: They are considering installing a new security camera. Tạm dịch: Họ đang cân nhắc việc lắp đặt một camera an ninh mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. These thick curtains keep the sunlight from entering my room. (BLOCK) → _________________________________________________________________."
+  },
+  {
+   "t": "These thick curtains block the sunlight from enter"
+  },
+  {
+   "t": "Đáp án These thick curtains block the sunlight from enter"
+  },
+  {
+   "t": "ID [1035274]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: Những tấm rèm dày này ngăn không cho ánh sáng mặt trời vào phòng tôi. Cấu trúc: S + block + N: Chặn cái gì lại => Đáp án: These thick curtains block the sunlight from entering my room. Tạm dịch: Những tấm rèm dày này chặn ánh sáng mặt trời vào phòng tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. This new app lets users control the lights with their phones. (ENABLES) → ______________________________________________________________."
+  },
+  {
+   "t": "This new app enables users to control the lights w"
+  },
+  {
+   "t": "Đáp án This new app enables users to control the lights w"
+  },
+  {
+   "t": "ID [1035275]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: Ứng dụng mới này cho phép người dùng điều khiển đèn bằng điện thoại của họ. Cấu trúc: let someone + V = S + enable O + to V: Cho phép ai làm gì => Đáp án: This new app enables users to control the lights with their phones. Tạm dịch: Ứng dụng mới này cho phép người dùng điều khiển đèn bằng điện thoại của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 11-ED] Exercise 7 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 The teache...",
+   "r": "button"
+  },
+  {
+   "t": "2 He suggest...",
+   "r": "button"
+  },
+  {
+   "t": "3 Tom promis...",
+   "r": "button"
+  },
+  {
+   "t": "4 Mom remind...",
+   "r": "button"
+  },
+  {
+   "t": "5 My friend ...",
+   "r": "button"
+  },
+  {
+   "t": "6 The techni...",
+   "r": "button"
+  },
+  {
+   "t": "7 This table...",
+   "r": "button"
+  },
+  {
+   "t": "8 They are c...",
+   "r": "button"
+  },
+  {
+   "t": "9 These thic...",
+   "r": "button"
+  },
+  {
+   "t": "10 This new a...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

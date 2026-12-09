@@ -1,0 +1,246 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710537,
+ "lesson_name": "Passage 55",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709594,
+ "panel_name": "Passage 51-55",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710537",
+ "captured_at": "2026-12-08T10:38:59.853Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "In 1950, there were only 2.5 billion people in the world. Now there are 5.3 billion. Human population may reach 8.5 billion by the year 2025. Experts disagree about how serious a problem this very fast growth is. And they disagree about what should be done about it. It could be said that growth is slowing down. Most industrial countries - Japan, Canada, the United States, and the nations of Europe - are hardly growing at all. In Asia, Africa, and Latin America, growth is somewhat slower than it was twenty years ago. Industrial nations all went through a time of fast growth when their industry was developing. When they reached the point where most people could live in comfort, population growth slowed. Many experts believe that today's developing nations will go through a similar change. The best way to control population, they say, is to raise the standard of living. Industrial nations are beginning to look for ways to produce goods without the pollution that is one of the harmful effects of overcrowding. Developing countries will also use such methods if they are to take care of their people. Educating children everywhere is expensive, but the cost is worthwhile because children will contribute to their country's development when they are grown. Perhaps children now in school will invent ways to help people live at peace with the earth."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Vào năm 1950, thế giới chỉ có 2,5 tỷ người. Hiện nay, con số này đã tăng lên 5,3 tỷ. Dân số loài người có thể đạt 8,5 tỷ vào năm 2025. Các chuyên gia không đồng ý về mức độ nghiêm trọng của sự gia tăng nhanh chóng này, cũng như không đồng ý về các biện pháp cần thực hiện."
+  },
+  {
+   "t": "Có thể nói rằng tốc độ tăng trưởng dân số đang chậm lại. Hầu hết các nước công nghiệp – như Nhật Bản, Canada, Mỹ và các quốc gia châu Âu – hầu như không còn tăng trưởng dân số. Ở châu Á, châu Phi và châu Mỹ Latinh, tốc độ tăng trưởng cũng đã chậm hơn so với 20 năm trước."
+  },
+  {
+   "t": "Các quốc gia công nghiệp từng trải qua thời kỳ tăng trưởng dân số nhanh chóng khi ngành công nghiệp của họ đang phát triển. Khi đạt đến mức mà hầu hết mọi người có thể sống đầy đủ, tốc độ tăng dân số chậm lại. Nhiều chuyên gia tin rằng các quốc gia đang phát triển hiện nay cũng sẽ trải qua một sự thay đổi tương tự. Theo họ, cách tốt nhất để kiểm soát dân số là nâng cao mức sống."
+  },
+  {
+   "t": "Các quốc gia công nghiệp đang bắt đầu tìm cách sản xuất hàng hóa mà không gây ô nhiễm – một trong những tác động tiêu cực của tình trạng quá tải dân số. Các nước đang phát triển cũng sẽ phải áp dụng những phương pháp này nếu muốn chăm lo cho người dân của họ. Giáo dục trẻ em ở khắp nơi là một chi phí đắt đỏ, nhưng rất đáng giá vì khi trưởng thành, các em sẽ đóng góp vào sự phát triển của đất nước. Có lẽ, những đứa trẻ đang đi học hôm nay sẽ phát minh ra những cách giúp con người chung sống hòa bình với Trái Đất."
+  },
+  {
+   "t": "1. What will the world population be predicted in the future?"
+  },
+  {
+   "t": "A.\n2.5 billion\nB.\n5.3 billion\nC.\n8.5 billion\nD.\n4.0 billion",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 1. Dân số thế giới được dự đoán sẽ là bao nhiêu trong tương lai? A. 2,5 tỷ => Sai. Đây là số dân năm 1950 \"In 1950, there were only 2.5 billion people in the world\". B. 5,3 tỷ => Sai. Đây là số dân hiện tại \"Now there are 5.3 billion\". C. 8,5 tỷ => Đúng. Căn cứ thông tin: \"Human population may reach 8.5 billion by the year 2025\" (Dân số loài người có thể đạt 8,5 tỷ vào năm 2025). D. 4,0 tỷ => Sai. Không có thông tin. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Why is population growth slowing down in industrialized countries?"
+  },
+  {
+   "t": "A.\nDue to scarce resources.\nB.\nBecause they have achieved comfort in life.\nC.\nDue to wealthy education.\nD.\nBecause of the emergence of diseases.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Tại sao tốc độ tăng dân số đang chậm lại ở các nước công nghiệp hóa? A. Do tài nguyên khan hiếm. B. Vì họ đã đạt được cuộc sống thoải mái. C. Do nền giáo dục giàu có. D. Vì sự xuất hiện của các dịch bệnh. Căn cứ thông tin: \"Industrial nations all went through a time of fast growth when their industry was developing. When they reached the point where most people could live in comfort, population growth slowed\" (Các quốc gia công nghiệp từng trải qua thời kỳ tăng trưởng dân số nhanh chóng khi ngành công nghiệp của họ đang phát triển. Khi đạt đến mức mà hầu hết mọi người có thể sống đầy đủ, tốc độ tăng dân số chậm lại). => Dân số tăng chậm lại vì mức sống đã đủ cao. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. According to experts, what is the best way to control population growth?"
+  },
+  {
+   "t": "A.\nLowering the standard of living.\nB.\nEconomic growth.\nC.\nRaising the standard of living.\nD.\nReducing the number of children.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 3. Theo các chuyên gia, cách tốt nhất để kiểm soát sự gia tăng dân số là gì?"
+  },
+  {
+   "t": "A. Hạ thấp mức sống."
+  },
+  {
+   "t": "B. Tăng trưởng kinh tế."
+  },
+  {
+   "t": "C. Nâng cao mức sống."
+  },
+  {
+   "t": "D. Giảm số lượng trẻ em. Căn cứ thông tin: \"Many experts believe that today's developing nations will go through a similar change. The best way to control population, they say, is to raise the standard of living\" (Nhiều chuyên gia tin rằng các quốc gia đang phát triển ngày nay sẽ trải qua sự thay đổi tương tự. Họ nói rằng cách tốt nhất để kiểm soát dân số là nâng cao mức sống). => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. What is emphasized about educating children in the passage?"
+  },
+  {
+   "t": "A.\nEducation is expensive but unnecessary.\nB.\nEducation helps children become better consumers.\nC.\nEducation is a valuable investment for a country’s development.\nD.\nEducation is only necessary for children in industrial countries.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 4. Điều gì được nhấn mạnh về giáo dục trẻ em trong đoạn văn?"
+  },
+  {
+   "t": "A. Giáo dục tốn kém nhưng không cần thiết."
+  },
+  {
+   "t": "B. Giáo dục giúp trẻ em trở thành những người tiêu dùng tốt hơn."
+  },
+  {
+   "t": "C. Giáo dục là một khoản đầu tư quý giá cho sự phát triển của một quốc gia."
+  },
+  {
+   "t": "D. Giáo dục chỉ cần thiết cho trẻ em ở các nước công nghiệp. Căn cứ thông tin: \"Educating children everywhere is expensive, but the cost is worthwhile because children will contribute to their country's development when they are grown\" (Giáo dục trẻ em ở mọi nơi đều tốn kém, nhưng chi phí đó là xứng đáng vì khi trưởng thành, trẻ em sẽ đóng góp vào sự phát triển của đất nước). => Giáo dục là một khoản đầu tư quan trọng giúp phát triển quốc gia. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The word \"worthwhile\" in the passage is closest in meaning to _____."
+  },
+  {
+   "t": "A.\nuseless\nB.\nexpensive\nC.\nvaluable\nD.\nunnecessary",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 5. Từ \"worthwhile\" trong đoạn văn có nghĩa gần nhất với từ nào? A. useless /ˈjuːs.ləs/ (adj): vô dụng, vô ích B. expensive /ɪkˈspen.sɪv/ (adj): đắt đỏ C. valuable /ˈvæl.jə.bəl/ (adj): có giá trị D. unnecessary /ʌnˈnes.ə.ser.i/ (adj): không cần thiết Căn cứ thông tin: \"Educating children everywhere is expensive, but the cost is worthwhile because children will contribute to their country's development when they are grown\" (Giáo dục trẻ em ở khắp nơi là một chi phí đắt đỏ, nhưng rất đáng giá vì khi trưởng thành, các em sẽ đóng góp vào sự phát triển của đất nước). => Chọn C. worthwhile /ˌwɝːθˈwaɪl/ (adj): đáng giá, xứng đáng = valuable /ˈvæl.jə.bəl/ (adj): có giá trị."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 55"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

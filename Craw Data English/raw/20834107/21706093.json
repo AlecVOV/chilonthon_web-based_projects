@@ -1,0 +1,209 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706093,
+ "lesson_name": "Exercise 31: Birmingham highschool announcement",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706092,
+ "panel_name": "Exercise 31-35",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706093",
+ "captured_at": "2026-12-08T09:12:05.627Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "31. BIRMINGHAM HIGHSCHOOL ANNOUNCEMENT"
+  },
+  {
+   "t": "School will be closed for winter break We would like to inform parents and students that the Winter and New Year 2023 break will run from December 19, 2022, till (1) _____ end of January 2, 2023. On January 3rd, 2023, everything will return (2) ______ normal for the entire school community. We wish a joyous holiday, and a New Year filled with (3) ______, joy, and wealth for all parents, students, teachers, and school staff!"
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: BIRMINGHAM HIGHSCHOOL ANNOUNCEMENT School will be closed for winter break We would like to inform parents and students that the Winter and New Year 2023 break will run from December 19, 2022, till the end of January 2, 2023. On January 3rd, 2023, everything will return to normal for the entire school community. We wish a joyous holiday, and a New Year filled with health, joy, and wealth for all parents, students, teachers, and school staff! => Tạm dịch: THÔNG BÁO TỪ TRƯỜNG PHỔ THÔNG BIRMINGHAM Trường sẽ đóng cửa trong kỳ nghỉ đông Chúng tôi muốn thông báo đến phụ huynh và học sinh rằng kỳ nghỉ Đông và Tết Nguyên đán 2023 sẽ kéo dài từ ngày 19 tháng 12 năm 2022 đến cuối ngày 2 tháng 1 năm 2023. Vào ngày 3 tháng 1 năm 2023, mọi thứ sẽ trở lại bình thường cho toàn thể cộng đồng học sinh. Chúng tôi chúc một kỳ nghỉ vui vẻ và một Năm Mới đầy sức khỏe, niềm vui và sự thịnh vượng cho tất cả phụ huynh, học sinh, giáo viên và nhân viên trường học!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- A: đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "- An: đi với danh từ số ít bắt đầu bằng nguyên âm"
+  },
+  {
+   "t": "- The: đi với các danh từ đã xác định, cụ thể, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "=> Chọn C vì ở đây chỉ rõ ràng thời gian cụ thể, ngày cuối cùng của kỳ nghỉ, tức là January 2, 2023"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We would like to inform parents and students that the Winter and New Year 2023 break will run from December 19, 2022, till the end of January 2, 2023."
+  },
+  {
+   "t": "(Chúng tôi muốn thông báo đến phụ huynh và học sinh rằng kỳ nghỉ Đông và Tết Nguyên đán 2023 sẽ kéo dài từ ngày 19 tháng 12 năm 2022 đến cuối ngày 2 tháng 1 năm 2023.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\non\nB.\nin\nC.\nat\nD.\nto",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- return to /rɪˈtɜːrn tuː/ (v): quay lại"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "On January 3rd, 2023, everything will return to normal for the entire school community."
+  },
+  {
+   "t": "(Vào ngày 3 tháng 1 năm 2023, mọi thứ sẽ trở lại bình thường cho toàn thể cộng đồng học sinh.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nunhealthy\nB.\nhealthily\nC.\nhealth\nD.\nhealthy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. unhealthy /ʌnˈhɛlθi/ (adj): không lành mạnh, có hại cho sức khỏe"
+  },
+  {
+   "t": "B. healthily /ˈhɛlθɪli/ (adv): một cách lành mạnh"
+  },
+  {
+   "t": "C. health /hɛlθ/ (n): sức khỏe"
+  },
+  {
+   "t": "D. healthy /ˈhɛlθi/ (adj): khỏe mạnh"
+  },
+  {
+   "t": "=> Chọn C vì cần một danh từ sau từ with"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We wish a joyous holiday, and a New Year filled with health, joy, and wealth for all parents, students, teachers, and school staff!"
+  },
+  {
+   "t": "(Chúng tôi chúc một kỳ nghỉ vui vẻ và một Năm Mới đầy sức khỏe, niềm vui và sự thịnh vượng cho tất cả phụ huynh, học sinh, giáo viên và nhân viên trường học!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 31: Birmingham highschool announcement"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,212 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706013,
+ "lesson_name": "Exercise 12: Announcement on students' day off schedule",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706010,
+ "panel_name": "Exercise 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706013",
+ "captured_at": "2026-12-08T08:52:44.100Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "ANNOUNCEMENT ON STUDENTS’ DAY OFF SCHEDULE"
+  },
+  {
+   "t": "Due to the school’s working schedule, Royal International Bilingual School would like (1) _____ parents of students’ day off for the Hung Kings’ Commemoration Day. This year, Hung Kings’ Commemoration Day (the 10th day of the third lunar month of 2024) (2) _____ on Thursday, April 18th, 2024, (3) _____ is a weekday, so students will only have one day off and will return to school the next day, Friday, April 19th, 2024."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Due to the school’s working schedule, Royal International Bilingual School would like to inform parents of students’ day off for the Hung Kings’ Commemoration Day. This year, Hung Kings’ Commemoration Day (the 10th day of the third lunar month of 2024) falls on Thursday, April 18th, 2024, which is a weekday, so students will only have one day off and will return to school the next day, Friday, April 19th, 2024. => Tạm dịch: Do lịch làm việc của trường, Trường Song ngữ Quốc tế Hoàng Gia muốn thông báo đến phụ huynh về ngày nghỉ của học sinh nhân dịp Giỗ Tổ Hùng Vương. Năm nay, Giỗ Tổ Hùng Vương (ngày 10 tháng 3 âm lịch năm 2024) rơi vào thứ Năm, ngày 18 tháng 4 năm 2024, là một ngày trong tuần, vì vậy học sinh chỉ được nghỉ một ngày và sẽ trở lại trường vào ngày hôm sau, thứ Sáu, ngày 19 tháng 4 năm 2024."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ninform\nB.\nto inform\nC.\ninforming\nD.\ninformed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "Would like + to V: muốn làm gì"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Due to the school’s working schedule, Royal International Bilingual School would like to inform parents of students’ day off for the Hung Kings’ Commemoration Day."
+  },
+  {
+   "t": "(Do lịch làm việc của trường, Trường Song ngữ Quốc tế Hoàng Gia muốn thông báo đến phụ huynh về ngày nghỉ của học sinh nhân dịp Giỗ Tổ Hùng Vương.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nappears\nB.\nfalls\nC.\nhappens\nD.\nhold",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. appears /əˈpɪəz/ (v): xuất hiện"
+  },
+  {
+   "t": "B. falls /fɔːlz/ (v): rơi vào"
+  },
+  {
+   "t": "C. happens /ˈhæpənz/ (v): xảy ra (thường chỉ các sự kiện bất ngờ)"
+  },
+  {
+   "t": "D. hold /həʊld/ (v): tổ chức (\"hold\" không mô tả được việc ngày lễ \"rơi vào\" một ngày cụ thể)"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "This year, Hung Kings’ Commemoration Day (the 10th day of the third lunar month of 2024) falls on Thursday, April 18th, 2024."
+  },
+  {
+   "t": "(Năm nay, Giỗ Tổ Hùng Vương (ngày 10 tháng 3 âm lịch năm 2024) rơi vào thứ Năm, ngày 18 tháng 4 năm 2024.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nwhen\nB.\nwhich\nC.\nwhat\nD.\nwho",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. when /wɛn/: khi (thay cho trạng ngữ chỉ thời gian)"
+  },
+  {
+   "t": "B. which /wɪtʃ/: cái mà, điều mà (thay cho chủ ngữ hoặc tân ngữ là vật hoặc để bổ nghĩa cho toàn bộ mệnh đề trước đó)"
+  },
+  {
+   "t": "C. what /wɒt/: cái gì (không phải là đại từ quan hệ)"
+  },
+  {
+   "t": "D. who /huː/: người mà (thay thế cho chủ ngữ là người)"
+  },
+  {
+   "t": "=> Chọn B vì which thay cho danh từ phía trước \"Thursday, April 18th, 2024\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "This year, Hung Kings’ Commemoration Day (the 10th day of the third lunar month of 2024) falls on Thursday, April 18th, 2024, which is a weekday, so students will only have one day off and will return to school the next day, Friday, April 19th, 2024."
+  },
+  {
+   "t": "(Năm nay, Giỗ Tổ Hùng Vương (ngày 10 tháng 3 âm lịch năm 2024) rơi vào thứ Năm, ngày 18 tháng 4 năm 2024, là một ngày trong tuần, vì vậy học sinh chỉ được nghỉ một ngày và sẽ trở lại trường vào ngày hôm sau, thứ Sáu, ngày 19 tháng 4 năm 2024.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 12: Announcement on students' day off schedule"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

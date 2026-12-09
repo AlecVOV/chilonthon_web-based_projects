@@ -1,0 +1,215 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706095,
+ "lesson_name": "Exercise 32: Looking to sell your old apartment? We're here to help!",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706092,
+ "panel_name": "Exercise 31-35",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706095",
+ "captured_at": "2026-12-08T09:12:19.008Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "32. LOOKING TO SELL YOUR OLD APARTMENT? WE’RE HERE TO HELP!"
+  },
+  {
+   "t": "- Flexible and quick process - (1) _____ prices are offered - Expert assistance in every step of your way - Your apartment (2) _____ fast and efficiently, ensuring a smooth transition to your new home. - We (3) _____ a meeting every Monday so you can come and explore more about us."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: LOOKING TO SELL YOUR OLD APARTMENT? WE’RE HERE TO HELP! - Flexible and quick process - Competitive prices are offered - Expert assistance in every step of your way - Your apartment will be sold fast and efficiently, ensuring a smooth transition to your new home. - We create a meeting every Monday so you can come and explore more about us. => Tạm dịch: MUỐN BÁN CĂN HỘ CŨ CỦA BẠN? CHÚNG TÔI SẴN SÀNG GIÚP ĐỠ! - Quy trình linh hoạt và nhanh chóng - Cung cấp giá cả cạnh tranh - Hỗ trợ chuyên gia trong từng bước của bạn - Căn hộ của bạn sẽ được bán nhanh chóng và hiệu quả, đảm bảo quá trình chuyển nhà diễn ra suôn sẻ - Chúng tôi tổ chức cuộc gặp gỡ mỗi thứ Hai để bạn có thể đến và tìm hiểu thêm về chúng tôi."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nCompetitively\nB.\nCompetition\nC.\nCompetitive\nD.\nCompete",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Competitively /kəmˈpet.ɪ.tɪv.li/ (adv): một cách cạnh tranh"
+  },
+  {
+   "t": "B. Competition /ˌkɒm.pəˈtɪʃ.ən/ (n): cuộc thi, sự cạnh tranh"
+  },
+  {
+   "t": "C. Competitive /kəmˈpet.ɪ.tɪv/ (adj): có tính cạnh tranh"
+  },
+  {
+   "t": "D. Compete /kəmˈpiːt/ (v): cạnh tranh, thi đấu"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng trước danh từ\" prices\""
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Competitive prices are offered"
+  },
+  {
+   "t": "(Cung cấp giá cả cạnh tranh)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwill be sold\nB.\nsells\nC.\nwas sold\nD.\nsold",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- Chủ ngữ là vật nên dùng câu bị động với thì tương lai đơn"
+  },
+  {
+   "t": "=> Cấu trúc: will be + P2: sẽ được làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Your apartment will be sold fast and efficiently, ensuring a smooth transition to your new home."
+  },
+  {
+   "t": "(Căn hộ của bạn sẽ được bán nhanh chóng và hiệu quả, đảm bảo một quá trình chuyển tiếp suôn sẻ đến ngôi nhà mới của bạn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ninvent\nB.\ntake place\nC.\noccur\nD.\ncreate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. invent /ɪnˈvent/ (v): phát minh, sáng chế"
+  },
+  {
+   "t": "B. take place /teɪk pleɪs/ (phr.v): diễn ra (chủ ngữ phải là vật)"
+  },
+  {
+   "t": "C. occur /əˈkɜːr/ (v): xảy ra, xuất hiện (một sự kiện, hiện tượng, hoặc tình huống nào đó diễn ra hoặc xuất hiện một cách tự nhiên)"
+  },
+  {
+   "t": "D. create /kriˈeɪt/ (v): tạo ra, sáng tạo"
+  },
+  {
+   "t": "=> Chọn D vì \"create\" phù hợp ngữ cảnh vì nó mang ý nghĩa \"tạo ra\" hoặc \"tổ chức\" một cuộc họp định kỳ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We create a meeting every Monday so you can come and explore more about us."
+  },
+  {
+   "t": "(Chúng tôi tổ chức một cuộc họp vào mỗi thứ Hai, vì vậy bạn có thể đến và tìm hiểu thêm về chúng tôi.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 32: Looking to sell your old apartment? We're here to help!"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

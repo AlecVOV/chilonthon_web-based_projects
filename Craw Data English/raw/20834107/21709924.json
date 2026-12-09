@@ -1,0 +1,422 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709924,
+ "lesson_name": "Passage 13",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709579,
+ "panel_name": "Passage 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709924",
+ "captured_at": "2026-12-08T10:29:12.045Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Imagine if everyone in your street suddenly came out onto the road one day and started singing together. Singing teacher Ruth Black believes it would make everyone so friendly that they would never walk past each other again without saying hello. Singing helps people live in peace together, she says. All over the world people have always sung together and in most places, they still do, but in England it is no longer traditional. Nowadays, says Ruth, people only sing together in churches and football grounds, although it could be done anywhere. Everyone is able to sing, she says, but most of us either think we can’t or have forgotten what we learned as children. Moreover, some people become so shy when performing to the crowds. However, as with everything musical, you need to practice and the same applies to your voice. Ruth believes that singing itself brings other benefits. It encourages good breathing, for example. Through singing, people often become more confident and also learn to control stress. But more than anything, it brings people together. When Ruth first started singing, there was little opportunity to sing with others. Then, through a friend, she discovered an excellent singing class and became so keen that she started to run her own classes. These are held twice a month for all singers, whatever their level, and are now enormously successful."
+  },
+  {
+   "t": "Adapted from Exam Extra PET by Cambridge"
+  },
+  {
+   "t": "Bài dịch tham khảo: Hãy tưởng tượng nếu một ngày nào đó, tất cả mọi người trên con phố của bạn đột nhiên ra đường và cùng nhau hát. Giáo viên dạy hát Ruth Black tin rằng điều đó sẽ khiến mọi người trở nên thân thiện đến mức họ sẽ không bao giờ đi ngang qua nhau mà không chào hỏi nữa. Cô ấy nói rằng ca hát giúp con người sống hòa hợp với nhau. Trên khắp thế giới, mọi người luôn hát cùng nhau và ở hầu hết các nơi, họ vẫn làm vậy, nhưng ở Anh, điều này không còn là một truyền thống nữa. Ngày nay, theo Ruth, mọi người chỉ hát cùng nhau trong nhà thờ và sân bóng đá, mặc dù họ có thể làm điều đó ở bất cứ đâu. Ai cũng có thể hát, cô ấy nói, nhưng hầu hết chúng ta hoặc nghĩ rằng mình không thể, hoặc đã quên những gì mình học được khi còn nhỏ. Hơn nữa, một số người trở nên rất ngại ngùng khi biểu diễn trước đám đông. Tuy nhiên, giống như bất kỳ bộ môn âm nhạc nào, bạn cần phải luyện tập, và giọng hát cũng vậy. Ruth tin rằng ca hát mang lại nhiều lợi ích khác. Ví dụ, nó giúp điều hòa hơi thở. Thông qua ca hát, con người thường trở nên tự tin hơn và cũng học cách kiểm soát căng thẳng. Nhưng hơn hết, nó gắn kết mọi người lại với nhau. Khi Ruth mới bắt đầu hát, cô ấy có rất ít cơ hội để hát cùng người khác. Sau đó, nhờ một người bạn, cô ấy đã tìm được một lớp học hát tuyệt vời và trở nên rất đam mê đến mức bắt đầu vận hành lớp học riêng. Các lớp học này được tổ chức hai lần một tháng dành cho tất cả mọi người, bất kể trình độ nào, và hiện nay chúng rất thành công."
+  },
+  {
+   "t": "1. What is the writer trying to do in this article?"
+  },
+  {
+   "t": "A.\nExplain why singing has become less popular everywhere\nB.\nDescribe a teacher’s ideas about the importance of singing\nC.\nAdvertise a teacher’s singing classes\nD.\nEncourage children to learn to sing",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Người viết đang cố gắng làm gì trong bài viết này?"
+  },
+  {
+   "t": "A. Giải thích lý do tại sao ca hát trở nên ít phổ biến hơn ở mọi nơi."
+  },
+  {
+   "t": "->  sai vì bài viết không tập trung vào việc giải thích tại sao ca hát trở nên ít phổ biến, mà chỉ đề cập ngắn gọn rằng ở Anh, ca hát chung không còn là truyền thống."
+  },
+  {
+   "t": "B. Mô tả quan điểm của một giáo viên về tầm quan trọng của ca hát."
+  },
+  {
+   "t": "-> đúng vì bài viết chủ yếu trình bày suy nghĩ của giáo viên Ruth Black về việc ca hát giúp con người sống hòa hợp, tăng sự tự tin, kiểm soát căng thẳng và kết nối mọi người"
+  },
+  {
+   "t": "C. Quảng cáo các lớp học hát của một giáo viên."
+  },
+  {
+   "t": "-> sai vì bài viết không nhằm quảng cáo lớp học của Ruth, mà chỉ kể về cách cô ấy bắt đầu tổ chức lớp học"
+  },
+  {
+   "t": "D. Khuyến khích trẻ em học hát"
+  },
+  {
+   "t": "->  sai vì bài viết không chỉ nhắm đến trẻ em, mà nói về lợi ích của ca hát đối với tất cả mọi người"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. According to the passage, where can people sing nowadays?"
+  },
+  {
+   "t": "A.\ntraditional events\nB.\nchurches\nC.\nsport events\nD.\neverywhere",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo đoạn văn, ngày nay mọi người có thể hát ở đâu?"
+  },
+  {
+   "t": "A. traditional events: những sự kiện truyền thống"
+  },
+  {
+   "t": "B. churches: các nhà thờ"
+  },
+  {
+   "t": "C. sport events: các sự kiện thể thao"
+  },
+  {
+   "t": "D. everywhere: mọi nơi"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "Nowadays, says Ruth, people only sing together in churches and football grounds, although it could be done anywhere."
+  },
+  {
+   "t": "(Ngày nay, theo Ruth, mọi người chỉ hát cùng nhau trong nhà thờ và sân bóng đá, mặc dù họ có thể làm điều đó ở bất cứ đâu.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Ruth believes the main benefit of singing with other people is that __________."
+  },
+  {
+   "t": "A.\nyou learn to breathe more easily\nB.\nyou can get to know other people\nC.\nyou can control your stress\nD.\nyou become a confident singer",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ruth tin rằng lợi ích chính của việc hát cùng người khác là __________."
+  },
+  {
+   "t": "A. bạn học cách thở dễ dàng hơn"
+  },
+  {
+   "t": "-> sai vì dù ca hát giúp cải thiện hơi thở, nhưng đó không phải là lợi ích chính"
+  },
+  {
+   "t": "B. bạn có thể làm quen với những người khác"
+  },
+  {
+   "t": "-> đúng"
+  },
+  {
+   "t": "C. bạn có thể kiểm soát căng thẳng của mình"
+  },
+  {
+   "t": "-> sai vì kiểm soát căng thẳng chỉ là một lợi ích phụ, không phải quan trọng nhất."
+  },
+  {
+   "t": "D. bạn trở thành một ca sĩ tự tin"
+  },
+  {
+   "t": "-> sai vì bài viết không nhấn mạnh việc trở thành một ca sĩ tự tin là lợi ích chính"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "Ruth believes that singing itself brings other benefits. It encourages good breathing, for example. Through singing, people often become more confident and also learn to control stress. But more than anything, it brings people together."
+  },
+  {
+   "t": "(Ruth tin rằng ca hát mang lại nhiều lợi ích khác. Ví dụ, nó giúp điều hòa hơi thở. Thông qua ca hát, con người thường trở nên tự tin hơn và cũng học cách kiểm soát căng thẳng. Nhưng hơn hết, nó gắn kết mọi người lại với nhau.)"
+  },
+  {
+   "t": "-> Gắn kết mọi người với nhau nghĩa là mọi người sẽ có thể làm quen và kết bạn với nhau"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The word “run” in the last paragraph is closest in meaning to __________."
+  },
+  {
+   "t": "A.\nparticipate\nB.\nmove\nC.\napply\nD.\noperate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ “run” trong đoạn cuối có nghĩa gần nhất với __________."
+  },
+  {
+   "t": "A. participate /pɑːˈtɪs.ɪ.peɪt/ (v) tham gia"
+  },
+  {
+   "t": "B. move /muːv/ (v) di chuyển"
+  },
+  {
+   "t": "C. apply /əˈplaɪ/ (v) nộp đơn, ứng tuyển"
+  },
+  {
+   "t": "D. operate /ˈɒp.ər.eɪt/ (v) điều hành, vận hành"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "run /rʌn/ (v) chạy, vận hành = operate"
+  },
+  {
+   "t": "-> Chọn D"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "Then, through a friend, she discovered an excellent singing class and became so keen that she started to run her own classes."
+  },
+  {
+   "t": "(Sau đó, nhờ một người bạn, cô ấy đã tìm được một lớp học hát tuyệt vời và trở nên rất đam mê đến mức bắt đầu vận hành lớp học riêng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. According to the passage, people think they rarely sing because of some reasons EXCEPT ________."
+  },
+  {
+   "t": "A.\nThey do not believe in their ability\nB.\nThey cannot remember what they learned when they were young\nC.\nThey are not confident in front of groups of people\nD.\nThey don’t think singing really brings benefits",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo đoạn văn, mọi người nghĩ rằng họ hiếm khi hát vì một số lý do ngoại trừ ________."
+  },
+  {
+   "t": "A. Họ không tin vào khả năng của mình"
+  },
+  {
+   "t": "Căn cứ thông tin: Everyone is able to sing, she says, but most of us either think we can’t or have forgotten what we learned as children. (Ai cũng có thể hát, cô ấy nói, nhưng hầu hết chúng ta hoặc nghĩ rằng mình không thể, hoặc đã quên những gì mình học được khi còn nhỏ.)"
+  },
+  {
+   "t": "B. Họ không thể nhớ những gì họ đã học khi còn nhỏ"
+  },
+  {
+   "t": "Căn cứ thông tin: Everyone is able to sing, she says, but most of us either think we can’t or have forgotten what we learned as children. (Ai cũng có thể hát, cô ấy nói, nhưng hầu hết chúng ta hoặc nghĩ rằng mình không thể, hoặc đã quên những gì mình học được khi còn nhỏ.)"
+  },
+  {
+   "t": "C. Họ không tự tin trước đám đông"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "Moreover, some people become so shy when performing to the crowds. (Hơn nữa, một số người trở nên rất ngại ngùng khi biểu diễn trước đám đông.)"
+  },
+  {
+   "t": "D. Họ không nghĩ rằng ca hát thực sự mang lại lợi ích"
+  },
+  {
+   "t": "=> Chọn D vì không được đề cập"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The word “keen” in the last paragraph is opposite in meaning to __________."
+  },
+  {
+   "t": "A.\ninterested\nB.\namazed\nC.\nunpleasant\nD.\nattractive",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"keen\" ở đoạn cuối trái nghĩa với ________."
+  },
+  {
+   "t": "A. interested /ˈɪn.trə.stɪd/ (adj) quan tâm, hứng thú"
+  },
+  {
+   "t": "B. amazed /əˈmeɪzd/ (adj) kinh ngạc, ngạc nhiên"
+  },
+  {
+   "t": "C. unpleasant /ʌnˈplez.ənt/ (adj) khó chịu"
+  },
+  {
+   "t": "D. attractive /əˈtræk.tɪv/ (adj) hấp dẫn, lôi cuốn"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "keen /kiːn/ (adj) háo hức, say mê >< unpleasant"
+  },
+  {
+   "t": "-> Chọn C"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "Then, through a friend, she discovered an excellent singing class and became so keen that she started to run her own classes."
+  },
+  {
+   "t": "(Sau đó, nhờ một người bạn, cô ấy đã tìm được một lớp học hát tuyệt vời và trở nên rất đam mê đến mức bắt đầu mở lớp học riêng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 13"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

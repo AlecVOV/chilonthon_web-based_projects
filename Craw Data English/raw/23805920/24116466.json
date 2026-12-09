@@ -1,0 +1,1454 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116466,
+ "lesson_name": "[TOPIC 7-NWOTW] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114415,
+ "group_name": "TOPIC 7: NATURAl WONDERS OF THE WORLD",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116466",
+ "captured_at": "2026-12-08T11:39:07.935Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 30,
+ "keyCount": 30,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Circle the best correct answer (A, B, C or D) for each of following questions."
+  },
+  {
+   "t": "1. The landscape of the mountain range was truly ___________, offering a view that left visitors breathless."
+  },
+  {
+   "t": "A.\nboring\nB.\nbreathtaking\nC.\nmemorable\nD.\namazed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573995]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. boring /ˈbɔː.rɪŋ/ (adj): nhàm chán"
+  },
+  {
+   "t": "B. breathtaking /ˈbreθˌteɪ.kɪŋ/ (adj): ngoạn mục, đẹp siêu lòng"
+  },
+  {
+   "t": "C. memorable /ˈmem.ər.ə.bəl/ (adj): đáng nhớ"
+  },
+  {
+   "t": "D. amazed /əˈmeɪzd/ (adj): ngạc nhiên"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Phong cảnh của dãy núi thật sự ngoạn mục, mang lại một khung cảnh khiến du khách phải nín thở."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. The crowd is waiting for the _________ show, expecting something unforgettable."
+  },
+  {
+   "t": "A.\nspectacular\nB.\nurgent\nC.\nunimpressive\nD.\ndull",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573996]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. spectacular /spekˈtæk.jə.lər/ (adj): ngoạn mục, hoành tráng"
+  },
+  {
+   "t": "B. urgent /ˈɜː.dʒənt/ (adj): khẩn cấp"
+  },
+  {
+   "t": "C. unimpressive /ˌʌn.ɪmˈpres.ɪv/ (adj): không ấn tượng"
+  },
+  {
+   "t": "D. dull /dʌl/ (adj): nhàm chán"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Đám đông đang chờ đợi buổi biểu diễn ngoạn mục, mong đợi một điều gì đó không thể nào quên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Exploring the Phong Nha-Ke Bang National Park in Vietnam provides an unforgettable adventure through ___________."
+  },
+  {
+   "t": "A.\nlandscapes\nB.\nparadises\nC.\ncaves\nD.\nmonuments",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573997]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. landscapes /ˈlænd.skeɪps/ (n): cảnh quan"
+  },
+  {
+   "t": "B. paradises /ˈpær.ə.daɪ.sɪz/ (n): thiên đường"
+  },
+  {
+   "t": "C. caves /keɪvz/ (n): hang động"
+  },
+  {
+   "t": "D. monuments /ˈmɒn.jʊ.mənts/ (n): di tích, tượng đài"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khám phá Vườn quốc gia Phong Nha-Kẻ Bàng ở Việt Nam mang đến một cuộc phiêu lưu khó quên qua những hang động."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. From the _________, they could see the beautiful land below, a reward for their effort."
+  },
+  {
+   "t": "A.\nfoot\nB.\nvalley\nC.\nsummit\nD.\nmiddle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573998]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. foot /fʊt/ (n): chân (nghĩa là chân núi)"
+  },
+  {
+   "t": "B. valley /ˈvæl.i/ (n): thung lũng"
+  },
+  {
+   "t": "C. summit /ˈsʌm.ɪt/ (n): đỉnh (đỉnh núi)"
+  },
+  {
+   "t": "D. middle /ˈmɪd.əl/ (n): giữa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Từ đỉnh núi, họ có thể nhìn thấy vùng đất xinh đẹp bên dưới, phần thưởng cho những nỗ lực của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. With maps, the adventurers set off to __________ the unknown forest."
+  },
+  {
+   "t": "A.\ndestroy\nB.\nexplore\nC.\nbuild\nD.\nignore",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573999]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. destroy /dɪˈstrɔɪ/ (v): phá hủy"
+  },
+  {
+   "t": "B. explore /ɪkˈsplɔːr/ (v): khám phá"
+  },
+  {
+   "t": "C. build /bɪld/ (v): xây dựng"
+  },
+  {
+   "t": "D. ignore /ɪɡˈnɔːr/ (v): phớt lờ, bỏ qua"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Với bản đồ trong tay, những nhà thám hiểm lên đường khám phá khu rừng chưa ai biết đến."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. The region is well known for its ______ landscapes, attracting millions of tourists annually."
+  },
+  {
+   "t": "A.\ndestructive\nB.\nmajestic\nC.\nartificial\nD.\nurgent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184208]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. The island has a unique __________, situated between two oceans."
+  },
+  {
+   "t": "A.\ndune\nB.\nparadise\nC.\nadventure\nD.\nlocation",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574013]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. dune /duːn/ (n) cồn cát"
+  },
+  {
+   "t": "B. paradise /ˈpærədaɪs/ (n) thiên đường"
+  },
+  {
+   "t": "C. adventure /ədˈvɛntʃər/ (n) cuộc phiêu lưu"
+  },
+  {
+   "t": "D. location /loʊˈkeɪʃən/ (n) vị trí"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Hòn đảo có một vị trí độc đáo, nằm giữa hai đại dương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Travelers often ___________ the majestic limestone formations of Ha Long Bay in Vietnam."
+  },
+  {
+   "t": "A.\npossess\nB.\nadmire\nC.\ncriticize\nD.\nspoil",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574002]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. possess /pəˈzɛs/ (v): sở hữu"
+  },
+  {
+   "t": "B. admire /ədˈmaɪər/ (v): ngưỡng mộ, chiêm ngưỡng"
+  },
+  {
+   "t": "C. criticize /ˈkrɪtɪˌsaɪz/ (v): chỉ trích"
+  },
+  {
+   "t": "D. spoil /spɔɪl/ (v): làm hỏng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Các du khách thường chiêm ngưỡng những hình dạng đá vôi hùng vĩ của vịnh Hạ Long ở Việt Nam."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. I was __________ by how massive the mountain range is."
+  },
+  {
+   "t": "A.\namazed\nB.\nrisked\nC.\nadmired\nD.\nhesitated",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574003]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. amazed /əˈmeɪzd/ (adj) kinh ngạc"
+  },
+  {
+   "t": "B. risked /rɪskt/ (v-ed) mạo hiểm"
+  },
+  {
+   "t": "C. admired /ədˈmaɪəd/ (v-ed) ngưỡng mộ"
+  },
+  {
+   "t": "D. hesitated /ˈhezɪteɪtɪd/ (v-ed) do dự"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi đã kinh ngạc trước sự hùng vĩ của dãy núi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. The cultural ___________ of London attracts tourists from around the world."
+  },
+  {
+   "t": "A.\nimpression\nB.\nimpressive\nC.\ndiverse\nD.\ndiversity",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574004]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. impression /ɪmˈprɛʃən/ (n) sự ấn tượng"
+  },
+  {
+   "t": "B. impressive /ɪmˈprɛsɪv/ (adj) ấn tượng, gây ấn tượng"
+  },
+  {
+   "t": "C. diverse /daɪˈvɜːrs/ (adj) đa dạng"
+  },
+  {
+   "t": "D. diversity /daɪˈvɜːrsɪti/ (n) sự đa dạng"
+  },
+  {
+   "t": "=> Vị trí cần điền là danh từ vì đứng sau tính từ \"cultural\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự đa dạng văn hóa của London thu hút du khách từ khắp nơi trên thế giới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. The breathtaking ___________ surprised travelers in minutes."
+  },
+  {
+   "t": "A.\nexploration\nB.\naccommodations\nC.\nscenery\nD.\nadventures",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574005]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. exploration /ˌɛkspləˈreɪʃən/ (n) sự khám phá"
+  },
+  {
+   "t": "B. accommodations /əˌkɒməˈdeɪʃənz/ (n) chỗ ở, nơi lưu trú"
+  },
+  {
+   "t": "C. scenery /ˈsiːnəri/ (n) phong cảnh"
+  },
+  {
+   "t": "D. adventures /ədˈvɛntʃərz/ (n) những cuộc phiêu lưu"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cảnh quan tuyệt đẹp đã làm ngạc nhiên các du khách chỉ trong vài phút."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. After years of service, the employee finally received ________ for his contributions to the company."
+  },
+  {
+   "t": "A.\nrecognition\nB.\npenalty\nC.\nfine\nD.\nreward",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574009]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. recognition /ˌrɛkəɡˈnɪʃən/ (n) sự công nhận"
+  },
+  {
+   "t": "B. penalty /ˈpɛnəlti/ (n) hình phạt"
+  },
+  {
+   "t": "C. fine /faɪn/ (n) tiền phạt"
+  },
+  {
+   "t": "D. reward /rɪˈwɔːrd/ (n) phần thưởng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sau nhiều năm phục vụ, nhân viên cuối cùng đã nhận được sự công nhận cho những đóng góp của anh ấy cho công ty."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. In the world of natural __________, the Grand Canyon stands out for its breathtaking views."
+  },
+  {
+   "t": "A.\ndiversity\nB.\nmountain\nC.\nwonders\nD.\nscenes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574011]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. diversity /daɪˈvɜːrsɪti/ (n) sự đa dạng"
+  },
+  {
+   "t": "B. mountain /ˈmaʊntən/ (n) núi"
+  },
+  {
+   "t": "C. wonders /ˈwʌndərz/ (n) những kỳ quan"
+  },
+  {
+   "t": "D. scenes /siːnz/ (n) cảnh quan, phong cảnh"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trong thế giới của những kỳ quan thiên nhiên, Grand Canyon nổi bật với những cảnh quan tuyệt đẹp của nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. A _________ is a large hole in the ground or in the side of a hill or mountain."
+  },
+  {
+   "t": "A.\ncave\nB.\nocean\nC.\nforest\nD.\nbridge",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574014]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. cave /keɪv/ (n) hang động"
+  },
+  {
+   "t": "B. ocean /ˈoʊʃən/ (n) đại dương"
+  },
+  {
+   "t": "C. forest /ˈfɔːrɪst/ (n) rừng"
+  },
+  {
+   "t": "D. bridge /brɪdʒ/ (n) cầu"
+  },
+  {
+   "t": "=> Tạm dịch: Một hang động lớn là một cái hố to trong mặt đất hoặc bên trong đồi hoặc núi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. Everyone stood in silence, admiring the ________ beauty of the valley at sunset."
+  },
+  {
+   "t": "A.\ncharming\nB.\nordinary\nC.\nbroken\nD.\nnoisy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184209]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. charming /ˈtʃɑː.mɪŋ/ (adj) quyến rũ"
+  },
+  {
+   "t": "B. ordinary /ˈɔː.dən.əri/ (adj) bình thường"
+  },
+  {
+   "t": "C. broken /ˈbrəʊ.kən/ (adj) bị hỏng"
+  },
+  {
+   "t": "D. noisy /ˈnɔɪ.zi/ (adj) ồn ào"
+  },
+  {
+   "t": "- Ngữ cảnh đang nói đến việc mọi người cùng đứng yên lặng để chiêm ngưỡng vẻ đẹp của thung lũng lúc hoàng hôn."
+  },
+  {
+   "t": "Tạm dịch: Mọi người đều đứng trong im lặng, chiêm ngưỡng vẻ đẹp quyến rũ của thung lũng lúc hoàng hôn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. Switzerland is known for its stunning ________, including mountains, lakes, and green valleys."
+  },
+  {
+   "t": "A.\nbuildings\nB.\nlandscapes\nC.\nvehicles\nD.\ntraditions",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035340]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. buildings /ˈbɪldɪŋz/ (n) các tòa nhà B. landscapes /ˈlændskeɪps/ (n) cảnh quan C. vehicles /ˈviːɪkəlz/ (n) phương tiện D. traditions /trəˈdɪʃənz/ (n) truyền thống - Ta thấy ngữ cảnh liệt kê “mountains, lakes, green valleys” => đây là các yếu tố thuộc cảnh quan thiên nhiên - Ta có cụm \"stunning landscapes\": phong cảnh tuyệt đẹp Tạm dịch: Thụy Sĩ nổi tiếng với cảnh quan tuyệt đẹp, bao gồm núi, hồ và thung lũng xanh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. Tourists should be careful not to ________ the natural beauty of world wonders by leaving litter behind."
+  },
+  {
+   "t": "A.\nspoil\nB.\nprotect\nC.\nadmire\nD.\nimprove",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035341]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. spoil /spɔɪl/ (v) làm hỏng B. protect /prəˈtɛkt/ (v) bảo vệ C. admire /ədˈmaɪə/ (v) ngưỡng mộ D. improve /ɪmˈpruːv/ (v) cải thiện - Ta thấy ngữ cảnh nhắc đến “leaving litter behind\" (để rác lại) => vứt rác là hành động gây hại cho vẻ đẹp tự nhiên => Ta có cụm \"spoil the natural beauty\": làm hỏng vẻ đẹp tự nhiên Tạm dịch: Du khách nên cẩn thận để không làm hỏng vẻ đẹp tự nhiên của những kỳ quan thế giới bằng cách xả rác"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. Climbing to the top of the ancient ruins can be quite ________, so visitors are advised to follow safety guidelines."
+  },
+  {
+   "t": "A.\neasy\nB.\nrisky\nC.\nboring\nD.\npeaceful",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035342]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. easy /ˈiːzi/ (adj) dễ dàng B. risky /ˈrɪski/ (adj) nguy hiểm C. boring /ˈbɔːrɪŋ/ (adj) nhàm chán D. peaceful /ˈpiːsfəl/ (adj) yên bình - Ta thấy ngữ cảnh nhắc đến việc \"visitors are advised to follow safety guidelines\" (du khách được khuyên tuân thủ các hướng dẫn an toàn) => hoạt động là những việc nguy hiêm nên cần tuân thủ nguyên tắc để được an toàn Tạm dịch: Việc leo lên đỉnh của những tàn tích cổ có thể khá nguy hiểm, vì vậy du khách được khuyên tuân thủ các hướng dẫn an toàn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. It is ________ to take action to protect many natural wonders that are being damaged by pollution and climate change."
+  },
+  {
+   "t": "A.\nuseless\nB.\nurgent\nC.\nfunny\nD.\npitiful",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035343]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. useless /ˈjuːsləs/ (adj) vô ích B. urgent /ˈɜːdʒənt/ (adj) khẩn cấp C. funny /ˈfʌni/ (adj) buồn cười D. pitiful /ˈpɪtɪfəl/ (adj) đáng thương Ta có cấu trúc: It is urgent to V something: việc làm gì đó là cấp bách Tạm dịch: Việc hành động để bảo vệ nhiều kỳ quan thiên nhiên đang bị hủy hoại bởi ô nhiễm và biến đổi khí hậu là rất khẩn cấp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. If you have the chance to visit one of the world’s wonders, don’t ________ - it’s an experience you’ll never forget!"
+  },
+  {
+   "t": "A.\nhesitate\nB.\nenjoy\nC.\nhurry\nD.\nadmire",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035348]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. hesitate /ˈhezɪteɪt/ (v) do dự B. enjoy /ɪnˈdʒɔɪ/ (v) tận hưởng C. hurry /ˈhɜːri/ (v) vội vã D. admire /ədˈmaɪə/ (v) ngưỡng mộ - Ta có ngữ cảnh đang khuyên không làm một hành động nào đó khi có cơ hội tham quan kỳ quan. - Cụm từ hợp lý nhất ở đây là \"don’t hesitate\" (đừng do dự), vì câu nói khuyên người ta không nên chần chừ mà phải nắm bắt cơ hội. Tạm dịch: Nếu bạn có cơ hội tham quan một trong những kỳ quan thế giới, đừng do dự – đó là một trải nghiệm bạn sẽ không bao giờ quên!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. Local communities near natural wonders are encouraged to develop ________ practices that balance tourism and conservation."
+  },
+  {
+   "t": "A.\nmeaningful\nB.\ndangerous\nC.\nsustainable\nD.\ncareless",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035349]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. meaningful /ˈmiːnɪŋfʊl/ (adj) có ý nghĩa B. dangerous /ˈdeɪndʒərəs/ (adj) nguy hiểm C. sustainable /səˈsteɪnəbl/ (adj) bền vững D. careless /ˈkerləs/ (adj) cẩu thả - Ta có ngữ cảnh đề cập đến cân bằng du lịch và bảo tồn => đây là chính sách bền vững - Cụm từ \"sustainable practices\": thực hành bền vững => dùng để nói đến sự duy trì sự phát triển lâu dài mà không gây hại cho môi trường Tạm dịch: Các cộng đồng địa phương gần những kỳ quan thiên nhiên được khuyến khích phát triển các thực hành bền vững để cân bằng du lịch và bảo tồn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. Many people ________ the Amazon rainforest to be one of the greatest natural wonders on Earth."
+  },
+  {
+   "t": "A.\ndestroy\nB.\nignore\nC.\nforget\nD.\nconsider",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035350]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. destroy /dɪˈstrɔɪ/ (v) phá hủy B. ignore /ɪɡˈnɔːr/ (v) phớt lờ C. forget /fəˈɡet/ (v) quên D. consider /kənˈsɪdə/ (v) xem như, cho là - Ta có ngữ cảnh đang nói về việc xem rừng Amazon là một trong những kỳ quan thiên nhiên vĩ đại nhất (\"the Amazon rainforest to be one of the greatest natural wonders\") Tạm dịch: Nhiều người cho rằng rừng Amazon là một trong những kỳ quan thiên nhiên vĩ đại nhất trên Trái Đất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. People ________ build incredible structures like the pyramids without modern technology."
+  },
+  {
+   "t": "A.\nuse to\nB.\nusing to\nC.\nused to\nD.\nare used to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035354]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. use to /juːz tuː/ (v) đã quen với (sai ngữ pháp) B. using to /ˈjuːzɪŋ tuː/ (v) đang quen với (sai ngữ pháp) C. used to /juːst tuː/ (v) đã từng làm gì D. are used to /ɑːr juːzd tuː/ (v) quen với => Ta có ngữ cảnh là nói về một điều mà con người đã từng làm trong quá khứ (xây kim tự tháp) Tạm dịch: Con người đã quen xây dựng những công trình tuyệt vời như kim tự tháp mà không có công nghệ hiện đại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. Ancient civilizations that built these wonders often ________ great knowledge of engineering and architecture."
+  },
+  {
+   "t": "A.\ncollapse\nB.\nignore\nC.\npossess\nD.\ncontrol",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035355]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. collapse /kəˈlæps/ (v) sụp đổ B. ignore /ɪɡˈnɔːr/ (v) phớt lờ C. possess /pəˈzes/ (v) sở hữu D. control /kənˈtrəʊl/ (v) kiểm soát - Ta có cụm từ \"possess great knowledge\": sở hữu kiến thức lớn Tạm dịch: Những nền văn minh cổ đại xây dựng những kỳ quan này thường sở hữu kiến thức lớn về kỹ thuật và kiến trúc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. Many travelers are ________ to learn about their fascinating histories."
+  },
+  {
+   "t": "A.\neager\nB.\nbored\nC.\nafraid\nD.\nlazy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035358]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. eager /ˈiːɡər/ (adj) háo hức B. bored /bɔːrd/ (adj) chán C. afraid /əˈfreɪd/ (adj) sợ hãi D. lazy /ˈleɪzi/ (adj) lười biếng - Ngữ cảnh nói về những người du lịch với mong muốn tìm hiểu về lịch sử. => Cụm từ hợp lý là \"eager to learn\": háo hức học hỏi Tạm dịch: Nhiều du khách háo hức học hỏi về lịch sử hấp dẫn của chúng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "26. Visitors need a special permit to ________ certain parts of the area to help protect it from overcrowding."
+  },
+  {
+   "t": "A.\nreduce\nB.\nneglect\nC.\naccess\nD.\nblock",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035360]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. reduce /rɪˈdjuːs/ (v) giảm B. neglect /nɪˈɡlekt/ (v) bỏ qua C. access /ˈækses/ (v) tiếp cận, vào D. block /blɒk/ (v) chặn - Ngữ cảnh đang nói đến cần có gì để bảo vệ khu vực khỏi sự đông đúc Tạm dịch: Du khách cần giấy phép đặc biệt để đi vàocác khu vực nhất định nhằm bảo vệ khu vực khỏi sự đông đúc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "27. The scientist is studying how climate change may ______ the natural habitat of marine life."
+  },
+  {
+   "t": "A.\npreserve\nB.\nrecognise\nC.\nadmire\nD.\nalter",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184210]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. preserve /prɪˈzɜːv/ (v) bảo tồn, giữ gìn"
+  },
+  {
+   "t": "B. recognise /ˈrek.əɡ.naɪz/ (v) công nhận, nhận ra"
+  },
+  {
+   "t": "C. admire /ədˈmaɪə(r)/ (v) ngưỡng mộ, khâm phục"
+  },
+  {
+   "t": "D. alter /ˈɔːl.tər/ (v) thay đổi"
+  },
+  {
+   "t": "- Ngữ cảnh đang nói đến việc các nhà khoa học nghiên cứu tác động tiêu cực của hiện tượng biến đổi khí hậu lên môi trường sống tự nhiên của sinh vật biển."
+  },
+  {
+   "t": "Tạm dịch: Nhà khoa học đang nghiên cứu xem biến đổi khí hậu có thể làm thay đổi môi trường sống tự nhiên của sinh vật biển như thế nào."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "28. The waterfall is one of the most popular tourist ______ in the country."
+  },
+  {
+   "t": "A.\nattractions\nB.\npermissions\nC.\nsurroundings\nD.\nmeasures",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184211]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. attractions /əˈtræk.ʃənz/ (n) điểm hút khách du lịch"
+  },
+  {
+   "t": "B. permissions /pəˈmɪʃ.ənz/ (n) sự cho phép, giấy phép"
+  },
+  {
+   "t": "C. surroundings /səˈraʊn.dɪŋz/ (n) môi trường xung quanh"
+  },
+  {
+   "t": "D. measures /ˈmeʒ.əz/ (n) biện pháp"
+  },
+  {
+   "t": "- Ngữ cảnh đang nói đến một địa danh cụ thể (thác nước) và mô tả vị thế của nó trong ngành du lịch quốc gia."
+  },
+  {
+   "t": "- Ta có cụm từ cố định: \"tourist attractions\": các địa điểm thu hút khách du lịch"
+  },
+  {
+   "t": "Tạm dịch: Thác nước là một trong những địa điểm thu hút khách du lịch phổ biến nhất trong cả nước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "29. The mountain path is very ______, so hikers must be careful."
+  },
+  {
+   "t": "A.\nsustainable\nB.\nsteep\nC.\ndiverse\nD.\nannual",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184212]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. sustainable /səˈsteɪ.nə.bəl/ (adj) bền vững"
+  },
+  {
+   "t": "B. steep /stiːp/ (adj) dốc, hiểm trở"
+  },
+  {
+   "t": "C. diverse /daɪˈvɜːs/ (adj) đa dạng"
+  },
+  {
+   "t": "D. annual /ˈæn.ju.əl/ (adj) hằng năm, thường niên"
+  },
+  {
+   "t": "- Ngữ cảnh đang mô tả về đặc điểm vật lý mang tính chất nguy hiểm của một con đường mòn trên núi mà những người đi bộ đường dài cần chú ý."
+  },
+  {
+   "t": "Tạm dịch: Con đường mòn trên núi rất dốc, vì vậy người đi bộ đường dài phải cẩn thận."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "30. His work as an ______ has helped raise awareness about climate issues."
+  },
+  {
+   "t": "A.\nenvironment\nB.\nenvironmental\nC.\nenvironmentalist\nD.\nenvironmentally",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184213]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. environment /ɪnˈvaɪ.rən.mənt/ (n) môi trường"
+  },
+  {
+   "t": "B. environmental /ɪnˌvaɪ.rənˈmen.təl/ (adj) thuộc về môi trường"
+  },
+  {
+   "t": "C. environmentalist /ɪnˌvaɪ.rənˈmen.təl.ɪst/ (n người) nhà hoạt động môi trường"
+  },
+  {
+   "t": "D. environmentally /ɪnˌvaɪ.rənˈmen.təl.i/ (adv) về mặt môi trường"
+  },
+  {
+   "t": "- Ngữ cảnh đang nói về một vị trí công việc trong việc đóng góp nâng cao nhận thức cộng đồng đối với các vấn đề về khí hậu."
+  },
+  {
+   "t": "Tạm dịch: Công việc của ông với tư cách là một nhà hoạt động môi trường đã giúp nâng cao nhận thức về các vấn đề khí hậu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 7-NWOTW] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. B",
+   "r": "button"
+  },
+  {
+   "t": "7. D",
+   "r": "button"
+  },
+  {
+   "t": "8. B",
+   "r": "button"
+  },
+  {
+   "t": "9. A",
+   "r": "button"
+  },
+  {
+   "t": "10. D",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. A",
+   "r": "button"
+  },
+  {
+   "t": "13. C",
+   "r": "button"
+  },
+  {
+   "t": "14. A",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "16. B",
+   "r": "button"
+  },
+  {
+   "t": "17. A",
+   "r": "button"
+  },
+  {
+   "t": "18. B",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. A",
+   "r": "button"
+  },
+  {
+   "t": "21. C",
+   "r": "button"
+  },
+  {
+   "t": "22. D",
+   "r": "button"
+  },
+  {
+   "t": "23. C",
+   "r": "button"
+  },
+  {
+   "t": "24. C",
+   "r": "button"
+  },
+  {
+   "t": "25. A",
+   "r": "button"
+  },
+  {
+   "t": "26. C",
+   "r": "button"
+  },
+  {
+   "t": "27. D",
+   "r": "button"
+  },
+  {
+   "t": "28. A",
+   "r": "button"
+  },
+  {
+   "t": "29. B",
+   "r": "button"
+  },
+  {
+   "t": "30. C",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

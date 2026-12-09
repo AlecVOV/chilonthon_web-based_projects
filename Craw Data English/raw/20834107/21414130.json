@@ -1,0 +1,295 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21414130,
+ "lesson_name": "Passage 16",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21414123,
+ "panel_name": "[Dạng 2] - Passage 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21414130",
+ "captured_at": "2026-12-08T09:37:04.695Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Many people today depend heavily on electronic devices. Research shows that (1) _____ at the same time can reduce our ability to focus on one important task. For example, students who use smartphones while studying often have lower test scores. However, the (2) _____ is not always negative. Tablets and laptops can help students access useful information quickly. Schools should create spaces (3) _____ electronic devices for learning but avoid distractions such as games. In the future, designers may (4) _____ new ways of making phones less addictive and more supportive of education."
+  },
+  {
+   "t": "Bài dịch tham khảo: Nhiều người ngày nay phụ thuộc rất nhiều vào các thiết bị điện tử. Nghiên cứu cho thấy việc sử dụng nhiều thiết bị cùng lúc có thể làm giảm khả năng tập trung vào một nhiệm vụ quan trọng. Ví dụ, học sinh sử dụng điện thoại thông minh khi học thường có điểm kiểm tra thấp hơn. Tuy nhiên, tác động mà công nghệ mang lại không phải lúc nào cũng tiêu cực. Máy tính bảng và máy tính xách tay có thể giúp học sinh truy cập thông tin hữu ích một cách nhanh chóng. Các trường học nên tạo ra những không gian mà học sinh có thể sử dụng thiết bị điện tử cho việc học, nhưng tránh các yếu tố gây xao nhãng như trò chơi. Trong tương lai, các nhà thiết kế có thể nghĩ ra những cách mới để làm cho điện thoại ít gây nghiện hơn và hỗ trợ việc học tốt hơn."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nusing many devices\nB.\nuse of device and studying\nC.\nto use and focusing on devices\nD.\nthe using of many device",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068775]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Câu này nói về việc làm nhiều việc cùng lúc với các thiết bị điện tử và ảnh hưởng của nó đến khả năng tập trung. Cụm cần điền là chủ ngữ của mệnh đề, nên phải là một cụm danh từ hoặc danh động từ."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. using many devices => Đúng. Là danh động từ, có thể làm chủ ngữ của câu."
+  },
+  {
+   "t": "B. use of device and studying => Sai. Thiếu mạo từ \"the\" trước \"use\", \"device\" phải ở dạng số nhiều."
+  },
+  {
+   "t": "C. to use and focusing on devices => Sai. to V có thể làm chủ ngữ, tuy nhiên thường nhấn mạnh mục đích, không phù hợp ngữ cảnh. Ngoài ra, to V \"to use\" và Ving \"focusing\" không song song với nhau."
+  },
+  {
+   "t": "D. the using of many device => Sai. Mạo từ \"the\" không đi với Ving, phải là \"the use of\". \"device\" phải ở dạng số nhiều."
+  },
+  {
+   "t": "=> Chọn A."
+  },
+  {
+   "t": "Tạm dịch: Nhiều người ngày nay phụ thuộc rất nhiều vào các thiết bị điện tử. Nghiên cứu cho thấy việc sử dụng nhiều thiết bị cùng lúc có thể làm giảm khả năng tập trung vào một nhiệm vụ quan trọng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\neffective having\nB.\neffect that technology has\nC.\neffects that technology makes\nD.\naffect of technologies cause",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068776]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Câu này nói về việc tác động của công nghệ không phải lúc nào cũng tiêu cực. Cần điền một cụm danh từ chỉ tác động của công nghệ."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. effective having"
+  },
+  {
+   "t": "=> Sai. “effective” là tính từ, “having” là Ving, không thể kết hợp cùng nhau."
+  },
+  {
+   "t": "B. effect that technology has"
+  },
+  {
+   "t": "=> Đúng. \"have an effect on\" là cụm từ có nghĩa là tác động lên cái gì."
+  },
+  {
+   "t": "C. effects that technology makes"
+  },
+  {
+   "t": "=> Sai. “make an effect” không tự nhiên."
+  },
+  {
+   "t": "D. affect of technologies cause"
+  },
+  {
+   "t": "=> Sai. “affect” là động từ, trong khi cần điền cụm danh từ. Ngoài ra, thêm động từ \"cause” khiến cụm sai ngữ pháp và không rõ nghĩa."
+  },
+  {
+   "t": "=> Chọn B."
+  },
+  {
+   "t": "Tạm dịch: Nhiều người ngày nay phụ thuộc rất nhiều vào các thiết bị điện tử. Nghiên cứu cho thấy việc sử dụng nhiều thiết bị cùng lúc có thể làm giảm khả năng tập trung vào một nhiệm vụ quan trọng. Tuy nhiên, tác động mà công nghệ mang lại không phải lúc nào cũng tiêu cực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nin which students can use\nB.\nin that students used\nC.\nwhen students can use\nD.\nwhere students used",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068777]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Câu này nói về việc trường học nên tạo ra những không gian nơi học sinh có thể sử dụng thiết bị điện tử cho việc học, nhưng tránh bị sao nhãng. Cần điền một mệnh đề quan hệ chỉ nơi chốn."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. in which students can use"
+  },
+  {
+   "t": "=> Đúng. “in which” tương đương “where”, dùng sau danh từ chỉ nơi chốn “spaces”."
+  },
+  {
+   "t": "B. in that students used"
+  },
+  {
+   "t": "=> Sai. \"that\" không kết hợp với giới từ phía trước, phải dùng \"which\". Ngoài ra, “used” ở thì quá khứ, không phù hợp ngữ cảnh ở hiện tại."
+  },
+  {
+   "t": "C. when students can use"
+  },
+  {
+   "t": "=> Sai. “when” chỉ thời gian, không phù hợp khi nói về nơi chốn “spaces”."
+  },
+  {
+   "t": "D. where students used"
+  },
+  {
+   "t": "=> Sai. “used” ở quá khứ, trong khi bài nói về thực tế chung ở hiện tại."
+  },
+  {
+   "t": "=> Chọn A."
+  },
+  {
+   "t": "Tạm dịch: Các trường học nên tạo ra những không gian trong đó học sinh có thể sử dụng thiết bị điện tử cho việc học, nhưng tránh những yếu tố gây xao nhãng như trò chơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nbe relevant with\nB.\nfound out\nC.\napply for\nD.\ncome up with",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068778]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Câu này nói về việc các nhà thiết kế trong tương lai có thể tạo ra những cách mới để điện thoại trở nên ít gây nghiện và có lợi cho việc học. Cần điền một cụm động từ có nghĩa là nghĩ ra hoặc phát minh ra ý tưởng mới."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. be relevant with: có liên quan tới"
+  },
+  {
+   "t": "=> Sai. “relevant with” không phải cụm từ đúng, phải là “relevant to”. Nghĩa cũng không phù hợp."
+  },
+  {
+   "t": "B. found out: phát hiện ra"
+  },
+  {
+   "t": "=> Sai. Nghĩa không phù hợp. Ngoài ra, phía trước chỗ trống có động từ khuyết thiếu \"may\", do đó cần điền động từ nguyên thể, nhưng \"found out\" là thì quá khứ."
+  },
+  {
+   "t": "C. apply for: nộp đơn xin"
+  },
+  {
+   "t": "=> Sai. Nghĩa không phù hợp."
+  },
+  {
+   "t": "D. come up with: nghĩ ra, đưa ra (ý tưởng, giải pháp)"
+  },
+  {
+   "t": "=> Đúng."
+  },
+  {
+   "t": "=> Chọn D."
+  },
+  {
+   "t": "Tạm dịch: Trong tương lai, các nhà thiết kế có thể nghĩ ra những cách mới để làm cho điện thoại ít gây nghiện hơn và hỗ trợ việc học tốt hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 16"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

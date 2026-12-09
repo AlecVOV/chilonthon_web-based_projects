@@ -1,0 +1,344 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24114851,
+ "lesson_name": "[TOPIC 3-HLFT] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114278,
+ "group_name": "TOPIC 3: HEALTHY LIVING FOR TEENS",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24114851",
+ "captured_at": "2026-12-08T11:12:12.759Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 5. Mark the letter A, B, C, or D to indicate the word or phrase that is OPPOSITE in meaning to the underlined part in each of the following questions."
+  },
+  {
+   "t": "1. Students should monitor their progress to see if their study methods are effective."
+  },
+  {
+   "t": "A.\nignore\nB.\nobserve\nC.\nreduce\nD.\nachieve",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183936]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. ignore /ɪɡˈnɔːr/ (v): lờ đi, phớt lờ"
+  },
+  {
+   "t": "B. observe /əbˈzɜːv/ (v): quan sát, theo dõi"
+  },
+  {
+   "t": "C. reduce /rɪˈdʒuːs/ (v): giảm bớt"
+  },
+  {
+   "t": "D. achieve /əˈtʃiːv/ (v): đạt được"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "monitor /ˈmɒn.ɪ.tər/ (v): giám sát, theo dõi >< ignore /ɪɡˈnɔːr/ (v): lờ đi, phớt lờ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Học sinh nên theo dõi sự tiến bộ của mình để xem các phương pháp học tập của họ có hiệu quả hay không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Teenagers need to stay alert during lessons, especially when the teacher explains important concepts."
+  },
+  {
+   "t": "A.\nattentive\nB.\nawake\nC.\nsleepy\nD.\nfocused",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183937]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. attentive /əˈten.tɪv/ (adj): chăm chú"
+  },
+  {
+   "t": "B. awake /əˈweɪk/ (adj): tỉnh táo"
+  },
+  {
+   "t": "C. sleepy /ˈsliː.pi/ (adj): buồn ngủ"
+  },
+  {
+   "t": "D. focused /ˈfəʊ.kəst/ (adj): tập trung"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "alert /əˈlɜːt/ (adj): tỉnh táo, cảnh giác >< sleepy /ˈsliː.pi/ (adj): buồn ngủ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Thanh thiếu niên cần giữ tỉnh táo trong các tiết học, đặc biệt là khi giáo viên giải thích các khái niệm quan trọng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Maintaining an optimistic life can greatly impact one's overall well-being and success in life."
+  },
+  {
+   "t": "A.\nnegative\nB.\npositive\nC.\nphysical\nD.\nmental",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574241]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. negative /ˈnɛɡətɪv/ (adj): tiêu cực"
+  },
+  {
+   "t": "B. positive /ˈpɑːzɪtɪv/ (adj): tích cực"
+  },
+  {
+   "t": "C. physical /ˈfɪzɪkəl/ (adj): vật lý, thể chất"
+  },
+  {
+   "t": "D. mental /ˈmɛntəl/ (adj): tâm lý, tinh thần"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "optimistic /ˌɑːptɪˈmɪstɪk/ (adj): lạc quan >< negative /ˈnɛɡətɪv/ (adj): tiêu cực"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Duy trì một cuộc sống lạc quan có thể ảnh hưởng lớn đến sức khỏe tổng thể và thành công trong cuộc sống của một người."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. Students who prepare their lessons ahead of time often feel more confident and less stressed before exams."
+  },
+  {
+   "t": "A.\nin advance\nB.\nearly\nC.\non time\nD.\nat the last minute",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183938]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. in advance /ɪn ədˈvɑːns/ (adv): trước, sớm"
+  },
+  {
+   "t": "B. early /ˈɜː.li/ (adv/ adj): sớm"
+  },
+  {
+   "t": "C. on time /ɒn taɪm/ (adv): đúng giờ"
+  },
+  {
+   "t": "D. at the last minute /æt ðə lɑːst ˈmɪn.ɪt/ (adv): vào phút chót"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "ahead of time (adv): trước thời hạn, sớm trước >< at the last minute (adv): vào phút chót"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Những học sinh chuẩn bị bài trước thường cảm thấy tự tin hơn và ít căng thẳng hơn trước các kỳ thi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Being persistent helps students succeed even when they face difficulties."
+  },
+  {
+   "t": "A.\ndetermined\nB.\nhardworking\nC.\ngive up easily\nD.\nsupportive",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183939]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. determined /dɪˈtɜː.mɪnd/ (adj): quyết tâm"
+  },
+  {
+   "t": "B. hardworking /ˌhɑːdˈwɜː.kɪŋ/ (adj): chăm chỉ"
+  },
+  {
+   "t": "C. give up easily /ɡɪv ʌp ˈiː.zəl.i/ (v.phr): dễ dàng từ bỏ"
+  },
+  {
+   "t": "D. supportive /səˈpɔː.tɪv/ (adj): giúp đỡ, ủng hộ"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "persistent /pəˈsɪs.tənt/ (adj): kiên trì, bền bỉ ><  give up easily /ɡɪv ʌp ˈiː.zəl.i/ (v.phr): dễ dàng từ bỏ."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự kiên trì giúp học sinh thành công ngay cả khi họ gặp phải những khó khăn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 3-HLFT] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

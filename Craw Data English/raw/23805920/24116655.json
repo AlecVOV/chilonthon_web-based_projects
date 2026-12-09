@@ -1,0 +1,795 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116655,
+ "lesson_name": "[TOPIC 9-WE] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114429,
+ "group_name": "TOPIC 9: WORLD ENGLISHES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116655",
+ "captured_at": "2026-12-08T11:50:51.829Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 19,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Fill in the blanks with the suitable given words."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "official"
+  },
+  {
+   "t": "Đáp án official"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Sau mạo từ \"a/n\" và trước danh từ \"language\" cần điền một tính từ."
+  },
+  {
+   "t": "- Ta có cụm từ cố định official language: ngôn ngữ chính thức."
+  },
+  {
+   "t": "-> official"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "abroad"
+  },
+  {
+   "t": "Đáp án abroad"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta có cụm từ \"living abroad\" có nghĩa là sống ở nước ngoài."
+  },
+  {
+   "t": "- Ngữ cảnh câu chỉ những người học tiếng Anh như một ngôn ngữ thứ hai khi sống ở quốc gia khác."
+  },
+  {
+   "t": "-> abroad"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "spread"
+  },
+  {
+   "t": "Đáp án spread"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Sau trợ động từ \"has\" trong thì hiện tại hoàn thành, ta cần điền một động từ ở dạng quá khứ phân từ."
+  },
+  {
+   "t": "-> spread"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "fluency"
+  },
+  {
+   "t": "Đáp án fluency"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Sau tính từ sở hữu \"one's\" cần điền một danh từ."
+  },
+  {
+   "t": "- Ta có cụm từ: \"improve one's fluency\": cải thiện sự trôi chảy của ai đó."
+  },
+  {
+   "t": "-> fluency"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "complicated"
+  },
+  {
+   "t": "Đáp án complicated"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền một tính từ để miêu tả tính chất của \"grammar and vocabulary\" (ngữ pháp và từ vựng)"
+  },
+  {
+   "t": "-> complicated"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "various"
+  },
+  {
+   "t": "Đáp án various"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Trước danh từ số nhiều \"cultures\" cần điền một tính từ."
+  },
+  {
+   "t": "- Ta có cụm từ \"various cultures\": các nền văn hóa đa dạng."
+  },
+  {
+   "t": "-> various"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7."
+  },
+  {
+   "t": "international"
+  },
+  {
+   "t": "Đáp án international"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Do đứng trước danh từ \"language\" nên vị trí này cần điền một tính từ."
+  },
+  {
+   "t": "- Ta có cụm từ \"an international language\": một ngôn ngữ quốc tế."
+  },
+  {
+   "t": "-> international"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8."
+  },
+  {
+   "t": "mother tongue"
+  },
+  {
+   "t": "Đáp án mother tongue"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Sau tính từ sở hữu \"their\" cần điền một danh từ."
+  },
+  {
+   "t": "- Ngữ cảnh nói về việc lớn lên nói ngôn ngữ sẵn có -> \"mother tongue\": ngôn ngữ mẹ đẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9."
+  },
+  {
+   "t": "bilingual"
+  },
+  {
+   "t": "Đáp án bilingual"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta có cấu trúc \"becoming + adj/n\" để chỉ việc trở nên như thế nào đó."
+  },
+  {
+   "t": "- Ta có: \"becoming bilingual\": trở thành người sử dụng song ngữ (nói được 2 ngôn ngữ)."
+  },
+  {
+   "t": "-> bilingual"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10."
+  },
+  {
+   "t": "confident"
+  },
+  {
+   "t": "Đáp án confident"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ngữ cảnh câu đề cập đến việc thành thạo tiếng Anh."
+  },
+  {
+   "t": "- Sau cấu trúc \"feel more + adj\" cần một tính từ miêu tả trạng thái/cảm xúc của con người."
+  },
+  {
+   "t": "-> confident"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11."
+  },
+  {
+   "t": "foreign"
+  },
+  {
+   "t": "Đáp án foreign"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Đứng trước cụm danh từ \"language context\" nên vị trí này cần điền một tính từ để bổ nghĩa cho nó."
+  },
+  {
+   "t": "- Ta có: \"foreign language context\": ngữ cảnh ngôn ngữ nước ngoài."
+  },
+  {
+   "t": "-> foreign"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12."
+  },
+  {
+   "t": "express"
+  },
+  {
+   "t": "Đáp án express"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta có cấu trúc \"help someone + V (nguyên thể)\" -> vị trí cần điền một động từ dạng nguyên thể."
+  },
+  {
+   "t": "-> express"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13."
+  },
+  {
+   "t": "practice"
+  },
+  {
+   "t": "Đáp án practice"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền đứng đầu câu trong câu mệnh lệnh (dùng để đưa ra lời khuyên), nên ta cần một động từ nguyên mẫu."
+  },
+  {
+   "t": "-> practice"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14."
+  },
+  {
+   "t": "subtitles"
+  },
+  {
+   "t": "Đáp án subtitles"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền đứng sau giới từ \"with\" nên cần điền một danh từ."
+  },
+  {
+   "t": "- Ngữ cảnh của câu là xem phim/ chương trình truyền hình với cái gì đó để hòa mình vào tiếng Anh."
+  },
+  {
+   "t": "-> subtitles"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15."
+  },
+  {
+   "t": "vocabulary"
+  },
+  {
+   "t": "Đáp án vocabulary"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền đứng sau liên từ \"and\" nối với danh từ \"comprehension\", nên ta cần một danh từ mang nghĩa tương đương."
+  },
+  {
+   "t": "-> vocabulary"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16."
+  },
+  {
+   "t": "mistakes"
+  },
+  {
+   "t": "Đáp án mistakes"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta có cụm từ cố định \"make mistakes\": mắc lỗi."
+  },
+  {
+   "t": "-> mistakes"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17."
+  },
+  {
+   "t": "come across"
+  },
+  {
+   "t": "Đáp án come across"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền đứng sau \"you\" nên ta cần điền một tính từ."
+  },
+  {
+   "t": "- Ta có cụm từ \"come across new words\" mang nghĩa là tình cờ bắt gặp từ mới trong quá trình đọc/ nghe."
+  },
+  {
+   "t": "-> come across"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18."
+  },
+  {
+   "t": "meaning"
+  },
+  {
+   "t": "Đáp án meaning"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Sau mạo từ \"the\" cần một danh từ."
+  },
+  {
+   "t": "- Ta có cụm từ: look up: tra cứu"
+  },
+  {
+   "t": "- Ngữ cảnh của câu nói về việc học từ vựng."
+  },
+  {
+   "t": "-> meaning"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19."
+  },
+  {
+   "t": "acquiring"
+  },
+  {
+   "t": "Đáp án acquiring"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền đứng đầu câu làm chủ ngữ nên ta cần điền một danh động từ."
+  },
+  {
+   "t": "-> acquiring"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 9-WE] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 official",
+   "r": "button"
+  },
+  {
+   "t": "2 abroad",
+   "r": "button"
+  },
+  {
+   "t": "3 spread",
+   "r": "button"
+  },
+  {
+   "t": "4 fluency",
+   "r": "button"
+  },
+  {
+   "t": "5 complicate...",
+   "r": "button"
+  },
+  {
+   "t": "6 various",
+   "r": "button"
+  },
+  {
+   "t": "Phần 2"
+  },
+  {
+   "t": "7 internatio...",
+   "r": "button"
+  },
+  {
+   "t": "8 mother ton...",
+   "r": "button"
+  },
+  {
+   "t": "9 bilingual",
+   "r": "button"
+  },
+  {
+   "t": "10 confident",
+   "r": "button"
+  },
+  {
+   "t": "11 foreign",
+   "r": "button"
+  },
+  {
+   "t": "12 express",
+   "r": "button"
+  },
+  {
+   "t": "Phần 3"
+  },
+  {
+   "t": "13 practice",
+   "r": "button"
+  },
+  {
+   "t": "14 subtitles",
+   "r": "button"
+  },
+  {
+   "t": "15 vocabulary",
+   "r": "button"
+  },
+  {
+   "t": "16 mistakes",
+   "r": "button"
+  },
+  {
+   "t": "17 come acros...",
+   "r": "button"
+  },
+  {
+   "t": "18 meaning",
+   "r": "button"
+  },
+  {
+   "t": "19 acquiring",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

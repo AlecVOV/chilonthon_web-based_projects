@@ -1,0 +1,221 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706230,
+ "lesson_name": "Exercise 58: History wonderland",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706218,
+ "panel_name": "Exercise 56-60",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706230",
+ "captured_at": "2026-12-08T09:17:49.838Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "HISTORY WONDERLAND"
+  },
+  {
+   "t": "Step into the past! Discover artifacts from ancient times. Learn how people lived and survived in different (1) _____ periods. All visitors (2) _____ carry their ID cards to (3) _____ the exhibit halls. 456 Heritage Lane Open Saturday and Sunday, 11 a.m. to 7 p.m."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Step into the past! Discover artifacts from ancient times. Learn how people lived and survived in different historical periods. All visitors have to carry their ID cards to enter the exhibit halls. 456 Heritage Lane Open Saturday and Sunday, 11 a.m. to 7 p.m. => Tạm dịch: Bước vào quá khứ! Khám phá các hiện vật từ thời cổ đại. Tìm hiểu cách con người đã sống và tồn tại qua các giai đoạn lịch sử khác nhau. Tất cả khách tham quan phải mang theo thẻ căn cước để vào các phòng trưng bày. 456 Heritage Lane Mở cửa vào thứ Bảy và Chủ Nhật, từ 11 giờ sáng đến 7 giờ tối."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nhistory\nB.\nhistoric\nC.\nhistorical\nD.\nhistorian",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. history ˈhɪstəri/ (n) lịch sử"
+  },
+  {
+   "t": "B. historic /hɪˈstɒrɪk/ (adj): có tính lịch sử, quan trọng về mặt lịch sử"
+  },
+  {
+   "t": "C. historical /hɪˈstɒrɪkəl/ (adj): thuộc về lịch sử, liên quan đến lịch sử"
+  },
+  {
+   "t": "D. historian /hɪˈstɔːriən/ (n): nhà sử học"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Learn how people lived and survived in different historical periods."
+  },
+  {
+   "t": "(Tìm hiểu cách con người đã sống và tồn tại qua các thời kỳ lịch sử khác nhau.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ncould\nB.\nhave to\nC.\ncan\nD.\nought to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. could: có thể (quá khứ của \"can\")"
+  },
+  {
+   "t": "B. have to: phải"
+  },
+  {
+   "t": "C. can: có thể"
+  },
+  {
+   "t": "D. ought to: nên (nghĩa mạnh hơn \"should\")"
+  },
+  {
+   "t": "=> Chọn B vì mang nghĩa bắt buộc"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "All visitors have to carry their ID cards to enter the exhibit halls."
+  },
+  {
+   "t": "(Tất cả du khách đều phải mang theo thẻ ID để vào các phòng trưng bày.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nenter\nB.\ngo\nC.\narrive\nD.\ncome",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. enter /ˈɛntər/ (v): vào, bước vào"
+  },
+  {
+   "t": "B. go /ɡoʊ/ (v): đi"
+  },
+  {
+   "t": "C. arrive /əˈraɪv/ (v): đến nơi"
+  },
+  {
+   "t": "D. come /kʌm/ (v): đến, tới (vị trí gần người nói)"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "All visitors have to carry their ID cards to enter the exhibit halls."
+  },
+  {
+   "t": "(Tất cả du khách đều phải mang theo thẻ ID để vào các phòng trưng bày.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 58: History wonderland"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

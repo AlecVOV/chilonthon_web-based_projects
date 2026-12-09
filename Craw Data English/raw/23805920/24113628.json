@@ -1,0 +1,360 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113628,
+ "lesson_name": "[CD2-Mục III. Đại từ] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094992,
+ "group_name": "CHUYÊN ĐỀ 2: MỆNH ĐỀ, CÂU & ĐẠI TỪ (CLAUSES, SENTENCES & PRONOUNS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113628",
+ "captured_at": "2026-12-08T10:59:56.348Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Fill in the blank with one suitable personal pronoun. (Điền đại từ nhân xưng thích hợp vào chỗ trống.)"
+  },
+  {
+   "t": "1. The tallest student in our class is Tom. _______ often plays basketball."
+  },
+  {
+   "t": "He"
+  },
+  {
+   "t": "Đáp án He"
+  },
+  {
+   "t": "ID [571928]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  The tallest student in our class is Tom. ___He____ often plays basketball. => Đại từ \"he\" thay thế cho danh từ riêng \"Tom\" trước đó và là chủ chữ trong câu.  Tạm dịch: Học sinh cao nhất trong lớp chúng tôi là Tom. Anh ấy thường chơi bóng rổ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Your book is on the shelf. Please bring _______ here."
+  },
+  {
+   "t": "it"
+  },
+  {
+   "t": "Đáp án it"
+  },
+  {
+   "t": "ID [571929]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  Your book is on the shelf. Please bring ___it____ here. => Đại từ \"it\" thay thế cho danh từ \"your book\" và là tân ngữ trong câu.  Tạm dịch: Cuốn sách của bạn ở trên kệ. Vui lòng mang nó đến đây."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Our favorite movie is 'The Lion King.' _______ watch it together every weekend."
+  },
+  {
+   "t": "We"
+  },
+  {
+   "t": "Đáp án We"
+  },
+  {
+   "t": "ID [571930]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  Our favorite movie is 'The Lion King.' ___We____ watch it together every weekend. => Đại từ nhân xưng làm chủ ngữ \"we\" tương ứng với tính từ sở hữu \"our\" Tạm dịch: Bộ phim yêu thích của chúng tôi là 'Vua Sư Tử'. Chúng tôi cùng nhau xem nó mỗi cuối tuần."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. My parents are teachers. I admire ______ greatly."
+  },
+  {
+   "t": "them"
+  },
+  {
+   "t": "Đáp án them"
+  },
+  {
+   "t": "ID [571931]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  My parents are teachers. I admire ___them___ greatly. => Đại từ \"them\" thay thế cho danh từ \"my parents\" và là tân ngữ trong câu.  Tạm dịch: Bố mẹ tôi là giáo viên. Tôi rất ngưỡng mộ họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Our car is old. They want to sell ______."
+  },
+  {
+   "t": "it"
+  },
+  {
+   "t": "Đáp án it"
+  },
+  {
+   "t": "ID [571932]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  Our car is old. They want to sell __it____. => Đại từ \"it\" thay thế cho danh từ \"our car\" và là tân ngữ trong câu  Tạm dịch: Xe của chúng tôi cũ rồi. Họ muốn bán nó"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Mary’s dream job is to become a pilot. All family members will be proud of _____."
+  },
+  {
+   "t": "her"
+  },
+  {
+   "t": "Đáp án her"
+  },
+  {
+   "t": "ID [571933]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  Mary’s dream job is to become a pilot. All family members will be proud of __her___. => Đại từ \"her\" thay thế cho danh từ riêng \"Mary\" và là tân ngữ trong câu.  Tạm dịch: Công việc mơ ước của Mary là trở thành phi công. Tất cả các thành viên trong gia đình sẽ tự hào về cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. Your favorite food is pizza. _______ could eat it every day."
+  },
+  {
+   "t": "You"
+  },
+  {
+   "t": "Đáp án You"
+  },
+  {
+   "t": "ID [571934]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  Your favorite food is pizza. ___You____ could eat it every day. => Đại từ nhân xưng làm chủ ngữ \"you\" tương ứng với tính từ sở hữu \"your\" Tạm dịch: Món ăn ưa thích của bạn là pizza. Bạn có thể ăn nó hàng ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. My little brother is Peter. I often play games with ______."
+  },
+  {
+   "t": "him"
+  },
+  {
+   "t": "Đáp án him"
+  },
+  {
+   "t": "ID [571935]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  My little brother is Peter. I often play games with ___him___. => Đại từ \"him\" thay thế cho danh từ riêng \"Peter\" và là tân ngữ trong câu Tạm dịch: Em trai tôi là Peter. Tôi thường chơi game với cậu ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. My sister and I love painting. My mom bought ______ some crayons yesterday."
+  },
+  {
+   "t": "us"
+  },
+  {
+   "t": "Đáp án us"
+  },
+  {
+   "t": "ID [571936]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ My sister and I love painting. My mom bought ___us___ some crayons yesterday. => Đại từ \"us\" thay thế cho danh từ \"my sister and I\" và là tân ngữ trong câu  Tạm dịch: Chị em tôi thích vẽ. Mẹ tôi đã mua cho chúng tôi một ít bút màu hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. An old lady gives you and _______ an apple."
+  },
+  {
+   "t": "me"
+  },
+  {
+   "t": "Đáp án me"
+  },
+  {
+   "t": "ID [571937]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  An old lady gives you and ___me____ an apple. => Đại từ \"me\" là tân ngữ trong câu Tạm dịch: Một bà lão đã cho bạn và tôi một quả táo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD2-Mục III. Đại từ] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 He",
+   "r": "button"
+  },
+  {
+   "t": "2 it",
+   "r": "button"
+  },
+  {
+   "t": "3 We",
+   "r": "button"
+  },
+  {
+   "t": "4 them",
+   "r": "button"
+  },
+  {
+   "t": "5 it",
+   "r": "button"
+  },
+  {
+   "t": "6 her",
+   "r": "button"
+  },
+  {
+   "t": "7 You",
+   "r": "button"
+  },
+  {
+   "t": "8 him",
+   "r": "button"
+  },
+  {
+   "t": "9 us",
+   "r": "button"
+  },
+  {
+   "t": "10 me",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

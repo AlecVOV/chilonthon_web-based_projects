@@ -1,0 +1,322 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705917,
+ "lesson_name": "Passage 9",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340215,
+ "panel_name": "[Dạng 2] - Passage 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705917",
+ "captured_at": "2026-12-08T09:33:17.384Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "Ha Noi’s tramways were first introduced in 1900 and served as a main (1) _____. The sights and sounds of the trams were cherished by the people of Ha Noi. Since it was affordable and convenient, the system became popular for commuting within the city and to suburban areas. However, due to a rapidly growing (2) _____, the tram system was eventually removed. After more than twenty years, Ha Noi’s population has grown from about two million to over six million, leading to a major (3) _____. To address this issue, Ha Noi has launched its first skytrain line, connecting Cat Linh and Ha Dong, with plans to start operating by 2016. Additionally, a new rail project is underway, which will include eight kilometres of skytrain and four kilometres of subway rail, (4) _____ in the coming years."
+  },
+  {
+   "t": "Adapted from Tiếng Anh 9 – Chương trình thí điểm"
+  },
+  {
+   "t": "Ta có bài hoàn chỉnh:"
+  },
+  {
+   "t": "Ha Noi’s tramways were first introduced in 1900 and served as a main public transport, which had served people for almost a century. The sights and sounds of the trams were cherished by the people of Ha Noi. Since it was affordable and convenient, the system became popular for commuting within the city and to suburban areas. However, due to a rapidly growing population, which was followed by demand for more roads, the tram system was eventually removed."
+  },
+  {
+   "t": "After more than twenty years, Ha Noi’s population has grown from about two million to over six million, leading to a major increase in vehicles as the number has grown in recent years. To address this issue, Ha Noi has launched its first skytrain line, connecting Cat Linh and Ha Dong, with plans to start operating by 2016. Additionally, a new rail project is underway, which will include eight kilometres of skytrain and four kilometres of subway rail, which is expected to be completed within a few more years in the coming years."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Xe điện Hà Nội được đưa vào sử dụng lần đầu tiên vào năm 1900 và đã phục vụ như một phương tiện giao thông công cộng chính, phục vụ người dân trong gần một thế kỷ. Hình ảnh và âm thanh của những chiếc xe điện này được người dân Hà Nội yêu thích. Vì giá cả phải chăng và tiện lợi, hệ thống xe điện trở nên phổ biến để di chuyển trong thành phố và đến các khu vực ngoại ô. Tuy nhiên, do dân số tăng nhanh, kéo theo nhu cầu mở rộng đường, hệ thống xe điện cuối cùng đã bị gỡ bỏ."
+  },
+  {
+   "t": "Sau hơn hai mươi năm, dân số Hà Nội đã tăng từ khoảng hai triệu lên hơn sáu triệu, dẫn đến sự gia tăng đáng kể về số lượng phương tiện giao thông trong những năm gần đây. Để giải quyết vấn đề này, Hà Nội đã triển khai tuyến tàu điện trên cao đầu tiên, kết nối Cát Linh và Hà Đông, với kế hoạch bắt đầu vận hành vào năm 2016. Ngoài ra, một dự án đường sắt mới đang được triển khai, bao gồm tám km tàu điện trên cao và bốn km đường tàu điện ngầm, dự kiến sẽ hoàn thành trong vài năm tới."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\npublic transport, which had served people for almost a century\nB.\nmeans of transport, that was leaving memories with Hanoians\nC.\ntransit system, it was used by Hanoians in the old days\nD.\ntransportation system which it connected the city’s districts",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. public transport, which had served people for almost a century: phương tiện giao thông công cộng, đã phục vụ người dân trong gần một thế kỷ"
+  },
+  {
+   "t": "-> chọn cụm từ và cấu trúc mệnh đề phụ sử dụng \"which\" chính xác về ngữ pháp và phù hợp ý nghĩa đoạn văn"
+  },
+  {
+   "t": "B. means of transport, that was leaving memories with Hanoians: phương tiện giao thông, đã để lại kỷ niệm với người dân Hà Nội"
+  },
+  {
+   "t": "-> loại vì \"that\" không đứng sau dấu phẩy"
+  },
+  {
+   "t": "C. transit system, it was used by Hanoians in the old days: hệ thống giao thông, được người dân Hà Nội sử dụng trong những ngày xưa"
+  },
+  {
+   "t": "-> loại vì cụm \"it was\" thừa chủ ngữ, gây lỗi câu"
+  },
+  {
+   "t": "D. transportation system which it connected the city’s districts: hệ thống giao thông kết nối các quận của thành phố"
+  },
+  {
+   "t": "-> loại vì \"which\" thay thế cho chủ ngữ rồi nên bỏ \"it\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Ha Noi’s tramways were first introduced in 1900 and served as a main public transport, which had served people for almost a century. The sights and sounds of the trams were cherished by the people of Ha Noi."
+  },
+  {
+   "t": "(Xe điện Hà Nội được đưa vào sử dụng lần đầu tiên vào năm 1900 và đã phục vụ như một phương tiện giao thông công cộng chính, phục vụ người dân trong gần một thế kỷ. Hình ảnh và âm thanh của những chiếc xe điện này được người dân Hà Nội yêu thích.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\npopulation increased and required more space for roads\nB.\nroads, leading to the expansion of many roadways\nC.\npopulation, which was followed by demand for more roads\nD.\npopulation and road systems widen through the years",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. population increased and required more space for roads: dân số tăng và yêu cầu thêm không gian cho đường sá"
+  },
+  {
+   "t": "B. roads, leading to the expansion of many roadways: đường sá, dẫn đến việc mở rộng nhiều tuyến đường"
+  },
+  {
+   "t": "C. population, which was followed by demand for more roads: dân số, kéo theo nhu cầu mở rộng đường sá"
+  },
+  {
+   "t": "D. population and road systems widen through the years: dân số và hệ thống đường sá mở rộng qua các năm"
+  },
+  {
+   "t": "=> Chọn C vì phù hợp về cấu trúc và nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Since it was affordable and convenient, the system became popular for commuting within the city and to suburban areas. However, due to a rapidly growing population, which was followed by demand for more roads, the tram system was eventually removed."
+  },
+  {
+   "t": "(Vì giá cả phải chăng và tiện lợi, hệ thống xe điện trở nên phổ biến để di chuyển trong thành phố và đến các khu vực ngoại ô. Tuy nhiên, do dân số tăng nhanh, kéo theo nhu cầu mở rộng đường, hệ thống xe điện cuối cùng đã bị gỡ bỏ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nincrease in vehicles as the number has grown in recent years\nB.\nrising amount of vehicles, they create a high demand on roads\nC.\nincrease, which was because the growing population and demand\nD.\nrise that leading to congestion and more travel needs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. increase in vehicles as the number has grown in recent years: sự gia tăng về số lượng phương tiện khi số lượng đã tăng lên trong những năm gần đây"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa và cấu trúc"
+  },
+  {
+   "t": "B. rising amount of vehicles, they create a high demand on roads: số lượng phương tiện tăng cao, tạo ra nhu cầu lớn đối với các con đường"
+  },
+  {
+   "t": "-> loại vì không có liên từ kết nối mệnh đề phía sau"
+  },
+  {
+   "t": "C. increase, which was because the growing population and demand: sự gia tăng, do dân số tăng và nhu cầu cũng tăng theo"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, theo sau là danh từ nên dùng \"because of\""
+  },
+  {
+   "t": "D. rise that leading to congestion and more travel needs: sự gia tăng dẫn đến tình trạng ùn tắc và nhu cầu đi lại nhiều hơn"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, động từ lead chia theo chủ ngữ \"rise\" (leading => leads)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "After more than twenty years, Ha Noi’s population has grown from about two million to over six million, leading to a major increase in vehicles as the number has grown in recent years."
+  },
+  {
+   "t": "(Sau hơn hai mươi năm, dân số Hà Nội đã tăng từ khoảng hai triệu lên hơn sáu triệu, dẫn đến sự gia tăng đáng kể về số lượng phương tiện giao thông trong những năm gần đây.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nwhich is expected to be completed within a few more years\nB.\nexpected to complete soon and launched for public travel\nC.\nto be completed by the time of its opening next year\nD.\nfor completion soon, it will then serve people in Ha Noi",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. which is expected to be completed within a few more years: dự kiến sẽ được hoàn thành trong vài năm nữa"
+  },
+  {
+   "t": "-> chọn vì phù hợp với cấu trúc và nghĩa"
+  },
+  {
+   "t": "B. expected to complete soon and launched for public travel: dự kiến sẽ hoàn thành sớm và được đưa vào sử dụng cho công chúng"
+  },
+  {
+   "t": "-> loại vì \"subway rail\" là vật nên cần chia bị động (to complete => to be completed)"
+  },
+  {
+   "t": "C. to be completed by the time of its opening next year: sẽ được hoàn thành vào thời điểm khai trương vào năm tới"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp"
+  },
+  {
+   "t": "D. for completion soon, it will then serve people in Ha Noi: dự kiến hoàn thành sớm, sau đó sẽ phục vụ người dân ở Hà Nội"
+  },
+  {
+   "t": "-> loại vì trong câu đã có mệnh đề chính rồi"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "To address this issue, Ha Noi has launched its first skytrain line, connecting Cat Linh and Ha Dong, with plans to start operating by 2016. Additionally, a new rail project is underway, which will include eight kilometres of skytrain and four kilometres of subway rail, which is expected to be completed within a few more years in the coming years."
+  },
+  {
+   "t": "(Để giải quyết vấn đề này, Hà Nội đã triển khai tuyến tàu điện trên cao đầu tiên, kết nối Cát Linh và Hà Đông, với kế hoạch bắt đầu vận hành vào năm 2016. Ngoài ra, một dự án đường sắt mới đang được triển khai, bao gồm tám km tàu điện trên cao và bốn km đường tàu điện ngầm, dự kiến sẽ hoàn thành trong vài năm tới.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 9"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

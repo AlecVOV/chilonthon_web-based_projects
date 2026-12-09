@@ -1,0 +1,221 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706207,
+ "lesson_name": "Exercise 53: Reviews wanted",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706199,
+ "panel_name": "Exercise 51-55",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706207",
+ "captured_at": "2026-12-08T09:16:44.899Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "REVIEWS WANTED"
+  },
+  {
+   "t": "We're looking for reviews of tourist (1) _____ all around the world. Could you write us a review about a destination (2) _____ you visited? Include information about what and where it is, what you can do there, and how much it costs. Explain why you would or wouldn't (3) _____ it."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: We're looking for reviews of tourist attractions all around the world. Could you write us a review about a destination which you visited? Include information about what and where it is, what you can do there, and how much it costs. Explain why you would or wouldn't recommend it. => Tạm dịch: Chúng tôi đang tìm kiếm các bài đánh giá về các điểm du lịch trên khắp thế giới. Bạn có thể viết cho chúng tôi một bài đánh giá về một địa điểm mà bạn đã ghé thăm không? Hãy bao gồm thông tin về địa điểm đó là gì, ở đâu, những hoạt động bạn có thể làm ở đó và chi phí bao nhiêu. Giải thích lý do tại sao bạn khuyên hoặc không khuyên nên đến địa điểm này."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nattractions\nB.\nattract\nC.\nattractive\nD.\nattractant",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. attractions /əˈtrækʃənz/ (n): các điểm tham quan, những nơi thu hút khách du lịch"
+  },
+  {
+   "t": "B. attract /əˈtrækt/ (v): thu hút"
+  },
+  {
+   "t": "C. attractive /əˈtræktɪv/ (adj): hấp dẫn, có sức hút"
+  },
+  {
+   "t": "D. attractant /əˈtræktənt/ (n): chất thu hút"
+  },
+  {
+   "t": "=> Chọn A vì cần một danh từ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We're looking for reviews of tourist attractions all around the world."
+  },
+  {
+   "t": "(Chúng tôi đang tìm kiếm các bài đánh giá về các điểm thu hút khách du lịch trên toàn thế giới.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwhere\nB.\nwhich\nC.\nwhom\nD.\nwho",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. where: nơi mà (thay cho trạng ngữ chỉ nơi chốn)"
+  },
+  {
+   "t": "B. which: cái mà, điều mà (thay cho chủ ngữ và tân ngữ chỉ vật)"
+  },
+  {
+   "t": "C. whom: người mà (thay cho tân ngữ chỉ người)"
+  },
+  {
+   "t": "D. who: người mà (thay cho chủ ngữ chỉ người)"
+  },
+  {
+   "t": "=> Chọn B vì thay cho tân ngữ chỉ vật \"destination\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Could you write us a review about a destination which you visited?"
+  },
+  {
+   "t": "(Bạn có thể viết cho chúng tôi một bài đánh giá về một điểm đến mà bạn đã thăm không?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nrecommend\nB.\ndemand\nC.\nrequire\nD.\ninvite",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. recommend /ˌrɛkəˈmɛnd/ (v): khuyến nghị, giới thiệu, đề xuất"
+  },
+  {
+   "t": "B. demand /dɪˈmænd/ (v): yêu cầu, đòi hỏi"
+  },
+  {
+   "t": "C. require /rɪˈkwaɪər/ (v): yêu cầu"
+  },
+  {
+   "t": "D. invite /ɪnˈvaɪt/ (v): mời, rủ"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Include information about what and where it is, what you can do there, and how much it costs. Explain why you would or wouldn't recommend it."
+  },
+  {
+   "t": "(Bao gồm thông tin về nơi đó là gì và ở đâu, bạn có thể làm gì ở đó, và chi phí là bao nhiêu. Giải thích lý do tại sao bạn khuyên hay không khuyên nên đến địa điểm này.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 53: Reviews wanted"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

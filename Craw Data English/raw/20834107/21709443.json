@@ -1,0 +1,216 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709443,
+ "lesson_name": "Passage 32",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706580,
+ "panel_name": "Passage 31-35",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709443",
+ "captured_at": "2026-12-08T09:46:52.418Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Scientists in Antarctica have used a new (1) _____to help them study penguins close – up: a tiny robot on wheels that looks like a baby penguin. The robot, (2) _____ to those used in the (3) _____ of the moon and Mars in recent years, provided lots of exciting new information about the birds. Scientists, working some distance away, controlled (4) _____ moment the robot made and it was immediately accepted by penguin families as one of them. The adults even sang to it, though to the great disappointment, the ‘baby’ didn’t reply. The scientists are now working (5) _____ a new model with one important improvement – it will be able to play penguin songs."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ninvention\nB.\ninventor\nC.\ninvented\nD.\ninvents",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. Scientists in Antarctica have used a new (1) invention to help them study penguins close-up: a tiny robot on wheels that looks like a baby penguin. Xét các đáp án: A. invention /ɪnˈvɛnʃən/ (n): phát minh  B. inventor /ɪnˈven.tər/ (n): nhà phát minh  C. invented /ɪnˈvɛntɪd/ (v-ed): đã phát minh D. invents /ɪnˈvɛnts/ (v): phát minh  => Vị trí cần điền là danh từ, mang nghĩa \"phát minh\" Tạm dịch: Các nhà khoa học ở Nam Cực đã sử dụng một phát minh mới để giúp họ nghiên cứu chim cánh cụt cận cảnh: một robot nhỏ di chuyển bằng bánh xe trông giống như một chú chim cánh cụt con."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ndifferent\nB.\nsimilar\nC.\nwelcome\nD.\naddicted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. The robot, (2) similar to those used in the (3) _____ of the moon and Mars in recent years, provided lots of exciting new information about the birds. Giải thích: - similar to: tương tự  Tạm dịch: Robot này, tương tự với những robot được sử dụng trong việc khám phá mặt trăng và sao Hỏa trong những năm gần đây, đã cung cấp rất nhiều thông tin thú vị mới về loài chim này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ndiscovery\nB.\ncruise\nC.\nexploration\nD.\nholiday",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. The robot, (2) similar to those used in the (3) exploration of the moon and Mars in recent years.. Xét các đáp án: A. discovery (n) /dɪˈskʌv.ər.i/: sự khám phá, sự phát hiện (thường liên quan đến kiến thức, nhận thức) => không phù hợp ngữ cảnh  B. cruise (n) /kruːz/: chuyến du ngoạn bằng tàu => không phù hợp về nghĩa  C. exploration (n) /ˌek.spləˈreɪ.ʃən/: sự khám phá, cuộc thám hiểm D. holiday (n) /ˈhɒl.ɪ.deɪ/: kỳ nghỉ, ngày lễ => không phù hợp về nghĩa  Tạm dịch: Con robot, tương tự với những robot được sử dụng trong các cuộc khám phá mặt trăng và sao Hỏa những năm gần đây.."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nmany\nB.\nsome\nC.\nfew\nD.\nevery",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Scientists, working some distance away, controlled (4) every moment the robot made and it was immediately accepted by penguin families as one of them. Xét các đáp án: A. many + danh từ số nhiều (thường dùng trong câu phủ định, nghi vấn): nhiều  B. some + danh từ số nhiều/danh từ không đếm được (thường dùng trong câu khẳng định, lời mời, đề nghị): vài, một vài  C. few + danh từ số nhiều: ít, không đủ lượng để làm gì (mang nghĩa phủ định)  D. every + danh từ số ít: mỗi, từng  Tạm dịch: Các nhà khoa học, làm việc ở khoảng cách xa, điều khiển mọi chuyển động mà robot thực hiện, và nó ngay lập tức được các gia đình chim cánh cụt chấp nhận như một thành viên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nfor\nB.\nin\nC.\nby\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5.  The scientists are nowworking (5) on a new model with one important improvement.. Giải thích: - work on: phát triển, cải thiện  Tạm dịch: Hiện tại, các nhà khoa học đang phát triển một mẫu robot mới với một cải tiến quan trọng – nó sẽ có khả năng phát các bài hát của chim cánh cụt. Dịch đoạn văn:  Scientists in Antarctica have used a new (1) invention to help them study penguins close-up: atiny robot on wheels that looks like a baby penguin. The robot, (2) similar to those used in the(3) exploration of the moon and Mars in recent years, provided lots of exciting new informationabout the birds. Scientists, working some distance away, controlled (4) every moment the robotmade and it was immediately accepted by penguin families as one of them. The adults evensang to it, though to the great disappointment, the ‘baby’ didn’t reply. The scientists are nowworking (5) on a new model with one important improvement – it will be able to playpenguin songs. Các nhà khoa học ở Nam Cực đã sử dụng một phát minh mới để giúp họ nghiên cứu chim cánh cụt ở cự ly gần: một robot tí hon có bánh xe trông giống như chim cánh cụt con. Con robot, tương tự với những robot được sử dụng trong các cuộc khám phá mặt trăng và sao Hỏa những năm gần đây, đã cung cấp rất nhiều thông tin mới thú vị về loài chim này. Các nhà khoa học, làm việc ở khoảng cách xa, điều khiển mọi chuyển động mà robot thực hiện, và nó ngay lập tức được các gia đình chim cánh cụt chấp nhận như một thành viên. Những con chim trưởng thành thậm chí còn \"hát\" với nó, mặc dù, thật đáng thất vọng, “đứa con” này đã không trả lời lại. Hiện tại, các nhà khoa học đang làm việc trên một mẫu robot mới với một cải tiến quan trọng – nó sẽ có khả năng phát các bài hát của chim cánh cụt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 32"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/247145d2-44e0-428c-b1a4-bc4f273a93ac.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 53
+  }
+ ]
+}

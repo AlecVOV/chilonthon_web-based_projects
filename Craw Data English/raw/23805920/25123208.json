@@ -1,0 +1,141 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 25123208,
+ "lesson_name": "[TOPIC 13-CTCĐTH] Flashcard - Số lượng - Mức độ",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114542,
+ "group_name": "TOPIC 13: CỤM TỪ CỐ ĐỊNH TỔNG HỢP",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/25123208",
+ "captured_at": "2026-12-08T12:15:36.976Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (10)"
+  },
+  {
+   "t": "1. a great deal of sth\nrất nhiều (không đếm được)\nVí dụ:\nShe spent a great deal of time studying.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. a large amount of sth\nmột lượng lớn\nVí dụ:\nA large amount of money was donated.",
+   "r": "group"
+  },
+  {
+   "t": "3. a lot of sth\nnhiều\nVí dụ:\nHe has a lot of friends.",
+   "r": "group"
+  },
+  {
+   "t": "4. a number of sth\nmột số (đếm được)\nVí dụ:\nA number of students were absent.",
+   "r": "group"
+  },
+  {
+   "t": "5. a series of sth\nmột loạt\nVí dụ:\nThe school held a series of events.",
+   "r": "group"
+  },
+  {
+   "t": "6. a set of sth\nmột bộ\nVí dụ:\nShe bought a set of books.",
+   "r": "group"
+  },
+  {
+   "t": "7. a small number of sth\nmột số ít\nVí dụ:\nA small number of people attended.",
+   "r": "group"
+  },
+  {
+   "t": "8. a wide range of sth\nnhiều loại\nVí dụ:\nThe shop sells a wide range of products.",
+   "r": "group"
+  },
+  {
+   "t": "9. less and less\nngày càng ít\nVí dụ:\nHe spends less and less time reading.",
+   "r": "group"
+  },
+  {
+   "t": "10. more and more\nngày càng nhiều\nVí dụ:\nMore and more people use the Internet.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/89703308-7e73-484a-b65b-4cc692e2b35f.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/0f336cc1-2b69-4431-adb5-2fc6ebf1b9e1.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/d5eb504c-7929-47ef-bab8-9c8a3acdfe35.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/0a9570c2-0af6-4326-a7eb-c1671b62ea2d.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/c0239650-457c-420b-9db0-129a4ebe6010.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/8a3aaf45-5f1d-4822-8f00-8f74184462b2.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/0fdf1d43-41f4-46fa-8aec-39e6525fd82a.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/de71f573-ab44-4709-a7bd-cc577392d0eb.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/87e67975-8f05-4c92-b6cc-33693650b361.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/fae25282-4b56-4f60-9b3a-30d1ce2dec26.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  }
+ ]
+}

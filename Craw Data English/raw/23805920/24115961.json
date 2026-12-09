@@ -1,0 +1,309 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24115961,
+ "lesson_name": "[TOPIC 5-OE] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114406,
+ "group_name": "TOPIC 5: OUR EXPERIENCES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24115961",
+ "captured_at": "2026-12-08T11:25:35.520Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 7,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Fill in the blanks with the suitable given words."
+  },
+  {
+   "t": "1. Teamwork and communication are important __________ for students and workers."
+  },
+  {
+   "t": "soft skills"
+  },
+  {
+   "t": "Đáp án soft skills"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: \"Teamwork and communication\" là các kỹ năng thuộc về trí tuệ cảm xúc, tính cách và khả năng tương tác. Vị trí cần điền một danh từ có thể bao quát các kỹ năng đó."
+  },
+  {
+   "t": "=> Ta có: soft skills /ˈsɒft ˌskɪlz/ (n) kỹ năng mềm"
+  },
+  {
+   "t": "Tạm dịch: Làm việc nhóm và giao tiếp là những kỹ năng mềm quan trọng đối với học sinh và người đi làm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The trip to the beach was very __________, and everyone had fun."
+  },
+  {
+   "t": "enjoyable"
+  },
+  {
+   "t": "Đáp án enjoyable"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền đứng sau trạng từ chỉ mức độ \"very\" và bổ nghĩa cho chủ ngữ \"The trip\". Vế sau có manh mối \"everyone had fun\", nên ta cần một tính từ mang nghĩa tích cực."
+  },
+  {
+   "t": "=> Ta có: enjoyable /ɪnˈdʒɔɪ.ə.bəl/ (adj) thú vị, thích thú"
+  },
+  {
+   "t": "Tạm dịch: Chuyến đi ra bãi biển rất thú vị, và mọi người đều có khoảng thời gian vui vẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Ha Long Bay is a __________ destination for many foreign visitors."
+  },
+  {
+   "t": "must-see"
+  },
+  {
+   "t": "Đáp án must-see"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một tính từ để đứng trước danh từ \"destination\", nhấn mạnh về một địa danh nổi tiếng như Vịnh Hạ Long đối với khách du lịch nước ngoài."
+  },
+  {
+   "t": "=> Ta có: must-see /ˈmʌst.siː/ (n/adj) một nơi nhất định phải ghé thăm"
+  },
+  {
+   "t": "Tạm dịch: Vịnh Hạ Long là một điểm đến nhất định phải ghé thăm đối với nhiều du khách nước ngoài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. We joined an __________ to learn about wildlife and protect nature."
+  },
+  {
+   "t": "eco-tour"
+  },
+  {
+   "t": "Đáp án eco-tour"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Chỗ trống đứng sau mạo từ \"an\" nên từ cần điền phải bắt đầu bằng một nguyên âm, liên quan đến một chuyến đi tìm hiểu về động vật hoang dã và bảo vệ tự nhiên."
+  },
+  {
+   "t": "=> Ta có: eco-tour /ˈiː.kəʊˌtʊər/ (n) chuyến du lịch sinh thái"
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã tham gia một chuyến du lịch sinh thái để tìm hiểu về động vật hoang dã và bảo vệ thiên nhiên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Success in study often requires hard work and __________."
+  },
+  {
+   "t": "discipline"
+  },
+  {
+   "t": "Đáp án discipline"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một danh từ song song với danh từ \"hard work\" (sự chăm chỉ)."
+  },
+  {
+   "t": "=> Ta có: discipline /ˈdɪs.ə.plɪn/ (n) tính kỷ luật"
+  },
+  {
+   "t": "Tạm dịch: Thành công trong học tập thường đòi hỏi sự chăm chỉ và tính kỷ luật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Riding a roller coaster is an __________ experience for many people."
+  },
+  {
+   "t": "exhilarating"
+  },
+  {
+   "t": "Đáp án exhilarating"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một tính từ để bổ nghĩa cho danh từ \"experience\" và miêu tả trải nghiệm đi tàu lượn siêu tốc."
+  },
+  {
+   "t": "=> Ta có: exhilarating /ɪɡˈzɪl.ə.reɪ.tɪŋ/ (adj) làm vui vẻ, làm phấn khích"
+  },
+  {
+   "t": "Tạm dịch: Đi tàu lượn siêu tốc là một trải nghiệm đầy phấn khích đối với nhiều người."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. We went on an ____________ to a nature reserve last weekend."
+  },
+  {
+   "t": "excursion"
+  },
+  {
+   "t": "Đáp án excursion"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu: Vị trí cần điền một danh từ đứng sau mạo từ \"an\", miêu tả chuyến đi đến khu bảo tồn thiên nhiên."
+  },
+  {
+   "t": "=> Ta có: excursion /ɪkˈskɜː.ʃən/ (n) chuyến tham quan, dã ngoại ngắn ngày"
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã đi dã ngoại đến một khu bảo tồn thiên nhiên vào cuối tuần trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 5-OE] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 soft skill...",
+   "r": "button"
+  },
+  {
+   "t": "2 enjoyable",
+   "r": "button"
+  },
+  {
+   "t": "3 must-see",
+   "r": "button"
+  },
+  {
+   "t": "4 eco-tour",
+   "r": "button"
+  },
+  {
+   "t": "5 discipline",
+   "r": "button"
+  },
+  {
+   "t": "6 exhilarati...",
+   "r": "button"
+  },
+  {
+   "t": "7 excursion",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,251 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706011,
+ "lesson_name": "Exercise 11: Work for coffee beans",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706010,
+ "panel_name": "Exercise 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705555",
+ "captured_at": "2026-12-08T08:17:52.209Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "WORK FOR COFFEE BEANS"
+  },
+  {
+   "t": "Join Britain's number one café at COFFEE BEANS (1) _____ every café has the same aims: to create family-like teams and to provide customers (2) _____ excellent customer service. Many (3) _____ kinds of people come and work with us, so start your career at COFFEE BEANS today. Join us as a Team Member, Assistant Manager or Café Manager, depending (4) _____ your skills and experience. Email us at jobs@coffeebeans.co.uk"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Join Britain's number one café at COFFEE BEANS where every café has the same aims: to create family-like teams and to provide customers with excellent customer service. Many different kinds of people come and work with us, so start your career at COFFEE BEANS today. Join us as a Team Member, Assistant Manager or Café Manager, depending on your skills and experience. Email us at jobs@coffeebeans.co.uk => Tạm dịch: Tham gia vào chuỗi quán cà phê số một của Anh tại COFFEE BEANS, nơi mọi quán cà phê đều có chung mục tiêu: tạo ra các đội ngũ như gia đình và cung cấp dịch vụ khách hàng tuyệt vời. Nhiều kiểu người khác nhau đến và làm việc với chúng tôi, vì vậy hãy bắt đầu sự nghiệp của bạn tại COFFEE BEANS ngay hôm nay. Tham gia cùng chúng tôi với vai trò Thành viên Nhóm, Trợ lý Quản lý hoặc Quản lý Quán cà phê, tùy thuộc vào kỹ năng và kinh nghiệm của bạn. Liên hệ với chúng tôi tại jobs@coffeebeans.co.uk"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwhich\nB.\nwhen\nC.\nwhere\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. which /wɪtʃ/: cái mà (thay cho chủ ngữ và tân ngữ là vật)"
+  },
+  {
+   "t": "B. when /wɛn/: khi (thay cho trạng ngữ chỉ thời gian)"
+  },
+  {
+   "t": "C. where /wɛə/: nơi mà (thay cho trạng ngữ chỉ nơi chốn)"
+  },
+  {
+   "t": "D. that /ðæt/: mà (thay thế cho Who/whom/which trong mệnh đề quan hệ xác định)"
+  },
+  {
+   "t": "=> Chọn C vì where thay cho trạng từ chỉ nơi chốn là quán cà phê"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Join Britain's number one café at COFFEE BEANS where every café has the same aims"
+  },
+  {
+   "t": "(Tham gia vào chuỗi quán cà phê số một của Anh tại COFFEE BEANS, nơi mọi quán cà phê đều có chung mục tiêu)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwith\nB.\nto\nC.\nabout\nD.\nof",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc: Provide sb with sth /prəˈvaɪd/ (v): cung cấp cho ai cái gì => Chọn A => Tạm dịch: Join Britain's number one café at COFFEE BEANS where every café has the same aims: to create family-like teams and to provide customers with excellent customer service. (Tham gia vào chuỗi quán cà phê số một của Anh tại COFFEE BEANS, nơi mọi quán cà phê đều có chung mục tiêu: tạo ra các đội ngũ như gia đình và cung cấp dịch vụ khách hàng tuyệt vời.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ndifferent\nB.\ndifferently\nC.\ndifference\nD.\ndiffer",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. different /ˈdɪfərənt/ (adj): khác nhau"
+  },
+  {
+   "t": "B. differently /ˈdɪfrəntli/ (adv): một cách khác biệt"
+  },
+  {
+   "t": "C. difference /ˈdɪfərəns/ (n): sự khác biệt"
+  },
+  {
+   "t": "D. differ /ˈdɪfə/ (v): khác biệt"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng trước danh từ  \"kinds of people\""
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Many different kinds of people come and work with us, so start your career at COFFEE BEANS today."
+  },
+  {
+   "t": "(Nhiều kiểu người khác nhau đến và làm việc với chúng tôi, vì vậy hãy bắt đầu sự nghiệp của bạn tại COFFEE BEANS ngay hôm nay.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nat\nB.\nwith\nC.\nfor\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- depend on sb/sth /dɪˈpɛnd/ (v): phụ thuộc vào ai/cái gì"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Join us as a Team Member, Assistant Manager or Café Manager, depending on your skills and experience."
+  },
+  {
+   "t": "(Tham gia cùng chúng tôi với vai trò Thành viên Nhóm, Trợ lý Quản lý hoặc Quản lý Quán cà phê, tùy thuộc vào kỹ năng và kinh nghiệm của bạn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 11: Work for coffee beans"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "Đề thi",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

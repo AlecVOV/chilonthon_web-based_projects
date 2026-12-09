@@ -1,0 +1,322 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24115954,
+ "lesson_name": "[TOPIC 5-OE] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114406,
+ "group_name": "TOPIC 5: OUR EXPERIENCES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24115954",
+ "captured_at": "2026-12-08T11:25:47.097Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 8,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Rearrange the letters to make the correct word according to each definition."
+  },
+  {
+   "t": "1. mlrebaome → _ _ _ _ _ _ _ _ _ Something special that is easy to remember for a long time."
+  },
+  {
+   "t": "memorable"
+  },
+  {
+   "t": "Đáp án memorable"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> memorable"
+  },
+  {
+   "t": "Tạm dịch: Một điều gì đó đặc biệt và dễ dàng ghi nhớ trong một thời gian dài"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. vrsiieon → _ _ _ _ _ _ _ _ The act of studying again to prepare for a test."
+  },
+  {
+   "t": "revision"
+  },
+  {
+   "t": "Đáp án revision"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> revision"
+  },
+  {
+   "t": "Tạm dịch: Hành động ôn tập lại để chuẩn bị cho một bài kiểm tra."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. xesrciuon → _ _ _ _ _ _ _ _ _ A short trip for education or pleasure."
+  },
+  {
+   "t": "excursion"
+  },
+  {
+   "t": "Đáp án excursion"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> excursion"
+  },
+  {
+   "t": "Tạm dịch: Một chuyến đi ngắn nhằm mục đích giáo dục hoặc giải trí."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. lkca → _ _ _ _ Not having enough of something."
+  },
+  {
+   "t": "lack"
+  },
+  {
+   "t": "Đáp án lack"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> lack"
+  },
+  {
+   "t": "Tạm dịch: Không có đủ cái gì đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. cgtuhoin → _ _ _ _ _ _ _ _ Making people feel emotional or moved."
+  },
+  {
+   "t": "touching"
+  },
+  {
+   "t": "Đáp án touching"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> touching"
+  },
+  {
+   "t": "Tạm dịch: Khiến cho người khác cảm thấy xúc động hoặc nghẹn ngào."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. lybul → _ _ _ _ _ A person who hurts or scares weaker people."
+  },
+  {
+   "t": "bully"
+  },
+  {
+   "t": "Đáp án bully"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> bully"
+  },
+  {
+   "t": "Tạm dịch: Một người chuyên làm tổn thương hoặc đe dọa những người yếu thế hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. tnapales → _ _ _ _ _ _ _ _ Enjoyable, nice, or comfortable."
+  },
+  {
+   "t": "pleasant"
+  },
+  {
+   "t": "Đáp án pleasant"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> pleasant"
+  },
+  {
+   "t": "Tạm dịch: Vui vẻ, dễ chịu, tử tế hoặc thoải mái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. efitnocdn → _ _ _ _ _ _ _ _ _ Feeling sure about yourself and your abilities."
+  },
+  {
+   "t": "confident"
+  },
+  {
+   "t": "Đáp án confident"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> confident"
+  },
+  {
+   "t": "Tạm dịch: Cảm thấy chắc chắn và tin tưởng vào bản thân cũng như năng lực của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 5-OE] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 memorable",
+   "r": "button"
+  },
+  {
+   "t": "2 revision",
+   "r": "button"
+  },
+  {
+   "t": "3 excursion",
+   "r": "button"
+  },
+  {
+   "t": "4 lack",
+   "r": "button"
+  },
+  {
+   "t": "5 touching",
+   "r": "button"
+  },
+  {
+   "t": "6 bully",
+   "r": "button"
+  },
+  {
+   "t": "7 pleasant",
+   "r": "button"
+  },
+  {
+   "t": "8 confident",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,1660 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24112628,
+ "lesson_name": "Entry Test - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 23927975,
+ "group_name": "ENTRY TEST: BÀI KIỂM TRA ĐẦU VÀO",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24112628",
+ "captured_at": "2026-12-08T10:48:19.213Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 40,
+ "keyCount": 40,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Circle letter A, B, C or D on your answer sheet to indicate the best answer."
+  },
+  {
+   "t": "1. We __________ to the cinema last night."
+  },
+  {
+   "t": "A.\ngo\nB.\ngoes\nC.\nwent\nD.\nare going",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1189170]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Thì Quá khứ đơn."
+  },
+  {
+   "t": "Cấu trúc: S + V2/Ved"
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Trong câu có trạng từ chỉ thời gian \"last night\" - chỉ hành động đã xảy ra và kết thúc hoàn toàn trong quá khứ."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. go: Động từ nguyên thể (Thì hiện tại đơn) → Loại."
+  },
+  {
+   "t": "B. goes: Động từ thêm -es (Thì Hiện tại đơn, đi với chủ ngữ số ít) → Loại."
+  },
+  {
+   "t": "C. went: Động từ ở dạng quá khứ (V2 của \"go\") → Chọn."
+  },
+  {
+   "t": "D. are going: Cấu trúc hiện tại tiếp diễn (be + Ving) → Loại."
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã đi đến rạp chiếu phim vào tối hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. While my mother __________, the phone rang."
+  },
+  {
+   "t": "A.\ncooked\nB.\nwas cooking\nC.\nis cooking\nD.\ncooks",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1189171]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Sự phối hợp thì giữa quá khứ tiếp diễn và quá khứ đơn."
+  },
+  {
+   "t": "Cấu trúc: While + s + was/were + V-ing, s + V2/Ved"
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Liên từ \"While\" kết hợp với mệnh đề sau chia ở quá khứ đơn → diễn tả một hành động đang xảy ra trong quá khứ thì có một hành động khác xen vào. Hành động đang xảy ra phải chia ở thì quá khứ tiếp diễn."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. cooked: Thì quá khứ đơn → Loại."
+  },
+  {
+   "t": "B. was cooking: Thì quá khứ tiếp diễn → Chọn."
+  },
+  {
+   "t": "C. is cooking: Thì hiện tại tiếp diễn → Loại."
+  },
+  {
+   "t": "D. cooks: Thì hiện tại đơn → Loại."
+  },
+  {
+   "t": "Tạm dịch: Khi mẹ tôi đang nấu ăn thì điện thoại reo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. If we __________ more trees, the air will be fresher."
+  },
+  {
+   "t": "A.\nplant\nB.\nplanted\nC.\nwill plant\nD.\nare planting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1189172]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Câu điều kiện loại 1."
+  },
+  {
+   "t": "Cấu trúc: If + S + V nguyên thể / Vs/es, S + will/can + V nguyên thể"
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Mệnh đề chính có cấu trúc \"will be\" → đây là câu điều kiện loại 1, diễn tả điều kiện có thể xảy ra ở hiện tại hoặc tương lai. Mệnh đề if phải chia ở thì hiện tại đơn."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. plant: Động từ dạng nguyên thể ở thì hiện tại đơn → Chọn."
+  },
+  {
+   "t": "B. planted: Động từ ở thì quá khứ đơn (dùng cho loại 2) → Loại."
+  },
+  {
+   "t": "C. will plant: Không dùng \"will\" trong mệnh đề \"if\" của câu điều kiện → Loại."
+  },
+  {
+   "t": "D. are planting: Thì hiện tại tiếp diễn → Loại."
+  },
+  {
+   "t": "Tạm dịch: Nếu chúng ta trồng nhiều cây hơn, không khí sẽ trong lành hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. I haven't seen him __________ a long time."
+  },
+  {
+   "t": "A.\nsince\nB.\nfor\nC.\nago\nD.\nwhen",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1189173]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Giới từ chỉ thời gian đi với thì hiện tại hoàn thành."
+  },
+  {
+   "t": "Cấu trúc: Since + mốc thời gian / For + khoảng thời gian"
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Câu đang chia ở thì hiện tại hoàn thành (\"haven't seen\"). Cụm từ \"a long time\" là một khoảng thời gian."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. since: Đi với mốc thời gian → Loại."
+  },
+  {
+   "t": "B. for: Đi với khoảng thời gian → Chọn."
+  },
+  {
+   "t": "C. ago: Dùng trong thì quá khứ đơn và đứng cuối câu → Loại."
+  },
+  {
+   "t": "D. when: Liên từ chỉ thời gian, thường nối hai mệnh đề → Loại."
+  },
+  {
+   "t": "Tạm dịch: Tôi đã không gặp anh ấy trong một thời gian dài rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. My sister __________ she could play the piano well."
+  },
+  {
+   "t": "A.\nwish\nB.\nwishes\nC.\nwishing\nD.\nwished",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1189174]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Câu ước ở hiện tại."
+  },
+  {
+   "t": "Cấu trúc: S1 + wish/wishes + S2 + V2/Ved"
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Ở mệnh đề sau có động từ lùi thì \"could play\" → dấu hiệu của câu ước trái với thực tế ở hiện tại. Động từ \"wish\" ở mệnh đề trước phải chia theo chủ ngữ chính \"My sister\" (ngôi thứ 3 số ít)."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. wish: Động từ nguyên thể (chỉ đi với chủ ngữ số nhiều) → Loại."
+  },
+  {
+   "t": "B. wishes: Động từ thêm \"-es\" phù hợp với chủ ngữ số ít \"My sister\" → Chọn."
+  },
+  {
+   "t": "C. wishing: Dạng v-ing, không thể làm động từ chính khi đứng một mình → Loại."
+  },
+  {
+   "t": "D. wished: Thì quá khứ đơn (chỉ dùng khi nói về ước muốn trong quá khứ) → Loại."
+  },
+  {
+   "t": "Tạm dịch: Chị gái tôi ước rằng chị ấy có thể chơi đàn piano giỏi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The man __________ lives next door is a famous doctor."
+  },
+  {
+   "t": "A.\nwhich\nB.\nwhom\nC.\nwho\nD.\nwhose",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1189175]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Đại từ quan hệ."
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Vị trí này cần một đại từ quan hệ thay thế cho danh từ chỉ người và đóng vai trò làm chủ ngữ trong mệnh đề quan hệ."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. which: Thay thế cho danh từ chỉ vật/ sự vật → Loại."
+  },
+  {
+   "t": "B. whom: Thay thế cho danh từ chỉ người nhưng đóng vai trò làm tân ngữ (theo sau phải là một mệnh đề: whom + s + v) → Loại."
+  },
+  {
+   "t": "C. who: Thay thế cho danh từ chỉ người và làm chủ ngữ (theo sau là động từ: who + v) → Chọn."
+  },
+  {
+   "t": "D. whose: Đại từ quan hệ chỉ sở hữu (theo sau bắt buộc phải có một danh từ: whose + n) → Loại."
+  },
+  {
+   "t": "Tạm dịch: Người đàn ông sống ở nhà bên cạnh là một bác sĩ nổi tiếng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. He suggested __________ to the beach this weekend."
+  },
+  {
+   "t": "A.\ngo\nB.\nto go\nC.\ngoing\nD.\ngoes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1189176]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc với động từ \"Suggest\"."
+  },
+  {
+   "t": "Cấu trúc: Suggest + V-ing (gợi ý làm gì)"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. go: Động từ nguyên thể → Loại."
+  },
+  {
+   "t": "B. to go: Động từ dạng to-v → Loại."
+  },
+  {
+   "t": "C. going: Động từ dạng v-ing → Chọn."
+  },
+  {
+   "t": "D. goes: Động từ chia theo ngôi số ít → Loại."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy đã gợi ý đi tắm biển vào cuối tuần này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. You __________ park your car here. It is a restricted area."
+  },
+  {
+   "t": "A.\ndon't have to\nB.\nneedn't\nC.\ncouldn't\nD.\nmustn't",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1189177]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Động từ khuyết thiếu chỉ sự cấm đoán."
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Mệnh đề phía sau chỉ ra lý do: \"It is a restricted area\" (Đây là khu vực bị hạn chế/khu vực cấm) → ngữ cảnh mang tính bắt buộc, cấm đoán tuyệt đối."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. don't have to: Không cần phải làm gì (không bắt buộc nhưng thích thì vẫn được làm) → Loại."
+  },
+  {
+   "t": "B. needn't: Không cần thiết phải làm gì → Loại."
+  },
+  {
+   "t": "C. couldn't: Không thể (chỉ năng lực trong quá khứ) → Loại."
+  },
+  {
+   "t": "D. mustn't: Không được phép làm gì (chỉ sự cấm đoán) → Chọn."
+  },
+  {
+   "t": "Tạm dịch: Bạn không được phép đỗ xe ở đây. Đây là khu vực cấm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. She is interested __________ reading science fiction books."
+  },
+  {
+   "t": "A.\non\nB.\nat\nC.\nin\nD.\nabout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1189178]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc tính từ đi với giới từ."
+  },
+  {
+   "t": "Cấu trúc: Be interested in + V-ing / N (thích thú/ quan tâm về cái gì)"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. on / B. at / D. about: Đều không đi với tính từ \"interested\" → Loại."
+  },
+  {
+   "t": "C. in: Giới từ chính xác đi cùng \"interested\" → Chọn."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy hứng thú với việc đọc sách khoa học viễn tưởng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. English is __________ than Chinese."
+  },
+  {
+   "t": "A.\neasy\nB.\nmore easy\nC.\neasiest\nD.\neasier",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1189179]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc so sánh hơn với tính từ ngắn."
+  },
+  {
+   "t": "Cấu trúc: S1 + be + adj-er + than + S2"
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Trong câu xuất hiện từ \"than\" → dấu hiệu của so sánh hơn. Tính từ gốc là \"easy\" (kết thúc bằng đuôi \"-y\" dài, được tính là tính từ ngắn khi chia so sánh), ta đổi \"-y\" thành \"-i\" rồi thêm \"-er\"."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. easy: Tính từ ở dạng nguyên bản → Loại."
+  },
+  {
+   "t": "B. more easy: Sai quy tắc (không dùng \"more\" trước tính từ ngắn hoặc tính từ đuôi \"-y\") → Loại."
+  },
+  {
+   "t": "C. easiest: Dạng so sánh nhất → Loại."
+  },
+  {
+   "t": "D. easier: Dạng so sánh hơn chính xác của tính từ \"easy\" → Chọn."
+  },
+  {
+   "t": "Tạm dịch: Tiếng Anh thì dễ hơn tiếng Trung."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. We have __________ time left before the train departs, so we don't need to hurry."
+  },
+  {
+   "t": "A.\nlittle\nB.\na little\nC.\nfew\nD.\na few",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1189180]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt lượng từ chỉ số lượng danh từ không đếm được."
+  },
+  {
+   "t": "Cấu trúc:"
+  },
+  {
+   "t": "Little / a little + danh từ không đếm được"
+  },
+  {
+   "t": "Few / a few + danh từ đếm được số nhiều"
+  },
+  {
+   "t": "Dấu hiệu nhận biết:"
+  },
+  {
+   "t": "Danh từ phía sau chỗ trống là \"time\" (thời gian) – một danh từ không đếm được → loại các đáp án chứa \"few\"."
+  },
+  {
+   "t": "Vế sau có ngữ cảnh: \"so we don't need to hurry\" (vì vậy chúng ta không cần vội) → mang nghĩa tích cực: có đủ thời gian để dùng, do đó ta chọn \"a little\"."
+  },
+  {
+   "t": "Tạm dịch: Chúng ta còn một chút thời gian trước khi tàu khởi hành, vì vậy chúng ta không cần phải vội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. It's too hot __________ out for a walk today."
+  },
+  {
+   "t": "A.\ngo\nB.\ngoing\nC.\nto go\nD.\nwent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1189181]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc với \"too... to...\" (quá... đến nỗi không thể làm gì)."
+  },
+  {
+   "t": "Cấu trúc: S + be + too + adj + to-V"
+  },
+  {
+   "t": "Dấu hiệu nhận biết: Câu có cấu trúc \"It's too + hot\" → theo sau để chỉ mục đích/ hành động bị tác động."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. go: Động từ nguyên thể không \"to\" → Loại."
+  },
+  {
+   "t": "B. going: Danh động từ v-ing → Loại."
+  },
+  {
+   "t": "C. to go: Động từ dạng to-v → Chọn."
+  },
+  {
+   "t": "D. went: Động từ chia ở quá khứ → Loại."
+  },
+  {
+   "t": "Tạm dịch: Hôm nay trời quá nóng để đi dạo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. My father used __________ fishing when he was young."
+  },
+  {
+   "t": "A.\ngo\nB.\nto go\nC.\ngoing\nD.\nwent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1189182]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc chỉ thói quen trong quá khứ."
+  },
+  {
+   "t": "Cấu trúc: S + used to + V nguyên thể"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. go: Thiếu từ \"to\" → Loại."
+  },
+  {
+   "t": "B. to go: Đúng cấu trúc \"used to + V\" → Chọn."
+  },
+  {
+   "t": "C. going: Động từ dạng V-ing → Loại."
+  },
+  {
+   "t": "D. went: Động từ ở quá khứ → Loại."
+  },
+  {
+   "t": "Tạm dịch: Bố tôi thường đi câu cá khi ông ấy còn trẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. __________ she was tired, she finished her homework."
+  },
+  {
+   "t": "A.\nBecause\nB.\nAlthough\nC.\nDespite\nD.\nHowever",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1189183]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Mệnh đề nhượng bộ."
+  },
+  {
+   "t": "Cấu trúc phân biệt:"
+  },
+  {
+   "t": "Although / Even though / Though + mệnh đề (S + V)"
+  },
+  {
+   "t": "Despite / In spite of + N / V-ing"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. Because: Chỉ nguyên nhân - kết quả (Không hợp logic ngữ nghĩa) → Loại."
+  },
+  {
+   "t": "B. Although: Đi với một mệnh đề và mang ý nghĩa nhượng bộ (Mặc dù) → Chọn."
+  },
+  {
+   "t": "C. Despite: Mang ý nghĩa mặc dù nhưng theo sau bắt buộc phải là một danh từ/ danh động từ → Loại."
+  },
+  {
+   "t": "D. However: Tuy nhiên (thường đứng giữa câu, sau dấu chấm và trước dấu phẩy) → Loại."
+  },
+  {
+   "t": "Tạm dịch: Dù cô ấy mệt nhưng cô ấy vẫn hoàn thành xong bài tập về nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. The teacher asked me __________ I had finished the test."
+  },
+  {
+   "t": "A.\nif\nB.\nthat\nC.\nwhich\nD.\nwhat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1189184]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Câu gián tiếp với câu hỏi Yes/ No."
+  },
+  {
+   "t": "Cấu trúc: S + asked + o + If / Whether + s + V lùi thì"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. if: Từ nối trong câu hỏi gián tiếp Yes/ No (Liệu rằng... có hay không) → Chọn."
+  },
+  {
+   "t": "B. that: Dùng trong câu tường thuật dạng câu kể → Loại."
+  },
+  {
+   "t": "C. which / D. what: Chỉ dùng khi câu gốc có các từ để hỏi này → Loại."
+  },
+  {
+   "t": "Tạm dịch: Giáo viên hỏi tôi liệu tôi đã hoàn thành bài kiểm tra chưa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. The Internet is a very useful _____ of information."
+  },
+  {
+   "t": "A.\nsource\nB.\nkind\nC.\nplace\nD.\nsite",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035161]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. source /sɔːrs/ (n) nguồn B. kind /kaɪnd/ (n) loại C. place /pleɪs/ (n) nơi, địa điểm A. site /saɪt/ (n) địa điểm, trang web - Ta có cụm source of information: nguồn thông tin => Đáp án A Tạm dịch: Internet là một nguồn thông tin rất hữu ích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. You should reduce the _____ of energy you use."
+  },
+  {
+   "t": "A.\namount\nB.\nnumber\nC.\nmuch\nD.\nmany",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035162]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. amount /əˈmaʊnt/ (n) số lượng (the amount of + danh từ không đếm được) B. number /ˈnʌmbər/ (n) số lượng (the number of + danh từ đếm được số nhiều) C. much /mʌtʃ/ (adv) nhiều (much + danh từ không đếm được) D. many /ˈmeni/ (adv) nhiều (many + danh từ đếm được số nhiều) - Ta có \"energy\" là danh từ không đếm được, nên dùng \"amount\" để nói về số lượng của năng lượng => Đáp án A Tạm dịch: Bạn nên giảm số lượng năng lượng bạn sử dụng"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. Tet is a _____ festival in Vietnam."
+  },
+  {
+   "t": "A.\ntraditional\nB.\ntradition\nC.\ntraditionally\nD.\ntraditions",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035163]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. traditional /trəˈdɪʃənl/ (adj) truyền thống B. tradition /trəˈdɪʃən/ (n) truyền thống C. traditionally /trəˈdɪʃənəli/ (adv) theo truyền thống D. traditions /trəˈdɪʃənz/ (n) các truyền thống - Ta cần 1 tính từ đứng trước danh từ \"festival\" (lễ hội) => Đáp án A Tạm dịch: Tết là một lễ hội truyền thống ở Việt Nam"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. The air in big cities is getting _____."
+  },
+  {
+   "t": "A.\npollute\nB.\npolluted\nC.\npollution\nD.\npolluting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035164]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. pollute /pəˈluːt/ (v) làm ô nhiễm B. polluted /pəˈluːtɪd/ (adj) bị ô nhiễm C. pollution /pəˈluːʃən/ (n) ô nhiễm D. polluting /pəˈluːtɪŋ/ (v) ô nhiễm - Câu đang nói trạng thái của không khí ngày càng thay đổi \"is getting ...\" => cần tính từ để miêu tả tình trạng của không khí => Đáp án B Tạm dịch: Không khí ở các thành phố lớn đang ngày càng ô nhiễm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. A panda’s natural _____ is the bamboo forest."
+  },
+  {
+   "t": "A.\nhabit\nB.\nhabitual\nC.\ninhabitant\nD.\nhabitat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035165]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. habit /ˈhæbɪt/ (n) thói quen B. habitual /həˈbɪtʃuəl/ (adj) theo thói quen C. inhabitant /ɪnˈhæbɪtənt/ (n) cư dân D. habitat /ˈhæbɪtæt/ (n) môi trường sống - Cần 1 danh từ ở vị trí chỗ trống để nói về nơi sống tự nhiên của loài gấu trúc => Đáp án D Tạm dịch: Môi trường sống tự nhiên của gấu trúc là rừng tre"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. The biggest difficulty when studying abroad is the language ____."
+  },
+  {
+   "t": "A.\nbarrier\nB.\nbenefit\nC.\nsolution\nD.\nfluency",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035166]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. barrier /ˈbæriər/ (n) rào cản B. benefit /ˈbenɪfɪt/ (n) lợi ích C. solution /səˈluːʃən/ (n) giải pháp D. fluency /ˈfluːənsi/ (n) sự lưu loát - Ta có \"Language barrier\" là cụm cố định mang nghĩa \"rào cản ngôn ngữ\". Dựa vào ngữ cảnh \"the biggest difficulty\" (khó khăn lớn nhất) thì \"language barrier\" (rào cản ngôn ngữ) là đáp án phù hợp => Đáp án A Tạm dịch: Khó khăn lớn nhất khi du học là rào cản ngôn ngữ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. Our car suddenly _____ on the way to the beach."
+  },
+  {
+   "t": "A.\nbroke down\nB.\nbroke up\nC.\nbroke in\nD.\nbroke away",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035167]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. broke down /broʊk daʊn/ (v) bị hỏng B. broke up /broʊk ʌp/ (v) chia tay C. broke in /broʊk ɪn/ (v) đột nhập D. broke away /broʊk əˈweɪ/ (v) trốn thoát - Dựa vào ngữ cảnh nói đến \"our car\" (xe của chúng tôi) thì chỉ có broke down là phù hợp => Đáp án A Tạm dịch: Xe của chúng tôi đột ngột hỏng trên đường đi biển"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. Her voice was so _____ that I couldn’t hear her clearly."
+  },
+  {
+   "t": "A.\nloud\nB.\nslow\nC.\nsilent\nD.\nquiet",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035168]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. loud /laʊd/ (adj) to B. slow /sloʊ/ (adj) chậm C. silent /ˈsaɪlənt/ (adj) im lặng D. quiet /ˈkwaɪət/ (adj) yên tĩnh, nhỏ - Dựa vào ngữ cảnh muốn diễn tả giọng nói nhỏ đến mức không nghe rõ (I couldn't hear her clearly) => Đáp án D Tạm dịch: Giọng nói của cô ấy quá nhỏ khiến tôi không thể nghe rõ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. The trip to Ba Be National Park has ___________ my awareness about environmental protection."
+  },
+  {
+   "t": "A.\ncontained\nB.\nrised\nC.\ncovered\nD.\nraised",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035169]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. contain /kənˈteɪn/ (v) chứa đựng B. rise /raɪz/ (v) tăng lên C. cover /ˈkʌvər/ (v) bao phủ D. raise /reɪzd/ (v) nâng cao - Ta có raise my awareness: nâng cao nhận thức là cụm từ cố định => Đáp án D Tạm dịch: Chuyến đi đến Vườn quốc gia Ba Bể đã nâng cao nhận thức của tôi về việc bảo vệ môi trường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. In order to succeed, you must _____ on your goals."
+  },
+  {
+   "t": "A.\nignore\nB.\nconcentrate\nC.\navoid\nD.\ndistract",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035170]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. ignore /ɪɡˈnɔːr/ (v) phớt lờ B. concentrate /ˈkɒnsəntreɪt/ (v) tập trung C. avoid /əˈvɔɪd/ (v) tránh D. distract /dɪsˈtrækt/ (v) làm xao lãng - Ta có concentrate on: tập trung vào cái gì đó là cụm từ cố định. Dựa vào ngữ cảnh câu: để thành công thì phải tập trung vào mục tiêu của mình => concentrate là đáp án hợp lý => Đáp án B Tạm dịch: Để thành công, bạn phải tập trung vào mục tiêu của mình"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. Efforts are being made to save ________ species from disappearing forever."
+  },
+  {
+   "t": "A.\ndangerous\nB.\ndanger\nC.\nendangered\nD.\ndangers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035171]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. dangerous /ˈdeɪndʒərəs/ (adj) nguy hiểm B. danger /ˈdeɪndʒər/ (n) mối nguy hiểm C. endangered /ɪnˈdeɪndʒərd/ (adj) nguy cấp D. dangers /ˈdeɪndʒərz/ (n) các mối nguy hiểm - Ta có \"Endangered species\" là cụm từ cố định chỉ các loài đang bị đe dọa, có nguy cơ tuyệt chủng => Đáp án C Tạm dịch: Những nỗ lực đang được thực hiện để cứu các loài nguy cấp khỏi việc biến mất vĩnh viễn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. The school year in Vietnam usually _____ in September."
+  },
+  {
+   "t": "A.\nbegins\nB.\nstarts up\nC.\nopens\nD.\nappears",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035172]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. begins /bɪˈɡɪnz/ (v) bắt đầu B. starts up /stɑːrts ʌp/ (v) bắt đầu, khởi động (thường dùng cho hệ thống, máy móc) C. opens /ˈoʊpənz/ (v) mở ra (thường dùng cho việc mở cửa, mở cửa hàng, sự kiện) D. appears /əˈpɪərz/ (v) xuất hiện - Khi nói về bắt đầu 1 năm học (the school year), \"begins\" (bắt đầu) là động từ phổ biến dùng với nghĩa bắt đầu năm học => Đáp án A Tạm dịch: Năm học ở Việt Nam thường bắt đầu vào tháng 9"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. If you want to stay healthy, you should eat more _____ and vegetables."
+  },
+  {
+   "t": "A.\nfruits\nB.\nfat\nC.\nsnacks\nD.\ncandies",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035173]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. fruits /fruːts/ (n) trái cây B. fat /fæt/ (n) chất béo C. snacks /snæks/ (n) đồ ăn vặt D. candies /ˈkændiz/ (n) kẹo - Dựa vào ngữ cảnh câu, ta có “Fruits and vegetables” là nhóm thực phẩm được khuyến khích ăn nhiều để khỏe mạnh => Đáp án A Tạm dịch: Nếu bạn muốn khỏe mạnh, bạn nên ăn nhiều trái cây và rau củ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. Ho Chi Minh City is the most _____ city in Vietnam."
+  },
+  {
+   "t": "A.\nsmall\nB.\ncrowded\nC.\nboring\nD.\nquiet",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035174]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. small /smɔːl/ (adj) nhỏ B. crowded /ˈkraʊdɪd/ (adj) đông đúc C. boring /ˈbɔːrɪŋ/ (adj) buồn tẻ D. quiet /ˈkwaɪət/ (adj) yên tĩnh - Đây là câu sử dụng so sánh nhất, ta có Hồ Chí Minh là thành phố đông đúc nhất ở Việt Nam, vì vậy \"crowded\" là từ chính xác => Đáp án B Tạm dịch: Thành phố Hồ Chí Minh là thành phố đông đúc nhất ở Việt Nam"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. They couldn’t _____ the train, so they were late."
+  },
+  {
+   "t": "A.\ncatch\nB.\nbring\nC.\nget\nD.\nkeep",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035175]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. catch /kæʧ/ (v) bắt (tàu, xe) B. bring /brɪŋ/ (v) mang C. get /ɡet/ (v) lấy, bắt D. keep /ki:p/ (v) giữ lấy  - Ta có \"catch the train” là cụm từ để diễn đạt việc bắt được chuyến tàu => Đáp án A Tạm dịch: Họ không thể bắt được chuyến tàu, vì vậy họ đã đến muộn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "31. She managed to _____ some Spanish while traveling in Mexico."
+  },
+  {
+   "t": "A.\npick on\nB.\npick at\nC.\npick out\nD.\npick up",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035176]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. pick on /pɪk ɒn/ (v) trêu chọc, bắt nạt B. pick at /pɪk æt/ (v) gắp (thức ăn) C. pick out /pɪk aʊt/ (v) chọn lựa D. pick up /pɪk ʌp/ (v) học, tiếp thu - Ta có ngữ cảnh câu đang nói đến \"Spanish\" (tiếng Tây Ban Nha) => \"Pick up\" được dùng khi nói về việc học hoặc tiếp thu ngôn ngữ một cách tự nhiên trong quá trình sinh hoạt, đi lại => Đáp án D Tạm dịch: Cô ấy đã học được một ít tiếng Tây Ban Nha trong khi du lịch ở Mexico."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "32. We often _____ postcards to our friends when we travel."
+  },
+  {
+   "t": "A.\ngive\nB.\nsend\nC.\nprovide\nD.\ndonate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035177]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. give /ɡɪv/ (v) đưa, cho B. send /send/ (v) gửi C. provide /prəˈvaɪd/ (v) cung cấp D. donate /ˈdəʊneɪt/ (v) quyên góp - Ta có \"Send postcards\" là cụm từ đúng để nói về việc gửi bưu thiếp cho bạn bè => Đáp án B Tạm dịch: Chúng tôi thường gửi bưu thiếp cho bạn bè khi đi du lịch."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "33. My grandparents live on a small _____."
+  },
+  {
+   "t": "A.\nfarm\nB.\nfield\nC.\ngarden\nD.\nyard",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035178]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. farm /fɑːrm/ (n) nông trại B. field /fiːld/ (n) cánh đồng C. garden /ˈɡɑːrdən/ (n) vườn D. yard /jɑːrd/ (n) sân - Ta có \"Farm\" là nơi sống và làm việc của người nông dân, nơi này thường có đất để trồng trọt, phù hợp với cụm \"live on a small farm\" => Đáp án A Tạm dịch: Ông bà tôi sống trên một nông trại nhỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "34. He always _____ an effort to help his classmates."
+  },
+  {
+   "t": "A.\ndoes\nB.\nmakes\nC.\nputs\nD.\ntakes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035179]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. does /dʌz/ (v) làm B. makes /meɪks/ (v) tạo ra, làm C. puts /pʊts/ (v) đặt, bỏ vào D. takes /teɪks/ (v) lấy - Ta có \"makes an effort\" là cụm từ dùng để diễn tả việc nỗ lực làm gì đó => Đáp án B Tạm dịch: Anh ấy luôn nỗ lực giúp đỡ các bạn cùng lớp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "35. The hotel provides good _____ for tourists."
+  },
+  {
+   "t": "A.\nclimate\nB.\nfacility\nC.\naccommodation\nD.\nenvironment",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035180]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. climate /ˈklaɪmət/ (n) khí hậu B. facility /fəˈsɪləti/ (n) cơ sở vật chất C. accommodation /əˌkɑːməˈdeɪʃən/ (n) chỗ ở D. environment /ɪnˈvaɪrənmənt/ (n) môi trường - Ta có \"provides accommodation\" diễn tả dịch vụ chỗ ở của khách sạn dành cho khách du lịch.  => Đáp án C Tạm dịch: Khách sạn cung cấp chỗ ở tốt cho khách du lịch"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "36. My parents are very _____ of my mistakes. They never yell at me."
+  },
+  {
+   "t": "A.\nstrict\nB.\ntolerant\nC.\ncareful\nD.\npatient",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035181]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. strict /strɪkt/ (adj) nghiêm khắc B. tolerant /ˈtɒlərənt/ (adj) khoan dung C. careful /ˈkerfəl/ (adj) cẩn thận D. patient /ˈpeɪʃənt/ (adj) kiên nhẫn - Dựa vào ngữ cảnh câu, khi nói cha mẹ không la mắng mà chấp nhận lỗi sai, ta chọn \"tolerant\" hoặc \"patient\" - \"Tolerant\" tập trung vào sự khoan dung, chấp nhận, phù hợp hơn ở ngữ cảnh nói về việc khoan dung, tha thứ, không la mắng => Đáp án B Tạm dịch: Cha mẹ tôi rất khoan dung với những sai lầm của tôi. Họ không bao giờ la mắng tôi"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "37. The company is trying to _____ its new products through social media."
+  },
+  {
+   "t": "A.\nadvertise\nB.\npersuade\nC.\nrecommend\nD.\npublish",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035182]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. advertise /ˈædvətaɪz/ (v) quảng cáo B. persuade /pərˈsweɪd/ (v) thuyết phục C. recommend /ˌrekəˈmend/ (v) giới thiệu, gợi ý D. publish /ˈpʌblɪʃ/ (v) xuất bản - Ta có ngữ cảnh câu nói đến việc quảng bá sản phẩm mới thông qua mạng xã hội  => \"advertise products\" là cụm từ dùng khi công ty quảng cáo sản phẩm của mình => Đáp án A Tạm dịch: Công ty đang cố gắng quảng cáo các sản phẩm mới qua mạng xã hội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "38. He felt very _____ after moving to a new city. He's very sad."
+  },
+  {
+   "t": "A.\nalone\nB.\nlonely\nC.\nfamiliar\nD.\navailable",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035183]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. alone /əˈloʊn/ (adj) một mình B. lonely /ˈloʊnli/ (adj) cô đơn C. familiar /fəˈmɪliər/ (adj) quen thuộc D. available /əˈveɪləbl/ (adj) có sẵn - Ta có \"Lonely\" diễn tả cảm giác buồn cô đơn, rất phù hợp với ngữ cảnh tâm trạng buồn bã khi chuyển về thành phố mới của anh ấy - \"Alone\" chỉ trạng thái một mình không nhất thiết biểu thị cảm xúc buồn => Đáp án B Tạm dịch: Anh ấy cảm thấy rất cô đơn sau khi chuyển đến thành phố mới. Anh ấy rất buồn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "39. Farmers had difficulties in growing their crops without sufficient rainfall due to the _____."
+  },
+  {
+   "t": "A.\ndrought\nB.\nthunder\nC.\nflood\nD.\nearthquake",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035184]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. drought /draʊt/ (n) hạn hán B. thunder /ˈθʌndər/ (n) sấm C. flood /flʌd/ (n) lũ lụt D. earthquake /ˈɜːrθkweɪk/ (n) động đất - Dựa vào ngữ cảnh của câu nói đến việc thiếu mưa gây khó khăn trong trồng trọt => đây đặc điểm của hạn hán => Đáp án A Tạm dịch: Nông dân gặp khó khăn trong việc trồng trọt do thiếu mưa vì hạn hán"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "40. Good communication is _____ when working in a team."
+  },
+  {
+   "t": "A.\ncrucial\nB.\noptional\nC.\nminor\nD.\nlimited",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035185]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. crucial /ˈkruːʃəl/ (adj) rất quan trọng B. optional /ˈɒpʃənl/ (adj) tùy chọn C. minor /ˈmaɪnər/ (adj) ít quan trọng D. limited /ˈlɪmɪtɪd/ (adj) hạn chế - Dựa vào ngữ cảnh, khi nói về giao tiếp trong làm việc nhóm, tính từ phù hợp nhất là \"crucial\" (quan trọng) => Đáp án A Tạm dịch: Giao tiếp tốt là rất quan trọng khi làm việc trong một nhóm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Entry Test - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. C",
+   "r": "button"
+  },
+  {
+   "t": "8. D",
+   "r": "button"
+  },
+  {
+   "t": "9. C",
+   "r": "button"
+  },
+  {
+   "t": "10. D",
+   "r": "button"
+  },
+  {
+   "t": "11. B",
+   "r": "button"
+  },
+  {
+   "t": "12. C",
+   "r": "button"
+  },
+  {
+   "t": "13. B",
+   "r": "button"
+  },
+  {
+   "t": "14. B",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "Phần 2"
+  },
+  {
+   "t": "16. A",
+   "r": "button"
+  },
+  {
+   "t": "17. A",
+   "r": "button"
+  },
+  {
+   "t": "18. A",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. D",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. A",
+   "r": "button"
+  },
+  {
+   "t": "23. D",
+   "r": "button"
+  },
+  {
+   "t": "24. D",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. C",
+   "r": "button"
+  },
+  {
+   "t": "27. A",
+   "r": "button"
+  },
+  {
+   "t": "28. A",
+   "r": "button"
+  },
+  {
+   "t": "29. B",
+   "r": "button"
+  },
+  {
+   "t": "30. A",
+   "r": "button"
+  },
+  {
+   "t": "31. D",
+   "r": "button"
+  },
+  {
+   "t": "32. B",
+   "r": "button"
+  },
+  {
+   "t": "33. A",
+   "r": "button"
+  },
+  {
+   "t": "34. B",
+   "r": "button"
+  },
+  {
+   "t": "35. C",
+   "r": "button"
+  },
+  {
+   "t": "36. B",
+   "r": "button"
+  },
+  {
+   "t": "37. A",
+   "r": "button"
+  },
+  {
+   "t": "38. B",
+   "r": "button"
+  },
+  {
+   "t": "39. A",
+   "r": "button"
+  },
+  {
+   "t": "40. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,374 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24114800,
+ "lesson_name": "[TOPIC 3-HLFT] Flash Card - Từ vựng bảng 1.1",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114278,
+ "group_name": "TOPIC 3: HEALTHY LIVING FOR TEENS",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24114800",
+ "captured_at": "2026-12-08T11:09:11.446Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 47,
+ "keyCount": 47,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (47)"
+  },
+  {
+   "t": "1. additional\na /əˈdɪʃənl/\nbổ sung; thêm vào\nVí dụ:\nHe provided additional information about this incident.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. alert\nadj /əˈlɜːt/\ntỉnh táo, cảnh giác\nVí dụ:\nThe guard remained alert to any unusual activity around the building.",
+   "r": "group"
+  },
+  {
+   "t": "3. anxious\nadj /ˈæŋkʃəs/\nlo âu; bồn chồn",
+   "r": "button"
+  },
+  {
+   "t": "4. anxiety\nn /æŋˈzaɪəti/\nsự lo âu",
+   "r": "group"
+  },
+  {
+   "t": "5. appointment\nn /əˈpɔɪntmənt/\ncuộc hẹn\nVí dụ:\nMy mother made an appointment with the doctor because my little brother had a high fever.",
+   "r": "group"
+  },
+  {
+   "t": "6. attitude\nn /ˈætɪtjuːd/\nthái độ\nVí dụ:\n She has a positive attitude toward learning new things",
+   "r": "group"
+  },
+  {
+   "t": "7. awake\nadjective /əˈweɪk/\nthức; tỉnh táo\nVí dụ:\nI find it so difficult to stay awake during history lessons.",
+   "r": "group"
+  },
+  {
+   "t": "8. celebrity\nn /səˈlebrəti/\nngười nổi tiếng\nVí dụ:\nA celebrity can influence millions of followers with just one post on social media.\n",
+   "r": "group"
+  },
+  {
+   "t": "9. consider\nv /kənˌsɪdəˈr/\ncân nhắc\nVí dụ:\nShe is considering buying a new house.",
+   "r": "group"
+  },
+  {
+   "t": "10. consideration\nn /kənˌsɪdəˈreɪʃn/\nsự cân nhắc; sự quan tâm\nHọ từ:\nconsideration (n), consider (v), considerate (a)",
+   "r": "group"
+  },
+  {
+   "t": "11. delay\nv /dɪˈleɪ/\ntrì hoãn\nVí dụ:\nIf delivery is delayed, we will inform you immediately.",
+   "r": "group"
+  },
+  {
+   "t": "12. diet\nn /ˈdaɪət/\nchế độ ăn uống\nVí dụ:\nA balanced diet rich in vegetables and whole grains supports overall health.\nHọ từ:\ndietary, diet\nCụm từ liên quan:\nDIET PLAN, go on a diet, balanced diet, healthy diet, low-fat diet\nĐồng nghĩa / Trái nghĩa:\nnutrition / overeating",
+   "r": "group"
+  },
+  {
+   "t": "13. distract\nv /dɪˈstrækt/\ngây xao nhãng\nVí dụ:\nConstant notifications from his phone began to distract him while he was studying for the exam.",
+   "r": "group"
+  },
+  {
+   "t": "14. distractor\nn /dɪˈstræktər/\ntác nhân gây xao nhãng\nVí dụ:\nPlease turn off your phone; it is a major distractor when you are trying to study.",
+   "r": "group"
+  },
+  {
+   "t": "15. distraction\nn /dɪˈstrækʃn/\nsự phân tâm, sự xao lãng\nVí dụ:\nI can turn the television off if you find it a distraction.",
+   "r": "group"
+  },
+  {
+   "t": "16. due date\nn /ˈduː deɪt/\nngày đến hạn\nVí dụ:\nPlease ensure the invoice is paid by its due date.",
+   "r": "group"
+  },
+  {
+   "t": "17. emotion\nn /ɪˈməʊʃn/\ncảm xúc\nHọ từ:\nemotionally, emotion, emotional, emotionally, emotionless, emotive, emotive, emotional, unemotional",
+   "r": "group"
+  },
+  {
+   "t": "18. emotional\nadj /ɪˈməʊʃənl/\ndễ xúc động; giàu cảm xúc",
+   "r": "button"
+  },
+  {
+   "t": "19. especially\nadverb /ɪˈspeʃəli/\nđặc biệt là\nVí dụ:\nI especially love hiking in the summer when the weather is warm.",
+   "r": "group"
+  },
+  {
+   "t": "20. extracurricular\nadj /ˌekstrəkəˈrɪkjələr/\nngoại khóa\nVí dụ:\nParticipating in extracurricular activities helps students develop important life skills.",
+   "r": "group"
+  },
+  {
+   "t": "21. function\nn /ˈfʌŋkʃn/\nchức năng\nVí dụ:\nThe button’s function is to turn on the light.",
+   "r": "group"
+  },
+  {
+   "t": "22. gain weight = put on weight\nphr /ɡeɪn/ /weɪt/ = /pʊt/ /ɑːn/ /weɪt/\ntăng cân\nVí dụ:\nHe has been lifting weights and eating more protein to gain weight.",
+   "r": "group"
+  },
+  {
+   "t": "23. lose weight\nphr /luːz/ /weɪt/\ngiảm cân\nVí dụ:\nShe managed to lose weight by following a healthy diet andexercising regularly.",
+   "r": "group"
+  },
+  {
+   "t": "24. mood\nn /muːd/\ntâm trạng\nVí dụ:\nA short walk in the park can improve your mood after a stressful day at school.\nHọ từ:\nmood, moody, moodily, moodiness\nCụm từ liên quan:\nbad mood, good mood, change one’s mood, affect one’s mood, be in a cheerful mood\nĐồng nghĩa / Trái nghĩa:\ntemper / neutrality",
+   "r": "group"
+  },
+  {
+   "t": "25. obstacle\nn /ˈɑːbstəkl/\ntrở ngại, chướng ngại vật\nVí dụ:\nFear is the biggest obstacle to success.",
+   "r": "group"
+  },
+  {
+   "t": "26. offer\nverb /ˈɒfə(r)/\ncung cấp; đề nghị\nVí dụ:\nShe offered a brilliant solution to the problem during the meeting.",
+   "r": "group"
+  },
+  {
+   "t": "27. omission\nn /əˈmɪʃn/\nsự bỏ sót",
+   "r": "button"
+  },
+  {
+   "t": "28. optimistic\na /ˌɑːptɪˈmɪstɪk/\nlạc quan",
+   "r": "button"
+  },
+  {
+   "t": "29. pessimistic\nadj /ˌpesɪˈmɪstɪk/\nbi quan",
+   "r": "button"
+  },
+  {
+   "t": "30. overwhelm\nv\t /ˌəʊvərˈwelm/\nlàm choáng ngợp\nVí dụ:\nThe sheer volume of paperwork started to overwhelm the office staff.",
+   "r": "group"
+  },
+  {
+   "t": "31. physical\na /ˈfɪzɪkl/\nthuộc thể chất",
+   "r": "button"
+  },
+  {
+   "t": "32. mental\na /ˈmentl/\nthuộc về tinh thần; trí óc",
+   "r": "group"
+  },
+  {
+   "t": "33. pill\nn /pɪl/\nviên thuốc\nVí dụ:\nThe patient should take one pill after breakfast and drink a full glass of water.",
+   "r": "group"
+  },
+  {
+   "t": "34. positive\na /ˈpɒzətɪv/\ntích cực; lạc quan\nVí dụ:\nMaintaining a positive attitude can help you overcome difficult situations.",
+   "r": "group"
+  },
+  {
+   "t": "35. negative\nadj /ˈneɡətɪv/\ntiêu cực\nHọ từ:\nnegatively, negative, negativity, negative, negativity, negatively",
+   "r": "group"
+  },
+  {
+   "t": "36. routine\nn /ruːˈtiːn/\nlề thói",
+   "r": "button"
+  },
+  {
+   "t": "37. session\nn /ˈseʃn/\nphiên, khóa, buổi\nVí dụ:\nWe had a productive training session this morning.",
+   "r": "group"
+  },
+  {
+   "t": "38. sign out\nphr /saɪn aʊt/\nđăng xuất\nVí dụ:\nSign out for added security.",
+   "r": "group"
+  },
+  {
+   "t": "39. social media\nnp /ˌsəʊʃl ˈmiːdiə/\nmạng xã hội\nVí dụ:\nCompanies are increasingly making use of social media in order to market their goods.",
+   "r": "group"
+  },
+  {
+   "t": "40. stress\nn/v /stres/\nnhấn mạnh",
+   "r": "button"
+  },
+  {
+   "t": "41. stressful\nadj /ˈstresfl/\ngây căng thẳng\nHọ từ:\nstressed, stressor, stressful, stress, stressfully, stress-free",
+   "r": "group"
+  },
+  {
+   "t": "42. stressed\nadj /strest/\ncăng thẳng\nHọ từ:\nstressed, stress, stressful",
+   "r": "group"
+  },
+  {
+   "t": "43. burnout\nn /ˈbɜːnaʊt/\ntình trạng kiệt sức\nHọ từ:\nburn out, burnout, burnt-out",
+   "r": "group"
+  },
+  {
+   "t": "44. suffer\nv /ˈsʌfər/\nchịu đựng\nVí dụ:\nChildren often suffer the most, being the most vulnerable to the spread of illness.",
+   "r": "group"
+  },
+  {
+   "t": "45. task\nn /tæsk/\nnhiệm vụ",
+   "r": "button"
+  },
+  {
+   "t": "46. typical\nadj /ˈtɪpɪkl/\nđiển hình",
+   "r": "button"
+  },
+  {
+   "t": "47. urgent\na /ˈɜːdʒənt/\ncấp bách",
+   "r": "button"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/43bc3b20-f90f-4bd8-8a58-836b59a2754b.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/338fc90a-40a5-47e7-98f3-8cea4ddcb704.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/c40fc179-38b2-4555-911b-dc4543e74eb8.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/f2297ea5-c8f4-4049-badb-21dec5a40294.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/c76ab1a3-46b1-4948-8690-07aa1519b20f.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/33a62f1a-c33b-4cdf-b4b7-aae1f088161a.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/610b8835-8075-4178-86c8-f6f65bff7372.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/11/2dcb2151-8cca-49a2-bac3-663760a018fd.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/45eb71e9-be82-4e96-9413-6d7498b29b81.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/02dba06a-e8df-4a38-8f32-34faaedcd679.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/67249f75-877c-4b70-a14c-ae025d7e13bb.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/426d1070-4f9a-4ffa-9fa0-fb41921dca38.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/99f202b2-7b5e-413d-8f27-562b6f2ac470.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/11/8c66a799-ba98-4695-84d5-d49752ab8d92.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/f72631bd-99bf-4496-b266-6cf805b90749.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/ed27c315-e68b-4179-844a-016ded5a2ff0.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4b8c381e-19bd-44b1-968d-b4c9364e13c0.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/3502722a-e869-4fb9-99f1-be528255ca59.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/dce4d43d-541c-4a8c-bb06-ec026d62cdbc.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/c6003fad-42d3-4b26-b617-e5c8308230ee.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/e5175943-993c-455a-bc37-08cf55ff9c87.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/b268ec58-a758-4377-9858-8ccb078f5fcd.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/50da4c56-d0e1-4edf-abcb-34c918f51118.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/c74715d9-abd6-46c4-966f-d0a85549fdc9.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/80cfa06e-f549-4ea5-ac90-a549959511d9.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/0021c16c-af5e-4f0b-b3ee-6b6c03b2d9be.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/8d848544-3524-4f90-ac47-22f94923ec14.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709426,
+ "lesson_name": "Passage 26",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706578,
+ "panel_name": "Passage 26-30",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709426",
+ "captured_at": "2026-12-08T09:45:30.529Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Hi, Maria! I’m excited to see you next month! What do you want to do when you get here on Friday? I’m working that day, so I’m busy in the afternoon. But my sister Ana is free, and she’s looking forward to (1) _____ you again. Why don’t you two meet at the Royal Ontario Museum? I can meet you both there after work. Then we can have dinner. There’s a great Korean restaurant near the museum. I can make a (2) _____ there. On Saturday, let’s go on a tour of the city. We can go sightseeing in the morning and later do some souvenir shopping, (3) _____. I’m sure you’d like to buy some gifts for your family. Afterward, I’d love to see a play. Would you? I can try to get tickets (4) _____ the Saturday night show. On Sunday, (5) _____ don’t we take a walk by the river before you leave? We can get some brunch, too. Let me know what you’d like to do. I can’t wait to see you! Sarah"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nsee\nB.\nseeing\nC.\nbe seen\nD.\nhave seen",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. ..But my sister Ana is free, and she’s looking forward to (1) seeing you again.. Giải thích: - look forward to + V-ing: mong đợi làm gì  Tạm dịch: ..nhưng chị gái mình, Ana, rảnh và rất mong gặp lại bạn.."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ndecision\nB.\nreservation\nC.\nannoucement\nD.\nmistake",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. There’s a great Korean restaurant near the museum. I can make a (2) reservation there. Xét các đáp án: A. decision /dɪˈsɪʒn/ (n): quyết định B. reservation /ˌrezərˈveɪʃn/ (n): đặt chỗ  C. announcement /əˈnaʊnsmənt/ (n): thông báo  D. mistake /mɪˈsteɪk/ (n): lỗi  => make a reservation: đặt chỗ  Tạm dịch: Có một nhà hàng Hàn Quốc tuyệt vời gần bảo tàng. Tôi có thể đặt chỗ ở đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\neither\nB.\nneither\nC.\ntoo\nD.\nso",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. We can go sightseeing in the morning and laterdo some souvenir shopping, (3) too. Giải thích: - \"too\" được dùng để diễn tả thêm vào một ý tích cực hoặc bổ sung một ý giống với câu trước Tạm dịch: Chúng ta có thể đi ngắm cảnh, và sau đó mua một ít quà lưu niệm nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\non\nB.\nat\nC.\nabout\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. I can try to get tickets (4) for the Saturday night show. Xét các đáp án: A. on (prep): trên B. at (prep): tại C. about (prep): về D. for (prep): cho => Dựa trên dịch nghĩa, ta chọn đáp án D Tạm dịch: Tôi có thể cố gắng lấy vé cho buổi biểu diễn tối thứ Bảy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nwhy\nB.\nwhen\nC.\nhow\nD.\nwhere",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. On Sunday, (5) why don’t we take a walk by the river before you leave? Giải thích: - Cấu trúc gợi ý: why don't we + V-inf..?: tại sao chúng ta không..? Tạm dịch: Vào Chủ nhật, tại sao chúng ta không đi dạo bên dòng sông trước khi bạn rời đi nhỉ? Dịch đoạn văn:  Hi, Maria! I’m excited to see you next month! What do you want to do when you get here on Friday? I’m working that day, so I’m busy in the afternoon. But my sister Ana is free, and she’s looking forward to (1) seeing you again. Whydon’t you two meet at the Royal Ontario Museum? I can meet you both there after work. Then we can have dinner. There’s a great Korean restaurant near the museum. I can make a (2) reservation there. On Saturday, let’s go on a tour of the city. We can go sightseeing in the morning and later do some souvenir shopping, (3) too. I’m sure you’d like to buy some gifts for your family. Afterward, I’d love to see a play. Would you? I can try to get tickets (4) for the Saturday night show. On Sunday, (5) why don’t we take a walk by the river before you leave? We can get some brunch, too. Let me know what you’d like to do. I can’t wait to see you! Sarah Chào Maria! Mình rất vui khi được gặp bạn vào tháng sau! Bạn muốn làm gì khi đến đây vào thứ Sáu? Mình phải làm việc vào ngày đó, nên buổi chiều mình bận. Nhưng chị gái mình, Ana, thì rảnh và đang rất mong được gặp lại bạn. Tại sao bạn và Ana không gặp nhau ở Bảo tàng Hoàng gia Ontario nhỉ? Mình có thể gặp cả hai bạn ở đó sau giờ làm. Sau đó, chúng ta có thể đi ăn tối. Có một nhà hàng Hàn Quốc tuyệt vời gần bảo tàng. Mình có thể đặt chỗ ở đó. Vào thứ Bảy, chúng ta hãy đi tham quan thành phố. Buổi sáng, chúng ta có thể đi ngắm cảnh, và sau đó mua một ít quà lưu niệm nữa. Chắc chắn bạn sẽ muốn mua vài món quà cho gia đình. Sau đó, mình rất muốn đi xem kịch, bạn thấy sao? Mình có thể cố gắng lấy vé cho buổi diễn vào tối thứ Bảy. Vào Chủ nhật, tại sao chúng ta không đi dạo bên dòng sông trước khi bạn rời đi nhỉ? Chúng ta cũng có thể đi ăn brunch (bữa sáng muộn). Hãy cho mình biết bạn muốn làm gì nhé. Mình không thể chờ để được gặp bạn nữa! Sarah"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 26"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,1847 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24115819,
+ "lesson_name": "[CD5-Mục II. Các thì còn lại (Nâng cao)] Exercise 2 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114391,
+ "group_name": "CHUYÊN ĐỀ 5: THÌ VÀ SỰ PHỐI THÌ (TENSES AND SEQUENCE OF TENSES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24115819",
+ "captured_at": "2026-12-08T11:20:53.383Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 50,
+ "keyCount": 50,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. They _______ this house last week."
+  },
+  {
+   "t": "A.\npaints\nB.\npaint\nC.\npainted\nD.\nwas painted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572900]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì Giải thích: - \"last week\" => dấu hiệu nhận biết thì quá khứ đơn  - Câu khẳng định thì quá khứ đơn: S + V2/ed Tạm dịch: Họ đã sơn ngôi nhà này tuần trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. He _______ with his friends in an apartment since 2006."
+  },
+  {
+   "t": "A.\nhave live\nB.\nlived\nC.\nhas lived\nD.\nis living",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572901]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - \"since 2006\" => dấu hiệu nhận biết thì hiện tại hoàn thành  - Câu khẳng định thì hiện tại hoàn thành: S + have/has + V3/ed Tạm dịch: Anh ấy đã sống với bạn bè trong một căn hộ từ năm 2006."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Mr. Nghia _______ English for 25 years."
+  },
+  {
+   "t": "A.\nhas taught\nB.\ntaught\nC.\nhas teached\nD.\nwas taught",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572902]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - \"for 25 years\" => dấu hiệu nhận biết thì hiện tại hoàn thành - Câu khẳng định thì hiện tại hoàn thành: S + have/has + V3/ed Tạm dịch: Ông Nghĩa đã dạy tiếng Anh được 25 năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. She promises she__________ her exams next week."
+  },
+  {
+   "t": "A.\nwill pass\nB.\nis going to pass\nC.\npasses\nD.\npassed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572903]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - Thì tương lai đơn diễn tả lời hứa (\"promise\") - Câu khẳng định thì tương lai đơn: S + will + V-inf Tạm dịch: Cô ấy hứa rằng cô sẽ vượt qua các kỳ thi vào tuần tới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. While she ___ her car, I was walking past."
+  },
+  {
+   "t": "A.\nwashes\nB.\nwashed\nC.\nwas washing\nD.\nhas washed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572904]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích:  - Thì quá khứ tiếp diễn diễn tả các hành động xảy ra song song trong quá khứ: While S + was/were + V-ing, S + was/were + V-ing Tạm dịch: Trong khi cô ấy đang rửa xe, tôi đã đi bộ qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. When I _______ the news last night, I _______ shocked."
+  },
+  {
+   "t": "A.\nhear/was\nB.\nheard/am\nC.\nhear/am\nD.\nheard/was",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572905]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về sự phối thì  Giải thích:  - Thì quá khứ đơn diễn hành động đã xảy ra và kết thúc trong quá khứ. - Câu khẳng định thì quá khứ đơn: S + V2/ed Tạm dịch: Khi tôi nghe tin tức tối qua, tôi đã rất sốc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. By the time I got home yesterday, everyone _______ to bed."
+  },
+  {
+   "t": "A.\nwent\nB.\nhas gone\nC.\nhad gone\nD.\ngoes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572906]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích:  - \"By the time I got home yesterday\" => dấu hiệu nhận biết thì quá khứ hoàn thành (diễn tả hành động đã xảy ra trước một hành động khác trong quá khứ) - Câu khẳng định thì quá khứ hoàn thành: S + had + V3/ed Tạm dịch: hi tôi về nhà hôm qua, mọi người đã đi ngủ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Sarah __________ in the pool every morning."
+  },
+  {
+   "t": "A.\nswims\nB.\nis swimming\nC.\nhas swum\nD.\nswam",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572907]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - \"every morning\" => dấu hiệu nhận biết thì hiện tại đơn - Câu khẳng định thì hiện tại đơn: S + V(inf/s/es) Tạm dịch: Sarah bơi trong hồ bơi mỗi buổi sáng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. The sun __________ in the east."
+  },
+  {
+   "t": "A.\nrises\nB.\nrise\nC.\nrising\nD.\nrose",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572908]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì hiện tại đơn Giải thích: - Thì hiện tại đơn diễn tả chân lí, sự thật hiển nhiên - Câu khẳng định thì hiện tại đơn: S + V(inf/s/es) Tạm dịch: Mặt trời mọc ở hướng đông."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. We __________ in this neighborhood for five years before we moved to the city."
+  },
+  {
+   "t": "A.\nhad lived\nB.\nhave lived\nC.\nlived\nD.\nwere living",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572909]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - Thì quá khứ hoàn thành dùng để diễn tả một hành động xảy ra trước một hành động khác trong quá khứ (\"before we moved to the city\")  - Câu khẳng định thì quá khứ hoàn thành: S + had + V3/ed Tạm dịch: Chúng tôi đã sống ở khu này 5 năm trước khi chuyển vào thành phố."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. She __________ at the company since she graduated from college."
+  },
+  {
+   "t": "A.\nworks\nB.\nis working\nC.\nworked\nD.\nhas been working",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572910]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - Thì hiện tại hoàn thành tiếp diễn diễn tả hành động xảy ra trong quá khứ và kéo dài đến hiện tại có thể tiếp tục trong tương lai. Dấu hiệu nhận biết trong câu là \"since\" (kể từ khi) - Câu khẳng định thì hiện tại hoàn thành tiếp diễn: S + have/has + been + V-ing Tạm dịch: Cô ấy đã làm việc tại công ty từ khi tốt nghiệp đại học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. Liam _________ to the costumes party. He has been waiting for it for ages."
+  },
+  {
+   "t": "A.\nwill attend\nB.\nattending\nC.\nis going to attend\nD.\nhas been attending",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572911]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích:  - Thì tương lai gần diễn tả dự định đã được lên kế hoạch và sẽ xảy ra trong tương lai (\"He has been waiting for it for ages.\") - Câu khẳng định thì tương lai gần: be + going to + V-inf Tạm dịch: Liam sẽ tham dự bữa tiệc hóa trang. Anh ấy đã chờ đợi nó từ lâu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. When I was a child, I __________ with my friends every day after school."
+  },
+  {
+   "t": "A.\nplay\nB.\nplayed\nC.\nwas playing\nD.\nhave played",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572912]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - Thì quá khứ đơn diễn tả thói quen trong quá khứ (\"when I was a child\") - Câu khẳng định thì quá khứ đơn: S + V2/ed Tạm dịch: Khi tôi còn nhỏ, tôi đã chơi với bạn bè mỗi ngày sau giờ học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. He ___ in this city since he ___ a child."
+  },
+  {
+   "t": "A.\nlives/was\nB.\nhas lived/was\nC.\nlived/has been\nD.\nhas been living/was",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572913]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về sự phối thì  Giải thích: - Chỗ trống (1): Thì hiện tại hoàn thành diễn tả hành động xảy ra trong quá khứ và kéo dài đến thời điểm hiện tại, có thể tiếp diễn trong tương lai: S + have/has + V3/ed - Chỗ trống 2: Thì quá khứ đơn diễn tả một sự kiện xảy ra và kết thúc trong quá khứ: S + V2/ed Tạm dịch: Anh ấy đã sống ở thành phố này từ khi anh ấy còn là một đứa trẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. - We don’t have any bread. – I know. I _________ some from the shop then."
+  },
+  {
+   "t": "A.\nwill get\nB.\ngot\nC.\nam going to get\nD.\ngotten",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572914]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì Giải thích: - Thì tương lai đơn diễn tả một quyết định ngay tại thời điểm nói. - Câu khẳng định thì tương lai đơn: S + will + V-inf Tạm dịch: Chúng tôi không có bánh mì. – Tôi biết. Tôi sẽ mua một ít từ cửa hàng sau đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. A: Can you tell me what time the takes off? B: The plane _________ off at 6 am today according to the schedule, sir."
+  },
+  {
+   "t": "A.\ntook\nB.\ntakes\nC.\ntake\nD.\nhas taken",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572915]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì Giải thích:  - Thì hiện tại đơn diễn tả lịch trình, bảng biểu - Câu khẳng định thì hiện tại đơn: S + V(inf/s/es) Tạm dịch: A: Bạn có thể cho tôi biết máy bay cất cánh lúc mấy giờ không? B: Máy bay cất cánh lúc 6 giờ sáng hôm nay theo lịch trình, thưa ngài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. At 8 o'clock last night, I ___ my homework."
+  },
+  {
+   "t": "A.\nfinish\nB.\nfinished\nC.\nwas finishing\nD.\nhave finished",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572916]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích:  - Thì quá khứ tiếp diễn diễn tả hành động đang diễn ra tại một thời điểm trong quá khứ (\"at 8 o'clock last night\") - Câu khẳng định thì quá khứ tiếp diễn: S + was/were + V-ing Tạm dịch: Vào lúc 8 giờ tối qua, tôi đang làm bài tập về nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. They __________ dinner with us tomorrow night."
+  },
+  {
+   "t": "A.\nwill have\nB.\ngoing to have\nC.\nhave\nD.\nhaving",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572917]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - Thì tương lai đơn dùng để diễn tả hành động sẽ xảy ra trong tương lai - Câu khẳng định thì tương lai đơn: S + will + V-inf Tạm dịch: Họ sẽ ăn tối với chúng tôi vào tối mai."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. Maria __________ her doctorate degree in two years."
+  },
+  {
+   "t": "A.\nwill receive\nB.\nreceiving\nC.\nreceives\nD.\nreceived",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572918]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - \"in two years\" => dấu hiệu nhận biết thì tương lai đơn (diễn tả hành động sẽ xảy ra trong tương lai) - Câu khẳng định thì tương lai đơn: S + will + V-inf Tạm dịch: Maria sẽ nhận bằng tiến sĩ trong hai năm nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. They __________ a new house next spring."
+  },
+  {
+   "t": "A.\nwill buy\nB.\nbuys\nC.\nbuying\nD.\nbought",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572919]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - \"next spring\" => dấu hiệu nhận biết thì tương lai đơn (diễn tả hành động sẽ xảy ra trong tương lai) - Câu khẳng định thì tương lai đơn: S + will + V-inf Tạm dịch: Họ sẽ mua một ngôi nhà mới vào mùa xuân tới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. __________ you __________ football on weekends?"
+  },
+  {
+   "t": "A.\nDo/play\nB.\nDoes/play\nC.\nAre/playing\nD.\nPlaying/do",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572920]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích: - \"on weekends\" => dấu hiệu nhận biết thì hiện tại đơn (diễn tả thói quen hoặc hoạt động thường xuyên) - Câu hỏi dạng đảo với động từ thường thì hiện tại đơn: Do/Does + S + V-inf? Tạm dịch: Bạn có chơi bóng đá vào cuối tuần không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. Be careful! A tree ________ down."
+  },
+  {
+   "t": "A.\nfell\nB.\nfelt\nC.\nis falling\nD.\nfalls",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572921]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích:  - \"Be careful!\" => dấu hiệu nhận biết thì hiện tại tiếp diễn (diễn tả hành động đang xảy ra tại thời điểm nói) - Câu khẳng định thì hiện tại tiếp diễn: S + am/is/are + V-ing Tạm dịch: Cẩn thận! Cây đang đổ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. I _____________ this book for a week and still haven’t finished it."
+  },
+  {
+   "t": "A.\nread\nB.\nhave been reading\nC.\nam reading\nD.\nhad read",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572922]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích:  - Thì hiện tại hoàn thành tiếp diễn diễn tả hành động xảy ra trong quá khứ và kéo dài đến hiện tại có thể tiếp tục trong tương lai - Câu khẳng định thì hiện tại hoàn thành tiếp diễn: Tôi đã đọc cuốn sách này được một tuần và vẫn chưa hoàn thành. Tạm dịch: Tôi đã đọc cuốn sách này được một tuần và vẫn chưa hoàn thành."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. She __________ a hard life, but she's always smiling."
+  },
+  {
+   "t": "A.\nhas\nB.\nhad\nC.\nhad had\nD.\nhave",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572923]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  Giải thích:  - Thì hiện tại đơn diễn tả tình trạng hiện tại  - Câu khẳng định thì hiện tại đơn: S + V(inf/s/es) Tạm dịch: Cô ấy có một cuộc sống khó khăn, nhưng cô ấy luôn mỉm cười."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. That student ________ always ________ deadlines. Her teacher is so mad at her."
+  },
+  {
+   "t": "A.\nhas/been missing\nB.\nis/missing\nC.\nwas/missed\nD.\nwas/missing",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572924]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - Thì hiện tại tiếp diễn dùng để phàn nàn về một hành động, hoặc sự việc lặp lại nhiều khiến người khác khó chịu (thường đi với always) - Câu khẳng định thì hiện tại tiếp diễn: S + am/is/are + V-ing Tạm dịch: Sinh viên đó luôn luôn trễ hạn, giáo viên của cô ấy rất giận."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "26. Our English test _____ next Monday at five o’clock, so please arrive ten minutes earlier."
+  },
+  {
+   "t": "A.\nstarts\nB.\nstarting\nC.\nhas started\nD.\nwill be start",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035408]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Ta có cụm từ \"next Monday at five o'clock\" (vào 5 giờ thứ hai tuần sau) thể hiện câu này dùng để nói về một sự kiện đã được lên lịch sẵn trong tương lai. Khi nói về 1 sự việc sẽ xảy ra trong tương lai, đã có sẵn kế hoạch lịch trình hoặc là thời gian biểu, ta sử dụng thì Hiện tại Đơn => Đáp án A Tạm dịch: Tiết học tiếng Anh của chúng ta sẽ bắt đầu vào thứ Hai tới lúc 5 giờ, vậy nên hãy đến trước 10 phút nhé."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "27. Minh: Have you ever been to Ha Noi? Hoang: Yes. I _____ there last year with my family."
+  },
+  {
+   "t": "A.\ngo\nB.\nam going\nC.\nwent\nD.\nhave gone",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035409]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Ta có cụm từ \"last year\" (năm ngoái) là một mốc thời gian cụ thể trong quá khứ, cho biết hành động \"đi đến Hà Nội\" đã xảy ra và kết thúc hoàn toàn. Đây là dấu hiệu của thì Quá khứ đơn  => Đáp án C Tạm dịch: Minh: Bạn đã từng đến Hà Nội bao giờ chưa? Hoàng: Rồi. Năm ngoái tôi đã đến đó cùng với gia đình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "28. Mai ____ her brother since he left home last year."
+  },
+  {
+   "t": "A.\ndoesn’t meet\nB.\ndidn’t meet\nC.\nhasn’t met\nD.\nwon’t meet",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035410]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Ta có cụm từ \"since he left home last year\" (kể từ khi anh ấy rời nhà năm ngoái) là dấu hiệu của thì Hiện tại hoàn thành, dùng để chỉ một hành động đã bắt đầu từ một thời điểm trong quá khứ và vẫn tiếp diễn hoặc có kết quả liên quan đến hiện tại.  => Đáp án C Tạm dịch:Mai đã không gặp anh trai cô ấy kể từ khi anh ấy rời nhà vào năm ngoái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "29. Pamela started playing the piano three years _____."
+  },
+  {
+   "t": "A.\nbefore\nB.\nnext\nC.\nlast\nD.\nago",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035411]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. before: sai vì \"Before\" thường được dùng một mình hoặc đi kèm với một mệnh đề, \"Before\" không đi trực tiếp sau một khoảng thời gian như \"three years\" trong câu này. B. next: sai vì \"next\" dùng với các thì ở tương lai, ngữ cảnh câu này đang ở quá khứ (started) C. last: sai vì \"Last\" thường đứng trước một danh từ chỉ thời gian, \"Last\" không đứng sau khoảng thời gian D. ago: đúng vì \"Ago\" luôn đứng sau một khoảng thời gian cụ thể và được dùng với thì quá khứ đơn, diễn tả một hành động đã xảy ra và kết thúc trong quá khứ. => Đáp án D Tạm dịch: Pamela bắt đầu học chơi piano cách đây ba năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "30. Every time Long hears a song about summer, he _____ homesick."
+  },
+  {
+   "t": "A.\nfelt\nB.\nfeels\nC.\nfeeling\nD.\nis feeling",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035412]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - Cụm từ \"Every time\" (mỗi khi) chỉ một thói quen hoặc hành động lặp đi lặp lại và là dấu hiệu nhận biết của thì Hiện tại đơn. Để diễn tả một thói quen hoặc hành động lặp lại ở hiện tại, ta dùng thì Hiện tại đơn => Đáp án B Tạm dịch: Mỗi khi Long nghe một bài hát về mùa hè, anh ấy lại cảm thấy nhớ nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "31. She ______ her project already, so she’s relaxing now."
+  },
+  {
+   "t": "A.\nfinishes\nB.\nis finishing\nC.\nfinished\nD.\nhas finished",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035413]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Ta có từ \"already\" (đã rồi) là dấu hiệu nhận biết của thì Hiện tại hoàn thành. \"so she’s relaxing now\" (nên bây giờ cô ấy đang thư giãn) là kết quả ở hiện tại. Thì hiện tại hoàn thành dùng để diễn tả một hành động đã hoàn thành trong quá khứ nhưng kết quả vẫn còn ở hiện tại. => Đáp án D Tạm dịch: Cô ấy đã hoàn thành dự án rồi, nên bây giờ cô ấy đang thư giãn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "32. I think it ______ tomorrow, so don’t forget your umbrella."
+  },
+  {
+   "t": "A.\nrain\nB.\nrains\nC.\nwill rain\nD.\nis raining",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035414]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Ta có cụm từ \"I think\" (tôi nghĩ) và trạng từ chỉ thời gian \"tomorrow\" (ngày mai) - \"I think\" thể hiện một dự đoán chủ quan, không có bằng chứng chắc chắn. Khi dự đoán một hành động sẽ xảy ra trong tương lai theo ý kiến hoặc suy nghĩ cá nhân, ta sử dụng thì Tương lai đơn => Đáp án C Tạm dịch: Tôi nghĩ ngày mai trời sẽ mưa, nên đừng quên mang ô nhé."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "33. The train to Hai Phong ____ at 7:00 a.m. every day."
+  },
+  {
+   "t": "A.\nleave\nB.\nleaves\nC.\nis leaving\nD.\nleft",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035415]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Ta có dấu hiệu nhận biết là trạng từ chỉ tần suất \"every day\" (mỗi ngày) và ngữ cảnh câu đang nói về lịch trình cố định của phương tiện công cộng (the train) - Để diễn tả một thói quen, một sự việc lặp đi lặp lại hoặc một lịch trình đã được lên kế hoạch sẵn, ta dùng thì Hiện tại đơn => Đáp án B Tạm dịch: Tàu đi Hải Phòng khởi hành lúc 7 giờ sáng mỗi ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "34. She has never used a VR headset ______."
+  },
+  {
+   "t": "A.\nbefore\nB.\nlast year\nC.\nnow\nD.\ntomorrow",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035416]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Ta có ngữ cảnh câu dùng thì Hiện tại hoàn thành (has never used) để nói về một trải nghiệm chưa từng có - Từ \"before\" (trước đây) là trạng từ thường đi kèm với thì Hiện tại hoàn thành để diễn tả một trải nghiệm chưa từng xảy ra tính đến thời điểm hiện tại => Đáp án A Tạm dịch: Cô ấy chưa bao giờ dùng kính thực tế ảo trước đây."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "35. My brother is installing a new app ______."
+  },
+  {
+   "t": "A.\nevery evening\nB.\nat the moment\nC.\nlast night\nD.\nusually",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035417]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Ta có ngữ cảnh câu đang sử dụng thì Hiện tại tiếp diễn (is installing) - \"at the moment\" là từ thường được sử dụng với thì Hiện tại tiếp diễn => Đáp án B Tạm dịch: Anh trai tôi đang cài đặt một ứng dụng mới vào lúc này"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "36. A: - “_____ do you visit your grandparents?” B: - Twice a week."
+  },
+  {
+   "t": "A.\nHow far\nB.\nHow long\nC.\nHow often\nD.\nHow much",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035418]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Ta thấy câu trả lời là \"Twice a week\" (Hai lần một tuần), chỉ tần suất - Để hỏi về tần suất của một hành động, ta dùng cụm từ \"How often\" (bao lâu một lần) => Đáp án C Tạm dịch: A: Bạn thăm ông bà bao lâu một lần? B: Hai lần một tuần."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "37. Somebody _____ a dream to have super power."
+  },
+  {
+   "t": "A.\nhad\nB.\nhave\nC.\nhas\nD.\nhaving",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035419]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Chủ ngữ \"Somebody\" là một đại từ bất định, luôn được coi là danh từ số ít nên động từ cũng chia số ít - Câu này không có dấu hiệu cho thấy câu chuyện đang diễn ra trong quá khứ => Câu này đang nói về một sự thật hoặc một trạng thái chung, một ước mơ mà ai đó có thể có ở hiện tại => Đáp án C Tạm dịch: Ai đó mơ ước có siêu năng lực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "38. Cai Rang Floating Market _____ thousands of tourists every year."
+  },
+  {
+   "t": "A.\nattract\nB.\nattracts\nC.\nattracted\nD.\nhas attracted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035420]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Trạng từ chỉ tần suất \"every year\" (mỗi năm) cho thấy hành động này lặp đi lặp lại. Để diễn tả một sự việc lặp đi lặp lại hàng năm, ta dùng thì Hiện tại đơn => Đáp án B Tạm dịch: Chợ nổi Cái Răng thu hút hàng nghìn khách du lịch mỗi năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "39. He has played that game ______ two hours."
+  },
+  {
+   "t": "A.\nsince\nB.\nfor\nC.\nduring\nD.\nby",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035421]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án A. since + mốc thời gian => không hợp vì ở đây là khoảng thời gian (two hours) B. for + khoảng thời gian => đúng C. during + danh từ chỉ thời kỳ (during the war, during the summer, during the meeting) => không dùng với “two hours” D. by + mốc thời gian trong tương lai (by next week, by 10 o’clock) => không phù hợp => Đáp án B Tạm dịch: Anh ấy đã chơi trò chơi đó trong vòng hai tiếng đồng hồ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "40. She ______ her password, so she can’t log in now."
+  },
+  {
+   "t": "A.\nforget\nB.\nforgot\nC.\nhas forgotten\nD.\nforgetting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035422]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Ta có vế sau của câu là \"so she can’t log in now\" (nên bây giờ cô ấy không thể đăng nhập). Kết quả này xảy ra là do hành động quên mật khẩu đã diễn ra - Khi một hành động đã xảy ra trong quá khứ và có kết quả trực tiếp ở hiện tại, ta dùng thì Hiện tại hoàn thành => Đáp án C Tạm dịch: Cô ấy đã quên mật khẩu, nên bây giờ cô ấy không thể đăng nhập được."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "41. I’ve ______ wanted to try a virtual reality headset. I’m afraid of being dizzy."
+  },
+  {
+   "t": "A.\never\nB.\nnever\nC.\nalways\nD.\nsometimes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035423]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Câu này dùng thì Hiện tại hoàn thành (I’ve wanted). Trạng từ \"never\" (chưa bao giờ) được dùng để nói về một trải nghiệm chưa từng có trong đời, phù hợp với ngữ cảnh \"I’m afraid of being dizzy\" (Tôi sợ bị chóng mặt) => Đáp án B Tạm dịch: Tôi chưa bao giờ muốn thử một chiếc kính thực tế ảo cả. Tôi sợ bị chóng mặt"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "42. Where ______ you put my charger? I can’t find it anywhere!"
+  },
+  {
+   "t": "A.\ndo\nB.\ndid\nC.\nare\nD.\ndoes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035424]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Câu hỏi này đang tìm kiếm một hành động đã xảy ra và kết thúc trong quá khứ: \"bạn đã để sạc của tôi ở đâu?\". Kết quả của hành động đó là \"I can’t find it now\" (Bây giờ tôi không tìm thấy nó) - Để hỏi về một hành động đã xảy ra và kết thúc trong quá khứ, ta dùng thì Quá khứ đơn với trợ động từ là \"did\" => Đáp án B Tạm dịch: Bạn đã để sạc của tôi ở đâu vậy? Tôi không tìm thấy nó ở đâu cả!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "43. I ______ this new game all night and I still can’t pass level one."
+  },
+  {
+   "t": "A.\nplay\nB.\nam playing\nC.\nhave played\nD.\nhave been playing",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035425]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Căn cứ vào ngữ cảnh câu, ta thấy hành động \"chơi game\" đã bắt đầu trong quá khứ (\"all night\") và vẫn tiếp tục cho đến hiện tại (\"I still can’t pass level one\"). - Để diễn tả một hành động đã bắt đầu trong quá khứ, kéo dài liên tục đến hiện tại và vẫn có thể tiếp diễn, ta dùng thì Hiện tại hoàn thành tiếp diễn => Đáp án D Tạm dịch: Tôi đã chơi trò chơi mới này cả đêm rồi mà vẫn không thể vượt qua màn một."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "44. Don’t worry! I ______ you fix your printer tomorrow."
+  },
+  {
+   "t": "A.\nhelp\nB.\nam helping\nC.\nwill help\nD.\nhelps",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035426]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - \"Don’t worry!\" (Đừng lo!) là lời trấn an. Đây là một lời trấn an, thường đi kèm với một lời đề nghị giúp đỡ hoặc một quyết định tức thời - Khi đưa ra một lời hứa, một quyết định tức thời hoặc một lời đề nghị giúp đỡ, ta dùng thì Tương lai đơn => Đáp án C Tạm dịch: Đừng lo lắng! Ngày mai tôi sẽ giúp bạn sửa máy in."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "45. Linh ______ her phone at home every morning when she was in Ha Noi."
+  },
+  {
+   "t": "A.\noften forgets\nB.\nis often forgetting\nC.\nhas often forgotten\nD.\noften forgot",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035427]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Cụm từ \"when she was in Ha Noi\" (khi cô ấy ở Hà Nội) cho thấy hành động này đã xảy ra trong quá khứ. \"often\" (thường xuyên) là trạng từ chỉ tần suất, diễn tả một thói quen lặp đi lặp lại. - Khi diễn tả một thói quen lặp đi lặp lại trong quá khứ, ta dùng thì Quá khứ đơn => Đáp án D Tạm dịch: Linh thường xuyên để quên điện thoại ở nhà mỗi sáng khi cô ấy còn ở Hà Nội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "46. At the moment, Dad ______ a video call with his boss."
+  },
+  {
+   "t": "A.\nmakes\nB.\nmade\nC.\nis making\nD.\nhas made",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035428]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Trạng từ \"At the moment\" (vào lúc này) là dấu hiệu nhận biết của thì Hiện tại tiếp diễn - Thì Hiện tại tiếp diễn dùng để diễn tả một hành động đang xảy ra ngay tại thời điểm nói => Đáp án C Tạm dịch: Vào lúc này, bố đang gọi video call với sếp của ông ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "47. They ______ always ______ to work late."
+  },
+  {
+   "t": "A.\nare / going\nB.\nhave / gone\nC.\nare / go\nD.\nhave / been going",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035429]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Khi \"always\" đi kèm với thì Hiện tại tiếp diễn, nó dùng để diễn tả một thói quen lặp đi lặp lại gây khó chịu hoặc một lời phàn nàn => Đáp án A Tạm dịch: Họ luôn luôn đi làm muộn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "48. They hardly ever ______ their phones during dinner."
+  },
+  {
+   "t": "A.\ncheck\nB.\nchecked\nC.\nare checking\nD.\nhave checked",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035430]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Trạng từ \"hardly ever\" (hầu như không bao giờ) chỉ tần suất của một thói quen ở hiện tại. - Để diễn tả thói quen hoặc hành động lặp đi lặp lại ở hiện tại, ta dùng thì Hiện tại đơn => Đáp án A Tạm dịch: Họ hầu như không bao giờ kiểm tra điện thoại trong bữa tối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "49. Nothing _____ a Jet2 holiday and you can save £50 per person."
+  },
+  {
+   "t": "A.\nbeat\nB.\nbeating\nC.\nis beating\nD.\nbeats",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035431]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - Câu này là một câu quảng cáo, nói về một sự thật chung => dùng thì Hiện tại đơn - Chủ ngữ \"Nothing\" (không gì cả) là một đại từ bất định, luôn được coi là danh từ số ít nên động từ cũng chia số ít => Đáp án D Tạm dịch: Không gì sánh được với một kỳ nghỉ của Jet2 và bạn có thể tiết kiệm £50 cho mỗi người."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "50. He said hello and I _____my face turn bright red."
+  },
+  {
+   "t": "A.\nfelt\nB.\nfeel\nC.\nhave felt\nD.\nam feeling",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035432]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì - \"He said hello\" là một hành động đã xảy ra trong quá khứ. Hành động \"I... my face turn bright red\" cũng là một phản ứng xảy ra ngay sau đó, thuộc chuỗi hành động trong quá khứ => sử dụng Quá khứ đơn => Đáp án A Tạm dịch: Anh ấy nói xin chào và tôi cảm thấy mặt mình đỏ bừng lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD5-Mục II. Các thì còn lại (Nâng cao)] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  },
+  {
+   "t": "7. C",
+   "r": "button"
+  },
+  {
+   "t": "8. A",
+   "r": "button"
+  },
+  {
+   "t": "9. A",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  },
+  {
+   "t": "11. D",
+   "r": "button"
+  },
+  {
+   "t": "12. C",
+   "r": "button"
+  },
+  {
+   "t": "13. B",
+   "r": "button"
+  },
+  {
+   "t": "14. B",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "16. B",
+   "r": "button"
+  },
+  {
+   "t": "17. C",
+   "r": "button"
+  },
+  {
+   "t": "18. A",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. A",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. C",
+   "r": "button"
+  },
+  {
+   "t": "23. B",
+   "r": "button"
+  },
+  {
+   "t": "24. A",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. A",
+   "r": "button"
+  },
+  {
+   "t": "27. C",
+   "r": "button"
+  },
+  {
+   "t": "28. C",
+   "r": "button"
+  },
+  {
+   "t": "29. D",
+   "r": "button"
+  },
+  {
+   "t": "30. B",
+   "r": "button"
+  },
+  {
+   "t": "31. D",
+   "r": "button"
+  },
+  {
+   "t": "32. C",
+   "r": "button"
+  },
+  {
+   "t": "33. B",
+   "r": "button"
+  },
+  {
+   "t": "34. A",
+   "r": "button"
+  },
+  {
+   "t": "35. B",
+   "r": "button"
+  },
+  {
+   "t": "36. C",
+   "r": "button"
+  },
+  {
+   "t": "37. C",
+   "r": "button"
+  },
+  {
+   "t": "38. B",
+   "r": "button"
+  },
+  {
+   "t": "39. B",
+   "r": "button"
+  },
+  {
+   "t": "40. C",
+   "r": "button"
+  },
+  {
+   "t": "41. B",
+   "r": "button"
+  },
+  {
+   "t": "42. B",
+   "r": "button"
+  },
+  {
+   "t": "43. D",
+   "r": "button"
+  },
+  {
+   "t": "44. C",
+   "r": "button"
+  },
+  {
+   "t": "45. D",
+   "r": "button"
+  },
+  {
+   "t": "46. C",
+   "r": "button"
+  },
+  {
+   "t": "47. A",
+   "r": "button"
+  },
+  {
+   "t": "48. A",
+   "r": "button"
+  },
+  {
+   "t": "49. D",
+   "r": "button"
+  },
+  {
+   "t": "50. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

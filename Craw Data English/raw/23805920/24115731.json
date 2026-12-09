@@ -1,0 +1,364 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24115731,
+ "lesson_name": "[CD4-MT] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114345,
+ "group_name": "CHUYÊN ĐỀ 4: MẠO TỪ (ARTICLES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24115731",
+ "captured_at": "2026-12-08T11:15:07.039Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 8,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 5. Read the paragraph below. There are 8 mistakes related to articles (a/an/the/Ø). Find and correct them."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "the countryside"
+  },
+  {
+   "t": "Đáp án the countryside"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Lỗi sai: a countryside"
+  },
+  {
+   "t": "Giải thích: Sử dụng mạo từ xác định \"the\" để nói về địa điểm xác định \"countryside\"."
+  },
+  {
+   "t": "=> Sửa: the countryside"
+  },
+  {
+   "t": "Tạm dịch: Mùa hè năm ngoái, chúng tôi đã đi về miền quê để nghỉ lễ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "a small village"
+  },
+  {
+   "t": "Đáp án a small village"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Lỗi sai: the small village"
+  },
+  {
+   "t": "Giải thích: Ngôi làng này mới được nhắc đến lần đầu tiên, chưa xác định đối với người nghe nên phải dùng mạo từ bất định \"a\"."
+  },
+  {
+   "t": "=> Sửa: a small village"
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã ở lại trong một ngôi làng nhỏ gần một con sông."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "fresh milk"
+  },
+  {
+   "t": "Đáp án fresh milk"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Lỗi sai: a fresh milk"
+  },
+  {
+   "t": "Giải thích: \"Milk\" (sữa) là danh từ không đếm được, không đi với mạo từ bất định \"a\"."
+  },
+  {
+   "t": "=> Sửa: fresh milk (bỏ \"a\")"
+  },
+  {
+   "t": "Tạm dịch: Mỗi buổi sáng, tôi uống sữa tươi và ăn bánh mì cùng với gia đình mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "bread"
+  },
+  {
+   "t": "Đáp án bread"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Lỗi sai: a bread"
+  },
+  {
+   "t": "Giải thích: \"Bread\" (bánh mì) là danh từ không đếm được, không đi với mạo từ bất định \"a\"."
+  },
+  {
+   "t": "=> Sửa: bread (bỏ \"a\")"
+  },
+  {
+   "t": "Tạm dịch: Mỗi buổi sáng, tôi uống sữa tươi và ăn bánh mì cùng với gia đình mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "The weather"
+  },
+  {
+   "t": "Đáp án The weather"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Lỗi sai: Weather"
+  },
+  {
+   "t": "Giải thích: \"Weather\" (thời tiết) là đối tượng duy nhất, xác định trong ngữ cảnh thời điểm đó nên bắt buộc phải có mạo từ \"The\" đứng đầu câu."
+  },
+  {
+   "t": "=> Sửa: The weather"
+  },
+  {
+   "t": "Tạm dịch: Thời tiết rất đẹp, vì vậy chúng tôi đã có một buổi dã ngoại dưới ánh mặt trời."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "a book"
+  },
+  {
+   "t": "Đáp án a book"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Lỗi sai: the book"
+  },
+  {
+   "t": "Giải thích: Cuốn sách này chưa từng được nhắc đến trước đó, là một đối tượng chưa xác định nên phải dùng mạo từ bất định \"a\"."
+  },
+  {
+   "t": "=> Sửa: a book"
+  },
+  {
+   "t": "Tạm dịch: Bố tôi đọc một cuốn sách trong khi mẹ tôi nấu bữa tối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7."
+  },
+  {
+   "t": "dinner"
+  },
+  {
+   "t": "Đáp án dinner"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Lỗi sai: the dinner"
+  },
+  {
+   "t": "Giải thích: Không dùng mạo từ trước tên các bữa ăn trong ngày (breakfast, lunch, dinner) khi nói chung chung."
+  },
+  {
+   "t": "=> Sửa: dinner (bỏ \"the\")"
+  },
+  {
+   "t": "Tạm dịch: Bố tôi đọc một cuốn sách trong khi mẹ tôi nấu bữa tối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8."
+  },
+  {
+   "t": "a movie"
+  },
+  {
+   "t": "Đáp án a movie"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Lỗi sai: the movie"
+  },
+  {
+   "t": "Giải thích: Bộ phim này chưa được xác định hay nhắc đến từ trước, cần dùng mạo từ bất định \"a\"."
+  },
+  {
+   "t": "=> Sửa: a movie"
+  },
+  {
+   "t": "Tạm dịch: Vào buổi tối, chúng tôi đã cùng nhau xem một bộ phim ở nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD4-MT] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 the countr...",
+   "r": "button"
+  },
+  {
+   "t": "2 a small vi...",
+   "r": "button"
+  },
+  {
+   "t": "3 fresh milk",
+   "r": "button"
+  },
+  {
+   "t": "4 bread",
+   "r": "button"
+  },
+  {
+   "t": "5 The weathe...",
+   "r": "button"
+  },
+  {
+   "t": "6 a book",
+   "r": "button"
+  },
+  {
+   "t": "7 dinner",
+   "r": "button"
+  },
+  {
+   "t": "8 a movie",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

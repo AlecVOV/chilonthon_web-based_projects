@@ -1,0 +1,256 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 25070880,
+ "lesson_name": "[TOPIC 12-CC] Flash Card - Từ vựng bảng 1.2",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114537,
+ "group_name": "TOPIC 12: CAREER CHOICES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/25070880",
+ "captured_at": "2026-12-08T13:09:50.063Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 35,
+ "keyCount": 35,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (35)"
+  },
+  {
+   "t": "1. academic\nadj /ˌækəˈdemɪk/\nthuộc học thuật\nHọ từ:\nacademically, academic, academician",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. achieve\nv /əˈtʃiːv/\nđạt được",
+   "r": "button"
+  },
+  {
+   "t": "3. achievement\n(n) /əˈtʃiːvmənt/\nthành tựu; thành tích",
+   "r": "button"
+  },
+  {
+   "t": "4. collaborate\nv /kəˈlæbəreɪt/\ncộng tác\nHọ từ:\ncollaborative, collaborative, collaboration, collaborative, collaboration, collaborate, collaborate, collaboration, collaborate, collaboratively, collaborator",
+   "r": "group"
+  },
+  {
+   "t": "5. complain\nv /kəmˈpleɪn/\nphàn nàn\nVí dụ:\nShe never complains, but she's obviously exhausted.",
+   "r": "group"
+  },
+  {
+   "t": "6. compliment\nn/v /ˈkɒmplɪmənt/\nlời khen/khen\nVí dụ:\nThanks for your compliment.",
+   "r": "group"
+  },
+  {
+   "t": "7. coordination\nn /kəʊˌɔːdɪˈneɪʃn/\nsự điều phối\nHọ từ:\ncoordination /kəʊˌɔːdɪˈneɪʃn/ (n), coordinate /kəʊˈɔːdɪneɪt/ (v), coordinated /kəʊˈɔːdɪneɪtɪd/ (a)",
+   "r": "group"
+  },
+  {
+   "t": "8. creative\na /kriˈeɪtɪv/\nsáng tạo\nVí dụ:\nShe came up with a creative solution to the problem.",
+   "r": "group"
+  },
+  {
+   "t": "9. creativity\nn /ˌkriːeɪˈtɪvəti/\nsự sáng tạo; khả năng sáng tạo\nVí dụ:\nThe job requires a high level of creativity.",
+   "r": "group"
+  },
+  {
+   "t": "10. decide\nv /dɪˈsaɪd/\nquyết định\nVí dụ:\nShe decided to study abroad to gain international experience.",
+   "r": "group"
+  },
+  {
+   "t": "11. decision\nn /dɪˈsɪʒn/\nquyết định\nVí dụ:\nIt was a difficult decision to make.",
+   "r": "group"
+  },
+  {
+   "t": "12. decisive\nadj /dɪˈsaɪsɪv/\nquyết đoán",
+   "r": "button"
+  },
+  {
+   "t": "13. demand\nv/n /dɪˈmɑːnd/\nyêu cầu; đòi hỏi\nVí dụ:\nCustomers demand high-quality products.",
+   "r": "group"
+  },
+  {
+   "t": "14. demanding\nadj /dɪˈmɑːndɪŋ/\nkhó khăn; đòi hỏi cao",
+   "r": "button"
+  },
+  {
+   "t": "15. expect\nv /ɪkˈspekt/\nmong đợi\nVí dụ:\nI discovered after about an hour that it was much more difficult than I’d expected.",
+   "r": "group"
+  },
+  {
+   "t": "16. hands-on\na /ˌhændz ˈɒn/\nthực hành; trực tiếp",
+   "r": "button"
+  },
+  {
+   "t": "17. honest\nadj /ˈɒnɪst/\ntrung thực; thật thà",
+   "r": "button"
+  },
+  {
+   "t": "18. honesty\n(n) /ˈɒnəsti/\nsự trung thực",
+   "r": "button"
+  },
+  {
+   "t": "19. informative\na /ɪnˈfɔːmətɪv/\ncung cấp nhiều thông tin hữu ích, giàu thông tin\nVí dụ:\nThe workshop was very informative and useful.",
+   "r": "group"
+  },
+  {
+   "t": "20. innovation\nn /ˌɪnəˈveɪʃn/\nsự đổi mới; sáng tạo\nVí dụ:\nConstant innovation helps the company stay competitive.",
+   "r": "group"
+  },
+  {
+   "t": "21. passion\nn /ˈpæʃn/\nniềm đam mê\nVí dụ:\nIn addition to academic background, many people choose careers based on their passions.",
+   "r": "group"
+  },
+  {
+   "t": "22. patient\na/n /ˈpeɪʃnt/\nkiên nhẫn/bệnh nhân\nVí dụ:\nA teacher needs to be patient with young students.",
+   "r": "group"
+  },
+  {
+   "t": "23. personal\na /ˈpɜːsənl/\nriêng tư; thân mật",
+   "r": "button"
+  },
+  {
+   "t": "24. personalize\n(v) /ˈpɜːsənəlaɪz/\ncá nhân hóa",
+   "r": "button"
+  },
+  {
+   "t": "25. polite\nadj /pəˈlaɪt/\nlịch sự",
+   "r": "button"
+  },
+  {
+   "t": "26. problem-solving\nn /ˈprɒbləm sɒlvɪŋ/\ngiải quyết vấn đề\nVí dụ:\nProblem-solving skills are vital for engineers.\nHọ từ:\nsolution, problem-solving, problem, solve, problem, solve, problem-solving, solution\nCụm từ liên quan:\nproblem-solving skill, problem-solving activity, through problem-solving, practise problem-solving",
+   "r": "group"
+  },
+  {
+   "t": "27. punctual\nadj /ˈpʌŋktʃuəl/\nđúng giờ\nHọ từ:\npunctuality, punctually, punctual",
+   "r": "group"
+  },
+  {
+   "t": "28. realistic\nadj /ˌrɪəˈlɪstɪk/\nthực tế",
+   "r": "button"
+  },
+  {
+   "t": "29. reasonable\nadj /ˈriːznəbl/\nhợp lý",
+   "r": "button"
+  },
+  {
+   "t": "30. repetitive\nadj /rɪˈpetətɪv/\nlặp đi lặp lại; đơn điệu\nHọ từ:\nrepetitive, repeat, repeatedly, repetition, repeatedly, repeat, repetitive, repetition",
+   "r": "group"
+  },
+  {
+   "t": "31. require\n(v) /ɹɪkwˈaɪə/\nyêu cầu; đòi hỏi",
+   "r": "button"
+  },
+  {
+   "t": "32. requirement\nn /rɪˈkwaɪəmənt/\nđiều bắt buộc; yêu cầu",
+   "r": "button"
+  },
+  {
+   "t": "33. shy\n(adj) /ʃaɪ/\nnhút nhát; e thẹn",
+   "r": "button"
+  },
+  {
+   "t": "34. sociable\nadj /sˈəʊʃiəbəl/\nhòa đồng",
+   "r": "button"
+  },
+  {
+   "t": "35. supportive\nadj /səˈpɔːtɪv/\nđộng viên; ủng hộ",
+   "r": "button"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/6150a1dc-e2dd-49bd-b582-2611c64ecd45.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/2265bcb7-0d2e-4e26-b07c-a09d0155855e.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/4abbd881-73d7-4216-b7fc-46b30319a586.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/0100b831-eab1-49c3-bcd0-a9ad4671b723.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/d91d3cc4-16da-4cab-95a6-a7ee7b54ecd0.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/5aa2c12b-0d82-4845-af50-241e1de200ce.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/e006ad9c-7b29-4fdb-9a5d-8e7a41f85b82.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/a7f1a124-c79d-431c-abf7-7696d4f1cd0c.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/eed1e67b-6356-44ef-8a8b-214fd1c4ca1d.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/79de3436-96f1-4795-8f09-a666fe877b71.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/7958b960-6fb9-4ebf-b1a8-7ab96c07ba18.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/5cd24331-8b25-4200-a278-3d1b4002e64e.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/275d7df5-3fd6-471f-a68d-6bc6498dde67.jpg",
+   "visibleQ": null,
+   "afterNode": 43
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706203,
+ "lesson_name": "Exercise 52: Have you ever been paintballing? No? You will love it!",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706199,
+ "panel_name": "Exercise 51-55",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706203",
+ "captured_at": "2026-12-08T09:16:33.645Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "HAVE YOU EVER BEEN PAINTBALLING? NO? YOU WILL LOVE IT!"
+  },
+  {
+   "t": "Here at Alpha One Paintballing. We believe paintballing is for everyone. Book your party here and you (1) _____ have the time of your life! On the day, you will receive all the safety training you need and we will provide all the equipment. And if it (2) _____ like it is going to rain... who cares? Paintballing is even more fun in the mud. So what are you going to do - spend another boring Saturday (3) ____ the TV or try (4) _____ ALPHA ONE PAINTBALLING? Call now to book your place."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Here at Alpha One Paintballing. We believe paintballing is for everyone. Book your party here and you will have the time of your life! On the day, you will receive all the safety training you need and we will provide all the equipment. And if it looks like it is going to rain... who cares? Paintballing is even more fun in the mud. So what are you going to do - spend another boring Saturday in front of the TV or try out ALPHA ONE PAINTBALLING? Call now to book your place. => Tạm dịch: Tại Alpha One Paintballing, chúng tôi tin rằng trò chơi bắn súng sơn phù hợp với mọi người. Hãy đặt tiệc tại đây, và bạn sẽ có khoảng thời gian tuyệt vời nhất trong đời! Vào ngày chơi, bạn sẽ được hướng dẫn đầy đủ về an toàn, và chúng tôi sẽ cung cấp toàn bộ thiết bị. Còn nếu trời có vẻ sắp mưa... thì sao chứ? Bắn súng sơn còn thú vị hơn khi chơi trong bùn! Vậy bạn sẽ làm gì – dành thêm một ngày thứ Bảy buồn chán trước màn hình TV, hay thử ngay Alpha One Paintballing? Gọi ngay để đặt chỗ!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nare going to\nB.\nwill\nC.\nhave\nD.\nis",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. are going to: sẽ (dùng khi nói về một kế hoạch đã định trước hoặc một dự đoán chắc chắn trong tương lai)"
+  },
+  {
+   "t": "B. will: sẽ (dùng để chỉ một hành động sẽ xảy ra trong tương lai, đặc biệt là khi quyết định xảy ra ngay lập tức)"
+  },
+  {
+   "t": "C. have: có (chia ở hiện tại đơn)"
+  },
+  {
+   "t": "D. is: là dạng của động từ \"to be\" ở thì hiện tại"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Book your party here and you will have the time of your life!"
+  },
+  {
+   "t": "(Đặt tiệc của bạn ở đây và bạn sẽ có khoảng thời gian tuyệt vời nhất!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nsmells\nB.\nsounds\nC.\nsays\nD.\nlooks",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. smells /smɛlz/ (v): ngửi, có mùi"
+  },
+  {
+   "t": "B. sounds /saʊndz/ (v): nghe có vẻ"
+  },
+  {
+   "t": "C. says /sɛz/ (v): nói"
+  },
+  {
+   "t": "D. looks /lʊks/ (v): trông có vẻ, nhìn"
+  },
+  {
+   "t": "=> Chọn D => Dùng khi nói về sự xuất hiện bên ngoài, như trông có vẻ sắp mưa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "And if it looks like it is going to rain... who cares?"
+  },
+  {
+   "t": "(Và nếu như trời trông có vẻ như sắp mưa... thì sao chứ?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nbehind\nB.\nbesides\nC.\nin front of\nD.\nunder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. behind /bɪˈhaɪnd/ (prep): đằng sau"
+  },
+  {
+   "t": "B. besides /bɪˈsaɪdz/ (prep): bên cạnh, ngoài ra"
+  },
+  {
+   "t": "C. in front of /ɪn frʌnt ʌv/ (prep): ở phía trước"
+  },
+  {
+   "t": "D. under /ˈʌndər/ (prep): dưới"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "So what are you going to do - spend another boring Saturday in front of the TV"
+  },
+  {
+   "t": "(Vậy bạn sẽ làm gì - dành cả ngày thứ Bảy nhàm chán nữa để ngồi trước TV)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nin\nB.\non\nC.\nout\nD.\nafter",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- try out sth: thử cái gì đó"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "So what are you going to do - spend another boring Saturday in front of the TV or try out ALPHA ONE?"
+  },
+  {
+   "t": "(Vậy bạn sẽ làm gì - dành một ngày thứ Bảy nhàm chán nữa ngồi trước TV hay thử chơi ALPHA ONE PAINTBALLING?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 52: Have you ever been paintballing? No? You will love it!"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

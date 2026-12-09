@@ -1,0 +1,251 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706637,
+ "lesson_name": "Passage 14",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706572,
+ "panel_name": "Passage 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706637",
+ "captured_at": "2026-12-08T09:42:44.700Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "There are over a hundred pyramids in Egypt. The most famous is the Great Pyramid of Giza. This pyramid is over 4,500 years old. (1) _____ the early 19th century, it was actually the tallest building on Earth! It stands next to the River Nile near the city of Cairo in Egypt. It is over 140 metres (2) _____ and it (3) _____ the Egyptian people twenty years to build. There are more than two million pieces of stone in the pyramid. You can still see a large and unusual kind of animal near this pyramid. It is called 'The Sphinx' and it has the body of a Lion and the head of an Egyptian king. You can learn a lot about Egyptian history (4) _____ you look at the walls of the pyramid. (5) _____ these walls are paintings of people and animals. The paintings show how people lived in Egypt at that time. You can go inside the pyramid but you (6) _____ buy a ticket. They sell 300 tickets each day, 150 in the morning at 8 a.m. and 150 in the afternoon at 1 p.m. You can't take photographs inside the pyramid. If you are in Egypt you really must go and see the Great Pyramid of Giza!"
+  },
+  {
+   "t": "Adapted from Get ready for Flyers by Petrina Cliff"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nSince\nB.\nUntil\nC.\nAcross\nD.\nWhen",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "There are over a hundred pyramids in Egypt. The most famous is the Great Pyramid of Giza. This pyramid is over 4,500 years old. (1) Until the early 19th century, it was actually the tallest building on Earth! Xét các đáp án: A. Since: kể từ khi/ bởi vì => không phù hợp ngữ cảnh  B. Until: cho đến khi  C. Across: băng qua bên phía còn lại, mặt phẳng => không phù hợp ngữ cảnh  D. When: khi, trong khi, lúc, trong lúc => không phù hợp ngữ cảnh  Tạm dịch: Có hơn một trăm kim tự tháp ở Ai Cập. Nổi tiếng nhất là Đại Kim tự tháp Giza. Kim tự tháp này hơn 4.500 năm tuổi. Cho đến đầu thế kỷ 19, nó thực sự là tòa nhà cao nhất trên Trái Đất!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nheight\nB.\nweigh\nC.\nhigh\nD.\nweight",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "It is over 140 metres (2) high and... Xét các đáp án: A. height /haɪt/ (n): chiều cao  B. weigh /weɪ/ (v): cân, nặng  C. high /haɪ/ (adj): cao  D. weight /weɪt/ (n): cân nặng  => Vị trí cần điền là một tính từ, mang nghĩa \"cao\" Tạm dịch: Nó cao hơn 140 mét và..."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ntook\nB.\nspent\nC.\nwasted\nD.\ncost",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "...and it (3) took the Egyptian people twenty years to build. Giải thích: - Cấu trúc: It takes sb + thời gian + to V: tốn bao nhiêu thời gian của ai để làm gì Tạm dịch: ...và người dân Ai Cập đã mất 20 năm để xây dựng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nwhile\nB.\nbecause\nC.\nunless\nD.\nif",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "You can learn a lot about Egyptian history (4) if you look at the walls of the pyramid. Xét các đáp án: A. while: trong khi, khi mà (diễn tả 2 hành động xảy ra ở cùng 1 thời điểm trong hiện tại hoặc trong quá khứ hoặc diễn tả một hành động đang diễn ra thì bị một hành động khác cắt ngang) => không phù hợp  B. because: vì, bởi vì (chỉ nguyên nhân, lí do) => không phù hợp về nghĩa  C. unless (= if not): trừ khi => không phù hợp về nghĩa  D. if: nếu => cấu trúc câu điều kiện loại 1: If + S + V (hiện tại đơn), S + will/can/may + V(inf) Tạm dịch: Bạn có thể học được rất nhiều về lịch sử Ai Cập nếu bạn nhìn vào các bức tường của kim tự tháp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nIn\nB.\nTo\nC.\nUp\nD.\nOn",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "(5) On these walls are paintings of people and animals. Xét các đáp án: A. in: bên trong (một khu vực kín hoặc được bao quanh) => không phù hợp  B. to: đến, tới (chỉ hướng đi đến một địa điểm hoặc mục tiêu) => không phù hợp  C. up: lên, lên trên (chỉ sự di chuyển lên trên hoặc tăng lên) => không phù hợp  D. on: trên, ở trên (có tiếp xúc bề mặt)  Tạm dịch: Trên những bức tường này có các bức tranh về con người và động vật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nought to\nB.\nshould\nC.\ncan\nD.\nhave to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "You can go inside the pyramid but you (6) have to buy a ticket. Xét các đáp án: A. ought to: nên (đưa ra lời khuyên) => không phù hợp ngữ cảnh  B. should: nên (đưa ra lời khuyên) => không phù hợp ngữ cảnh  C. can: có thể (diễn tả khả năng, năng khiếu/ lời xin phép, cho phép) => không phù hợp ngữ cảnh  D. have to: phải làm gì (do nội quy, luật pháp.. quy định) Tạm dịch: Bạn có thể vào bên trong kim tự tháp nhưng bạn phải mua vé. Dịch đoạn văn: There are over a hundred pyramids in Egypt. The most famous is the Great Pyramid of Giza. This pyramid is over 4,500 years old. (1) Until the early 19th century, it was actually the tallest building on Earth! It stands next to the River Nile near the city of Cairo in Egypt. It is over 140 metres (2) high and it (3) took the Egyptian people twenty years to build. There are more than two million pieces of stone in the pyramid. You can still see a large and unusual kind of animal near this pyramid. It is called 'The Sphinx' and it has the body of a Lion and the head of an Egyptian king. You can learn a lot about Egyptian history (4) if you look at the walls of the pyramid. (5) On these walls are paintings of people and animals. The paintings show how people lived in Egypt at that time. You can go inside the pyramid but you (6) have to buy a ticket. They sell 300 tickets each day, 150 in the morning at 8 a.m. and 150 in the afternoon at 1 p.m. You can't take photographs inside the pyramid. If you are in Egypt you really must go and see the Great Pyramid of Giza! Có hơn một trăm kim tự tháp ở Ai Cập. Nổi tiếng nhất là Đại Kim tự tháp Giza. Kim tự tháp này hơn 4.500 năm tuổi. Cho đến đầu thế kỷ 19, nó thực sự là tòa nhà cao nhất trên Trái Đất! Nó nằm cạnh sông Nile gần thành phố Cairo ở Ai Cập. Nó cao hơn 140 mét và người dân Ai Cập đã mất 20 năm để xây dựng. Có hơn hai triệu mảnh đá trong kim tự tháp. Bạn vẫn có thể nhìn thấy một loại động vật lớn và khác thường gần kim tự tháp này. Đó là 'Nhân Sư' với thân hình của một con sư tử và đầu của một vị vua Ai Cập.Bạn có thể học được rất nhiều về lịch sử Ai Cập nếu bạn nhìn vào các bức tường của kim tự tháp. Trên những bức tường này có các bức tranh về con người và động vật. Các bức tranh cho thấy cuộc sống của người dân Ai Cập thời đó. Bạn có thể vào bên trong kim tự tháp nhưng bạn phải mua vé. Họ bán 300 vé mỗi ngày, 150 vé vào buổi sáng lúc 8 giờ sáng và 150 vé vào buổi chiều lúc 1 giờ. Bạn không thể chụp ảnh bên trong kim tự tháp. Nếu bạn đang ở Ai Cập, bạn thực sự nên đến xem Đại Kim tự tháp Giza!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 14"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/26f08623-be2f-458a-8da7-fe561277f098.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 63
+  }
+ ]
+}

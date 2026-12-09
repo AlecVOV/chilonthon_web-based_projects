@@ -1,0 +1,400 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113574,
+ "lesson_name": "[CD2-Mục II. Các loại câu trong Tiếng Anh] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094992,
+ "group_name": "CHUYÊN ĐỀ 2: MỆNH ĐỀ, CÂU & ĐẠI TỪ (CLAUSES, SENTENCES & PRONOUNS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113574",
+ "captured_at": "2026-12-08T10:59:26.628Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Identify the underlined part in each clause. Write S = Subject; V = Verb; O = Object; A = Adverbial; C = Complement; Sub = Subordinator."
+  },
+  {
+   "t": "1. Although it was raining, we went outside. → __________"
+  },
+  {
+   "t": "Sub"
+  },
+  {
+   "t": "Đáp án Sub"
+  },
+  {
+   "t": "ID [1189454]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: Although: Liên từ phụ thuộc dùng để bắt đầu một mệnh đề trạng ngữ chỉ sự nhượng bộ (Subordinator). → Thành phần được gạch chân đóng vai trò là Sub trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. My sister is reading a novel. → __________"
+  },
+  {
+   "t": "S"
+  },
+  {
+   "t": "Đáp án S"
+  },
+  {
+   "t": "ID [1189455]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: My sister: Cụm danh từ đứng đầu câu thực hiện hành động, đóng vai trò làm chủ ngữ (S). → Thành phần được gạch chân đóng vai trò là S trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The students finished the project yesterday. → __________"
+  },
+  {
+   "t": "V"
+  },
+  {
+   "t": "Đáp án V"
+  },
+  {
+   "t": "ID [1189456]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: finished: Động từ hành động chính được chia ở thì quá khứ đơn (V). → Thành phần được gạch chân đóng vai trò là V trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. She bought a new laptop last week. → __________"
+  },
+  {
+   "t": "O"
+  },
+  {
+   "t": "Đáp án O"
+  },
+  {
+   "t": "ID [1189457]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: a new laptop: Cụm danh từ đóng vai trò làm tân ngữ trực tiếp trả lời cho câu hỏi \"bought what?\" (O). → Thành phần được gạch chân đóng vai trò là O trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. We met at the café after class. → __________"
+  },
+  {
+   "t": "A"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1189458]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: after class: Cụm giới từ chỉ thời gian, đóng vai trò làm trạng ngữ bổ sung thông tin thời điểm diễn ra hành động (Adverbial). → Thành phần được gạch chân đóng vai trò là A trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. Tom became very angry during the discussion. → __________"
+  },
+  {
+   "t": "C"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1189459]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: very angry: Cụm tính từ đứng sau động từ nối \"became\" nhằm bổ nghĩa trực tiếp để hoàn chỉnh ý nghĩa cho chủ ngữ \"Tom\" (Subject Complement). → Thành phần được gạch chân đóng vai trò là C trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. Because he was sick, he stayed home. → __________"
+  },
+  {
+   "t": "Sub"
+  },
+  {
+   "t": "Đáp án Sub"
+  },
+  {
+   "t": "ID [1189460]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: Because: Liên từ phụ thuộc dùng để nối mệnh đề chỉ nguyên nhân với mệnh đề chính (Subordinator). → Thành phần được gạch chân đóng vai trò là Sub trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. The little boy kicked the ball into the garden. → __________"
+  },
+  {
+   "t": "O"
+  },
+  {
+   "t": "Đáp án O"
+  },
+  {
+   "t": "ID [1189461]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: the ball: Cụm danh từ nhận tác động từ hành động đá, đóng vai trò làm tân ngữ trực tiếp (O). → Thành phần được gạch chân đóng vai trò là O trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. They are studying in the library now. → __________"
+  },
+  {
+   "t": "A"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1189462]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: in the library: Cụm giới từ chỉ địa điểm, đóng vai trò làm trạng ngữ chỉ nơi chốn (Adverbial). → Thành phần được gạch chân đóng vai trò là A trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. While I was cooking, my brother cleaned the house. → __________"
+  },
+  {
+   "t": "Sub"
+  },
+  {
+   "t": "Đáp án Sub"
+  },
+  {
+   "t": "ID [1189463]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta thấy: While: Liên từ phụ thuộc chỉ thời gian kéo dài song song (Subordinator). → Thành phần được gạch chân đóng vai trò là Sub trong câu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD2-Mục II. Các loại câu trong Tiếng Anh] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 Sub",
+   "r": "button"
+  },
+  {
+   "t": "2 S",
+   "r": "button"
+  },
+  {
+   "t": "3 V",
+   "r": "button"
+  },
+  {
+   "t": "4 O",
+   "r": "button"
+  },
+  {
+   "t": "5 A",
+   "r": "button"
+  },
+  {
+   "t": "6 C",
+   "r": "button"
+  },
+  {
+   "t": "7 Sub",
+   "r": "button"
+  },
+  {
+   "t": "8 O",
+   "r": "button"
+  },
+  {
+   "t": "9 A",
+   "r": "button"
+  },
+  {
+   "t": "10 Sub",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

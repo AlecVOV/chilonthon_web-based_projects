@@ -1,0 +1,218 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706166,
+ "lesson_name": "Exercise 45: Health tips",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706146,
+ "panel_name": "Exersice 41-45",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706166",
+ "captured_at": "2026-12-08T09:15:07.040Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "HEALTH TIPS"
+  },
+  {
+   "t": "a. Do more physical activities like sports and housework. It helps (1) _____ you fit and active. b. Drink enough water, about one and a half liters a day. Make sure that (2) _____ water you are drinking is safe. Unsafe water can lead to many kinds of diseases. c. Reduce sitting and screen time. Stand up (3) _____ hour and do some simple exercise or walk around. Exercise your eyes too."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: a. Do more physical activities like sports and housework. It helps keep you fit and active. b. Drink enough water, about one and a half liters a day. Make sure that the water you are drinking is safe. Unsafe water can lead to many kinds of diseases. c. Reduce sitting and screen time. Stand up every hour and do some simple exercise or walk around. Exercise your eyes too. => Tạm dịch: a. Tăng cường các hoạt động thể chất như chơi thể thao và làm việc nhà. Điều này giúp bạn khỏe mạnh và năng động. b. Uống đủ nước, khoảng một lít rưỡi mỗi ngày. Chắc chắn rằng nước bạn uống là an toàn. Nước không an toàn có thể gây ra nhiều loại bệnh. c. Giảm thời gian ngồi và sử dụng thiết bị điện tử. Đứng dậy mỗi giờ và thực hiện vài bài tập đơn giản hoặc đi lại vòng quanh. Đồng thời, tập thể dục cho mắt của bạn."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nkeep\nB.\nbring\nC.\nmake\nD.\ndo",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. keep /kiːp/ (v): giữ, duy trì"
+  },
+  {
+   "t": "B. bring /brɪŋ/ (v): mang, đem lại"
+  },
+  {
+   "t": "C. make /meɪk/ (v): làm, tạo ra"
+  },
+  {
+   "t": "D. do /duː/ (v): làm, thực hiện"
+  },
+  {
+   "t": "=> Cụm từ: keep sb fit: giữ cho ai đó cân đối, khỏe mạnh"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Do more physical activities like sports and housework. It helps keep you fit and active."
+  },
+  {
+   "t": "(Thực hiện nhiều hoạt động thể chất hơn như thể thao và công việc nhà. Nó giúp giữ cho bạn khỏe mạnh và năng động.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- a: đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "- an: đi với danh từ số ít bắt đầu bằng nguyên âm"
+  },
+  {
+   "t": "- the: đi với các danh từ cụ thể, đã xác định, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "=> Chọn C vì \"water\" đã được xác định bởi một mệnh đề \"you are drinking\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Make sure that the water you are drinking is safe."
+  },
+  {
+   "t": "(Hãy chắc chắn rằng nước bạn đang uống là an toàn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\na\nB.\nevery\nC.\nmost\nD.\nfew",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. a: một (đi với danh từ số ít và bắt đầu bằng phụ âm)"
+  },
+  {
+   "t": "B. every: mỗi (đi với danh từ đếm được số ít)"
+  },
+  {
+   "t": "C. most: hầu hết"
+  },
+  {
+   "t": "D. few: ít (đi với danh từ đếm được số nhiều)"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Stand up every hour and do some simple exercise or walk around."
+  },
+  {
+   "t": "(Đứng dậy mỗi giờ và thực hiện một số bài tập đơn giản hoặc đi vòng quanh.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 45: Health tips"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

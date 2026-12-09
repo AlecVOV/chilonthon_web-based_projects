@@ -1,0 +1,288 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710780,
+ "lesson_name": "Passage 72",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709599,
+ "panel_name": "Passage 71-75",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710780",
+ "captured_at": "2026-12-08T10:44:08.012Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Passage 72"
+  },
+  {
+   "t": "Reading books has always been a significant part of human culture, providing knowledge, entertainment, and a means of escape. In today’s fast-paced world, where digital media dominates, the experience of reading a physical book can seem old-fashioned. However, taking time to read a book is still invaluable. Now, with smartphones and tablets, people often choose short articles or social media posts instead of long novels. Yet, reading books encourages deep thinking and helps improve vocabulary and writing skills. When we read, we engage with the story and characters, allowing us to develop empathy and a broader understanding of different perspectives. Every now and then, it’s essential to disconnect from screens and immerse ourselves in a good book. Whether it’s a thrilling mystery, a romantic novel, or a fascinating biography, books have the power to inspire and inform. They can take us to different worlds and introduce us to new ideas. In conclusion, while reading habits may change over time, the joy and benefits of reading books remain timeless. Embracing both modern and traditional reading can enrich our lives in meaningful ways."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Việc đọc sách từ lâu đã là một phần quan trọng trong văn hóa loài người, mang lại tri thức, giải trí và một cách để thoát ly thực tại. Trong thế giới hiện đại với nhịp sống nhanh, nơi phương tiện kỹ thuật số chiếm ưu thế, trải nghiệm đọc một cuốn sách in có thể trở nên lỗi thời. Tuy nhiên, dành thời gian để đọc sách vẫn vô cùng quý giá."
+  },
+  {
+   "t": "Ngày nay, với sự phổ biến của điện thoại thông minh và máy tính bảng, nhiều người thường chọn đọc các bài viết ngắn hoặc bài đăng trên mạng xã hội thay vì tiểu thuyết dài. Thế nhưng, đọc sách khuyến khích tư duy sâu sắc và giúp cải thiện vốn từ vựng cũng như kỹ năng viết. Khi đọc, chúng ta hòa mình vào câu chuyện và các nhân vật, từ đó phát triển sự thấu cảm và có cái nhìn rộng hơn về nhiều góc độ khác nhau."
+  },
+  {
+   "t": "Thỉnh thoảng, việc tạm ngắt kết nối với màn hình và đắm mình vào một cuốn sách hay rất quan trọng. Dù đó là một câu chuyện trinh thám ly kỳ, một tiểu thuyết lãng mạn hay một cuốn tiểu sử hấp dẫn, sách luôn có khả năng truyền cảm hứng và cung cấp kiến thức. Chúng có thể đưa ta đến những thế giới khác và giới thiệu những ý tưởng mới mẻ."
+  },
+  {
+   "t": "Tóm lại, dù thói quen đọc có thể thay đổi theo thời gian, nhưng niềm vui và lợi ích của việc đọc sách vẫn luôn trường tồn. Việc kết hợp cả phương pháp đọc hiện đại và truyền thống có thể làm phong phú cuộc sống của chúng ta theo những cách ý nghĩa."
+  },
+  {
+   "t": "1. What is the main idea of the passage?"
+  },
+  {
+   "t": "A.\nDigital media is more beneficial than reading books.\nB.\nReading books is still important in today’s digital age.\nC.\nHow digital media influences reading habits.\nD.\nBooks are becoming old-fashioned.’",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ Ý chính của đoạn văn là gì?"
+  },
+  {
+   "t": "A. Phương tiện kỹ thuật số mang lại nhiều lợi ích hơn so với việc đọc sách."
+  },
+  {
+   "t": "B. Việc đọc sách vẫn quan trọng trong thời đại kỹ thuật số ngày nay."
+  },
+  {
+   "t": "C. Cách mà phương tiện kỹ thuật số ảnh hưởng đến thói quen đọc sách."
+  },
+  {
+   "t": "D. Sách đang trở nên lỗi thời. Bài viết nhấn mạnh rằng dù có sự phát triển của phương tiện kỹ thuật số, việc đọc sách vẫn mang lại nhiều lợi ích và giá trị không thay đổi theo thời gian. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. According to the passage, what are some benefits of reading books?"
+  },
+  {
+   "t": "A.\nIt improves physical health.\nB.\nIt enhances vocabulary and writing skills.\nC.\nIt helps with social media engagement.\nD.\nIt reduces screen time.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ Theo đoạn văn, một số lợi ích của việc đọc sách là gì?"
+  },
+  {
+   "t": "A. Nó cải thiện sức khỏe thể chất."
+  },
+  {
+   "t": "B. Nó nâng cao vốn từ vựng và kỹ năng viết."
+  },
+  {
+   "t": "C. Nó giúp tăng tương tác trên mạng xã hội."
+  },
+  {
+   "t": "D. Nó giúp giảm thời gian sử dụng màn hình. Căn cứ thông tin: \"Yet, reading books encourages deep thinking and helps improve vocabulary and writing skills\" (Tuy nhiên, việc đọc sách khuyến khích tư duy sâu sắc và giúp cải thiện vốn từ vựng cũng như kỹ năng viết). => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The phrase “disconnect from screens” means to ______."
+  },
+  {
+   "t": "A.\nStop using electronic devices.\nB.\nUse more electronic devices.\nC.\nChange the screen settings.\nD.\nWatch more videos.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng/ Cụm từ \"disconnect from screens\" có nghĩa là:"
+  },
+  {
+   "t": "A. Ngừng sử dụng các thiết bị điện tử."
+  },
+  {
+   "t": "B. Sử dụng nhiều thiết bị điện tử hơn."
+  },
+  {
+   "t": "C. Thay đổi cài đặt màn hình."
+  },
+  {
+   "t": "D. Xem nhiều video hơn."
+  },
+  {
+   "t": "Căn cứ thông tin: \"Every now and then, it’s essential to disconnect from screens and immerse ourselves in a good book\" (Thỉnh thoảng, việc tạm ngắt kết nối với màn hình và đắm mình vào một cuốn sách hay rất quan trọng). => \"Disconnect from screens\" có nghĩa là tránh xa hoặc tạm dừng sử dụng các thiết bị điện tử như điện thoại, máy tính bảng, máy tính... => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. What does the author suggest about reading habits?"
+  },
+  {
+   "t": "A.\nThey should only focus on digital media.\nB.\nThey should completely replace traditional reading.\nC.\nA balance between modern and traditional reading is beneficial.\nD.\nThey have no impact on personal growth.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi suy luận/ Tác giả gợi ý điều gì về thói quen đọc sách?"
+  },
+  {
+   "t": "A. Mọi người chỉ nên tập trung vào phương tiện kỹ thuật số."
+  },
+  {
+   "t": "B. Thói quen đọc hiện đại nên hoàn toàn thay thế cách đọc truyền thống."
+  },
+  {
+   "t": "C. Cân bằng giữa việc đọc hiện đại và truyền thống mang lại lợi ích."
+  },
+  {
+   "t": "D. Thói quen đọc không có ảnh hưởng đến sự phát triển cá nhân. Căn cứ thông tin: \"In conclusion, while reading habits may change over time, the joy and benefits of reading books remain timeless. Embracing both modern and traditional reading can enrich our lives in meaningful ways\" (Kết luận, mặc dù thói quen đọc có thể thay đổi theo thời gian, nhưng niềm vui và lợi ích của việc đọc sách vẫn luôn tồn tại. Việc kết hợp cả cách đọc hiện đại và truyền thống có thể làm phong phú cuộc sống của chúng ta theo những cách ý nghĩa). => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The phrase “Every now and then” is closest in meaning to _____."
+  },
+  {
+   "t": "A.\nFrequently\nB.\nOccasionally\nC.\nRarely\nD.\nAlways",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ Cụm từ \"Every now and then\" có ý nghĩa gần nhất với:"
+  },
+  {
+   "t": "A. frequently /ˈfriː.kwənt.li/ (adv): thường xuyên"
+  },
+  {
+   "t": "B. occasionally /əˈkeɪʒ.nəl.i/ (adv): thỉnh thoảng"
+  },
+  {
+   "t": "C. rarely /ˈrer.li/ (adv): hiếm khi"
+  },
+  {
+   "t": "D. always /ˈɑːl.weɪz/ (adv): luôn luôn Căn cứ thông tin: \"Every now and then, it’s essential to disconnect from screens and immerse ourselves in a good book\" (Thỉnh thoảng, việc tạm ngắt kết nối với màn hình và đắm mình vào một cuốn sách hay rất quan trọng). => Chọn B. every now and then: thỉnh thoảng, đôi khi = occasionally /əˈkeɪʒ.nəl.i/ (adv): thỉnh thoảng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 72"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

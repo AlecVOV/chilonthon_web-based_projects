@@ -1,0 +1,248 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709296,
+ "lesson_name": "Passage 21",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706576,
+ "panel_name": "Passage 21-25",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709296",
+ "captured_at": "2026-12-08T09:44:22.971Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "The English name ‘tennis’ comes from the French word ‘tenez’, which means ‘to hold’. When the first game of tennis was played hundreds of years ago, people (1) _____ their hands to hit the ball. Now, of course, we have rackets (2) _____ . In the (3) _____ game of tennis, a player (4) _____ to get four points to win a game, and six games to win a set. In women’s tennis, a player wins the match by winning two sets. This is (5) _____ the same in men’s tennis but, in some competitions, men need to win three sets to win a match. If two people play against each other, it is called a singles match. If there are two players on each side, it is (6) _____ a doubles match."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ngave\nB.\nused\nC.\ntook\nD.\nmade",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. When the first game of tennis was played hundreds of years ago, people (1) used their hands to hit the ball. Xét các đáp án: A. gave (v) /ɡeɪv/: đã đưa B. used (v) /juːzd/: đã sử dụng C. took (v) /tʊk/: đã lấy D. made (v) /meɪd/: đã làm => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Khi trò chơi quần vợt đầu tiên được chơi hàng trăm năm trước, người ta dùng tay để đánh bóng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nanymore\nB.\nelse\nC.\ninstead\nD.\nmaybe",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. When the first game of tennis was played hundreds of years ago, people (1) used their hands to hit the ball. Now, of course, we have rackets (2) instead. Xét các đáp án: A. anymore (adv) /ˌæn.iˈmɔːr/: nữa (phủ định) B. else (adv) /els/: cái khác C. instead (adv) /ɪnˈsted/: thay thế, thay vì  D. maybe (adv) /ˈmeɪ.bi/: có lẽ => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Khi trò chơi quần vợt đầu tiên được chơi hàng trăm năm trước, người ta dùng tay để đánh bóng. Bây giờ, tất nhiên, chúng ta thay vào đó sử dụng vợt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\navailable\nB.\nready\nC.\nmodern\nD.\nvalid",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. In the (3) modern game of tennis,.. Xét các đáp án: A. available (adj) /əˈveɪ.lə.bəl/: có sẵn B. ready (adj) /ˈred.i/: sẵn sàng C. modern (adj) /ˈmɒd.ən/: hiện đại D. valid (adj) /ˈvæl.ɪd/: hợp lệ => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Trong trò chơi quần vợt hiện đại,.."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nhas\nB.\nshould\nC.\nmust\nD.\nneed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. In the (3) modern game of tennis, a player (4) has to get four points to win a game, and six games to win a set. Xét các đáp án: A. has to: phải làm gì (do nội quy, luật pháp.. quy định) B. should: nên làm gì => không đi với giới từ \"to\" C. must: phải làm gì (do bản thân tự nhận thức) => không đi với giới từ \"to\" D. need to: cần làm gì => không phù hợp ngữ cảnh  Tạm dịch: Trong trò chơi quần vợt hiện đại, một người chơi phải đạt được bốn điểm để thắng một trận, và sáu trận để thắng một set."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nespecially\nB.\nusually\nC.\nextremely\nD.\npartly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5.This is (5) usually the same in men’s tennis but, in some competitions, men need to win three sets to win a match. Xét các đáp án: A. especially (adv) /ɪˈspeʃ.əl.i/: đặc biệt B. usually (adv) /ˈjuː.ʒu.ə.li/: thường xuyên C. extremely (adv) /ɪkˈstriːm.li/: cực kỳ D. partly (adv) /ˈpɑːrt.li/: một phần => Dựa trên dịch nghĩa, ta chọn đáp án B  Tạm dịch: Điều này thường giống trong quần vợt nam, nhưng trong một số giải đấu, nam giới cần thắng ba set để thắng trận."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\ncalled\nB.\nknown\nC.\nsaid\nD.\nplayed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. If two people play against each other, it is called a singles match. If there are two players on each side, it is (6) called a doubles match. Xét các đáp án: A. called (v) /kɔːld/: được gọi là => sử dụng khi định nghĩa hoặc đặt tên cho một sự vật, sự việc B. known (v) /noʊn/: được biết đến => không phù hợp trong ngữ cảnh này vì nó diễn tả sự nổi tiếng hoặc được biết đến rộng rãi, chứ không phải đặt tên C. said (v) /sed/: được nói => thường chỉ điều gì đó được nói ra, không phù hợp khi định nghĩa hoặc đặt tên  D. played (v) /pleɪd/: được chơi => ám chỉ hành động chơi, nhưng không liên quan đến việc đặt tên hoặc gọi tên trận đấu Tạm dịch: Nếu hai người chơi đấu với nhau, nó được gọi là trận đơn. Nếu có hai người chơi mỗi đội, nó được gọi là trận đôi. Dịch đoạn văn: The English name ‘tennis’ comes from the French word ‘tenez’, which means ‘to hold’. When the first game of tennis was played hundreds of years ago, people (1) used their hands to hit the ball. Now, of course, we have rackets (2) instead. In the (3) modern game of tennis, a player (4) has to get four points to win a game, and six games to win a set. In women’s tennis, a player wins the match by winning two sets. This is (5) usually the same in men’s tennis but, in some competitions, men need to win three sets to win a match. If two people play against each other, it is called a singles match. If there are two players on each side, it is (6) called a doubles match. Tên tiếng Anh \"tennis\" bắt nguồn từ từ tiếng Pháp \"tenez\", có nghĩa là \"giữ\". Khi trò chơi quần vợt đầu tiên được chơi hàng trăm năm trước, người ta dùng tay để đánh bóng. Bây giờ, tất nhiên, chúng ta thay vào đó sử dụng vợt. Trong trò chơi quần vợt hiện đại, một người chơi phải đạt được bốn điểm để thắng một trận, và sáu trận để thắng một set. Trong quần vợt nữ, một người chơi thắng trận bằng cách thắng hai set. Điều này thường giống trong quần vợt nam, nhưng trong một số giải đấu, nam giới cần thắng ba set để thắng trận. Nếu hai người chơi đấu với nhau, nó được gọi là trận đơn. Nếu có hai người chơi mỗi đội, nó được gọi là trận đôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 21"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/630c644d-416c-47f4-aa86-f9b9a8703395.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 62
+  }
+ ]
+}

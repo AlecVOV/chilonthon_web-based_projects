@@ -1,0 +1,265 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706090,
+ "lesson_name": "Exercise 30: New Mexican Restaurant in Town!",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706078,
+ "panel_name": "Excercise 26-30",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706090",
+ "captured_at": "2026-12-08T08:40:04.780Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "30. New Mexican Restaurant in Town!"
+  },
+  {
+   "t": "Authentic Mexican (1) _____ Fresh, tasty dishes made (2) _____ a 3-star Michelin chef Cosy (3) _____, perfect for family dinners or romantic dates Friendly staff, ready (4) _____ you with a smile Experience Mexico right here in the town! Visit us today!"
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: New Mexican Restaurant in Town! Authentic Mexican cuisine Fresh, tasty dishes made by a 3-star Michelin chef Cosy atmosphere, perfect for family dinners or romantic dates Friendly staff, ready to serve you with a smile Experience Mexico right here in the town! Visit us today! => Tạm dịch: Nhà Hàng Mexico Mới Mở Trong Thành Phố! Ẩm thực Mexico chính gốc Những món ăn tươi ngon, được chế biến bởi đầu bếp 3 sao Michelin Bầu không khí ấm cúng, lý tưởng cho bữa tối gia đình hoặc các buổi hẹn hò lãng mạn Đội ngũ nhân viên thân thiện, luôn sẵn sàng phục vụ bạn với nụ cười Trải nghiệm Mexico ngay tại đây trong thành phố! Hãy ghé thăm chúng tôi hôm nay!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ncuisine\nB.\nmanner\nC.\nhabit\nD.\nlifestyle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. cuisine /kwɪˈziːn/ (n): ẩm thực"
+  },
+  {
+   "t": "B. manner /ˈmænər/ (n): cách thức, phong cách"
+  },
+  {
+   "t": "C. habit /ˈhæbɪt/ (n): thói quen"
+  },
+  {
+   "t": "D. lifestyle /ˈlaɪfˌstaɪl/ (n): lối sống"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Authentic Mexican cuisine"
+  },
+  {
+   "t": "(Ẩm thực Mexico chính gốc)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nof\nB.\nfrom\nC.\nby\nD.\nin",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- made of: dùng khi vật liệu vẫn giữ nguyên dạng ban đầu (gỗ, kim loại, đá, v.v.)"
+  },
+  {
+   "t": "- made from: dùng khi nguyên liệu đã thay đổi hoặc không còn nhận dạng ban đầu (giấy, bột mì, v.v.)"
+  },
+  {
+   "t": "- made by: dùng để chỉ người làm ra sản phẩm"
+  },
+  {
+   "t": "- made in: dùng để chỉ nơi sản xuất sản phẩm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Fresh, tasty dishes made by a 3-star Michelin chef"
+  },
+  {
+   "t": "(Những món ăn tươi ngon được chế biến bởi đầu bếp 3 sao Michelin.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nair\nB.\ntemperature\nC.\natmosphere\nD.\nemotion",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. air /ɛər/ (n) không khí (để thở)"
+  },
+  {
+   "t": "B. temperature /ˈtɛmpərətʃər/ (n) nhiệt độ"
+  },
+  {
+   "t": "C. atmosphere /ˈæθməˌsfɪr/ (n) bầu không khí (bao gồm cảm giác và cảm nhận từ môi trường xung quanh)"
+  },
+  {
+   "t": "D. emotion /ɪˈməʊʃən/ (n) cảm xúc"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cosy atmosphere, perfect for family dinners or romantic dates"
+  },
+  {
+   "t": "(Bầu không khí ấm cúng, lý tưởng cho các bữa tối gia đình hoặc buổi hẹn hò lãng mạn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nserving\nB.\nto serving\nC.\nserve\nD.\nto serve",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- Adj + to V ( theo sau tính từ là dạng động từ to V)"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Friendly staff, ready to serve you with a smile"
+  },
+  {
+   "t": "(Nhân viên thân thiện, sẵn sàng phục vụ bạn với một nụ cười.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 30: New Mexican Restaurant in Town!"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

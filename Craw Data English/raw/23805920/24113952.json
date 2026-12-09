@@ -1,0 +1,1115 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113952,
+ "lesson_name": "[CD3-DT&LT] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24113876,
+ "group_name": "CHUYÊN ĐỀ 3: DANH TỪ & LƯỢNG TỪ (NOUNS AND QUANTIFIERS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113952",
+ "captured_at": "2026-12-08T11:07:08.048Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 30,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Find and correct the mistakes in these sentences. Write “True” if the sentence is correct."
+  },
+  {
+   "t": "1. Erik has knowledges about planting flowers."
+  },
+  {
+   "t": "knowledge"
+  },
+  {
+   "t": "Đáp án knowledge"
+  },
+  {
+   "t": "ID [571966]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ - Từ \"knowledges\" là không chính xác vì \"knowledge\" là danh từ không đếm được và không có dạng số nhiều. => Sửa: knowledges => knowledge Tạm dịch: Erik có kiến thức về trồng hoa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. We prepared a lot of foods for the dinner."
+  },
+  {
+   "t": "food"
+  },
+  {
+   "t": "Đáp án food"
+  },
+  {
+   "t": "ID [571967]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ  - Từ \"foods\" là không chính xác vì \"food\" là danh từ không đếm được và không có dạng số nhiều. => Sửa: foods => food Tạm dịch: Chúng tôi đã chuẩn bị rất nhiều thức ăn cho bữa tối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Golds played an important role in the United States’ economy."
+  },
+  {
+   "t": "gold"
+  },
+  {
+   "t": "Đáp án gold"
+  },
+  {
+   "t": "ID [571968]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ  - Từ \"golds\" là không chính xác vì \"gold\" là danh từ không đếm được và không có dạng số nhiều. => Sửa: golds => gold Tạm dịch: Vàng đã đóng vai trò quan trọng trong nền kinh tế của Hoa Kỳ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. She has gone through a lot of troubles but she’s still happy."
+  },
+  {
+   "t": "True"
+  },
+  {
+   "t": "Đáp án True"
+  },
+  {
+   "t": "ID [571969]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ  True  Tạm dịch: Cô ấy đã trải qua rất nhiều khó khăn nhưng cô ấy vẫn hạnh phúc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Book bring information and lessons."
+  },
+  {
+   "t": "Books"
+  },
+  {
+   "t": "Đáp án Books"
+  },
+  {
+   "t": "ID [571970]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ  - Từ \"book\" phải ở dạng số nhiều để phù hợp với động từ. => Sửa: Book => Books Tạm dịch: Sách mang lại thông tin và bài học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. I have two furnitures in my living room."
+  },
+  {
+   "t": "furniture"
+  },
+  {
+   "t": "Đáp án furniture"
+  },
+  {
+   "t": "ID [571971]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ  -  Từ \"furniture\" là không chính xác vì \"furniture\" là danh từ không đếm được và không có dạng số nhiều. => Sửa: furnitures => furniture Tạm dịch: Tôi có hai món đồ nội thất trong phòng khách của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. I need to buy some milk for the recipe."
+  },
+  {
+   "t": "True"
+  },
+  {
+   "t": "Đáp án True"
+  },
+  {
+   "t": "ID [571972]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ True Tạm dịch: Tôi cần mua một ít sữa cho công thức nấu ăn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. He ate rices during his trip to Asia."
+  },
+  {
+   "t": "rice"
+  },
+  {
+   "t": "Đáp án rice"
+  },
+  {
+   "t": "ID [571973]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ  - Từ \"rices\" là không chính xác vì \"rice\" là danh từ không đếm được và không có dạng số nhiều. => Sửa: rices => rice  Tạm dịch: Anh ấy đã ăn cơm trong suốt chuyến đi châu Á."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Alan drank three coffees this morning."
+  },
+  {
+   "t": "cups of coffee"
+  },
+  {
+   "t": "Đáp án cups of coffee"
+  },
+  {
+   "t": "ID [571974]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ  - Từ \"coffees\" là không chính xác vì \"coffee\" là danh từ không đếm được và không có dạng số nhiều.  => Sửa: coffees => cups of coffee Tạm dịch: Sáng nay Alan đã uống ba ly cà phê."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. How many student are there in your class?"
+  },
+  {
+   "t": "students"
+  },
+  {
+   "t": "Đáp án students"
+  },
+  {
+   "t": "ID [571975]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ  - How many + danh từ số nhiều + are there..?: Có bao nhiêu..? => Sửa: student => students Tạm dịch: Có bao nhiêu học sinh trong lớp của bạn?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. She gave me an information about the event."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1033482]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mạo từ - Ta có \"Information\" là danh từ không đếm được, vì vậy không dùng \"an\" trước nó => Sửa \"an\" thành \"some\" Tạm dịch: Cô ấy đã cho tôi một số thông tin về sự kiện"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. There isn’t many milk left in the fridge."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1033483]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về danh từ - Ta có \"Milk\" là danh từ không đếm được, do đó không dùng \"many\" mà phải dùng \"much\" (many + danh từ đếm được số nhiều; much + danh từ không đếm được) => Sửa \"many\" thành \"much\" Tạm dịch: Không còn nhiều sữa trong tủ lạnh"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. We saw a lot of sheepes in the field."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1033484]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Sheep\" là danh từ bất quy tắc, không thay đổi dạng số nhiều, vì vậy không có \"es\" ở cuối => Sửa \"sheepes\" thành \"sheep\" Tạm dịch: Chúng tôi đã thấy rất nhiều cừu trong cánh đồng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. He has several equipments in his workshop."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1033485]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Equipment\" là danh từ không đếm được, nên không có dạng số nhiều => không thêm \"s\" ở cuối danh từ => Sửa \"equipments\" thành \"equipment\" Tạm dịch: Anh ấy có một vài thiết bị trong xưởng của mình"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. Would you like some more advices about studying abroad?"
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1033486]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Advice\" là danh từ không đếm được, nên không có dạng số nhiều => không thêm \"s\" ở cuối danh từ => Sửa \"advices\" thành \"advice\" Tạm dịch: Bạn có muốn thêm lời khuyên về việc du học không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. She doesn’t have much friends, so she often feels lonely."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1033487]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Friends\" là danh từ đếm được số nhiều, vì vậy không dùng \"much\" (vì much + danh từ không đếm được) => Sửa \"much\" thành \"many\" Tạm dịch: Cô ấy không có nhiều bạn bè, vì vậy cô ấy thường cảm thấy cô đơn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. He wants another books to read."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1033488]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Books\" là danh từ đếm được, nên không dùng \"another\"( vì \"Another\" + danh từ số ít) => Sửa \"another\" thành \"other\" Tạm dịch: Anh ấy muốn những quyển sách khác để đọc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. How many money did you spend yesterday?"
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1033489]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Money\" là danh từ không đếm được, vì vậy không dùng \"many\" (vì many + danh từ đếm được số nhiều) => Sửa \"many\" thành \"much\" Tạm dịch: Bạn đã chi bao nhiêu tiền hôm qua?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. We saw a little tourists near the ancient temple."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035326]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Tourists\" là danh từ đếm được, vì vậy không dùng \"little\" (vì little + danh từ không đếm được) => Sửa \"little\" thành \"few\" Tạm dịch: Chúng tôi đã thấy một vài du khách gần ngôi đền cổ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. She doesn’t like neither of the options he gave her."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035327]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Neither\" đã mang nghĩa phủ định, nên không dùng với \"doesn’t\" => Sửa \"neither\" thành \"either\"/hoặc bỏ luôn \"neither\" Tạm dịch: Cô ấy không thích bất kỳ lựa chọn nào trong những lựa chọn anh ấy đưa ra."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. There are trees on either sides of the road."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035328]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Either\" dùng khi nói tới một trong hai hoặc cả hai + danh từ số ít. \"Sides\" là danh từ số nhiều => Sửa \"sides\" thành \"side\" Tạm dịch: Có những cái cây ở mỗi bên đường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. Every people in this room knows the truth."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035329]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Every\" chỉ dùng với danh từ số ít, mà \"people\" là số nhiều nên không dùng với every => Sửa \"people\" thành \"person\" Tạm dịch: Mỗi người trong phòng này đều biết sự thật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. Plenty information was given at the conference."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035330]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Information\" là danh từ không đếm được, nên phải thêm \"of\" giữa “plenty” và danh từ Tạm dịch: Đã có nhiều thông tin được đưa ra tại hội nghị."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. Would you like any more tea?"
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035331]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu này sai"
+  },
+  {
+   "t": "\"Any\" chỉ dùng trong câu hỏi, câu phủ định."
+  },
+  {
+   "t": "\"Would you like\" là lời mời, không phải câu hỏi."
+  },
+  {
+   "t": "-> \"Some\" có thể dùng trong khẳng định, lời mời/ đề nghị, \"tea\" là danh từ không đếm được số nhiều."
+  },
+  {
+   "t": "Tạm dịch: Bạn có muốn thêm trà nữa không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. She wants her boss to give her other chance to prove herself."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035332]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Other\" dùng với danh từ số nhiều, nhưng \"chance\" là danh từ số ít. Vì vậy, không dùng \"other\" => Sửa \"other\" thành \"another\" Tạm dịch: Cô ấy muốn sếp cho cô ấy một cơ hội khác để chứng minh bản thân."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "26. I will buy each of them books tomorrow."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035333]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Ta có each of them = “mỗi người trong số họ” => dùng books số nhiều khiến câu bị mơ hồ và không rõ nghĩa - Khi dùng each of + tân ngữ thì danh từ tiếp theo không được đặt trực tiếp ngay sau “them” nếu muốn chỉ vật ta sẽ tặng cho mỗi người. Thay vào đó, cần có mạo từ và danh từ số ít (nếu ý là mỗi người nhận một vật) => Sửa: I will buy a book for each of them tomorrow Tạm dịch: Tôi sẽ mua một quyển sách cho mỗi người trong số họ vào ngày mai."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "27. The number of students in my class are 35."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035334]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"the number of\" + danh từ số nhiều => động từ chia số ít => Sửa \"are\" thành \"is\" Tạm dịch: Số lượng học sinh trong lớp tôi là 35."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "28. How much hours do you usually spend on social media every day?"
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035335]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Hours\" là danh từ đếm được số nhiều, mà \"much\" + danh từ không đếm được => Sửa \"much\" thành \"many\" Tạm dịch: Bạn thường dành bao nhiêu giờ trên mạng xã hội mỗi ngày?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "29. Most people enjoys traveling abroad."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035336]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có  \"People\" là danh từ số nhiều, nên động từ đi theo phải ở dạng số nhiều (không thêm s/es ở thì hiện tại đơn) => Sửa \"enjoys\" thành \"enjoy\" Tạm dịch: Hầu hết mọi người thích đi du lịch nước ngoài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "30. There isn’t many space left in the car, so we can’t take more bags."
+  },
+  {
+   "t": "F"
+  },
+  {
+   "t": "Đáp án F"
+  },
+  {
+   "t": "ID [1035337]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có \"Space\" là danh từ không đếm được, mà \"many\" + danh từ đếm được số nhiều => Sửa \"many\" thành \"much\" Tạm dịch: Không còn nhiều không gian trong xe, nên chúng ta không thể mang thêm túi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD3-DT&LT] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 knowledge",
+   "r": "button"
+  },
+  {
+   "t": "2 food",
+   "r": "button"
+  },
+  {
+   "t": "3 gold",
+   "r": "button"
+  },
+  {
+   "t": "4 True",
+   "r": "button"
+  },
+  {
+   "t": "5 Books",
+   "r": "button"
+  },
+  {
+   "t": "6 furniture",
+   "r": "button"
+  },
+  {
+   "t": "7 True",
+   "r": "button"
+  },
+  {
+   "t": "8 rice",
+   "r": "button"
+  },
+  {
+   "t": "9 cups of co...",
+   "r": "button"
+  },
+  {
+   "t": "10 students",
+   "r": "button"
+  },
+  {
+   "t": "11 F",
+   "r": "button"
+  },
+  {
+   "t": "12 F",
+   "r": "button"
+  },
+  {
+   "t": "13 F",
+   "r": "button"
+  },
+  {
+   "t": "14 F",
+   "r": "button"
+  },
+  {
+   "t": "15 F",
+   "r": "button"
+  },
+  {
+   "t": "16 F",
+   "r": "button"
+  },
+  {
+   "t": "17 F",
+   "r": "button"
+  },
+  {
+   "t": "18 F",
+   "r": "button"
+  },
+  {
+   "t": "19 F",
+   "r": "button"
+  },
+  {
+   "t": "20 F",
+   "r": "button"
+  },
+  {
+   "t": "21 F",
+   "r": "button"
+  },
+  {
+   "t": "22 F",
+   "r": "button"
+  },
+  {
+   "t": "23 F",
+   "r": "button"
+  },
+  {
+   "t": "24 F",
+   "r": "button"
+  },
+  {
+   "t": "25 F",
+   "r": "button"
+  },
+  {
+   "t": "26 F",
+   "r": "button"
+  },
+  {
+   "t": "27 F",
+   "r": "button"
+  },
+  {
+   "t": "28 F",
+   "r": "button"
+  },
+  {
+   "t": "29 F",
+   "r": "button"
+  },
+  {
+   "t": "30 F",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

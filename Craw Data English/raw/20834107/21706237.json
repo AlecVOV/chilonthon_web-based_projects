@@ -1,0 +1,221 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706237,
+ "lesson_name": "Exercise 59: Green garden resort",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706218,
+ "panel_name": "Exercise 56-60",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706237",
+ "captured_at": "2026-12-08T09:18:02.716Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Green Garden Resort"
+  },
+  {
+   "t": "Planning a getaway to Bali? Our resort offers a relaxing atmosphere for holidaymakers. Choose from our 30 single rooms or 15 double rooms. Our pool is open (1) _____ 9 p.m. At our restaurant, you can enjoy a(n) (2) _____ of popular Indonesian dishes. Our (3) _____ can serve you with special dishes at our 3-star Michelin restaurant. Don’t wait—reserve your room today!"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Planning a getaway to Bali? Our resort offers a relaxing atmosphere for holidaymakers. Choose from our 30 single rooms or 15 double rooms. Our pool is open until 9 p.m. At our restaurant, you can enjoy a variety of popular Indonesian dishes. Our chefs can serve you with special dishes at our 3-star Michelin restaurant. Don’t wait—reserve your room today! => Tạm dịch: Đang lên kế hoạch cho một kỳ nghỉ ở Bali? Khu nghỉ dưỡng của chúng tôi mang đến không gian thư giãn dành cho du khách. Hãy chọn từ 30 phòng đơn hoặc 15 phòng đôi. Hồ bơi của chúng tôi mở cửa đến 9 giờ tối. Tại nhà hàng, bạn có thể thưởng thức đa dạng các món ăn nổi tiếng của Indonesia. Các đầu bếp của chúng tôi sẵn sàng phục vụ bạn những món đặc biệt tại nhà hàng đạt chuẩn 3 sao Michelin. Đừng chần chừ – hãy đặt phòng ngay hôm nay!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nthrough\nB.\nbeyond\nC.\nuntil\nD.\nacross",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. through /θruː/: qua, xuyên qua"
+  },
+  {
+   "t": "B. beyond /bɪˈjɒnd/: bên ngoài, vượt qua"
+  },
+  {
+   "t": "C. until /ʌnˈtɪl/: cho đến khi"
+  },
+  {
+   "t": "D. across /əˈkrɒs/: qua, băng qua"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Our pool is open until 9 p.m."
+  },
+  {
+   "t": "(Bể bơi của chúng tôi mở cửa đến tận 9 giờ tối.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nvariety\nB.\nportion\nC.\nnumber\nD.\nsample",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. variety /vəˈraɪəti/ (n): sự đa dạng, nhiều loại"
+  },
+  {
+   "t": "B. portion /ˈpɔːrʃən/ (n): phần, khẩu phần"
+  },
+  {
+   "t": "C. number /ˈnʌmbər/ (n): số lượng, con số"
+  },
+  {
+   "t": "D. sample /ˈsæmpl/ (n): mẫu, mẫu thử"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Cụm từ: a variety of + N số nhiều: đa dạng, nhiều"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "At our restaurant, you can enjoy a variety of popular Indonesian dishes."
+  },
+  {
+   "t": "(Tại nhà hàng của chúng tôi, bạn có thể thưởng thức đa dạng các món ăn nổi tiếng của Indonesia.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nstaff\nB.\nreceptionists\nC.\nemployees\nD.\nchefs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. staff /stæf/ (n) nhân viên"
+  },
+  {
+   "t": "B. receptionist /rɪˈsɛpʃənɪst/ (n): lễ tân"
+  },
+  {
+   "t": "C. employees /ɪmˈplɔɪiːz/ (n): người lao động, người làm thuê"
+  },
+  {
+   "t": "D. chefs /ʃɛfs/ (n): đầu bếp"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Our chefs can serve you with special dishes at our 3-star Michelin restaurant."
+  },
+  {
+   "t": "(Các đầu bếp của chúng tôi có thể phục vụ bạn những món ăn đặc biệt tại nhà hàng 3 sao Michelin của chúng tôi.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 59: Green garden resort"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

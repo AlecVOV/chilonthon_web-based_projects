@@ -1,0 +1,212 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706067,
+ "lesson_name": "Exercise 24",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706058,
+ "panel_name": "Exercise 21-25",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706067",
+ "captured_at": "2026-12-08T08:36:06.477Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Hi Kim, Guess what ... I did it!!! I finished the marathon! My time was 3 hours 48 minutes so I'm very proud (1) _____ myself. And very tired ... How are you? (2) _____ are your English studies going? Our house is VERY full at the moment because my sister and her husband are visiting. And they've (3) _____ their new dog with them! His name is Yiannis, too! My sister thought it was funny to name him after me ..."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Hi Kim, Guess what ... I did it!!! I finished the marathon! My time was 3 hours 48 minutes so I'm very proud of myself. And very tired ... How are you? How are your English studies going? Our house is VERY full at the moment because my sister and her husband are visiting. And they've brought their new dog with them! His name is Yiannis, too! My sister thought it was funny to name him after me ... => Tạm dịch: Chào Kim, Đoán xem nào ... Mình đã làm được rồi!!! Mình đã hoàn thành cuộc thi marathon! Thời gian của mình là 3 giờ 48 phút nên mình rất tự hào về bản thân. Và cũng rất mệt... Bạn thế nào? Việc học tiếng Anh của bạn sao rồi? Nhà chúng tôi rất đông lúc này vì chị gái tôi và chồng chị ấy đang ghé thăm, và họ đã mang theo chú chó mới của họ! Nó cũng tên là Yiannis, giống mình! Chị gái mình nghĩ rằng đặt tên nó theo tên mình thì sẽ vui lắm..."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nin\nB.\nfor\nC.\non\nD.\nof",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "be proud of sb/sth /praʊd/: tự hào vì ai/điều gì"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "My time was 3 hours 48 minutes so I'm very proud of myself."
+  },
+  {
+   "t": "(Thời gian của tôi là 3 giờ 48 phút, vì vậy tôi rất tự hào về bản thân mình.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nHow\nB.\nWhen\nC.\nWhere\nD.\nWhat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. How /haʊ/: như thế nào"
+  },
+  {
+   "t": "B. When /wɛn/: khi nào"
+  },
+  {
+   "t": "C. Where /wɛr/: ở đâu"
+  },
+  {
+   "t": "D. What /wʌt/: gì, cái gì"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "How are your English studies going?"
+  },
+  {
+   "t": "(Việc học Tiếng anh của bạn như thế nào rồi?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nbring\nB.\nbeen brought\nC.\nbringing\nD.\nbrought",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. bring /brɪŋ/ (v): mang, đem"
+  },
+  {
+   "t": "B. been brought /bɪn brɔːt/ (v): đã được mang đến (quá khứ hoàn thành bị động)"
+  },
+  {
+   "t": "C. bringing /ˈbrɪŋɪŋ/ (v): đang mang, đang đem (dạng hiện tại tiếp diễn)"
+  },
+  {
+   "t": "D. brought /brɔːt/ (v): đã mang, đã đem (quá khứ của \"bring\")"
+  },
+  {
+   "t": "=> Chọn D vì húng ta cần sử dụng thì hiện tại hoàn thành vì hành động xảy ra trước khi nói nhưng có kết quả liên quan đến hiện tại."
+  },
+  {
+   "t": "=> Cấu trúc: have/has + P2: đã làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Our house is VERY full at the moment because my sister and her husband are visiting. And they've brought their new dog with them!"
+  },
+  {
+   "t": "(Nhà chúng tôi rất đông lúc này vì chị gái tôi và chồng chị ấy đang ghé thăm, và họ đã mang theo chú chó mới của họ!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 24"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

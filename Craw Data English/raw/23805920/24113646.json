@@ -1,0 +1,366 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113646,
+ "lesson_name": "[CD2-Mục III. Đại từ] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094992,
+ "group_name": "CHUYÊN ĐỀ 2: MỆNH ĐỀ, CÂU & ĐẠI TỪ (CLAUSES, SENTENCES & PRONOUNS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113646",
+ "captured_at": "2026-12-08T11:00:25.311Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 9,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Fill in the blank with this/that/these/those. (Điền this/that/these/those vào chỗ trống.)"
+  },
+  {
+   "t": "1. __________ are my sisters, and __________ people over there are my friend's grandparents."
+  },
+  {
+   "t": "(1)"
+  },
+  {
+   "t": "(2)"
+  },
+  {
+   "t": "(3)"
+  },
+  {
+   "t": "(4)"
+  },
+  {
+   "t": "ID [572640]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định  _____These_____ are my sisters, and _____those_____ people over there are my friend's grandparents. => \"my sisters\" là danh từ số nhiều, ở vị trí gần (này) nên sử dụng đại từ \"these\" => \"people\" là danh từ số nhiều, ở vị trí xa (kia, đó) nên sử dụng đại từ \"those\" Tạm dịch: Những người này là chị em gái của tôi, và những người kia ở đằng kia là ông bà của bạn tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. ________ room over there is empty."
+  },
+  {
+   "t": "That"
+  },
+  {
+   "t": "Đáp án That"
+  },
+  {
+   "t": "ID [572641]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định  ____That____ room over there is empty. => \"room\" là danh từ số ít, ở vị trí xa (kia, đó) nên sử dụng đại từ \"that\" Tạm dịch: Căn phòng kia trống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Pass me _________ flowers, please."
+  },
+  {
+   "t": "those"
+  },
+  {
+   "t": "Đáp án those"
+  },
+  {
+   "t": "ID [572642]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Pass me ____those_____ flowers, please. => \"flowers\" là danh từ số nhiều, ở vị trí xa (kia, đó) nên sử dụng đại từ \"those\" Tạm dịch: Hãy đưa cho tôi những bông hoa đó, làm ơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Come here and look at __________ photo."
+  },
+  {
+   "t": "this"
+  },
+  {
+   "t": "Đáp án this"
+  },
+  {
+   "t": "ID [572643]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Come here and look at _____this_____ photo. => \"photo\" là danh từ số ít, ở vị trí gần (này) nên sử dụng đại từ \"this\" Tạm dịch: Đến đây và nhìn vào bức ảnh này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Let me introduce you. ___________ is Louis."
+  },
+  {
+   "t": "This"
+  },
+  {
+   "t": "Đáp án This"
+  },
+  {
+   "t": "ID [572644]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Let me introduce you. _____This______ is Louis. => \"Louis\" là danh từ riêng (số ít), ở vị trí gần nên sử dụng đại từ \"this\" Tạm dịch: Để tôi giới thiệu với bạn. Đây là Louis."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Oh, they are here. ________ are my friends, Kevin and Paul."
+  },
+  {
+   "t": "These"
+  },
+  {
+   "t": "Đáp án These"
+  },
+  {
+   "t": "ID [572645]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Oh, they are here. ____These____ are my friends, Kevin and Paul. => \"my friends\" là danh từ số nhiều, ở vị trí gần (này) nên sử dụng đại từ \"these\" Tạm dịch: Ôi, họ đã đến. Đây là bạn của tôi, Kevin và Paul."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. Look at beautiful flowers over there. ________ are mine."
+  },
+  {
+   "t": "Those"
+  },
+  {
+   "t": "Đáp án Those"
+  },
+  {
+   "t": "ID [572646]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Look at beautiful flowers over there. ____Those____ are mine. => \"beautiful flowers\" là danh từ số nhiều, ở vị trí xa (kia, đó) nên sử dụng đại từ \"those\" Tạm dịch: Hãy nhìn những bông hoa đẹp ở đằng kia. Những bông hoa đó là của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. I think ________ restaurant is too noisy. Let’s go somewhere else."
+  },
+  {
+   "t": "this"
+  },
+  {
+   "t": "Đáp án this"
+  },
+  {
+   "t": "ID [572647]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định  I think ___this_____ restaurant is too noisy. Let’s go somewhere else. => \"restaurant\" là danh từ số ít, ở vị trí gần (này) nên sử dụng đại từ \"this\" Tạm dịch: Tôi nghĩ nhà hàng này quá ồn ào. Hãy đến nơi khác đi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. _________ are playing in the garden over there. They look excited."
+  },
+  {
+   "t": "Those"
+  },
+  {
+   "t": "Đáp án Those"
+  },
+  {
+   "t": "ID [572648]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định  ____Those_____ are playing in the garden over there. They look excited. => Cần một đại từ để chỉ một nhóm người (people) đang ở vị trí xa (trong vườn) nên sử dụng đại từ \"those\" Tạm dịch: Những người đó đang chơi trong vườn đằng kia. Họ trông rất phấn khởi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Hey Adam, can you take __________ book and put it on the table over there."
+  },
+  {
+   "t": "this"
+  },
+  {
+   "t": "Đáp án this"
+  },
+  {
+   "t": "ID [572649]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định  Hey Adam, can you take _____this_____ book and put it on the table over there. => \"book\" là danh từ số ít, ở vị trí gần (này) nên sử dụng đại từ \"this\"  Tạm dịch: Này Adam, cậu có thể cầm cuốn sách này và đặt nó lên bàn đằng kia không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD2-Mục III. Đại từ] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 -",
+   "r": "button"
+  },
+  {
+   "t": "2 That",
+   "r": "button"
+  },
+  {
+   "t": "3 those",
+   "r": "button"
+  },
+  {
+   "t": "4 this",
+   "r": "button"
+  },
+  {
+   "t": "5 This",
+   "r": "button"
+  },
+  {
+   "t": "6 These",
+   "r": "button"
+  },
+  {
+   "t": "7 Those",
+   "r": "button"
+  },
+  {
+   "t": "8 this",
+   "r": "button"
+  },
+  {
+   "t": "9 Those",
+   "r": "button"
+  },
+  {
+   "t": "10 this",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

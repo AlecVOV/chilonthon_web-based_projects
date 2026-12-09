@@ -1,0 +1,662 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24114827,
+ "lesson_name": "[TOPIC 3-HLFT] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114278,
+ "group_name": "TOPIC 3: HEALTHY LIVING FOR TEENS",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24114827",
+ "captured_at": "2026-12-08T11:11:44.820Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 18,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Fill in the blanks with the suitable given words."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "mental"
+  },
+  {
+   "t": "Đáp án mental"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vi trí cần một tính từ bổ nghĩa cho \"health\" để tạo thành một cụm danh từ chỉ một loại sức khỏe cụ thể."
+  },
+  {
+   "t": "-> Từ cần điền: mental"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "distractions"
+  },
+  {
+   "t": "Đáp án distractions"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một danh từ số nhiều chỉ những tác nhân gây mất tập trung trong thế giới hiện đại."
+  },
+  {
+   "t": "-> Từ cần điền: distractions"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "remedy"
+  },
+  {
+   "t": "Đáp án remedy"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một danh từ mang ý nghĩa là \"phương thuốc, giải pháp\" để chữa lành hoặc giải quyết vấn đề áp lực/ căng thẳng đã nêu trước đó."
+  },
+  {
+   "t": "-> Từ cần điền: remedy"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "rest"
+  },
+  {
+   "t": "Đáp án rest"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một động từ nguyên mẫu chỉ hành động nghỉ ngơi."
+  },
+  {
+   "t": "-> Từ cần điền: rest"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "junk food"
+  },
+  {
+   "t": "Đáp án junk food"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một từ mang tính chất tương đương với \"sugary\" để đi kèm làm chủ ngữ."
+  },
+  {
+   "t": "-> Từ cần điền: junk food"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "habit"
+  },
+  {
+   "t": "Đáp án habit"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một danh từ số ít đếm được để tạo thành cấu trúc \"Developing a habit of...\" (Phát triển một thói quen làm gì...)."
+  },
+  {
+   "t": "-> Từ cần điền: habit"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7."
+  },
+  {
+   "t": "check-ups"
+  },
+  {
+   "t": "Đáp án check-ups"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một danh từ số nhiều chỉ việc kiểm tra sức khỏe thường xuyên với bác sĩ."
+  },
+  {
+   "t": "-> Từ cần điền: check-ups"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8."
+  },
+  {
+   "t": "harmful"
+  },
+  {
+   "t": "Đáp án harmful"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một tính từ mang nghĩa tiêu cực liên quan đến sức khỏe để bổ nghĩa cho danh từ \"conditions\"."
+  },
+  {
+   "t": "-> Từ cần điền: harmful"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9."
+  },
+  {
+   "t": "diet"
+  },
+  {
+   "t": "Đáp án diet"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một danh từ chỉ chế độ ăn uống để tạo thành cụm \"into our...\" (vào trong chế độ ăn của chúng ta)."
+  },
+  {
+   "t": "-> Từ cần điền: diet"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10."
+  },
+  {
+   "t": "sugary"
+  },
+  {
+   "t": "Đáp án sugary"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một tính từ mang tính chất tương đương với \"processed\" để chỉ loại đồ ăn không lành mạnh."
+  },
+  {
+   "t": "-> Từ cần điền: sugary"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11."
+  },
+  {
+   "t": "accomplish"
+  },
+  {
+   "t": "Đáp án accomplish"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí trống đứng sau động từ khuyết thiếu \"can\". Ta cần một động từ nguyên mẫu mang ý nghĩa tích cực đi với cụm \"positive habits\" (những thói quen tích cực) ở phía sau."
+  },
+  {
+   "t": "-> Từ cần điền: accomplish"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12."
+  },
+  {
+   "t": "digestive"
+  },
+  {
+   "t": "Đáp án digestive"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí trống đứng trước danh từ \"system\" (hệ thống). Cần điền một tính từ để tạo thành một cụm danh từ chỉ một hệ cơ quan cụ thể trong cơ thể người."
+  },
+  {
+   "t": "-> Từ cần điền: digestive"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13."
+  },
+  {
+   "t": "prioritize"
+  },
+  {
+   "t": "Đáp án prioritize"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một động từ nguyên mẫu mang nghĩa \"đặt lên hàng đầu\" hoặc \"ưu tiên\" các hoạt động thể chất."
+  },
+  {
+   "t": "-> Từ cần điền: prioritize"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14."
+  },
+  {
+   "t": "energy"
+  },
+  {
+   "t": "Đáp án energy"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần điền 1 danh từ để chỉ lợi ích của hoạt động thể chất."
+  },
+  {
+   "t": "-> Từ cần điền: energy"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15."
+  },
+  {
+   "t": "nutrients"
+  },
+  {
+   "t": "Đáp án nutrients"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần điền một danh từ chỉ thứ sẽ nhận được từ việc ăn nhiều trái cây, rau củ và ngũ cốc nguyên hạt."
+  },
+  {
+   "t": "-> Từ cần điền: nutrients"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16."
+  },
+  {
+   "t": "risk"
+  },
+  {
+   "t": "Đáp án risk"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một danh từ mang ý nghĩa chỉ hiểm họa hoặc nguy cơ xảy ra một điều gì đó tồi tệ."
+  },
+  {
+   "t": "-> Từ cần điền: risk"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17."
+  },
+  {
+   "t": "supportive"
+  },
+  {
+   "t": "Đáp án supportive"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một tính từ mang ý nghĩa tích cực để miêu tả về những người luôn ở bên cạnh giúp đỡ, ủng hộ và động viên chúng ta nhằm giải tỏa căng thẳng."
+  },
+  {
+   "t": "-> Từ cần điền: supportive"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18."
+  },
+  {
+   "t": "balanced"
+  },
+  {
+   "t": "Đáp án balanced"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh: Vị trí cần một tính từ hướng tới một lối sống cân bằng, lành mạnh."
+  },
+  {
+   "t": "-> Từ cần điền: balanced"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 3-HLFT] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 mental",
+   "r": "button"
+  },
+  {
+   "t": "2 distractio...",
+   "r": "button"
+  },
+  {
+   "t": "3 remedy",
+   "r": "button"
+  },
+  {
+   "t": "4 rest",
+   "r": "button"
+  },
+  {
+   "t": "5 junk food",
+   "r": "button"
+  },
+  {
+   "t": "6 habit",
+   "r": "button"
+  },
+  {
+   "t": "Phần 2"
+  },
+  {
+   "t": "7 check-ups",
+   "r": "button"
+  },
+  {
+   "t": "8 harmful",
+   "r": "button"
+  },
+  {
+   "t": "9 diet",
+   "r": "button"
+  },
+  {
+   "t": "10 sugary",
+   "r": "button"
+  },
+  {
+   "t": "11 accomplish",
+   "r": "button"
+  },
+  {
+   "t": "12 digestive",
+   "r": "button"
+  },
+  {
+   "t": "Phần 3"
+  },
+  {
+   "t": "13 prioritize",
+   "r": "button"
+  },
+  {
+   "t": "14 energy",
+   "r": "button"
+  },
+  {
+   "t": "15 nutrients",
+   "r": "button"
+  },
+  {
+   "t": "16 risk",
+   "r": "button"
+  },
+  {
+   "t": "17 supportive",
+   "r": "button"
+  },
+  {
+   "t": "18 balanced",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

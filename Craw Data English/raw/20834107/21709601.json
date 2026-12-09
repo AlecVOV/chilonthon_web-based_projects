@@ -1,0 +1,239 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709601,
+ "lesson_name": "Passage 1",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709576,
+ "panel_name": "Passage 1-5",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709601",
+ "captured_at": "2026-12-08T10:26:35.853Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Along with jogging and swimming, cycling is one of the best all-round forms of exercise. It can help to increase your strength and energy, giving you more efficient muscles and a stronger heart. But increasing your strength is not the only advantage of cycling. Because you’re not carrying the weight of your body on your feet, it’s a good form of exercise for people with painful feet or backs. However, with all forms of exercise it’s important to start slowly and build up gently. Doing too much too quickly can damage muscles that aren’t used to working. If you have any doubts about taking up cycling for health reasons, talk to your doctor and ask for his/her advice. Ideally, you should cycle at least two or three times a week. For the first time, you should get a little out of breath. Don’t worry that if you begin to lose your breath, it could be dangerous and there must be something wrong with your heart. This is simply not true; shortness of breath shows that exercise is having the right effect. However, if you find you are in pain then you should stop and take a rest."
+  },
+  {
+   "t": "Dịch đoạn văn: Cùng với việc chạy bộ và bơi lội, đạp xe là một trong những hình thức tập thể dục toàn diện nhất. Nó có thể giúp bạn tăng cường sức mạnh và năng lượng, mang lại cho bạn cơ bắp hoạt động hiệu quả hơn và một trái tim khỏe mạnh hơn. Tuy nhiên, việc tăng cường sức mạnh không phải là lợi ích duy nhất của đạp xe. Vì bạn không phải mang trọng lượng cơ thể lên chân, nên đây là một hình thức tập thể dục tốt cho những người bị đau chân hoặc lưng. Tuy nhiên, với mọi hình thức tập thể dục, điều quan trọng là phải bắt đầu chậm rãi và tăng dần đều. Làm quá nhiều và quá nhanh có thể gây tổn thương cơ bắp chưa quen với việc hoạt động. Nếu bạn có bất kỳ nghi ngờ nào về việc đạp xe vì lý do sức khỏe, hãy nói chuyện với bác sĩ và hỏi xin lời khuyên của họ. Lý tưởng nhất là bạn nên đạp xe ít nhất hai hoặc ba lần một tuần. Lần đầu tiên, bạn nên đạp xe đến khi hơi thở của mình trở nên gấp gáp. Đừng lo lắng rằng nếu bạn bắt đầu thở dốc, điều đó có thể nguy hiểm hoặc có vấn đề gì đó với tim của bạn. Điều này hoàn toàn không đúng; việc thở dốc cho thấy bài tập đang mang lại hiệu quả đúng cách. Tuy nhiên, nếu bạn cảm thấy đau, bạn nên dừng lại và nghỉ ngơi."
+  },
+  {
+   "t": "1. What is the main idea of the reading passage?"
+  },
+  {
+   "t": "A.\nAdvantages and disadvantages of cycling\nB.\nRisks of learning cycling\nC.\nBenefits of cycling and how to do it properly\nD.\nWays to practice cycling better",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [688835]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý chính của đoạn văn là gì? Nội dung chính của bài đọc: Đoạn văn mô tả lợi ích của việc đạp xe (như tăng cường sức khỏe, không gây áp lực lên chân và lưng) và cách thực hiện đúng cách (bắt đầu chậm rãi, lắng nghe cơ thể, không lo lắng về việc thở dốc). Xét các đáp án: A. Lợi ích và bất lợi của việc đạp xe => Bài đọc chỉ nói về lợi ích, không đề cập nhược điểm.  B. Những rủ ro khi học đạp xe => Bài đọc không đề cập đến thông tin về rủi ro khi học đạp xe  C. Lợi ích của việc đạp xe và cách thực hiện đúng cách  D. Các cách để tập đạp xe tốt hơn => Chưa đủ ý, bài đọc ngoài việc cung cấp các cách tập xe đạp tốt hơn còn nhấn mạnh lợi ích của việc đạp xe"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. People with back problems might go cycling because __________."
+  },
+  {
+   "t": "A.\nit enables them to carry the weight of their body on their feet\nB.\nit does not make them carry the weight of their body on their feet\nC.\nit helps to make their backs become stronger\nD.\nit helps them to relieve their backache",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [688836]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Những người có vấn đề về lưng có thể đạp xe vì __________. A. Nó cho phép họ mang trọng lượng cơ thể lên chân B. Nó không bắt họ phải mang trọng lượng cơ thể lên chân C. Nó giúp làm cho lưng của họ trở nên mạnh mẽ hơn D. Nó giúp họ giảm đau lưng Thông tin trong bài: \"Because you’re not carrying the weight of your body on your feet, it’s a good form of exercise for people with painful feet or backs.\" (Vì bạn không phải mang trọng lượng cơ thể lên chân, nên đây là một hình thức tập thể dục tốt cho những người bị đau chân hoặc lưng.) => Người có vấn đề về lưng có thể đi xe đạp vì họ không phải chịu trọng lượng cơ thể trên chân"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The word gently in paragraph 1 is OPPOSITE in meaning to __________."
+  },
+  {
+   "t": "A.\ngradually\nB.\nquickly\nC.\nquietly\nD.\nviolently",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [688837]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"gently\" trong đoạn 1 trái nghĩa với __________. A. dần dần B. nhanh chóng C. im lặng D. mạnh mẽ, dữ dội Thông tin trong bài: \"However, with all forms of exercise, it’s important to start slowly and build up gently. Doing too much too quickly can damage muscles that aren’t used to working.\"  (Tuy nhiên, với mọi hình thức tập thể dục, điều quan trọng là phải bắt đầu chậm rãi và tăng dần đều. Làm quá nhiều và quá nhanh có thể gây tổn thương cơ bắp chưa quen với việc hoạt động.) => Do đó: gently: nhẹ nhàng, từ từ >< violently"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Which of the following is NOT included in the advantages of cycling?"
+  },
+  {
+   "t": "A.\nGiving you a stronger heart\nB.\nIncreasing your strength and energy\nC.\nGiving you better muscles\nD.\nMaking you look younger",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [688838]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Điều nào sau đây KHÔNG được đề cập trong lợi ích của việc đạp xe? A.  Làm cho trái tim bạn khỏe hơn B. Tăng cường sức mạnh và năng lượng của bạn C. Làm cho cơ bắp của bạn tốt hơn D. Làm cho bạn trông trẻ hơn Thông tin trong bài: \"It can help to increase your strength and energy, giving you more efficient muscles and a stronger heart. But increasing your strength is not the only advantage of cycling. Because you’re not carrying the weight of your body on your feet, it’s a good form of exercise for people with painful feet or backs.\" (Nó có thể giúp bạn tăng cường sức mạnh và năng lượng, mang lại cho bạn cơ bắp hoạt động hiệu quả hơn và một trái tim khỏe mạnh hơn. Tuy nhiên, việc tăng cường sức mạnh không phải là lợi ích duy nhất của đạp xe. Vì bạn không phải mang trọng lượng cơ thể lên chân, nên đây là một hình thức tập thể dục tốt cho những người bị đau chân hoặc lưng.) => Lợi ích của đạp xe bao gồm tăng cường sức mạnh, năng lượng, cơ bắp và trái tim nhưng không đề cập đến việc làm bạn trông trẻ hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The word ideally in paragraph 2 is CLOSET in meaning to __________."
+  },
+  {
+   "t": "A.\nphysically\nB.\nperfectly\nC.\nconsequently\nD.\nbasically",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [688839]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"ideally\" trong đoạn 2 gần nghĩa nhất với __________. A. về mặt thể chất B. một cách lý tưởng, hoàn hảo C. do đó D. về cơ bản Thông tin trong bài: \"Ideally, you should cycle at least two or three times a week.\"  (Lý tưởng nhất là bạn nên đạp xe ít nhất hai hoặc ba lần một tuần.) => Do đó: ideally: một cách lý tưởng, hoàn hảo ~ perfectly"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. What final comment does the author make about cycling?"
+  },
+  {
+   "t": "A.\nYou should practice cycling as much as possible\nB.\nIf you are in pain, the exercise is having the right effect\nC.\nPracticing cycling frequently helps your heart attack\nD.\nYou should stop and take a rest if your body is in pain",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [688840]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Tác giả đưa ra nhận xét cuối cùng gì về việc đạp xe? A. Bạn nên đạp xe càng nhiều càng tốt B. Nếu bạn bị đau, bài tập đang có tác dụng đúng cách C. Tập đạp xe thường xuyên giúp cơn đau tim của bạn D. Bạn nên dừng lại và nghỉ ngơi nếu cơ thể bị đau Thông tin trong bài: \"However, if you find you are in pain then you should stop and take a rest.\" (Tuy nhiên, nếu bạn cảm thấy đau, bạn nên dừng lại và nghỉ ngơi.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 1"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

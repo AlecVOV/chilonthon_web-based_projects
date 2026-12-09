@@ -1,0 +1,1532 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116610,
+ "lesson_name": "[CD9-SS] Exercise 2 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114427,
+ "group_name": "CHUYÊN ĐỀ 9: SO SÁNH (COMPARISON)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116610",
+ "captured_at": "2026-12-08T11:47:16.401Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 45,
+ "keyCount": 45,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. Ben is not ______ her brother."
+  },
+  {
+   "t": "A.\nmore intelligent as\nB.\nintelligent as\nC.\nso intelligent as\nD.\nso intelligent that",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573224]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh không bằng với tính từ: S1 + be + not + as/so + adj + as + S2 Tạm dịch: Ben không thông minh bằng anh trai cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Ho Chi Minh city is______ than Ha Noi."
+  },
+  {
+   "t": "A.\nmore dynamic\nB.\nmost dynamic\nC.\nas dynamic\nD.\ndynamic",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573225]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn với tính từ dài: S1 + be + more + adj + than + S2 Tạm dịch: Thành phố Hồ Chí Minh năng động hơn Hà Nội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. He is the______ student in this class."
+  },
+  {
+   "t": "A.\nvery bright\nB.\nmost bright\nC.\nmore bright\nD.\nbrightest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573226]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn nhất với tính từ ngắn: S + be + the + adj-est.. Tạm dịch: Anh ấy là học sinh sáng dạ nhất trong lớp này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Instead of slowing down, he drove ________."
+  },
+  {
+   "t": "A.\nmore fastly\nB.\nfaster\nC.\nmore fast\nD.\nmore faster",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573227]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn với trạng từ ngắn: S1 + V + adv-er + than + S2 Tạm dịch: Thay vì giảm tốc độ, anh ấy lái xe nhanh hơn. *Lưu ý: Một số trạng từ có hình thức giống với tính từ: fast (adj) => fast (adv)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Paul behaves the _________ in our company."
+  },
+  {
+   "t": "A.\nmore different\nB.\nmore differently\nC.\nmost different\nD.\nmost differently",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573228]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn nhất với trạng từ dài: S + V + the + most + adv.. Tạm dịch: Paul cư xử khác biệt nhất trong công ty của chúng tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Mount Everest is ___ mountain on Earth."
+  },
+  {
+   "t": "A.\nhigh\nB.\nhigher\nC.\nthe highest\nD.\nhighly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573229]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn nhất với tính từ ngắn: S + be + the + adj-est.. Tạm dịch: Núi Everest là ngọn núi cao nhất trên Trái Đất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The deep oceans contain some of the_______ of all living creatures."
+  },
+  {
+   "t": "A.\nstrangest\nB.\nstrange\nC.\nas strange as\nD.\nstranger",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573230]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Dạng so sánh hơn nhất của tính từ ngắn: the + adj-est Tạm dịch: Các đại dương sâu thẳm chứa đựng một số sinh vật sống kỳ lạ nhất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. When comparing the Earth and the Moon, the Earth is ________ than the Moon."
+  },
+  {
+   "t": "A.\nthe largest\nB.\nlarger\nC.\nmore large\nD.\nlargely",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573231]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn với tính từ ngắn: S1 + be + adj-er + than + S2 => Chọn B vì \"large\" là tính từ ngắn nên dùng \"larger\" Tạm dịch: Khi so sánh Trái Đất và Mặt Trăng, Trái Đất lớn hơn Mặt Trăng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. ________ you are, ________ you concentrate."
+  },
+  {
+   "t": "A.\nTired/ the least hard\nB.\nThe more tired/ the harder\nC.\nThe tireder/ the harder\nD.\nThe tired/ the harder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573232]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh - Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V  Tạm dịch:  Bạn càng mệt, bạn càng tập trung hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Vietnam exports ___________ any countries in Southeast Asia."
+  },
+  {
+   "t": "A.\nricer than\nB.\nmore rice than\nC.\nmost rice\nD.\nmost rice than",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573233]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh - Cấu trúc so sánh hơn với danh từ: S + V + more/fewer/less + N(s) + than + N/pronoun Tạm dịch: Việt Nam xuất khẩu gạo nhiều hơn các nước khác ở Đông Nam Á."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. Of the two competitors, the first person _________."
+  },
+  {
+   "t": "A.\nis knowledgeable\nB.\nthe most knowledgeable\nC.\nis the more knowledgeable\nD.\nis so knowledgeable as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573234]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc: Of the two + N(số nhiều), S + V + the + so sánh hơn  Tạm dịch: Trong hai đối thủ, người thứ nhất hiểu biết nhiều hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. Your bed is _________ mine."
+  },
+  {
+   "t": "A.\nas big as\nB.\nso big as\nC.\nas big so\nD.\nbigger as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573235]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh bằng với tính từ: S1 + be + as + adj + as + S2 Tạm dịch: Giường của bạn to bằng giường của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. He drives __________ than his brother."
+  },
+  {
+   "t": "A.\nmore careful\nB.\nmost carefully\nC.\nmore carefully\nD.\nas careful as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573236]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn với trạng từ dài: S1 + V + more + adv + than + S2 Tạm dịch: Anh ấy lái xe cẩn thận hơn em trai của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. The street has become _________ since they finished building the palace."
+  },
+  {
+   "t": "A.\nmore narrow\nB.\nmore and more narrow\nC.\nnarrower and narrower\nD.\nmost narrow",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573237]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kép với 1 tính từ (càng ngày càng) dạng tính từ ngắn: adj-er + and + adj-er Tạm dịch: Con đường càng ngày càng hẹp hơn từ khi họ hoàn thành việc xây dựng cung điện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. The faster we complete the task, __________"
+  },
+  {
+   "t": "A.\nthe sooner we can leave\nB.\nwe can leave sooner and sooner\nC.\nthe sooner can we leave\nD.\nwe can leave the sooner",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573238]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V Tạm dịch: Chúng ta hoàn thành nhiệm vụ càng nhanh thì chúng ta có thể rời đi càng sớm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. The apples are ________ than the last time I bought it."
+  },
+  {
+   "t": "A.\nbadder\nB.\nbad\nC.\nworse\nD.\nworst",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573239]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn với tính từ ngắn: S1 + be + adj-er + than + S2 - Dạng so sánh hơn của \"bad\" là \"worse\" Tạm dịch: Những quả táo này tệ hơn so với lần tôi mua trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. This hotel costs ___________ the one we stayed in last year."
+  },
+  {
+   "t": "A.\ntwo as much as\nB.\ntwice as much as\nC.\nas twice much as\nD.\ntwice so much as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573240]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh - Cấu trúc so sánh bội: S1 + V + twice/three times/... + as + much/many/adj + as + S2 Tạm dịch: Khách sạn này có giá gấp đôi khách sạn mà chúng tôi đã ở năm ngoái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. This is ________ movie that I’ve ever seen."
+  },
+  {
+   "t": "A.\nthe interesting\nB.\nthe more interesting\nC.\nthe most interesting\nD.\nmost interesting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573241]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Dạng so sánh hơn nhất của tính từ dài: the most/least + adj Tạm dịch: Đây là bộ phim thú vị nhất mà tôi từng xem."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. Mia isn’t __________ she looks."
+  },
+  {
+   "t": "A.\nso young as\nB.\nas young so\nC.\nmore young\nD.\nas young",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573242]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh không bằng với tính từ: S1 + be + not + as/so + adj + as + S2 Tạm dịch: Mia không trẻ như vẻ ngoài của cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. Her mother’s illness becomes __________."
+  },
+  {
+   "t": "A.\nworst and worst\nB.\nmore and more worse\nC.\nworse and worse\nD.\nmore worse and more",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573243]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kép với 1 tính từ (càng ngày càng) dạng tính từ ngắn: adj-er + and + adj-er Tạm dịch: Bệnh tình của mẹ cô ấy trở nên ngày càng tồi tệ hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. John has ______________ me."
+  },
+  {
+   "t": "A.\nas salary as\nB.\nthe same salary as\nC.\nmore salary as\nD.\nmany salary as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573244]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  Cấu trúc so sánh bằng với danh từ: S + V + the same + N + as + O Tạm dịch: John có mức lương giống như tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. IELTS examination is getting _________ because students are better and better."
+  },
+  {
+   "t": "A.\nmore and more difficult\nB.\nmuch difficult and difficult\nC.\nthe most difficult\nD.\nthe more difficult",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573245]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kép với 1 tính từ (càng ngày càng) dạng tính từ dài: more and more + adj Tạm dịch: Kỳ thi IELTS ngày càng khó hơn vì học sinh ngày càng giỏi hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. _________ the building is, _________ its walls have to be."
+  },
+  {
+   "t": "A.\nHigher/thicker\nB.\nThe more high/the more thick\nC.\nThe higher/the thicker\nD.\nThe more high/the thicker",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573246]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V Tạm dịch: Tòa nhà càng cao, tường của nó càng phải dày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. Of the two sisters, Olivia is ________."
+  },
+  {
+   "t": "A.\nmore clever\nB.\nthe cleverer\nC.\nmost clever\nD.\ncleverest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573247]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc: Of the two + N(số nhiều), S + V + the + so sánh hơn  - \"clever\" là tính từ ngắn (2 âm tiết và kết thúc bằng đuôi -er) => dạng so sánh hơn của \"clever\" là \"cleverer\" Tạm dịch: Trong hai chị em, Olivia là người thông minh hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. She got married to a man who is _________ than her."
+  },
+  {
+   "t": "A.\nmuch more older\nB.\nmuch older\nC.\nmore much older\nD.\nmuch more old",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573248]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Dùng \"much\" trước so sánh hơn để nhấn mạnh: much + so sánh hơn - \"old\" là tính từ ngắn => dạng so sánh hơn của \"old\" là \"older\" Tạm dịch: Cô ấy kết hôn với một người đàn ông lớn tuổi hơn cô ấy nhiều."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. This cake is cooked _______ than Paul’s cake."
+  },
+  {
+   "t": "A.\nmost skillful\nB.\nskillfuller\nC.\nmore skillfully\nD.\nmore skill",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573249]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Với động từ \"cook\", vị trí cần điền là dạng so sánh hơn của trạng từ để miêu tả cách thức nấu  - Dạng so sánh hơn của trạng từ dài: more adv (than) Tạm dịch: Chiếc bánh này được nấu khéo léo hơn bánh của Paul."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. The problem seems to be ________."
+  },
+  {
+   "t": "A.\nmore and more hard\nB.\nmore hard and more hard\nC.\nharder and harder\nD.\nmore and more harder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573250]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kép với 1 tính từ (càng ngày càng) dạng tính từ ngắn: adj-er + and + adj-er Tạm dịch: Vấn đề dường như ngày càng khó khăn hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. Sapa is considered as one of the ________ places in the North of Vietnam."
+  },
+  {
+   "t": "A.\nmore attractive\nB.\nmost attractive\nC.\nmuch attractive\nD.\nattractly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573251]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Dạng so sánh hơn nhất của tính từ dài: the most + adj Tạm dịch: Sapa được xem là một trong những địa điểm thu hút nhất ở miền Bắc Việt Nam."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. The speed of the new car is ________ the previous one."
+  },
+  {
+   "t": "A.\ntwice as fast as\nB.\ntwice fast as\nC.\nas twice as faster than\nD.\ntwice faster than",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573252]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh - Cấu trúc so sánh bội: S1 + V + twice/three times/... + as + much/many/adj + as + S2 Tạm dịch: Tốc độ của chiếc xe mới nhanh gấp đôi chiếc xe trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. Nobody was __________ than Molly when she knew she got the highest scholarship."
+  },
+  {
+   "t": "A.\nmore happy\nB.\nhappier\nC.\nthe most happy\nD.\nhappiest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573253]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - \"happy\" là tính từ ngắn vì có 2 âm tiết và kết thúc bằng đuôi \"-y\"  - Dạng so sánh hơn của tính từ ngắn: adj-er + (than) Tạm dịch: Không ai hạnh phúc hơn Molly khi cô ấy biết mình nhận được học bổng cao nhất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "31. The big suitcase is _______ the small suitcase."
+  },
+  {
+   "t": "A.\nmore heavy\nB.\nheavier than\nC.\nthe heaviest\nD.\nheaviest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573254]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - \"heavy\" là tính từ ngắn vì có 2 âm tiết và kết thúc bằng đuôi \"-y\"  - Cấu trúc so sánh hơn với tính từ ngắn: S1 + be + adj-er + than + S2 Tạm dịch: Chiếc vali lớn nặng hơn chiếc vali nhỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "32. People say I look just ________ my sister."
+  },
+  {
+   "t": "A.\nas same as\nB.\nthe same as\nC.\nmuch as\nD.\nthe same",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573255]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh - the same as: giống như  Tạm dịch: Mọi người nói tôi trông giống hệt chị gái của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "33. My friend Lily is ______ pretty as a princess."
+  },
+  {
+   "t": "A.\nas much\nB.\nas\nC.\nso\nD.\nmore",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573256]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh bằng với tính từ: S1 + be + as + adj + as + S2 Tạm dịch: Bạn tôi Lily xinh đẹp như một công chúa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "34. His daughter is __________ than his son. He often cries when watching romantic movies."
+  },
+  {
+   "t": "A.\nless emotional\nB.\nmore emotional\nC.\nmuch emotional\nD.\nleast emotional",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573257]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kém với tính từ dài: S1 + be + less + adj + than + S2 Tạm dịch: Con gái của anh ấy ít cảm xúc hơn con trai của anh ấy. Cậu ấy thường khóc khi xem phim tình cảm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "35. Which area is _______? District 1 or district 3?"
+  },
+  {
+   "t": "A.\nmore quiet\nB.\nquieter\nC.\nthe most quiet\nD.\nas quiet",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573258]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - \"quiet\" là tính từ ngắn vì có 2 âm tiết và kết thúc bằng đuôi \"-et\" - Dạng so sánh hơn của tính từ ngắn: adj-er + (than) Tạm dịch: Khu vực nào yên tĩnh hơn? Quận 1 hay quận 3?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "36. You must solve your problems ___________."
+  },
+  {
+   "t": "A.\nas soon as you can\nB.\nas soonly as you can\nC.\nas soon than you are\nD.\nas soon as you are",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573259]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh - Cấu trúc \"as soon as\": ngay khi  => Dựa trên dịch nghĩa, ta chọn đáp án A Tạm dịch: Bạn phải giải quyết các vấn đề của mình càng sớm càng tốt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "37. The accident was __________ we thought at first."
+  },
+  {
+   "t": "A.\nmore seriously as\nB.\nas seriously as\nC.\nmore serious than\nD.\nas serious than",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573260]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn với tính từ dài: S1 + be + more + adj + than + S2 Tạm dịch: Vụ tai nạn nghiêm trọng hơn chúng tôi nghĩ lúc đầu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "38. Thanks to the development of technology, our lives have become ________."
+  },
+  {
+   "t": "A.\nmore and more good\nB.\nbetter and better\nC.\nthe more and more good\nD.\ngooder and gooder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573261]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kép với 1 tính từ (càng ngày càng) dạng tính từ ngắn: adj-er + and + adj-er - Dạng so sánh hơn của \"good\" là \"better\" Tạm dịch: Nhờ vào sự phát triển của công nghệ, cuộc sống của chúng ta càng ngày càng tốt hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "39. Liam wrote more ________ with more mistakes than this term."
+  },
+  {
+   "t": "A.\ncareless\nB.\ncareful\nC.\ncarefully\nD.\ncarelessly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573262]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh hơn với trạng từ dài: S1 + V + more + adv + than + S2 => Dựa trên dịch nghĩa, ta chọn đáp án D Tạm dịch: Liam viết cẩu thả hơn và có nhiều lỗi hơn so với học kỳ này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "40. Why did you buy these tangerines? – They were _____________ I could find."
+  },
+  {
+   "t": "A.\ncheapest\nB.\ncheapest ones\nC.\nthe cheapest ones\nD.\nthe most cheapest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573263]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Dạng so sánh hơn nhất của tính từ ngắn: the + adj-est Tạm dịch: Tại sao bạn lại mua những quả quýt này? – Vì chúng là những quả rẻ nhất tôi có thể tìm thấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "41. The larger the city, ____________ the crime rate."
+  },
+  {
+   "t": "A.\nhighest\nB.\nhigher\nC.\nthe highest\nD.\nthe higher",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573264]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  - Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V Tạm dịch: Thành phố càng lớn thì tỷ lệ tội phạm càng cao."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "42. Exercising regularly is ____ than sitting for long period of time in front of a screen."
+  },
+  {
+   "t": "A.\nmore beneficial\nB.\nmost beneficial\nC.\nthe most beneficial\nD.\nas beneficial",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035483]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu so sánh"
+  },
+  {
+   "t": "Cấu trúc so sánh hơn với tính từ dài: S1 + be + more + adj + than + S2"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Exercising regularly is more beneficial than sitting for long period of time in front of a screen. (Tập thể dục thường xuyên có lợi hơn là ngồi lâu trước màn hình.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "43. Food in Northern Vietnam is not ___ spicy as in Central and Southern Vietnam."
+  },
+  {
+   "t": "A.\nmore\nB.\nmuch\nC.\nless\nD.\nas",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035484]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu so sánh"
+  },
+  {
+   "t": "Cấu trúc so sánh ngang bằng: S1 + be + as + adj + as + S2"
+  },
+  {
+   "t": "=> Vị trí cần điền là: as"
+  },
+  {
+   "t": "Chọn D"
+  },
+  {
+   "t": "Tạm dịch: Đồ ăn ở miền Bắc Việt Nam không cay bằng ở miền Trung và miền Nam."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "44. The _________ people know about the problem, the ____________ they can help."
+  },
+  {
+   "t": "A.\nmore / more quick\nB.\nmore / more quickly\nC.\nmuch / quicker\nD.\nmany / quickly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035485]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh"
+  },
+  {
+   "t": "- Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V => Ta có: Vế đầu so sánh hơn dùng \"more\", vế sau cần một trạng từ ở dạng so sánh hơn \"more quickly\""
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "The more people know about the problem, the more quickly they can help. (Càng nhiều người biết về vấn đề thì họ càng có thể giúp nhanh hơn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "45. The __________ the weather gets, the __________ we go outside."
+  },
+  {
+   "t": "A.\ncolder / less\nB.\ncold / less\nC.\ncolder / fewer\nD.\nmore cold / fewer",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035486]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh"
+  },
+  {
+   "t": "- Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "Vế đầu so sánh hơn với tính từ ngắn dùng \"colder\", vế sau chia là \"less\" phù hợp nghĩa"
+  },
+  {
+   "t": "Tạm dịch: The colder the weather gets, the less we go outside. (Thời tiết càng lạnh, chúng tôi càng ít ra ngoài.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD9-SS] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. A",
+   "r": "button"
+  },
+  {
+   "t": "8. B",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. A",
+   "r": "button"
+  },
+  {
+   "t": "13. C",
+   "r": "button"
+  },
+  {
+   "t": "14. C",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "16. C",
+   "r": "button"
+  },
+  {
+   "t": "17. B",
+   "r": "button"
+  },
+  {
+   "t": "18. C",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. C",
+   "r": "button"
+  },
+  {
+   "t": "21. B",
+   "r": "button"
+  },
+  {
+   "t": "22. A",
+   "r": "button"
+  },
+  {
+   "t": "23. C",
+   "r": "button"
+  },
+  {
+   "t": "24. B",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. C",
+   "r": "button"
+  },
+  {
+   "t": "27. C",
+   "r": "button"
+  },
+  {
+   "t": "28. B",
+   "r": "button"
+  },
+  {
+   "t": "29. A",
+   "r": "button"
+  },
+  {
+   "t": "30. B",
+   "r": "button"
+  },
+  {
+   "t": "31. B",
+   "r": "button"
+  },
+  {
+   "t": "32. B",
+   "r": "button"
+  },
+  {
+   "t": "33. B",
+   "r": "button"
+  },
+  {
+   "t": "34. A",
+   "r": "button"
+  },
+  {
+   "t": "35. B",
+   "r": "button"
+  },
+  {
+   "t": "36. A",
+   "r": "button"
+  },
+  {
+   "t": "37. C",
+   "r": "button"
+  },
+  {
+   "t": "38. B",
+   "r": "button"
+  },
+  {
+   "t": "39. D",
+   "r": "button"
+  },
+  {
+   "t": "40. C",
+   "r": "button"
+  },
+  {
+   "t": "41. D",
+   "r": "button"
+  },
+  {
+   "t": "42. A",
+   "r": "button"
+  },
+  {
+   "t": "43. D",
+   "r": "button"
+  },
+  {
+   "t": "44. B",
+   "r": "button"
+  },
+  {
+   "t": "45. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,245 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705919,
+ "lesson_name": "Passage 10",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340215,
+ "panel_name": "[Dạng 2] - Passage 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705919",
+ "captured_at": "2026-12-08T09:33:33.913Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "Flags serve many purposes - they decorate, communicate, and warn, but their most common use is to represent national unity. The colors on flags are often symbolic. For example, black can symbolize strength and determination, while blue can mean freedom and prosperity. However, meanings vary across countries, influenced by (1) ____ or cultural interpretations of color. Flags are also common in sports, where they are used to signal important messages. There are no universal standards for sports flags, but in auto racing, a green flag generally means start, yellow signals caution, red means stop, and a black and white checked flag shows the race has ended. In American football, a yellow flag is thrown (2) _____ while Canadian football uses orange. Flags are not just seen on the field. Many sports teams have their own flags, (3) _____ and show support for their favorite teams."
+  },
+  {
+   "t": "Ta có bài hoàn chỉnh:"
+  },
+  {
+   "t": "Flags serve many purposes - they decorate, communicate, and warn, but their most common use is to represent national unity. The colors on flags are often symbolic. For example, black can symbolize strength and determination, while blue can mean freedom and prosperity. However, meanings vary across countries, influenced by historical meanings, which come from tradition partly or cultural interpretations of color."
+  },
+  {
+   "t": "Flags are also common in sports, where they are used to signal important messages. There are no universal standards for sports flags, but in auto racing, a green flag generally means start, yellow signals caution, red means stop, and a black and white checked flag shows the race has ended. In American football, a yellow flag is thrown when a rule is broken or if a foul happens while Canadian football uses orange. Flags are not just seen on the field. Many sports teams have their own flags, which fans wave to express their excitement and show support for their favorite teams."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cờ có nhiều mục đích sử dụng - chúng dùng để trang trí, truyền tải thông điệp, và cảnh báo, nhưng công dụng phổ biến nhất là đại diện cho sự thống nhất quốc gia. Màu sắc trên cờ thường mang ý nghĩa tượng trưng. Ví dụ, màu đen có thể biểu thị sức mạnh và sự kiên cường, trong khi màu xanh dương có thể tượng trưng cho tự do và thịnh vượng. Tuy nhiên, ý nghĩa của các màu sắc khác nhau tùy theo quốc gia, bị ảnh hưởng bởi ý nghĩa lịch sử, xuất phát một phần từ truyền thống hoặc cách diễn giải văn hóa về màu sắc."
+  },
+  {
+   "t": "Cờ cũng rất phổ biến trong thể thao, nơi chúng được sử dụng để truyền tải các thông điệp quan trọng. Không có tiêu chuẩn chung cho cờ thể thao, nhưng trong đua xe, cờ xanh thường báo hiệu bắt đầu, cờ vàng cảnh báo nguy hiểm, cờ đỏ yêu cầu dừng lại, và cờ ca-rô đen trắng báo hiệu cuộc đua đã kết thúc. Trong bóng đá Mỹ, cờ vàng được ném khi vi phạm luật hoặc khi có lỗi xảy ra, trong khi bóng đá Canada sử dụng cờ màu cam. Cờ không chỉ xuất hiện trên sân thi đấu. Nhiều đội thể thao có cờ riêng của họ, được người hâm mộ vẫy để thể hiện sự phấn khích và ủng hộ đội yêu thích của mình."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nhistorical, or the way colors are seen\nB.\nhistorical meanings, which come from tradition partly\nC.\nculture and history, how people interpret color changes\nD.\nhistory and what the culture means for every country",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. historical, or the way colors are seen: thuộc về lịch sử, hoặc cách mọi người nhìn nhận màu sắc"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, tính từ \"historical\" không đứng độc lập mà cần một danh từ"
+  },
+  {
+   "t": "B. historical meanings, which come from tradition partly: ý nghĩa lịch sử, một phần xuất phát từ truyền thống"
+  },
+  {
+   "t": "-> chọn vì phù hợp về nghĩa"
+  },
+  {
+   "t": "C. culture and history, how people interpret color changes: văn hóa và lịch sử, cách mọi người diễn giải sự thay đổi màu sắc"
+  },
+  {
+   "t": "-> loại vì nó đề cập đến sự thay đổi màu sắc thay vì ý nghĩa lịch sử gắn với truyền thống"
+  },
+  {
+   "t": "D. history and what the culture means for every country: lịch sử và ý nghĩa văn hóa đối với từng quốc gia"
+  },
+  {
+   "t": "-> loại vì không liên kết ý với cụm danh từ phía sau"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The colors on flags are often symbolic. For example, black can symbolize strength and determination, while blue can mean freedom and prosperity. However, meanings vary across countries, influenced by historical meanings, which come from tradition partly or cultural interpretations of color."
+  },
+  {
+   "t": "(Màu sắc trên cờ thường mang ý nghĩa tượng trưng. Ví dụ, màu đen có thể biểu thị sức mạnh và sự kiên cường, trong khi màu xanh dương có thể tượng trưng cho tự do và thịnh vượng. Tuy nhiên, ý nghĩa của các màu sắc khác nhau tùy theo quốc gia, bị ảnh hưởng bởi ý nghĩa lịch sử, xuất phát một phần từ truyền thống hoặc cách diễn giải văn hóa về màu sắc.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwhen there’s a rule breaking, or a foul on the field\nB.\nfor rule violations that stop the game\nC.\nwhy players break any rules or fouls occur\nD.\nwhen a rule is broken or if a foul happens",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. when there’s a rule breaking, or a foul on the field: khi có một luật lệ bị vi phạm, hoặc một lỗi xảy ra trên sân"
+  },
+  {
+   "t": "-> loại vì \"or a foul on the field\" thiếu động từ, làm câu không hoàn chỉnh"
+  },
+  {
+   "t": "B. for rule violations that stop the game: cho các trường hợp vi phạm luật làm dừng trận đấu"
+  },
+  {
+   "t": "-> loại vì nghĩa, không phải mọi lỗi đều dừng trận đấu C. why players break any rules or fouls occur: lý do tại sao các cầu thủ vi phạm luật hoặc lỗi xảy ra"
+  },
+  {
+   "t": "-> loại vì sai về nghĩa D. when a rule is broken or if a foul happens:  khi một luật lệ bị vi phạm hoặc nếu một lỗi xảy ra -> chọn vì phù hợp nghĩa và cấu trúc => Tạm dịch: In American football, a yellow flag is thrown when a rule is broken or if a foul happens while Canadian football uses orange. (Trong bóng đá Mỹ, cờ vàng được ném khi vi phạm luật hoặc khi có lỗi xảy ra, trong khi bóng đá Canada sử dụng cờ màu cam.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nwhich fans wave to express their excitement\nB.\nwaved by fans, as a way of expressing support\nC.\nand fans waving them for showing team spirit\nD.\nfans wave them to express enthusiasm about their team",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. which fans wave to express their excitement: mà người hâm mộ vẫy để thể hiện sự phấn khích của họ"
+  },
+  {
+   "t": "-> chọn vì \"which\" là đại từ quan hệ thay cho tân ngữ \"flags\""
+  },
+  {
+   "t": "B. waved by fans, as a way of expressing support: được người hâm mộ vẫy, như một cách để bày tỏ sự ủng hộ"
+  },
+  {
+   "t": "-> loại vì động từ phía sau là show (nguyên thể) nên không dùng expressing (V-ing) ở đây"
+  },
+  {
+   "t": "C. and fans waving them for showing team spirit: và người hâm mộ vẫy chúng để thể hiện tinh thần đội bóng"
+  },
+  {
+   "t": "-> loại vì động từ phía sau là show (nguyên thể) nên không dùng showing (V-ing) ở đây. Hơn nữa, \"waving\" không phù hợp với chủ ngữ \"fans\""
+  },
+  {
+   "t": "D. fans wave them to express enthusiasm about their team: người hâm mộ vẫy chúng để bày tỏ sự nhiệt tình đối với đội bóng của họ"
+  },
+  {
+   "t": "-> loại vì thiếu liên từ kết nối hai mệnh đề độc lập"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Flags are not just seen on the field. Many sports teams have their own flags, which fans wave to express their excitement and show support for their favorite teams."
+  },
+  {
+   "t": "(Cờ không chỉ xuất hiện trên sân thi đấu. Nhiều đội thể thao có cờ riêng của họ, được người hâm mộ vẫy để thể hiện sự phấn khích và ủng hộ đội yêu thích của mình.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 10"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

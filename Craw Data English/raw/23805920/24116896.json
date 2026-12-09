@@ -1,0 +1,391 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116896,
+ "lesson_name": "[TOPIC 12-CC] Flash Card - Từ vựng bảng 1.1",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114537,
+ "group_name": "TOPIC 12: CAREER CHOICES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24116896",
+ "captured_at": "2026-12-08T12:08:42.904Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 50,
+ "keyCount": 50,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (50)"
+  },
+  {
+   "t": "1. apply\nv /əˈplaɪ/\náp dụng; nộp đơn\nHọ từ:\napplicant, application, apply",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. applicant\n(n) /ˈæplɪkənt/\nngười nộp đơn",
+   "r": "button"
+  },
+  {
+   "t": "3. application\nn /ˌæplɪˈkeɪʃn/\nđơn đăng ký; ứng dụng\nVí dụ:\nShe sent her job application yesterday.",
+   "r": "group"
+  },
+  {
+   "t": "4. apprenticeship\nn /əˈprentɪʃɪp/\nchương trình học nghề; thời gian học nghề\nVí dụ:\nHe had served his apprenticeship as a plumber.",
+   "r": "group"
+  },
+  {
+   "t": "5. arts and crafts\nnp /ˌɑːrts ən ˈkræfts/\nthủ công mỹ nghệ\nVí dụ:\nShe sells handmade jewelry at the arts and crafts market.",
+   "r": "group"
+  },
+  {
+   "t": "6. assembly worker\nnp /əˈsembli/ /ˈwɜːrkər/\ncông nhân dây chuyền\nVí dụ:\nAn assembly worker must be very careful when puting parts together.",
+   "r": "group"
+  },
+  {
+   "t": "7. astronaut\nn /ˈæstrənɔːt/\nphi hành gia\nVí dụ:\nBecoming an astronaut has been my dream since childhood.",
+   "r": "group"
+  },
+  {
+   "t": "8. audience\nn /ˈɔːdiəns/\nkhán giả\nVí dụ:\nThe museum is trying to attract a wider audience.",
+   "r": "group"
+  },
+  {
+   "t": "9. bonus\nn /ˈbəʊnəs/\ntiền thưởng\nVí dụ:\nOur company gives a bonus at the end of the year.\nHọ từ:\nbonus, bonus, performance bonus, bonuses, bonus-based, bonus scheme\nCụm từ liên quan:\nperformance bonus, receive a bonus, pay a bonus, annual bonus\nĐồng nghĩa / Trái nghĩa:\nsweetener, supplement, premium, incentive, gratuity, extra payment / penalty, deduction, penalty, surcharge, forfeiture, clawback",
+   "r": "group"
+  },
+  {
+   "t": "10. calm\n(adj, v, n /kɑːm/\nbình tĩnh; làm dịu; sự bình tĩnh",
+   "r": "button"
+  },
+  {
+   "t": "11. candidate\nn (B2) /ˈkændɪdət/\nthí sinh\nVí dụ:\nI am writing in response to the open marketing position. I believe I am a strong candidate for the position.\nĐồng nghĩa:\napplicant, examinee",
+   "r": "group"
+  },
+  {
+   "t": "12. career\nn /kəˈrɪə(r)/\nsự nghiệp\nHọ từ:\ncareer",
+   "r": "group"
+  },
+  {
+   "t": "13. CASHIER\nn /kæˈʃɪə(r)/\nnhân viên thu ngân\nVí dụ:\nThe cashier scanned the groceries quickly.\nHọ từ:\ncash, cashless, cashier, cash register\nCụm từ liên quan:\nwork as a cashier, apply for a job as a cashier, hire a qualified cashier, train to become a cashier\nĐồng nghĩa / Trái nghĩa:\ncheckout operator / shopper",
+   "r": "group"
+  },
+  {
+   "t": "14. certificate\nn /səˈtɪfɪkət/\nchứng chỉ; giấy chứng nhận\nHọ từ:\ncertificate, certify, certified, certification",
+   "r": "group"
+  },
+  {
+   "t": "15. college\n(n) /ˈkɒlɪdʒ/\ntrường cao đẳng; trường đại học",
+   "r": "button"
+  },
+  {
+   "t": "16. customer\nn /ˈkʌstəmə(r)/\nkhách hàng\nVí dụ:\nThe company always aims to satisfy every customer.",
+   "r": "group"
+  },
+  {
+   "t": "17. earn a living\nphr /ɜːrn/ /ə/ /ˈlɪvɪŋ/\nkiếm sống\nVí dụ:\nHe works hard day and night to earn a living for his family.",
+   "r": "group"
+  },
+  {
+   "t": "18. employer\n(n) /ɪmˈplɔɪə(r)/\nngười sử dụng lao động",
+   "r": "button"
+  },
+  {
+   "t": "19. engineer\n(n) /ˌendʒɪˈnɪə(r)/\nkỹ sư",
+   "r": "button"
+  },
+  {
+   "t": "20. equipment\nn /ɪˈkwɪpmənt/\nthiết bị; dụng cụ\nVí dụ:\nThe factory installed new safety equipment.",
+   "r": "group"
+  },
+  {
+   "t": "21. FLIGHT ATTENDANT\nnp /flaɪt əˈtendənt/\ntiếp viên hàng không\nVí dụ:\nThe flight attendant welcomed the passengers aboard.\nHọ từ:\nattendant, flight attendant, flight, attend, attendance\nCụm từ liên quan:\nwork as a flight attendant, apply for a job as a flight attendant, hire a qualified flight attendant, train to become a flight attendant\nĐồng nghĩa / Trái nghĩa:\ncabin crew member / passenger",
+   "r": "group"
+  },
+  {
+   "t": "22. formal training\nnp /ˈfɔːrml/ /ˈtreɪnɪŋ/\nđào tạo chính quy\nVí dụ:\nThis job requires specialized knowledge through formal training.",
+   "r": "group"
+  },
+  {
+   "t": "23. garment worker\nnp /ˈɡɑːrmənt/ /ˈwɜːrkər/\ncông nhân may\nVí dụ:\nMy aunt has been a garment worker for ten years.",
+   "r": "group"
+  },
+  {
+   "t": "24. income\nn /ˈɪnkʌm/\nthu nhập",
+   "r": "button"
+  },
+  {
+   "t": "25. interpreter\nn /ɪnˈtɜːprətə(r)/\nngười phiên dịch",
+   "r": "button"
+  },
+  {
+   "t": "26. lifeguard\nn /ˈlaɪfɡɑːrd/\nvệ sĩ/cứu hộ biển\nVí dụ:\nThe lifeguard watched the swimmers carefully.",
+   "r": "group"
+  },
+  {
+   "t": "27. mechanic\nn /mɪkˈanɪk/\nthợ máy",
+   "r": "button"
+  },
+  {
+   "t": "28. medicine\nn /ˈmedsn/\nthuốc; y học\nVí dụ:\nShe decided to study medicine to become a doctor.",
+   "r": "group"
+  },
+  {
+   "t": "29. medical\nadj /ˈmedɪkl/\nthuộc y khoa\nVí dụ:\nMedical research continues to improve treatments for many serious diseases.",
+   "r": "group"
+  },
+  {
+   "t": "30. orientation\n(n) /ˌɔːriənˈteɪʃn/\nbuổi định hướng; sự định hướng",
+   "r": "button"
+  },
+  {
+   "t": "31. plumber\nn /ˈplʌmər/\nthợ sửa ống nước\nVí dụ:\nWhile the plumber was repairing the dishwasher, I was watching the smartphone.",
+   "r": "group"
+  },
+  {
+   "t": "32. position\nn /pəˈzɪʃn/\nvị trí; chức vụ",
+   "r": "button"
+  },
+  {
+   "t": "33. professional\na /prəˈfeʃənl/\nchuyên nghiệp\nVí dụ:\nHe is a professional golfer.",
+   "r": "group"
+  },
+  {
+   "t": "34. psychologist\nn /saɪˈtɒlədʒɪst/\nnhà tâm lý học\nVí dụ:\nPsychologist Leanne Hall says this is because there is anonymity surrounding online presence, which enables people to feel more comfortable sharing their problems with others with similar issues",
+   "r": "group"
+  },
+  {
+   "t": "35. qualification\n(n) /ˌkwɒlɪfɪˈkeɪʃn/\nbằng cấp; trình độ",
+   "r": "button"
+  },
+  {
+   "t": "36. receipt\nn /rɪˈsiːt/\nbiên lai; giấy xác nhận đã thanh toán",
+   "r": "button"
+  },
+  {
+   "t": "37. research\nn /ɹɪsˈɜːtʃ/\nnghiên cứu",
+   "r": "button"
+  },
+  {
+   "t": "38. software\nnoun /ˈsɒftweə(r)/\nphần mềm\nVí dụ:\nI need to install new software on my computer.",
+   "r": "group"
+  },
+  {
+   "t": "39. surgeon\nn /ˈsɜːdʒən/\nbác sĩ phẫu thuật\nHọ từ:\nsurgeon, surgical, surgery, surgically, surgeon-led",
+   "r": "group"
+  },
+  {
+   "t": "40. surgery\nn /ˈsɜːrdʒəri/\nca phẫu thuật\nVí dụ:\nRobots are now able to perform highly complex surgeries with precision, reducing recovery time for patients. ",
+   "r": "group"
+  },
+  {
+   "t": "41. tailor\nv /ˈteɪlə(r)/\nđiều chỉnh cho phù hợp; may đo\nVí dụ:\nThe tailor carefully measured the customer before making the suit.\nHọ từ:\ntailoring, tailor, tailored, tailor\nCụm từ liên quan:\ntailored lesson, tailor-made course, tailor lessons to students’ needs\nĐồng nghĩa / Trái nghĩa:\nadapt, customize, customize / standardize, standardize, generalize",
+   "r": "group"
+  },
+  {
+   "t": "42. technician\n(n) /tekˈnɪʃn/\nkỹ thuật viên",
+   "r": "button"
+  },
+  {
+   "t": "43. temporary\nadj /ˈtempəreri/\ntạm thời\nVí dụ:\nShe got a temporary job for the summer, but she hopes to find a permanent position soon.",
+   "r": "group"
+  },
+  {
+   "t": "44. permanent\nadj /ˈpɜːmənənt/\nvĩnh viễn",
+   "r": "button"
+  },
+  {
+   "t": "45. vaccine\nn /ˈvæksiːn/\nvắc-xin\nVí dụ:\nThe new vaccine helps protect people from serious diseases. ",
+   "r": "group"
+  },
+  {
+   "t": "46. vet (veterinarian)\nn /vet/\nbác sĩ thú y\nVí dụ:\nWe took our sick dog to the vet.",
+   "r": "group"
+  },
+  {
+   "t": "47. virtual reality\nnp /ˌvɜːtʃuəl riˈæləti/\nthực tế ảo\nVí dụ:\nTraining programs now use virtual reality to simulate real scenarios.",
+   "r": "group"
+  },
+  {
+   "t": "48. vocational\n(adj) /vəʊˈkeɪʃənl/\nthuộc về nghề nghiệp",
+   "r": "button"
+  },
+  {
+   "t": "49. well-paid\nadj /wˈɛlpˈeɪd/\nđược trả lương cao\nHọ từ:\npayment, pay, well-paid",
+   "r": "group"
+  },
+  {
+   "t": "50. low-paid\nadj /ˌləʊ ˈpeɪd/\nlương thấp",
+   "r": "button"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/352c5d81-57e1-4b15-b5f3-0666649cae26.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/451d0ac4-f3ab-4b75-9d05-7097717635c8.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/11/c6652ea8-b08c-4598-98b9-993d965d90b9.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/6cd75d4f-811d-4f5b-9da1-b549eaf3f7e1.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/84f73e0b-2951-49b1-b6da-73b17fea75e6.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/69d72592-f4be-4a76-a1ae-cdd024a27665.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/9056f219-d674-4ded-92a1-6b1b6b85f79e.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/5105615f-0e5d-4a66-bd33-d4ea6f50bb3d.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/bf73024a-51f8-4f91-98fb-02f978652b93.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/e46c226a-7afb-4712-8e79-e9dba4caa0bb.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4e5f2f4f-d36f-40c2-b33d-4a5a812f0fe5.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/2c4dd59d-d14a-4897-bfd5-9406f40e4f80.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/b0b115a4-2fa4-44f9-834b-4c87ffc1fc89.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/6e530c67-a366-4fd3-975e-c28cf73e1405.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/12/e6de043f-b2e5-4c0a-ac37-721121d2b6ea.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/c38aebd4-ead9-426f-938a-f08eb2ab56cb.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/90ad31fa-6963-4488-8187-74f175fc00f0.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/5c2f0509-cfb1-42d0-b44a-e01b1cf64667.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2024/9/25936759-1ffb-4978-a3c4-6b23545e96bb.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/11/e561b180-0f2c-4103-bd12-cd1b00412a5a.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/a423a8e3-00d8-449f-9b1c-8b7722d4a807.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2025/5/d1667b7d-294b-42b7-acfa-9492072f93a9.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/81d582c7-3212-4507-833c-52eb8ae65599.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/7a4f6558-e9e6-4504-85a5-be63560ed98a.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/1308d378-846c-4ff8-a926-71669888e962.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/fb0a868b-0fec-435b-a6be-109c3a9d5289.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/33fb9779-3094-426f-84fe-ea9e448ea23b.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/a46d48c2-2327-4fbd-99ea-29c5849ed557.jpg",
+   "visibleQ": null,
+   "afterNode": 58
+  }
+ ]
+}

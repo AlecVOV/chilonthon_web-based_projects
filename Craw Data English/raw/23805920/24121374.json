@@ -1,0 +1,275 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24121374,
+ "lesson_name": "[TOPIC 4-RTP] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24121283,
+ "group_name": "TOPIC 4: REMEMBERING THE PAST",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24121374",
+ "captured_at": "2026-12-08T11:18:00.421Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Mark the letter A, B, C, or D to indicate the word or phrase that is CLOSEST in meaning to the underlined part in each of the following questions."
+  },
+  {
+   "t": "1. Museums play an important role in promoting awareness of national history."
+  },
+  {
+   "t": "A.\nignoring\nB.\nspreading\nC.\nhiding\nD.\nforgetting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184004]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "promoting /prəˈməʊ.tɪŋ/ (v) thúc đẩy, đẩy mạnh, làm tăng thêm"
+  },
+  {
+   "t": "=> Đồng nghĩa với: spreading /ˈspred.ɪŋ/ (v): lan tỏa, truyền bá, mở rộng"
+  },
+  {
+   "t": "Tạm dịch: Các bảo tàng đóng một vai trò quan trọng trong việc thúc đẩy nhận thức về lịch sử dân tộc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Visitors were amazed by the splendid decorations in the old temple."
+  },
+  {
+   "t": "A.\nimpressive\nB.\nboring\nC.\ndull\nD.\nexcited",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184005]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "splendid /ˈsplen.dɪd/ (adj): lộng lẫy, tráng lệ, tuyệt vời"
+  },
+  {
+   "t": "=> Đồng nghĩa với: impressive /ɪmˈpres.ɪv/ (adj): đầy ấn tượng, nguy nga, hùng vĩ"
+  },
+  {
+   "t": "Tạm dịch: Du khách đã vô cùng kinh ngạc trước những đồ trang trí lộng lẫy trong ngôi đền cổ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The battle was a historic event that changed the country’s future."
+  },
+  {
+   "t": "A.\nunimportant\nB.\nmemorable\nC.\nordinary\nD.\nmodern",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184006]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "historic /hɪˈstɒr.ɪk/ (adj): có tính chất lịch sử, quan trọng trong lịch sử"
+  },
+  {
+   "t": "=> Đồng nghĩa với: memorable /ˈmem.ər.ə.bəl/ (adj): đáng nhớ, trọng đại (trong ngữ cảnh này có thể hiểu theo nghĩa ghi dấu ấn lịch sử)"
+  },
+  {
+   "t": "Tạm dịch: Trận chiến là một sự kiện mang tính lịch sử đã làm thay đổi tương lai của đất nước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The monument was built to honor the dedicated soldiers of the past."
+  },
+  {
+   "t": "A.\ntired\nB.\nweak\nC.\nselfish\nD.\ndevoted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184007]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "dedicated /ˈded.ɪ.keɪ.tɪd/ (adj): tận tụy, tận tâm, cống hiến"
+  },
+  {
+   "t": "=> Đồng nghĩa với: devoted /dɪˈvəʊ.tɪd/ (adj): cống hiến, hy sinh"
+  },
+  {
+   "t": "Tạm dịch: Đài tưởng niệm được xây dựng để vinh danh những người lính đã cống hiến trong quá khứ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Foreign forces once occupied this region for many years."
+  },
+  {
+   "t": "A.\nruled\nB.\nprotected\nC.\nleft\nD.\nexplored",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184008]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "occupied /ˈɒk.jə.paɪd/ (v): chiếm đóng, chiếm giữ"
+  },
+  {
+   "t": "=> Đồng nghĩa với: ruled /ruːld/ (v): cai trị, thống trị"
+  },
+  {
+   "t": "Tạm dịch: Các thế lực nước ngoài đã từng cai trị vùng đất này trong nhiều năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 4-RTP] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

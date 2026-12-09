@@ -1,0 +1,1318 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116508,
+ "lesson_name": "[CD8-MĐQH] Exercise 2 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114422,
+ "group_name": "CHUYÊN ĐỀ 8: MỆNH ĐỀ QUAN HỆ (RELATIVE CLAUSES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116508",
+ "captured_at": "2026-12-08T11:41:25.532Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 39,
+ "keyCount": 39,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. This is the city ______ she grew up."
+  },
+  {
+   "t": "A.\nthat\nB.\nwhere\nC.\nwhich\nD.\nwhose",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573375]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  This is the city where she grew up. Giải thích:  - Vị trí cần điền là trạng từ quan hệ \"where\" chỉ nơi chốn, địa điểm Tạm dịch: Đây là thành phố nơi cô ấy đã lớn lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Is there a reason ______ she didn't attend the meeting?"
+  },
+  {
+   "t": "A.\nwhy\nB.\nwho\nC.\nwhich\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573376]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Is there a reason why she didn't attend the meeting? Giải thích: - VỊ trí cần điền là trạng từ quan hệ \"why\" chỉ lí do  Tạm dịch: Có lý do nào giải thích tại sao cô ấy không tham dự cuộc họp không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Hue, ______ he visited last summer, is known for its historical sites."
+  },
+  {
+   "t": "A.\nwhere\nB.\nwhose\nC.\nwhich\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573377]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Hue, which he visited last summer, is known for its historical sites. Giải thích: - Vị trí cần điền là đại từ quan hệ \"which\" thay thế cho \"Hue\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ không xác định  Tạm dịch: Huế, nơi anh ấy đã đến thăm vào mùa hè năm ngoái, được biết đến với các di tích lịch sử."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Do you know the person ______ wallet was found in the park?"
+  },
+  {
+   "t": "A.\nwho\nB.\nwhose\nC.\nwhich\nD.\nwhom",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573378]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Do you know the person whose wallet was found in the park? Giải thích: - Vị trí cần điền là trạng từ quan hệ \"whose\" chỉ sự sở hữu  Tạm dịch: Bạn có biết người có chiếc ví được tìm thấy trong công viên không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. This is the place ______ we had our honeymoon."
+  },
+  {
+   "t": "A.\nwhere\nB.\nwhich\nC.\nwho\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573379]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  This is the place where we had our honeymoon. Giải thích:  - Vị trí cần điền là trạng từ quan hệ \"where\" chỉ nơi chốn, địa điểm  Tạm dịch: Đây là nơi chúng tôi đã hưởng tuần trăng mật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. We saw the girl ______ you talked to yesterday."
+  },
+  {
+   "t": "A.\nwhich\nB.\nwhom\nC.\nwhen\nD.\nwhose",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573380]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  We saw the girl whom you talked to yesterday. Giải thích: - Vị trí cần điền là đại từ quan hệ \"whom\" thay thế cho \"the girl\" - danh từ chỉ người và làm tân ngữ trong mệnh đề quan hệ xác định Tạm dịch: Chúng tôi đã nhìn thấy cô gái mà bạn đã nói chuyện hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. She talked about the books and the authors ______ interested her."
+  },
+  {
+   "t": "A.\nwho\nB.\nthat\nC.\nwhich\nD.\nwhom",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573381]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  She talked about the books and the authors that interested her. Giải thích: - Vị trí cần điền là đại từ quan hệ \"that\" thay thế cho \"the books and the authors\" - danh từ chỉ cả vật (sách) và người (tác giả) trong mệnh đề quan hệ xác định. Tạm dịch: Cô ấy đã nói về những cuốn sách và các tác giả mà cô ấy quan tâm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. The knife ____ we cut meat is very sharp."
+  },
+  {
+   "t": "A.\nwith that\nB.\nwhich\nC.\nwith which\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573382]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The knife with which we cut meat is very sharp. Giải thích: - Vị trí cần điền là cụm \"with which\" để chỉ con dao là công cụ được sử dụng trong hành động cắt thịt - Giới từ không đứng trước \"that\" => đáp án A SAI Tạm dịch: Con dao mà chúng tôi dùng để cắt thịt rất sắc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Do you know the person ___ phone number was on the contact list?"
+  },
+  {
+   "t": "A.\nwhose\nB.\nwho\nC.\nwhich\nD.\nwhom",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573383]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Do you know the person whose phone number was on the contact list? Giải thích: - Vị trí cần điền là đại từ quan hệ \"whose\" chỉ sự sở hữu  Tạm dịch: Bạn có biết người có số điện thoại trong danh sách liên lạc không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. The year____ he died was full of natural disasters."
+  },
+  {
+   "t": "A.\non which\nB.\nwhich\nC.\nin which\nD.\nwhere",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573384]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The year in which he died was full of natural disasters. Giải thích: - Vị trí cần điền là cụm \"in which\" thay thế cho \"the year\" - danh từ chỉ thời gian  Tạm dịch: Năm mà anh ấy qua đời đầy rẫy thiên tai."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. She finally met the scientist _____ research has revolutionized modern medicine."
+  },
+  {
+   "t": "A.\nthat\nB.\nwhose\nC.\nwho\nD.\nwhich",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573385]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  She finally met the scientist whose research has revolutionized modern medicine. Giải thích: - Vị trí cần điền là đại từ quan hệ \"whose\" chỉ sự sở hữu  Tạm dịch: Cuối cùng, cô ấy đã gặp nhà khoa học có nghiên cứu đã cách mạng hóa y học hiện đại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. Is that the restaurant _____ serves the famous seafood pasta?"
+  },
+  {
+   "t": "A.\nwhere\nB.\nwhich\nC.\nwho\nD.\nwhat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573386]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Is that the restaurant which serves the famous seafood pasta? Giải thích: - Vị trí cần điền là đại từ quan hệ \"which,\" thay thế cho \"the restaurant\" - danh từ chỉ vật và làm chủ ngữ trong mệnh đề quan hệ xác định Tạm dịch: Đó có phải là nhà hàng mà phục vụ món mì hải sản nổi tiếng không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. She listed three reasons ______ people get into debt."
+  },
+  {
+   "t": "A.\nwhat\nB.\nwhy\nC.\nwhen\nD.\nwhich",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573387]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  She listed three reasons why people get into debt. Giải thích: - Vị trí cần điền là đại từ quan hệ \"why,\" được dùng để chỉ lý do Tạm dịch: Cô ấy đã liệt kê ba lý do tại sao người ta mắc nợ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. The parcel arrived in the post at 11 am, _______ I was still at work."
+  },
+  {
+   "t": "A.\nwho\nB.\nthat\nC.\nwhich\nD.\nwhen",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573388]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The parcel arrived in the post at 11 am, when I was still at work. Giải thích: - Vị trí cần điền là trạng từ quan hệ \"when\" chỉ thời gian  Tạm dịch: Gói hàng đã đến qua bưu điện lúc 11 giờ sáng, khi tôi vẫn đang ở nơi làm việc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. John won $20,000, half of ______ he gave to his parents."
+  },
+  {
+   "t": "A.\nit\nB.\nwhom\nC.\nwhich\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573389]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  John won $20,000, half of which he gave to his parents. Giải thích: - Vị trí cần điền là đại từ quan hệ \"which,\" thay thế cho \"20,000 dollars\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ không xác định Tạm dịch: John đã thắng 20.000 đô la, một nửa trong số đó anh ấy đưa cho bố mẹ mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. The floor ______ which I am living is not in very good condition."
+  },
+  {
+   "t": "A.\nin\nB.\non\nC.\nat\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "ID [573390]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The floor on which I am living is not in very good condition. Giải thích: - Vị trí cần điền là giới từ \"on\" (dùng để chỉ vị trí trên một bề mặt) => cụm \"on which\" để chỉ vị trí, địa điểm  Tạm dịch: Tầng mà tôi đang sống không ở có điều kiện lắm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. The athlete _________ celebrated with her team."
+  },
+  {
+   "t": "A.\nbreaking the world record\nB.\nbroke the world record\nC.\nwhich broke the world record\nD.\nwhom broke the world record",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573391]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Giải thích: - Rút gọn mệnh đề quan hệ dạng chủ động => dùng hiện tại phân từ (bỏ đại từ quan hệ và trợ động từ, đưa động từ chính về nguyên mẫu rồi thêm -ing): breaking the world record Tạm dịch: Vận động viên người mà phá kỷ lục thế giới đã ăn mừng cùng đội của cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. The mountain __________ they climbed is the tallest in the region."
+  },
+  {
+   "t": "A.\nwhich\nB.\nto where\nC.\nto that\nD.\non which",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573392]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Giải thích: - Vị trí cần điền là đại từ quan hệ \"which\", thay thế cho \"the mountain\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ xác định Tạm dịch: Ngọn núi mà họ đã leo là ngọn cao nhất trong khu vực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. She told me she didn’t have any money, ____ was a pity."
+  },
+  {
+   "t": "A.\nwhich\nB.\nthat\nC.\nthis\nD.\nit",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573393]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  She told me she didn’t have any money, which was a pity. Giải thích: - Vị trí cần điền là đại từ quan hệ \"which,\" thay thế cho cả mệnh đề trước  Tạm dịch: Cô ấy nói với tôi rằng cô ấy không có tiền, điều đó thật đáng tiếc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. That bar on Milton Street, ______ by the way is very nice, is owned by Trevor's brother.’"
+  },
+  {
+   "t": "A.\nwhere\nB.\nwhich\nC.\nthat\nD.\non which",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573394]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  That bar on Milton Street, which by the way is very nice, is owned by Trevor's brother. Giải thích: - Vị trí cần điền là đại từ quan hệ \"which\" thay thế cho \"Milton Street\" - danh từ chỉ vật và làm chủ ngữ trong mệnh đề quan hệ không xác định  Tạm dịch: Quán bar trên đường Milton, mà nhân tiện là rất đẹp, được sở hữu bởi anh trai của Trevor."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. The man ___ car broke down yesterday is my neighbor."
+  },
+  {
+   "t": "A.\nwhose\nB.\nwho\nC.\nwhich\nD.\nwhom",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573395]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The man whose car broke down yesterday is my neighbor. Giải thích: - Vị trí cần điền là đại từ quan hệ \"whose\" chỉ sự sở hữu  Tạm dịch: Người đàn ông có chiếc xe bị hỏng hôm qua là hàng xóm của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. She likes the president, ______ she once described as a gentle man."
+  },
+  {
+   "t": "A.\nwhom\nB.\nwhich\nC.\nwho\nD.\nBoth A & C are correct",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573396]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  She likes the president, who/whom she once described as a gentle man. Giải thích: - Vị trí cần điền là đại từ quan hệ \"who/whom\" thay thế cho danh từ \"the president\" - danh từ chỉ người và làm tân ngữ trong mệnh đề quan hệ không xác định  Tạm dịch: Cô ấy thích tổng thống, người mà cô ấy từng miêu tả là một quý ông lịch sự."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. Her mother, ______ she relied, said she would support her for good."
+  },
+  {
+   "t": "A.\non which\nB.\non whom\nC.\nin that\nD.\nin whom",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573397]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Her mother, on whom she relied, said she would support her for good. Giải thích:  - cụm từ \"rely on\": dựa vào  - Dùng đại từ quan hệ \"whom\" thay thế cho danh từ \"her mother\" - danh từ chỉ người và làm tân ngữ trong mệnh đề quan hệ không xác định  => Vị trí cần điền là cụm \"on whom\"  Tạm dịch: Mẹ cô ấy, người mà cô ấy dựa vào, nói rằng bà sẽ ủng hộ cô ấy mãi mãi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. Is this the place ___ we're supposed to meet tomorrow?"
+  },
+  {
+   "t": "A.\nwhich\nB.\nwhom\nC.\nwhere\nD.\nwho",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573398]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Is this the place where we're supposed to meet tomorrow? Giải thích: - Vị trí cần điền là trạng từ quan hệ \"where\" chỉ địa điểm Tạm dịch: Đây có phải là nơi chúng ta sẽ gặp nhau vào ngày mai không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. He called James, _____ was a good friend as well as the family doctor."
+  },
+  {
+   "t": "A.\nwhom\nB.\nwho\nC.\nthat\nD.\nwhich",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573399]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  He called James, who was a good friend as well as the family doctor. Giải thích: - Vị trí cần điền là đại từ quan hệ \"who\" thay thế cho \"James\" - tên riêng của người và làm chủ ngữ trong mệnh đề quan hệ không xác định  Tạm dịch: Anh ấy đã gọi James, người vừa là bạn tốt vừa là bác sĩ gia đình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. The city______ I love is Ha Noi."
+  },
+  {
+   "t": "A.\nthat\nB.\nwhere\nC.\nwhen\nD.\nin which",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573400]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The city that I love is Ha Noi. Giải thích: - Vị trí cần điền là đại từ quan hệ \"that\" thay thế cho \"the city\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ xác định  Tạm dịch: Thành phố mà tôi yêu là Hà Nội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. It's the house _______ door is painted red."
+  },
+  {
+   "t": "A.\nwhich\nB.\nwhose\nC.\nin which\nD.\nat which",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573401]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  It's the house whose door is painted red. Giải thích: - Vị trí cần điền là đại từ quan hệ \"whose\" chỉ sự sở hữu  Tạm dịch: Đó là ngôi nhà có cánh cửa được sơn màu đỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. The book __________ became a bestseller."
+  },
+  {
+   "t": "A.\nwritten by J.K. Rowling\nB.\nthat J.K. Rowling wrote it\nC.\nJ.K. Rowling's writing\nD.\nwhich written by J.K. Rowling",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573402]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The book written by J.K. Rowling became a bestseller. Giải thích:  - Rút gọn mệnh đề quan hệ dạng bị động =>  dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): written by J.K. Rowling Tạm dịch: Cuốn sách được viết bởi J.K. Rowling đã trở thành sách bán chạy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. I'll never understand _______ she did what she did."
+  },
+  {
+   "t": "A.\nof which\nB.\non which\nC.\nfor which\nD.\nat which",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573403]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  I'll never understand for which she did what she did. Giải thích: - Cụm từ \"for which\" được sử dụng để chỉ lý do hoặc mục đích. Trong ngữ cảnh của câu, \"for which\" thể hiện rằng người nói không thể hiểu lý do mà cô ấy đã làm như vậy. Tạm dịch: Tôi sẽ không bao giờ hiểu lý do tại sao cô ấy đã làm những gì cô ấy đã làm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. The part of town _____ I live is very noisy at night, ____ makes it difficult to sleep."
+  },
+  {
+   "t": "A.\nthat/which\nB.\nwhere/which\nC.\nthat/that\nD.\nwhich/which",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573404]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The part of town where I live is very noisy at night, which makes it difficult to sleep. Giải thích: - Chỗ trống (1): vị trí cần điền là trạng từ quan hệ \"where\" chỉ địa điểm - Chỗ trống (2): vị trí cần điền là đại từ quan hệ \"which\" thay thế cho cả mệnh đề Tạm dịch: Khu thị trấn mà tôi sống rất ồn vào ban đêm, điều đó khiến tôi khó ngủ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "31. The girl __________ was awarded a scholarship."
+  },
+  {
+   "t": "A.\nwinning the competition\nB.\nwon the competition\nC.\nwhich won the competition\nD.\nto win the competition",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573405]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Giải thích: - Rút gọn mệnh đề quan hệ dạng chủ động => dùng hiện tại phân từ (bỏ đại từ quan hệ và trợ động từ, đưa động từ chính về nguyên mẫu rồi thêm -ing): winning the competition Tạm dịch: Cô gái giành chiến thắng trong cuộc thi đã được trao học bổng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "32. Pamela was the only person _______ him."
+  },
+  {
+   "t": "A.\nrealizing\nB.\nrealized\nC.\nwho is realized\nD.\nto realize",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573406]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Pamela was the only person to realize him. Giải thích:  - Khi đại từ quan hệ làm chủ ngữ có \"the only\" => rút gọn mệnh đề quan hệ cách dùng động từ nguyên mẫu có to (to-infinitive): to realize Tạm dịch: Pamela là người duy nhất nhận ra anh ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "33. All the astronauts _______ the earth in space capsules are weightless."
+  },
+  {
+   "t": "A.\norbiting\nB.\norbited\nC.\nto orbit\nD.\nwho orbits",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573407]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Giải thích: - Rút gọn mệnh đề quan hệ dạng chủ động => dùng hiện tại phân từ (bỏ đại từ quan hệ và trợ động từ, đưa động từ chính về nguyên mẫu rồi thêm -ing): orbiting Tạm dịch: Tất cả các phi hành gia bay quanh Trái Đất trong các khoang tàu vũ trụ đều không có trọng lượng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "34. The party, ________ she didn’t go, was extremely joyful."
+  },
+  {
+   "t": "A.\nat that\nB.\nat which\nC.\nto that\nD.\nto which",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573408]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The party, to which she didn’t go, was extremely joyful. Giải thích: - Dùng đại từ quan hệ \"which\" thay thế chó \"the party\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ không xác định  - \"go to the party\": đi tới bữa tiệc  => Vị trí cần điền là cụm từ \"to which\" (đảo giới từ 'to\" lên trước đại từ quan hệ \"which\") Tạm dịch: Bữa tiệc mà cô ấy không đến rất vui vẻ. * Lưu ý: Không dùng giới từ trước \"that\" và \"who\""
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "35. The Titanic, ________ sank in 1922, was supposed to be unsinkable."
+  },
+  {
+   "t": "A.\nwhose\nB.\nthat\nC.\nwhich\nD.\nwho",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573409]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Giải thích: - Vị trí cần điền là đại từ quan hệ \"which\", thay thế cho \"The Titanic\" - danh từ chỉ vật và làm chủ ngữ trong mệnh đề quan hệ không xác định Tạm dịch: Con tàu Titanic, vốn bị chìm vào năm 1922, được cho là không thể chìm. *Lưu ý: Không dùng \"that\" trong mệnh đề quan hệ không xác định"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "36. George has a lot of milk in the fridge, ________ he hasn’t drunk yet."
+  },
+  {
+   "t": "A.\nmost of that\nB.\nmost of these\nC.\nmost of which\nD.\nwhich most of them",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573410]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  George has a lot of milk in the fridge, most of which he hasn’t drunk yet. Giải thích:  - \"Most of which\" là cụm từ chỉ định dùng để nói về phần lớn thứ gì đó đã được đề cập trước đó (trong trường hợp này là \"a lot of milk in the fridge\"). Nó kết nối với mệnh đề giải thích thêm rằng phần lớn số sữa đó George vẫn chưa uống. Tạm dịch: George có rất nhiều sữa trong tủ lạnh, phần lớn trong số đó anh ấy chưa uống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "37. The new hospital, ________ will start constructing next year, is expected to have 3000 rooms."
+  },
+  {
+   "t": "A.\nwhat\nB.\nwhere\nC.\nwhen\nD.\nwhich",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573411]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Giải thích: - Vị trí cần điền là đại từ quan hệ \"which\", thay thế cho \"The new hospital\" - danh từ chỉ vật và làm chủ ngữ trong mệnh đề quan hệ không xác định Tạm dịch: Bệnh viện mới, mà sẽ bắt đầu xây dựng vào năm tới, dự kiến sẽ có 3000 phòng. *Lưu ý: Không dùng \"that\" trong mệnh đề quan hệ không xác định"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "38. She's one of those people _______ love to be the center of attention."
+  },
+  {
+   "t": "A.\nwhom\nB.\nwhat\nC.\nwho\nD.\nwhich",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573412]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  She's one of those people who love to be the center of attention. Giải thích: - Vị trí cần điền là đại từ quan hệ \"who\" thay thế cho \"people\" - danh từ chỉ người và làm chủ ngữ trong mệnh đề quan hệ xác định  Tạm dịch: Cô ấy là một trong những người thích trở thành trung tâm của sự chú ý."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "39. The park __________ we used to play as children has been renovated."
+  },
+  {
+   "t": "A.\nwhich\nB.\nin where\nC.\nthat\nD.\nat which",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573413]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  The park at which we used to play as children has been renovated. Giải thích: - play at the park: chơi ở công viên  - Dùng đại từ quan hệ \"which\" thay thế cho \"the park\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ xác định  => Vị trí cần điền là cụm \"at which\" Tạm dịch: Công viên mà chúng ta từng chơi khi còn nhỏ đã được cải tạo. * Lưu ý: Không dùng giới từ trước \"that\" và \"who\""
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "40. He finally realized the moment __________ he had made a mistake."
+  },
+  {
+   "t": "A.\nwhere\nB.\nwhy\nC.\nwhen\nD.\nwho",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573414]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  He finally realized the moment when he had made a mistake. Giải thích: - Vị trí cần điền là trạng từ quan hệ \"when\" chỉ thời gian Tạm dịch: Cuối cùng anh ấy đã nhận ra khoảnh khắc khi mình đã mắc sai lầm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD8-MĐQH] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. B",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. A",
+   "r": "button"
+  },
+  {
+   "t": "10. C",
+   "r": "button"
+  },
+  {
+   "t": "11. B",
+   "r": "button"
+  },
+  {
+   "t": "12. B",
+   "r": "button"
+  },
+  {
+   "t": "13. B",
+   "r": "button"
+  },
+  {
+   "t": "14. D",
+   "r": "button"
+  },
+  {
+   "t": "15. C",
+   "r": "button"
+  },
+  {
+   "t": "16",
+   "r": "button"
+  },
+  {
+   "t": "17. A",
+   "r": "button"
+  },
+  {
+   "t": "18. A",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. B",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. D",
+   "r": "button"
+  },
+  {
+   "t": "23. B",
+   "r": "button"
+  },
+  {
+   "t": "24. C",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. A",
+   "r": "button"
+  },
+  {
+   "t": "27. B",
+   "r": "button"
+  },
+  {
+   "t": "28. A",
+   "r": "button"
+  },
+  {
+   "t": "29. C",
+   "r": "button"
+  },
+  {
+   "t": "30. B",
+   "r": "button"
+  },
+  {
+   "t": "31. A",
+   "r": "button"
+  },
+  {
+   "t": "32. D",
+   "r": "button"
+  },
+  {
+   "t": "33. A",
+   "r": "button"
+  },
+  {
+   "t": "34. D",
+   "r": "button"
+  },
+  {
+   "t": "35. C",
+   "r": "button"
+  },
+  {
+   "t": "36. C",
+   "r": "button"
+  },
+  {
+   "t": "37. D",
+   "r": "button"
+  },
+  {
+   "t": "38. C",
+   "r": "button"
+  },
+  {
+   "t": "39. D",
+   "r": "button"
+  },
+  {
+   "t": "40. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

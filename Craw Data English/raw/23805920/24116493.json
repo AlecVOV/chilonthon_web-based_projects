@@ -1,0 +1,490 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116493,
+ "lesson_name": "[TOPIC 7-NWOTW] Exercise 7 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114415,
+ "group_name": "TOPIC 7: NATURAl WONDERS OF THE WORLD",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116493",
+ "captured_at": "2026-12-08T11:40:22.326Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 7. Give the correct form of the words in brackets"
+  },
+  {
+   "t": "1. The Amazon rainforest is famous for its incredible ______. (DIVERSE)"
+  },
+  {
+   "t": "diversity"
+  },
+  {
+   "t": "Đáp án diversity"
+  },
+  {
+   "t": "ID [1184229]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ đứng sau tính từ \"incredible\" để mô tả về đặc điểm của rừng mưa Amazon."
+  },
+  {
+   "t": "=> Ta có: diversity /daɪˈvɜː.sə.ti/ (n) sự đa dạng"
+  },
+  {
+   "t": "Tạm dịch: Rừng mưa Amazon nổi tiếng vì sự đa dạng kinh ngạc của nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Many species are in danger due to the ______ of their natural habitats. (DESTROY)"
+  },
+  {
+   "t": "destruction"
+  },
+  {
+   "t": "Đáp án destruction"
+  },
+  {
+   "t": "ID [1184230]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ để chỉ nguyên nhân khiến nhiều loài đang gặp nguy hiểm."
+  },
+  {
+   "t": "=> Ta có: destruction /dɪˈstrʌk.ʃən/ (n) sự phá hủy"
+  },
+  {
+   "t": "Tạm dịch: Nhiều loài đang gặp nguy hiểm do sự phá hủy môi trường sống tự nhiên của chúng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The government is taking action to promote environmental ______. (SUSTAIN)"
+  },
+  {
+   "t": "sustainability"
+  },
+  {
+   "t": "Đáp án sustainability"
+  },
+  {
+   "t": "ID [1184231]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ chỉ tính chất của môi trường mà chính phủ đang hướng đến."
+  },
+  {
+   "t": "=> Ta có: sustainability /səˌsteɪ.nəˈbɪl.ə.ti/ (n) sự bền vững"
+  },
+  {
+   "t": "Tạm dịch: Chính phủ đang hành động để thúc đẩy sự bền vững về môi trường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. This national park is one of the most popular tourist ______ in the country. (ATTRACT)"
+  },
+  {
+   "t": "attractions"
+  },
+  {
+   "t": "Đáp án attractions"
+  },
+  {
+   "t": "ID [1184232]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ số nhiều để tạo thành cụm danh từ cố định mang nghĩa những điểm thu hút khách du lịch."
+  },
+  {
+   "t": "=> Ta có: attractions /əˈtræk.ʃənz/ (n) điểm thu hút"
+  },
+  {
+   "t": "Tạm dịch: Vườn quốc gia này là một trong những điểm thu hút khách du lịch phổ biến nhất cả nước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. The scientist made an important ______ about marine life. (DISCOVER)"
+  },
+  {
+   "t": "discovery"
+  },
+  {
+   "t": "Đáp án discovery"
+  },
+  {
+   "t": "ID [1184233]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ đứng sau tính từ \"important\" và đi với động từ \"make\" tạo thành cụm từ make a/an + N (thực hiện điều gì)."
+  },
+  {
+   "t": "=> Ta có: discovery /dɪˈskʌv.ər.i/ (n) sự khám phá"
+  },
+  {
+   "t": "Tạm dịch: Nhà khoa học đã có một khám phá quan trọng về sinh vật biển."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. The rapid ______ has caused serious environmental problems. (FOREST)"
+  },
+  {
+   "t": "deforestation"
+  },
+  {
+   "t": "Đáp án deforestation"
+  },
+  {
+   "t": "ID [1184234]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ để chỉ nguyên nhân gây ra những vấn đề môi trường."
+  },
+  {
+   "t": "=> Ta có: deforestation /diːˌfɒr.ɪˈsteɪ.ʃən/ (n) nạn phá rừng"
+  },
+  {
+   "t": "Tạm dịch: Nạn phá rừng nhanh chóng đã gây ra những vấn đề môi trường nghiêm trọng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. The area is known for its ______ beauty and peaceful surroundings. (MAJESTY)"
+  },
+  {
+   "t": "majestic"
+  },
+  {
+   "t": "Đáp án majestic"
+  },
+  {
+   "t": "ID [1184235]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một tính từ đứng trước danh từ \"beauty\" để bổ nghĩa cho danh từ này."
+  },
+  {
+   "t": "=> Ta có: majestic /məˈdʒes.tɪk/ (adj) hùng vĩ, tráng lệ"
+  },
+  {
+   "t": "Tạm dịch: Vùng này nổi tiếng vì vẻ đẹp hùng vĩ và không gian xung quanh yên bình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. The ______ of this ecosystem is essential for wildlife survival. (PRESERVE)"
+  },
+  {
+   "t": "preservation"
+  },
+  {
+   "t": "Đáp án preservation"
+  },
+  {
+   "t": "ID [1184236]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ chỉ điều cần thiết về hệ sinh thái đối với sự sinh tồn của động vật hoang dã."
+  },
+  {
+   "t": "=> Ta có: preservation /ˌprez.əˈveɪ.ʃən/ (n) sự bảo tồn"
+  },
+  {
+   "t": "Tạm dịch: Việc bảo tồn hệ sinh thái này là điều thiết yếu cho sự sinh tồn của động vật hoang dã."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Climate change has a ______ impact on global ecosystems. (SIGNIFY)"
+  },
+  {
+   "t": "significant"
+  },
+  {
+   "t": "Đáp án significant"
+  },
+  {
+   "t": "ID [1184237]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một tính từ miêu tả về mức độ ảnh hưởng của sự biến đổi khí hậu tới hệ sinh thái toàn cầu."
+  },
+  {
+   "t": "=> Ta có: significant /sɪɡˈnɪf.ɪ.kənt/ (adj) to lớn, đáng kể"
+  },
+  {
+   "t": "Tạm dịch: Biến đổi khí hậu có một tác động đáng kể đến các hệ sinh thái toàn cầu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. The local economy has improved thanks to the ______ of tourism. (DEVELOP)"
+  },
+  {
+   "t": "development"
+  },
+  {
+   "t": "Đáp án development"
+  },
+  {
+   "t": "ID [1184238]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngữ cảnh của câu:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ nói về yếu tố giúp cho nền kinh tế địa phương được cải thiện."
+  },
+  {
+   "t": "=> Ta có: development /dɪˈvel.əp.mənt/ (n) sự phát triển"
+  },
+  {
+   "t": "Tạm dịch: Nền kinh tế địa phương đã cải thiện nhờ vào sự phát triển của du lịch."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 7-NWOTW] Exercise 7 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 diversity",
+   "r": "button"
+  },
+  {
+   "t": "2 destructio...",
+   "r": "button"
+  },
+  {
+   "t": "3 sustainabi...",
+   "r": "button"
+  },
+  {
+   "t": "4 attraction...",
+   "r": "button"
+  },
+  {
+   "t": "5 discovery",
+   "r": "button"
+  },
+  {
+   "t": "6 deforestat...",
+   "r": "button"
+  },
+  {
+   "t": "7 majestic",
+   "r": "button"
+  },
+  {
+   "t": "8 preservati...",
+   "r": "button"
+  },
+  {
+   "t": "9 significan...",
+   "r": "button"
+  },
+  {
+   "t": "10 developmen...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

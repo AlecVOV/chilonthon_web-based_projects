@@ -1,0 +1,241 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705582,
+ "lesson_name": "Exercise 5: Village festival returns",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340195,
+ "panel_name": "Exercise 1-5",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705582",
+ "captured_at": "2026-12-08T08:20:07.071Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "VILLAGE FESTIVAL RETURNS"
+  },
+  {
+   "t": "(1) ______ Sunday March 10th, we will see the return of the popular Spring Festival. After two–year absence, the festival is back! The fair will be (2) _____ than ever before with food stalls and activities for (3) _____ ages. There will be competitions for adults and quizzes for kids. Tickets (4) ______ at all the local shops. Tickets are 5 f o r a d u l t s a n d 2 for children."
+  },
+  {
+   "t": "Ta có bài văn hoàn chỉnh: On Sunday March 10th, we will see the return of the popular Spring Festival. After two–year absence, the festival is back! The fair will be bigger than ever before with food stalls and activities for all ages. There will be competitions for adults and quizzes for kids. Tickets are sold at all the local shops. Tickets are 5 f o r a d u l t s a n d 2 for children. => Tạm dịch: Vào Chủ nhật, ngày 10 tháng 3, lễ hội Xuân nổi tiếng sẽ trở lại. Sau hai năm vắng bóng, lễ hội đã quay trở lại! Hội chợ năm nay sẽ lớn hơn bao giờ hết với các quầy ăn uống và hoạt động cho mọi lứa tuổi. Sẽ có các cuộc thi cho người lớn và trò chơi đố vui cho trẻ em. Vé được bán tại tất cả các cửa hàng địa phương. Vé có giá 5 đô la cho người lớn và 2 đô la cho trẻ em."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nAt\nB.\nOn\nC.\nIn\nD.\nAbout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án: A. At /æt/: vào lúc (dùng cho một thời gian, giờ cụ thể như at 7a.m) B. On /ɒn/: vào (được dùng để chỉ một ngày tháng cụ thể như Sunday, March 10th) C. In /ɪn/: vào (được dùng cho các khoảng thời gian chung chung như tháng, năm, buổi, mùa hoặc thời kỳ) D. About /əˈbaʊt/: khoảng, về => Chọn B => Tạm dịch: On Sunday March 10th, we will see the return of the popular Spring Festival. (Vào Chủ nhật, ngày 10 tháng 3, chúng ta sẽ chứng kiến sự trở lại của Lễ hội Mùa xuân nổi tiếng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nbig\nB.\nthe bigger\nC.\nbigger\nD.\nthe biggest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc so sánh hơn:"
+  },
+  {
+   "t": "Adj ngắn-er + than"
+  },
+  {
+   "t": "=> Chọn C vì big là tính từ ngắn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The fair will be bigger than ever before with food stalls and activities for all ages."
+  },
+  {
+   "t": "(Lễ hội sẽ lớn hơn bao giờ hết với các quầy ăn uống và hoạt động dành cho mọi lứa tuổi.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\neach\nB.\nall\nC.\nevery\nD.\nother",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. each /iːʧ/: mỗi (each + N số ít)"
+  },
+  {
+   "t": "B. all /ɔːl/: tất cả, mọi (all + N số nhiều)"
+  },
+  {
+   "t": "C. every /ˈɛvri/: mỗi (every + N số ít)"
+  },
+  {
+   "t": "D. other /ˈʌðər/: khác (other + N số nhiều)"
+  },
+  {
+   "t": "=> Chọn B vì ages là danh từ số nhiều"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The fair will be bigger than ever before with food stalls and activities for all ages."
+  },
+  {
+   "t": "(Lễ hội sẽ lớn hơn bao giờ hết với các quầy ăn uống và hoạt động dành cho mọi lứa tuổi.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nare sold\nB.\nsold\nC.\nbe sold\nD.\nsell",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "Đây là câu bị động vì chủ ngữ là vật \"tickets\""
+  },
+  {
+   "t": "Cấu trúc bị động ở hiện tại  đơn:"
+  },
+  {
+   "t": "Be + P2"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tickets are sold at all the local shops. Tickets are 5 f o r a d u l t s a n d 2 for children."
+  },
+  {
+   "t": "(Vé được bán tại tất cả các cửa hàng địa phương. Vé có giá 5 đô la cho người lớn và 2 đô la cho trẻ em.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 5: Village festival returns"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

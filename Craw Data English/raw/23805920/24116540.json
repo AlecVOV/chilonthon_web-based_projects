@@ -1,0 +1,363 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116540,
+ "lesson_name": "[TOPIC 8-TOURISM] Flash Card - Từ vựng bảng 1.1",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24116540",
+ "captured_at": "2026-12-08T11:42:50.521Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 43,
+ "keyCount": 43,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (43)"
+  },
+  {
+   "t": "1. accommodation\nn /əˌkɒməˈdeɪʃn/\nchỗ ở; nơi lưu trú\nVí dụ:\nStable prices across accommodation and services helped support tourism growth.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. advertisement\nn /ədˈvɜːtɪsmənt/\nquảng cáo; mẩu quảng cáo\nVí dụ:\nI saw an advertisement for the job in yesterday’s paper.",
+   "r": "group"
+  },
+  {
+   "t": "3. afford\nv /əˈfɔːd/\nchi trả\nVí dụ:\nMany parents work hard to afford education for their children.",
+   "r": "group"
+  },
+  {
+   "t": "4. affordable\nadj /əˈfɔːrdəbl/\ncó thể chi trả, hợp lý\nVí dụ:\nClean energy is becoming more affordable for everyone.",
+   "r": "group"
+  },
+  {
+   "t": "5. app\nn /æp/\nứng dụng",
+   "r": "button"
+  },
+  {
+   "t": "6. brochure\nn /brəˈʃʊə(r)/\ntờ rơi; sách giới thiệu\nVí dụ:\nThe travel agency gave me a colorful brochure about Thailand.",
+   "r": "group"
+  },
+  {
+   "t": "7. budget\nn /ˈbʌdʒɪt/\nngân sách\nVí dụ:\nThe project was completed within the allocated budget without exceeding costs.",
+   "r": "group"
+  },
+  {
+   "t": "8. tight budget\nnp /taɪt ˈbʌdʒɪt/\nngân sách eo hẹp\nVí dụ:\nWe had to plan the trip carefully because we were on a tight budget.",
+   "r": "group"
+  },
+  {
+   "t": "9. cancel\nv /ˈkænsl/\nhủy",
+   "r": "button"
+  },
+  {
+   "t": "10. check in\nphrase /tʃek ɪn/\nlàm thủ tục nhận phòng\nVí dụ:\nWe arrived at the hotel early, but we had to wait until two o’clock to check in.",
+   "r": "group"
+  },
+  {
+   "t": "11. check out\nphrase /ˈtʃek ˈaʊt/\nlàm thủ tục trả phòng; kiểm tra\nVí dụ:\nAt 6 pm, we’re going to the reception desk to check out of the hotel.",
+   "r": "group"
+  },
+  {
+   "t": "12. delay\nv/n /dɪˈleɪ/\ntrì hoãn/ sự chậm trễ\nVí dụ:\nHeavy snow delayed the start of the game.",
+   "r": "group"
+  },
+  {
+   "t": "13. depart\nv /dɪˈpɑːt/\nrời đi; rời khỏi nơi cư trú",
+   "r": "button"
+  },
+  {
+   "t": "14. departure\nn /dɪˈpɑrʧər/\nsự khởi hành",
+   "r": "button"
+  },
+  {
+   "t": "15. destination\nn /ˌdestɪˈneɪʃn/\nđiểm đến\nVí dụ:\nDa Nang has become a popular destination for families who want clean beaches and good food.",
+   "r": "group"
+  },
+  {
+   "t": "16. detail\nn /ˈdiːteɪl/\nchi tiết\nVí dụ:\nThe tour guide explained every detail of the travel plan.",
+   "r": "group"
+  },
+  {
+   "t": "17. domestic\nadj /dəˈmestɪk/\nnội địa\nVí dụ:\nPoliticians often lay the eggs on external factors such as global economic instability rather than acknowledging domestic policy failures.",
+   "r": "group"
+  },
+  {
+   "t": "18. embassy\nn /ˈembəsi/\nđại sứ quán",
+   "r": "button"
+  },
+  {
+   "t": "19. estimate\nv /ˈestɪmeɪt/\nước tính\nVí dụ:\nExperts estimate that the travel costs will rise next month.\nCụm từ liên quan:\naccurately estimate\nĐồng nghĩa:\ncalculate, project",
+   "r": "group"
+  },
+  {
+   "t": "20. fixed\nadj /fɪkst/\ncố định",
+   "r": "button"
+  },
+  {
+   "t": "21. flexible\nadj /flˈɛksɪbəl/\nlinh hoạt; mềm dẻo\nHọ từ:\ninflexible, flexible, flexibly, flexibility, flexibility, flex, inflexible, flexibly, flexible, flexible, flexible, flexibility",
+   "r": "group"
+  },
+  {
+   "t": "22. holidaymaker\nn /ˈhɑːlədeɪmeɪkər/\nngười đi nghỉ mát\nVí dụ:\nIt is little wonder it takes most holidaymakers a good few days to relax after their arrival.",
+   "r": "group"
+  },
+  {
+   "t": "23. homestay\nn /ˈhəʊmsteɪ/\nhình thức lưu trú tại nhà dân",
+   "r": "button"
+  },
+  {
+   "t": "24. international\na /ˌɪntəˈnæʃənl/\nquốc tế\nVí dụ:\nMany parents like letting their children learn at an international school.",
+   "r": "group"
+  },
+  {
+   "t": "25. itinerary\nn /aɪˈtɪnərəri/\nlịch trình\nVí dụ:\nHe drew up a detailed itinerary.",
+   "r": "group"
+  },
+  {
+   "t": "26. luggage\nn /ˈlʌɡɪdʒ/\nhành lý",
+   "r": "button"
+  },
+  {
+   "t": "27. option\nn /ˈɒpʃn/\nsự lựa chọn; phương án",
+   "r": "button"
+  },
+  {
+   "t": "28. organise\nv /ˈɔːɡənaɪz/\ntổ chức",
+   "r": "button"
+  },
+  {
+   "t": "29. package holiday\nn\t /ˈpækɪdʒ hɑːlədeɪ/\nkì nghỉ trọn gói\nVí dụ:\nBooking a package holiday saves us a lot of planning time.",
+   "r": "group"
+  },
+  {
+   "t": "30. peak/high season\nn /piːk ˈsiːzn /- /ˌhaɪ ˈsiːzn/\nmùa cao điểm\nVí dụ:\nHotel prices are very expensive during the peak season.",
+   "r": "group"
+  },
+  {
+   "t": "31. low/off season\nn /ˈləʊ siːzn/- /ˈɔːf siːzn/\nmùa thấp điểm\nVí dụ:\nWe prefer traveling in the off season because it is quiet.",
+   "r": "group"
+  },
+  {
+   "t": "32. promote\nv /prəˈməʊt/\nthúc đẩy; làm phát triển",
+   "r": "button"
+  },
+  {
+   "t": "33. rent\nv /rent/\nthuê",
+   "r": "button"
+  },
+  {
+   "t": "34. Reservation\nn /ˌrezəˈveɪʃn/\nSự dè dặt",
+   "r": "button"
+  },
+  {
+   "t": "35. self-guided\nadj /ˌself ˈɡaɪdɪd/\ntự hướng dẫn\nVí dụ:\nThey prefer a self-guided tour rather than traveling with a group.",
+   "r": "group"
+  },
+  {
+   "t": "36. terminal\nn /ˈtɜːrmɪnl/\nkhu chức năng, nhà ga (sân bay)",
+   "r": "button"
+  },
+  {
+   "t": "37. ticket\nnoun /ˈtɪkɪt/\nvé\nVí dụ:\nI bought a concert ticket.",
+   "r": "group"
+  },
+  {
+   "t": "38. tour\nn /tʊr/\nchuyến du lịch\nVí dụ:\nWe took a boat tour to see the beautiful caves.",
+   "r": "group"
+  },
+  {
+   "t": "39. tourist\nn /ˈtʊərɪst/\nkhách du lịch; du khách\nVí dụ:\nLook, that tourist is taking photos of the old church.",
+   "r": "group"
+  },
+  {
+   "t": "40. tourism\nn /ˈtʊərɪzəm/\nngành du lịch; hoạt động du lịch\nVí dụ:\nTourism brings a lot of money and jobs to this coastal town.",
+   "r": "group"
+  },
+  {
+   "t": "41. transportation\nn /ˌtrænspərˈteɪʃn/\nphương tiện giao thông",
+   "r": "button"
+  },
+  {
+   "t": "42. travel agency\nnp /ˈtrævl eɪdʒənsi/\nđại lý du lịch\nVí dụ:\nWe went to a travel agency to book our flights to Europe.",
+   "r": "group"
+  },
+  {
+   "t": "43. travel agent\nnp /ˈtrævl eɪdʒənt/\nnhân viên đại lí du lịch\nVí dụ:\nThe travel agent helped us choose the best hotel for our budget.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/70d2362f-15bb-4741-8be9-794526520cb7.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/9357f506-3a7b-42c6-ab9a-739c44d877bd.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/d9dbd90e-7eb9-48f2-a365-cef0620762ee.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/2079a555-5d8b-4bbe-ad7f-aa0d4f179f06.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/a4963c69-db29-46ae-a53e-ee4c1deb769b.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4f1813ea-c65d-4b97-92d8-f9136f07bdf5.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/ce066f40-76a1-4812-8d1e-9850de899ce3.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/8138e49c-68f1-464f-93db-d46eac6604e5.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/11/e511dccc-3dcb-44f9-b9b4-3e0f76ad8c4c.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/3e432070-2762-42e5-89c1-ab666bc83ee7.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/a6977f20-2fd3-453a-8ef6-c78234f58b0f.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/e3429943-2c19-44f2-9c13-87883c25ac13.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/7d177480-96c1-4df7-bcc1-74de0765f18f.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/4122b77a-b752-490e-b0e4-2695b1ef6eca.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/306e48ba-b18a-4fa3-94a6-a05a89001774.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/47f00a42-e3d4-4d72-81ae-d8ecfe193597.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/04dde61c-8d7c-441b-ba0e-d6085fdf8f2a.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/d7103c14-80ce-43e7-8d12-5ee2446fbf81.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/d9e628ca-2616-4900-bfaf-327b9cf1fb8b.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/87e93641-1864-4b50-a8d8-7f3a9f6be7de.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/df1d8437-db3c-4349-961b-0f4bacf9126c.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/c32f9710-e001-4d9a-bd2d-13ad68aa47fc.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/ef37cbd6-a0e4-4206-a00c-fa63ce90952b.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2024/11/e6ba0a15-94d3-4270-b01a-55f303f9ca1c.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/28f48a5e-149b-46e8-ae9f-9e601d49e676.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/3f1645fd-31d2-42b1-8683-d28cea5167d2.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/c368618c-ac81-4c9a-bc0d-d45c7cd2980b.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/e19e4392-a742-4832-b9bb-737791e1fdf6.jpg",
+   "visibleQ": null,
+   "afterNode": 51
+  }
+ ]
+}

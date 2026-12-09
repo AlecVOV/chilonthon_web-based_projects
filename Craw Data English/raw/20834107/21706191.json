@@ -1,0 +1,221 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706191,
+ "lesson_name": "Exercise 49: Do you know a local restaurant, café or snack bar?",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706177,
+ "panel_name": "Exercise 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706191",
+ "captured_at": "2026-12-08T09:15:54.929Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Do you know a local restaurant, café or snack bar?"
+  },
+  {
+   "t": "We need a writer (1) _____ can tell our readers about the place and the food, and say (2) _____ you think everyone in the family would enjoy eating there. All reviews published will receive (3) _____ for a free meal for all the family."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Do you know a local restaurant, café or snack bar? We need a writer who can tell our readers about the place and the food, and say whether you think everyone in the family would enjoy eating there. All reviews published will receive vouchers for a free meal for all the family. => Tạm dịch: Bạn có biết một nhà hàng, quán cà phê hoặc quán ăn vặt địa phương nào không? Chúng tôi cần một người viết có thể kể cho độc giả của chúng tôi về địa điểm và món ăn, và nói liệu bạn nghĩ rằng mọi thành viên trong gia đình có thích ăn ở đó hay không. Tất cả các bài đánh giá được xuất bản sẽ nhận được phiếu quà tặng cho một bữa ăn miễn phí cho cả gia đình."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwhich\nB.\nwhom\nC.\nwho\nD.\nwhose",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. which: cái mà, điều mà (thay cho chủ ngữ và tân ngữ là vật)"
+  },
+  {
+   "t": "B. whom: người mà (thay cho tân ngữ là người)"
+  },
+  {
+   "t": "C. who: người mà (thay cho chủ ngữ là người)"
+  },
+  {
+   "t": "D. whose: của ai, của cái gì (thay cho tính từ sở hữu)"
+  },
+  {
+   "t": "=> Chọn C vì thay cho \"writer\" là người và thay cho thành phần chủ ngữ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We need a writer who can tell our readers about the place and the food"
+  },
+  {
+   "t": "(Chúng tôi cần một người viết có thể kể cho độc giả về địa điểm và món ăn)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwhether\nB.\nwhere\nC.\ncan\nD.\nshould",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. whether: liệu rằng (để giới thiệu một mệnh đề chỉ sự lựa chọn hoặc sự không chắc chắn)"
+  },
+  {
+   "t": "B. where: dùng để chỉ nơi chốn"
+  },
+  {
+   "t": "C. can: có thể"
+  },
+  {
+   "t": "D. should: nên"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We need a writer who can tell our readers about the place and the food, and say whether you think everyone in the family would enjoy eating there."
+  },
+  {
+   "t": "(Chúng tôi cần một người viết có thể kể cho độc giả của chúng tôi về địa điểm và món ăn, và nói liệu bạn nghĩ rằng mọi thành viên trong gia đình có thích ăn ở đó hay không.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nvouchers\nB.\nreceipts\nC.\nbills\nD.\npaper",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. vouchers /ˈvaʊtʃəz/ (n): phiếu mua hàng, phiếu giảm giá"
+  },
+  {
+   "t": "B. receipts /rɪˈsiːts/ (n): biên lai, hóa đơn nhận tiền"
+  },
+  {
+   "t": "C. bills /bɪlz/ (n): hóa đơn cần thanh toán"
+  },
+  {
+   "t": "D. paper /ˈpeɪpər/ (n): giấy"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "All reviews published will receive vouchers for a free meal for all the family."
+  },
+  {
+   "t": "(Tất cả các bài đánh giá được xuất bản sẽ nhận được phiếu cho một bữa ăn miễn phí cho cả gia đình.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 49: Do you know a local restaurant, café or snack bar?"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

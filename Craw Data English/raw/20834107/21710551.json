@@ -1,0 +1,270 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710551,
+ "lesson_name": "Passage 56",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709596,
+ "panel_name": "Passage 56-60",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710551",
+ "captured_at": "2026-12-08T10:39:13.907Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "EMERGENCY FIRE PROCEDURES"
+  },
+  {
+   "t": "• If you detect a fire, call emergency, 114. Press the fire alarm, alert other guests, and exit the building. • If a fire is detected inside the room, exit the room immediately, close the door, and activate the nearest emergency alarm. Notify in-house personnel by dialling 1999 and the Fire Department at 114. • If you are alerted to fire in the building, make sure it is safe to leave your room. Check for heavy smoke. Once you have determined it is safe, take your room key and proceed to the exit nearest to you. • If it is not safe to leave your room, fill your bathtub and other containers with water. Block all openings, such as vents and under the door, with wet towels. This will prevent fumes from entering your room. Call the hotel staff, informing them of your location. • If smoke already exists in your room, hold a wet towel over your mouth and stay low. • Do not break any windows unless absolutely necessary. This will only worsen the situation."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "QUY TRÌNH XỬ LÝ KHI XẢY RA CHÁY"
+  },
+  {
+   "t": "Nếu bạn phát hiện có cháy, hãy gọi số khẩn cấp 114. Nhấn chuông báo cháy, cảnh báo những khách khác và rời khỏi tòa nhà."
+  },
+  {
+   "t": "Nếu phát hiện cháy bên trong phòng, hãy rời khỏi phòng ngay lập tức, đóng cửa lại và kích hoạt chuông báo động khẩn cấp gần nhất. Thông báo cho nhân viên khách sạn bằng cách gọi 1999 và liên hệ với Sở Cứu Hỏa qua số 114. Nếu bạn được báo có cháy trong tòa nhà, hãy đảm bảo rằng việc rời khỏi phòng là an toàn. Kiểm tra xem có khói dày đặc không. Nếu xác định an toàn, hãy lấy chìa khóa phòng và đi đến lối thoát hiểm gần nhất. Nếu không thể rời khỏi phòng một cách an toàn, hãy đổ đầy nước vào bồn tắm và các vật chứa khác. Dùng khăn ướt bịt kín tất cả các khe hở, chẳng hạn như lỗ thông gió và khe dưới cửa, để ngăn khói độc xâm nhập vào phòng. Gọi nhân viên khách sạn và báo vị trí của bạn. Nếu trong phòng đã có khói, hãy dùng khăn ướt che miệng và giữ tư thế thấp để tránh hít phải khói độc. Không đập vỡ cửa sổ trừ khi thực sự cần thiết, vì điều này có thể làm tình hình trở nên tồi tệ hơn."
+  },
+  {
+   "t": "1. What should you do first if you detect a fire?"
+  },
+  {
+   "t": "A.\nLeave the building immediately.\nB.\nCall emergency services at 114.\nC.\nBreak a window to get fresh air.\nD.\nNotify other guests before anything else.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 1. Bạn nên làm gì đầu tiên khi phát hiện có cháy?"
+  },
+  {
+   "t": "A. Rời khỏi tòa nhà ngay lập tức."
+  },
+  {
+   "t": "B. Gọi dịch vụ khẩn cấp qua số 114."
+  },
+  {
+   "t": "C. Đập vỡ cửa sổ để lấy không khí trong lành."
+  },
+  {
+   "t": "D. Thông báo cho các khách khác trước khi làm bất cứ điều gì. Căn cứ thông tin: \"If you detect a fire, call emergency, 114. Press the fire alarm, alert other guests, and exit the building\" (Nếu bạn phát hiện có cháy, hãy gọi số khẩn cấp 114. Nhấn chuông báo cháy, cảnh báo những khách khác và rời khỏi tòa nhà). => Khi phát hiện có cháy, bước đầu tiên được yêu cầu là gọi số khẩn cấp 114 để thông báo về đám cháy. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. If a fire is detected inside your room, what should you do immediately?"
+  },
+  {
+   "t": "A.\nOpen the window to let in fresh air.\nB.\nTake your time to gather your belongings.\nC.\nWait for someone to come help you.\nD.\nClose the door and activate the alarm.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Nếu phát hiện có cháy trong phòng của bạn, bạn nên làm gì ngay lập tức?"
+  },
+  {
+   "t": "A. Mở cửa sổ để lấy không khí trong lành."
+  },
+  {
+   "t": "B. Dành thời gian thu dọn đồ đạc."
+  },
+  {
+   "t": "C. Chờ ai đó đến giúp bạn."
+  },
+  {
+   "t": "D. Đóng cửa lại và kích hoạt chuông báo động. Căn cứ thông tin: \"If a fire is detected inside the room, exit the room immediately, close the door, and activate the nearest emergency alarm. Notify in-house personnel by dialling 1999 and the Fire Department at 114\" (Nếu phát hiện cháy bên trong phòng, hãy rời khỏi phòng ngay lập tức, đóng cửa lại và kích hoạt chuông báo động khẩn cấp gần nhất. Thông báo cho nhân viên khách sạn bằng cách gọi 1999 và liên hệ với Sở Cứu Hỏa qua số 114). => Chọn D."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. In the passage, the word “alert” is closest in meaning to _____ :"
+  },
+  {
+   "t": "A.\nnotify\nB.\nignore\nC.\nscare\nD.\nconfuse",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 3. Từ \"alert\" trong đoạn văn gần nghĩa nhất với từ nào sau đây? A. notify /ˈnoʊ.t̬ə.faɪ/ (v): thông báo B. ignore /ɪɡˈnɔːr/ (v): bỏ qua, ngó lơ C. scare /sker/ (v): làm sợ hãi D. confuse /kənˈfjuːz/ (v): làm bối rối Căn cứ thông tin: \"If you detect a fire, call emergency, 114. Press the fire alarm, alert other guests, and exit the building\" (Nếu bạn phát hiện có cháy, hãy gọi số khẩn cấp 114. Nhấn chuông báo cháy, cảnh báo những khách khác và rời khỏi tòa nhà). => Chọn A. alert /əˈlɝːt/ (v): cảnh báo = notify /ˈnoʊ.t̬ə.faɪ/ (v): thông báo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. According to the passage, which of the following statements is TRUE?"
+  },
+  {
+   "t": "A.\nYou should leave the building only if you see a fire.\nB.\nIf there is smoke in your room, you should stand up and look for fresh air.\nC.\nYou should call the hotel staff if it is not safe to leave your room.\nD.\nYou must break a window to escape from a fire.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 4. Theo đoạn văn, câu nào sau đây là ĐÚNG?"
+  },
+  {
+   "t": "A. Bạn chỉ nên rời khỏi tòa nhà nếu bạn nhìn thấy lửa. => Sai. Không cần phải thấy lửa mới rời khỏi tòa nhà. Nếu nghe thấy chuông báo cháy hoặc phát hiện khói, bạn cũng nên nhanh chóng sơ tán."
+  },
+  {
+   "t": "B. Nếu có khói trong phòng, bạn nên đứng dậy và tìm không khí trong lành. => Sai. Căn cứ thông tin: \"If smoke already exists in your room, hold a wet towel over your mouth and stay low\" (Nếu có khói trong phòng, hãy che miệng bằng khăn ướt và cúi thấp). Khói bay lên cao, nên nếu đứng dậy, bạn sẽ dễ bị ngạt hơn."
+  },
+  {
+   "t": "C. Bạn nên gọi nhân viên khách sạn nếu không an toàn để rời khỏi phòng. => Đúng. Căn cứ thông tin: \"If it is not safe to leave your room, fill your bathtub and other containers with water. Block all openings, such as vents and under the door, with wet towels. This will prevent fumes from entering your room. Call the hotel staff, informing them of your location” (Nếu không an toàn để rời khỏi phòng, hãy đổ đầy nước vào bồn tắm và các vật chứa khác. Chặn tất cả các khe hở, như lỗ thông hơi và khe cửa, bằng khăn ướt. Điều này sẽ ngăn khói xâm nhập vào phòng của bạn. Gọi nhân viên khách sạn và thông báo vị trí của bạn)."
+  },
+  {
+   "t": "D. Bạn phải đập vỡ cửa sổ để thoát khỏi đám cháy. => Sai. Căn cứ thông tin: \"Do not break any windows unless absolutely necessary. This will only worsen the situation\" (Không đập vỡ cửa sổ trừ khi thực sự cần thiết, vì điều này có thể làm tình hình trở nên tồi tệ hơn). => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. What can be inferred from the passage?"
+  },
+  {
+   "t": "A.\nIt is safe to break windows during a fire.\nB.\nStaying low to the ground can help you avoid smoke.\nC.\nThe emergency number to call in case of fire is 1999.\nD.\nPeople should wait for help instead of taking action.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi suy luận/ 5. Điều gì có thể suy ra từ đoạn văn?"
+  },
+  {
+   "t": "A. Đập vỡ cửa sổ trong đám cháy là an toàn. => Sai. Căn cứ thông tin: \"Do not break any windows unless absolutely necessary. This will only worsen the situation\" (Không đập vỡ cửa sổ trừ khi thực sự cần thiết, vì điều này có thể làm tình hình trở nên tồi tệ hơn)."
+  },
+  {
+   "t": "B. Nằm sát mặt đất có thể giúp bạn tránh khỏi khói. => Đúng. Căn cứ thông tin: \"If smoke already exists in your room, hold a wet towel over your mouth and stay low\" (Nếu trong phòng đã có khói, hãy dùng khăn ướt che miệng và giữ tư thế thấp để tránh hít phải khói độc)."
+  },
+  {
+   "t": "C. Số điện thoại khẩn cấp cần gọi khi có cháy là 1999. => Sai. Căn cứ thông tin: \"Notify in-house personnel by dialling 1999 and the Fire Department at 114\" (Thông báo cho nhân viên khách sạn bằng cách gọi 1999 và liên hệ với Sở Cứu Hỏa qua số 114). Số điện thoại khẩn cấp chính xác là 114."
+  },
+  {
+   "t": "D. Mọi người nên chờ được cứu thay vì hành động. => Sai. Đoạn văn hướng dẫn nhiều biện pháp chủ động như báo động, thoát khỏi phòng nếu có thể, chặn khói, gọi nhân viên khách sạn... Do đó, mọi người cần chủ động bảo vệ bản thân thay vì chỉ chờ giúp đỡ. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 56"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,430 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116544,
+ "lesson_name": "[TOPIC 8-TOURISM] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116544",
+ "captured_at": "2026-12-08T11:44:31.176Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Write the correct word or phrase based on the definition. The first letter is given."
+  },
+  {
+   "t": "1. A place where people travel to for a holiday. → d__________"
+  },
+  {
+   "t": "destination"
+  },
+  {
+   "t": "Đáp án destination"
+  },
+  {
+   "t": "ID [1184364]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Nơi mà mọi người đến du lịch cho một kỳ nghỉ."
+  },
+  {
+   "t": "-> destination /ˌdestɪˈneɪʃn/ (n) điểm đến"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. A person who travels to different places for sightseeing, or relaxation. → t__________"
+  },
+  {
+   "t": "tourist"
+  },
+  {
+   "t": "Đáp án tourist"
+  },
+  {
+   "t": "ID [1184365]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Một người đi du lịch đến những nơi khác nhau để ngắm cảnh hoặc thư giãn."
+  },
+  {
+   "t": "-> tourist /ˈtʊrɪst/ (n) khách du lịch"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. A detailed plan that shows where you will go during a trip. → i__________"
+  },
+  {
+   "t": "itinerary"
+  },
+  {
+   "t": "Đáp án itinerary"
+  },
+  {
+   "t": "ID [1184366]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Một kế hoạch chi tiết cho biết bạn sẽ đi đâu trong suốt chuyến đi."
+  },
+  {
+   "t": "-> itinerary /aɪˈtɪnəreri/ (n) lịch trình"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The amount of money you have available to spend on a trip. → b__________"
+  },
+  {
+   "t": "budget"
+  },
+  {
+   "t": "Đáp án budget"
+  },
+  {
+   "t": "ID [1184367]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Số tiền bạn có sẵn để chi tiêu cho một chuyến đi."
+  },
+  {
+   "t": "-> budget /ˈbʌdʒɪt/ (n) ngân sách"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. A well-known place or building that is important in a particular area. → l__________"
+  },
+  {
+   "t": "landmark"
+  },
+  {
+   "t": "Đáp án landmark"
+  },
+  {
+   "t": "ID [1184368]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Một địa điểm hoặc tòa nhà nổi tiếng, quan trọng trong một khu vực cụ thể."
+  },
+  {
+   "t": "-> landmark /ˈlændmɑːrk/ (n) công trình, địa danh nổi tiếng"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. A place where tourists stay overnight, such as a hotel, or homestay. → a__________"
+  },
+  {
+   "t": "accommodation"
+  },
+  {
+   "t": "Đáp án accommodation"
+  },
+  {
+   "t": "ID [1184369]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Nơi khách du lịch ở lại qua đêm, chẳng hạn như khách sạn hoặc homestay."
+  },
+  {
+   "t": "-> accommodation /əˌkɑːməˈdeɪʃn/ (n) nơi ở"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. A type of holiday where everything is all included in one price. → p__________"
+  },
+  {
+   "t": "package holiday"
+  },
+  {
+   "t": "Đáp án package holiday"
+  },
+  {
+   "t": "ID [1184370]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Một loại hình kỳ nghỉ mà mọi thứ đều được bao gồm trong một mức giá."
+  },
+  {
+   "t": "-> package holiday /ˈpækɪdʒ hɑːlədeɪ/ (n) kỳ nghỉ trọn gói"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. The time of year when a place receives the highest number of tourists. → p__________"
+  },
+  {
+   "t": "peak season"
+  },
+  {
+   "t": "Đáp án peak season"
+  },
+  {
+   "t": "ID [1184371]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Thời điểm trong năm khi một nơi đón lượng khách du lịch cao nhất."
+  },
+  {
+   "t": "-> peak season /piːk ˈsiːzn / (n) mùa cao điểm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. The most important city of a country, where the government is usually located. → c_______"
+  },
+  {
+   "t": "capital"
+  },
+  {
+   "t": "Đáp án capital"
+  },
+  {
+   "t": "ID [1184372]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Thành phố quan trọng nhất của một quốc gia, nơi chính phủ thường đặt trụ sở."
+  },
+  {
+   "t": "-> capital /ˈkæpɪtl/ (n) thủ đô"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. A long underground passage built for roads, trains, or people to travel through. → t________"
+  },
+  {
+   "t": "tunnel"
+  },
+  {
+   "t": "Đáp án tunnel"
+  },
+  {
+   "t": "ID [1184373]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Một đường hầm dài dưới lòng đất được xây dựng cho đường bộ, tàu hỏa hoặc con người đi qua."
+  },
+  {
+   "t": "-> tunnel /ˈtʌnl/ (n) hầm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 8-TOURISM] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 destinatio...",
+   "r": "button"
+  },
+  {
+   "t": "2 tourist",
+   "r": "button"
+  },
+  {
+   "t": "3 itinerary",
+   "r": "button"
+  },
+  {
+   "t": "4 budget",
+   "r": "button"
+  },
+  {
+   "t": "5 landmark",
+   "r": "button"
+  },
+  {
+   "t": "6 accommodat...",
+   "r": "button"
+  },
+  {
+   "t": "7 package ho...",
+   "r": "button"
+  },
+  {
+   "t": "8 peak seaso...",
+   "r": "button"
+  },
+  {
+   "t": "9 capital",
+   "r": "button"
+  },
+  {
+   "t": "10 tunnel",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

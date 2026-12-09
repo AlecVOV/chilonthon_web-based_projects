@@ -1,0 +1,280 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705634,
+ "lesson_name": "Exercise 10: A new line of pastries - brownies",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340198,
+ "panel_name": "Exercise 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705634",
+ "captured_at": "2026-12-08T08:51:49.636Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "A NEW LINE OF PASTRIES - BROWNIES"
+  },
+  {
+   "t": "• Suitable (1) _____ every occasion • Made (2) _____ best quality ingredients • (3) _____ in five different tastes: original, cheese, blueberry, strawberry and pandan Enjoy our brownies in your (4) _____ time or formal occasion with your friends. Come to our store or call us for order. Lola Bakery, 67 Maple Street"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: A NEW LINE OF PASTRIES - BROWNIES • Suitable for every occasion • Made from best quality ingredients • Available in five different tastes: original, cheese, blueberry, strawberry and pandan Enjoy our brownies in your leisure time or formal occasion with your friends. Come to our store or call us for order. Lola Bakery, 67 Maple Street => Tạm dịch: MỘT DÒNG BÁNH MỚI - BROWNIES • Phù hợp cho mọi dịp • Được làm từ nguyên liệu chất lượng cao nhất • Có sẵn với năm hương vị khác nhau: nguyên bản, phô mai, việt quất, dâu tây và lá dứa Hãy thưởng thức brownies của chúng tôi trong thời gian thư giãn hoặc những dịp trang trọng cùng bạn bè. Hãy đến cửa hàng của chúng tôi hoặc gọi để đặt hàng. Lola Bakery, 67 Maple Street"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwith\nB.\nfor\nC.\non\nD.\nof",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. with: với"
+  },
+  {
+   "t": "B. for: cho"
+  },
+  {
+   "t": "C. on: trên"
+  },
+  {
+   "t": "D. of: của"
+  },
+  {
+   "t": "=> Ta có cấu trúc:"
+  },
+  {
+   "t": "suitable for /ˈsjuː.tə.bəl/ (adj): phù hợp cho"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Suitable for every occasion"
+  },
+  {
+   "t": "(Phù hợp cho mọi dịp)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nfrom\nB.\nby\nC.\nin\nD.\nout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- be made from: được làm từ (diễn tả nguyên liệu hoặc thành phần được sử dụng)"
+  },
+  {
+   "t": "- be made by: được làm bởi (thường chỉ hành động hoặc người thực hiện hành động)"
+  },
+  {
+   "t": "- be made in: được làm ở (dùng để chỉ nơi sản xuất)"
+  },
+  {
+   "t": "=> Do đó chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Made from the best quality ingredients."
+  },
+  {
+   "t": "(Làm từ nguyên liệu chất lượng tốt nhất)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nEmpty\nB.\nAvailable\nC.\nCovered\nD.\nTasted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Empty /ˈɛmpti/ (adj): trống rỗng"
+  },
+  {
+   "t": "B. Available /əˈveɪləbl/ (adj): có sẵn"
+  },
+  {
+   "t": "C. Covered /ˈkʌvəd/ (v): bao phủ"
+  },
+  {
+   "t": "D. Tasted /ˈteɪstɪd/ (v) nếm, thử"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Available in five different tastes: original, cheese, blueberry, strawberry, and pandan."
+  },
+  {
+   "t": "(Có sẵn với năm hương vị khác nhau: nguyên bản, phô mai, việt quất, dâu tây và lá dứa.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nfreedom\nB.\nleisure\nC.\nclosing\nD.\nfreely",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. freedom /ˈfriːdəm/ (n): tự do"
+  },
+  {
+   "t": "B. leisure /ˈleʒər/ (n): thời gian rảnh"
+  },
+  {
+   "t": "C. closing /ˈkləʊzɪŋ/ (n): sự đóng lại"
+  },
+  {
+   "t": "D. freely /ˈfriːli/ (adv): một cách tự do"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "leisure time /ˈleʒər taɪm/ (n): thời gian rảnh"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Enjoy our brownies in your leisure time or formal occasion with your friends."
+  },
+  {
+   "t": "(Hãy thưởng thức bánh brownie của chúng tôi trong thời gian rảnh rỗi hoặc dịp trang trọng cùng bạn bè.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 10: A new line of pastries - brownies"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,256 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706087,
+ "lesson_name": "Exercise 29: How to create a strong password",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706078,
+ "panel_name": "Excercise 26-30",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706087",
+ "captured_at": "2026-12-08T09:11:54.083Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "29. HOW TO CREATE A STRONG PASSWORD"
+  },
+  {
+   "t": "• A strong password should be (1) ______ least 12 characters long. • Include (2) ______ mix of upper and lowercase letters, numbers, and symbols. • Don't use personal information that could be easily (3) ______. • Avoid common words or phrases in your password. • And never share your password with (4) ______!"
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: HOW TO CREATE A STRONG PASSWORD • A strong password should be at least 12 characters long. • Include a mix of upper and lowercase letters, numbers, and symbols. • Don't use personal information that could be easily guessed. • Avoid common words or phrases in your password. • And never share your password with anyone! => Tạm dịch: CÁCH TẠO MẬT KHẨU MẠNH • Mật khẩu mạnh nên có ít nhất 12 ký tự. • Bao gồm sự kết hợp giữa chữ hoa và chữ thường, số và ký tự đặc biệt. • Không sử dụng thông tin cá nhân dễ bị đoán ra. • Tránh sử dụng các từ hoặc cụm từ thông dụng trong mật khẩu của bạn. • Và không bao giờ chia sẻ mật khẩu của bạn với bất kỳ ai!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nat\nB.\nfor\nC.\nin\nD.\nwith",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- at least /æt liːst/: ít nhất"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "A strong password should be at least 12 characters long"
+  },
+  {
+   "t": "(Một mật khẩu mạnh nên có độ dài ít nhất 12 ký tự.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- A: đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "- An: đi với danh từ số ít bắt đầu bằng nguyên âm"
+  },
+  {
+   "t": "- The: đi với các danh từ đã xác định, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "=> Chọn A vì \"a\" đi với danh từ số ít \"mix\" (hỗn hợp)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Include a mix of upper and lowercase letters, numbers, and symbols."
+  },
+  {
+   "t": "(Bao gồm một sự kết hợp của các chữ cái viết hoa và viết thường, các con số và ký hiệu.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nguess\nB.\nguessing\nC.\nguessed\nD.\nto guess",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc câu bị động với động từ khuyết thiếu:"
+  },
+  {
+   "t": "- Could be + P2: có thể bị làm gì"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Don't use personal information that could be easily guessed."
+  },
+  {
+   "t": "(Đừng sử dụng thông tin cá nhân mà có thể dễ dàng đoán ra.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nanyone\nB.\neveryone\nC.\nno one\nD.\nsomeone",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. anyone /ˈɛniwʌn/ (pronoun): bất kỳ ai"
+  },
+  {
+   "t": "B. everyone /ˈɛvrɪwʌn/ (pronoun): mọi người"
+  },
+  {
+   "t": "C. no one /noʊ wʌn/ (pronoun): không ai"
+  },
+  {
+   "t": "D. someone /ˈsʌmwʌn/ (pronoun): một ai đó"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "And never share your password with anyone!"
+  },
+  {
+   "t": "(Và không bao giờ chia sẻ mật khẩu của bạn với bất kỳ ai!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 29: How to create a strong password"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

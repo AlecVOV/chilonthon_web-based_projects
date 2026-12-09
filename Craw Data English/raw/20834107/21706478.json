@@ -1,0 +1,220 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706478,
+ "lesson_name": "Passage 1",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706456,
+ "panel_name": "Passage 1-5",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706478",
+ "captured_at": "2026-12-08T12:34:33.209Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Living in rural areas can be difficult for several reasons. First, there are (1) _____ job opportunities, making it harder for people to find work. Basic services like healthcare and education are also limited, (2) _____ residents often have to travel to nearby towns or cities for these necessities. However, many people find (3) ____ when living in rural areas. The peaceful surroundings and lack of urban noise create a calm, relaxing atmosphere. The air is fresher, and people are more connected to nature, with open spaces for farming, gardening, or simply enjoying outdoor activities. Life in rural areas (4) _____ to move at a slower pace, reducing stress and offering more time for personal connections. (5) _____ for their strong sense of community, people in rural communities are often helping each other out and forming deep, lasting friendships."
+  },
+  {
+   "t": "Hiện transcript",
+   "r": "button"
+  },
+  {
+   "t": "Question 1: Câu hỏi kiểm tra kiến thức về lượng từ. - Dấu hiệu: các lượng từ thường gặp như some, any, much, many, a lot of, little, few, ... - Cách tiếp cận: Xác định danh từ đằng sau là số ít, số nhiều hay không đếm được. Học sinh cần nhận ra “opportunities” là danh từ đếm được số nhiều, đồng thời ngữ cảnh mang nghĩa tiêu cực “không có nhiều cơ hội việc làm” Để cải thiện dạng này, học sinh cần phân biệt rõ few/a few đi với danh từ đếm được số nhiều, còn little/a little đi với danh từ không đếm được. Question 2: Câu hỏi kiểm tra kiến thức về liên từ chỉ quan hệ logic giữa hai mệnh đề. - Dấu hiệu: các liên từ thường gặp như because, so, however, but, although, therefore,... - Cách tiếp cận: Xác định mối quan hệ giữa hai vế câu. Vế trước nói rằng các dịch vụ cơ bản như y tế và giáo dục còn hạn chế, vế sau nêu kết quả là người dân phải di chuyển đến thị trấn hoặc thành phố gần đó để sử dụng các dịch vụ này, nên cần dùng liên từ chỉ kết quả so. Để cải thiện dạng này, học sinh cần luyện đọc cả hai vế câu và xác định quan hệ logic như nguyên nhân – kết quả, tương phản hay bổ sung trước khi chọn đáp án."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nfew\nB.\na few\nC.\nlittle\nD.\na little",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. First, there are (1) few job opportunities, making it harder for people to find work.  Xét các đáp án  A. few + danh từ đếm được số nhiều: rất ít, hầu như không có  B. a few + danh từ đếm được số nhiều: chỉ có một ít, một vài thôi nhưng vẫn đủ dùng => không phù hợp  C. little + danh từ không đếm được: rất ít, hầu như không có => không phù hợp D. a little + danh từ không đếm được: chỉ có một ít, một vài thôi nhưng vẫn đủ dùng => không phù hợp Tạm dịch: Đầu tiên, có rất ít cơ hội việc làm, khiến mọi người khó tìm việc hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nbecause\nB.\nso\nC.\nhowever\nD.\nbut",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. Basic services like healthcare and education are also limited, (2) so residents often have to travel to nearby towns or cities for these necessities. Xét các đáp án A. because: vì, bởi vì (chỉ nguyên nhân, lí do) => không phù hợp  B. so: nên, vì vậy (chỉ kết quả)  C. however: tuy nhiên => không phù hợp  D. but: nhưng (chỉ sự đối lập) => không phù hợp  Tạm dịch: Các dịch vụ cơ bản như chăm sóc sức khỏe và giáo dục cũng bị hạn chế, vì vậy người dân thường phải đi đến các thị trấn hoặc thành phố lân cận."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nit interesting\nB.\ninteresting it\nC.\nis it interesting\nD.\nit interest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3.  However, many people find it interesting when living in rural areas. The peaceful surroundings and lack of urban noise create a calm, relaxing atmosphere. Giải thích: - find + sth + adj: cảm thấy cái gì như thế nào  => Đáp án A là đáp án phù hợp  Tạm dịch: Tuy nhiên, nhiều người cảm thấy thú vị khi sống ở vùng nông thôn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\ntends\nB.\ndecides\nC.\nallows\nD.\nkeep",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Life in rural areas (4) tends to move at a slower pace, reducingstress and offering more time for personal connections. Xét các đáp án  A. tend + to V-inf: có xu hướng làm gì  B. decide + to V-inf: quyết định làm gì => không phù hợp  C. allow + O + to V-inf: cho phép ai làm gì => không phù hợp  D. keep + V-ing: tiếp tục làm gì => không phù hợp  Tạm dịch: Cuộc sống ở các khu vực nông thôn thường diễn ra chậm rãi hơn, giúp giảm căng thẳng và mang lại nhiều thời gian hơn cho các mối quan hệ cá nhân."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nKnowing\nB.\nKnow\nC.\nKnown\nD.\nKnew",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. (5) Known for their strong sense of community, people in rural communities are often helping each other out and forming deep,lasting friendships. Giải thích: - Rút gọn  mệnh đề trạng ngữ dạng bị động. Công thức: Mệnh đề bị động S + be + past participle Rút gọn mệnh đề bị động: Vp2/Having been + Vp2 Chủ ngữ của 2 mệnh đề trong câu là people in rural communities => ta lược bỏ chữ ngữ ở mệnh đề đầu. Vì mang nghĩa bị động nên động từ ở dạng Vp2 => đáp án C là đáp án phù hợp Tạm dịch: Được biết đến với tinh thần cộng đồng mạnh mẽ, người dân ở các vùng nông thôn thường giúp đỡ nhau và hình thành những tình bạn sâu sắc, bền chặt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 1"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/fbaf62c4-8c8d-4f20-9125-7ef29a3bffb7.jpg",
+   "visibleQ": null,
+   "afterNode": 55
+  }
+ ]
+}

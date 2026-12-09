@@ -1,0 +1,218 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706188,
+ "lesson_name": "Exercise 48: Have you been to a restaurant, café or snack bar in your area?",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706177,
+ "panel_name": "Exercise 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706188",
+ "captured_at": "2026-12-08T09:15:42.705Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Have you been to a restaurant, café or snack bar in your area?"
+  },
+  {
+   "t": "• (1) _____so, why not write a review for our 'Free Time' section, telling us what (2) _____ and whether you would recommend it to our students. • The three best reviews will receive a (3) _____ of €50."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Have you been to a restaurant, café or snack bar in your area? • If so, why not write a review for our 'Free Time' section, telling us what it is like and whether you would recommend it to our students. • The three best reviews will receive a prize of €50. => Tạm dịch: Bạn đã bao giờ đến nhà hàng, quán cà phê hay quán bar ở khu vực của bạn chưa? • Nếu vậy, tại sao bạn không viết một bài đánh giá cho chuyên mục \"Thời Gian Rảnh\" của chúng tôi, kể về trải nghiệm của bạn và cho biết liệu bạn có giới thiệu nó cho các bạn sinh viên của chúng tôi hay không? • Ba bài đánh giá tốt nhất sẽ nhận được giải thưởng trị giá 50€."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nEven\nB.\nIf\nC.\nLike\nD.\nThat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. even (thậm chí): không phù hợp vì không chỉ điều kiện"
+  },
+  {
+   "t": "B. If (nếu): dùng để đưa ra một điều kiện hoặc giả định"
+  },
+  {
+   "t": "C. like (giống như): không phù hợp với ý nghĩa câu"
+  },
+  {
+   "t": "D. that (rằng): không hợp lý trong cấu trúc này"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "If so, why not write a review for our 'Free Time' section"
+  },
+  {
+   "t": "(Nếu vậy, tại sao không viết một bài đánh giá cho mục 'Thời gian rảnh rỗi' của chúng tôi)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nit is like\nB.\nis it like\nC.\ndoes it like\nD.\nit likes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. it is like: nó như thế nào (phù hợp vì câu này không cần trợ động từ)"
+  },
+  {
+   "t": "B. is it like: sai (không được đảo trợ động từ vì không phải câu hỏi)"
+  },
+  {
+   "t": "C. does it like: sai (không được đảo trợ động từ vì không phải câu hỏi)"
+  },
+  {
+   "t": "D. it likes: sai nghĩa (không dịch là thích)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "\".... telling us what it is like and whether you would recommend it to our students.\""
+  },
+  {
+   "t": "(... hãy kể cho chúng tôi về nó như thế nào và liệu bạn có muốn giới thiệu nó cho các sinh viên của chúng tôi không.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nmoney\nB.\nfine\nC.\ncost\nD.\nprize",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. money /ˈmʌni/ (n): tiền (là một khái niệm chung và không cụ thể như \"prize\" trong trường hợp này)"
+  },
+  {
+   "t": "B. fine /faɪn/ (n): tiền phạt"
+  },
+  {
+   "t": "C. cost /kɒst/ (n): chi phí, giá cả"
+  },
+  {
+   "t": "D. prize /praɪz/ (n): giải thưởng, phần thưởng"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The three best reviews will receive a prize of €50."
+  },
+  {
+   "t": "(Ba bài đánh giá tốt nhất sẽ nhận được một phần thưởng trị giá 50 euro.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 48: Have you been to a restaurant, café or snack bar in your area?"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

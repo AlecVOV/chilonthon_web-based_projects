@@ -1,0 +1,223 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706562,
+ "lesson_name": "Passage 10",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706508,
+ "panel_name": "Passage 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706562",
+ "captured_at": "2026-12-08T09:41:47.762Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "The ancient Greeks, the Egyptians, and the Romans all used various kinds of cosmetics. (1) _____ they have been used all throughout history, not all of them have been safe. In fact, some of them have been quite dangerous to people. (2) _____, when Elizabeth I was queen in (3) _____ late 1500s, some rather dangerous cosmetics were also being used by women in England. In particular, women were using special hair dye made with lead and sulphur. The dye (4) _____ to give people red hair, the same color as the queen’s hair, but over time, the dye made people’s hair fall out. Finally, women (5) _____ this dye ended up bald, like the queen, and had to wear wigs."
+  },
+  {
+   "t": "Hiện transcript",
+   "r": "button"
+  },
+  {
+   "t": "Question 2: Câu hỏi kiểm tra kiến thức về từ nối. - Dấu hiệu: 4 phương án đều là từ nối. Đằng sau chỗ trống là dấu , ngăn cách với mệnh đề chính. - Cách tiếp cận: Đọc kĩ thông tin phía sau có liên hệ thế nào với ý phía trước “some of them have been quite dangerous”. Để cải thiện dạng này, học sinh cần xác định chức năng của câu sau: đưa ví dụ, nêu kết quả, giải thích hay tạo sự đối lập với câu trước. Question 3: Câu hỏi kiểm tra kiến thức về mạo từ. - Dấu hiệu: sau chỗ trống là cụm thời gian late 1500s và đáp án có a, an, the, Ø. - Cách tiếp cận: Khi nói về một thập kỷ, thế kỷ hoặc giai đoạn thời gian xác định, ta thường dùng the. Để cải thiện dạng này, học sinh cần ghi nhớ các cụm thời gian phổ biến như the 1990s, the early 2000s, the late 1500s, the 21st century."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nBecause\nB.\nIn spite of\nC.\nWhen\nD.\nAlthough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "(1) Although they have been used all throughout history, not all of them have been safe. Xét các đáp án: A. Because + S + V: bởi vì => không phù hợp  B. In spite of + N/V-ing: mặc dù => không phù hợp C. When: khi => không phù hợp  D. Although + S + V: mặc dù  Tạm dịch: Mặc dù mỹ phẩm đã được sử dụng xuyên suốt lịch sử, không phải tất cả đều an toàn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nFor example\nB.\nConsequently\nC.\nTherefore\nD.\nHowever",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. In fact, some of them have been quite dangerous to people. (2) For example, when Elizabeth I was queen.. Xét các đáp án: A. For example: Ví dụ như  B. Consequently: Do đó, vì vậy => không phù hợp ngữ cảnh  C. Therefore: Do đó, vì vậy => không phù hợp ngữ cảnh  D. However: Tuy nhiên => không phù hợp ngữ cảnh  Tạm dịch: Trên thực tế, một số loại mỹ phẩm đã rất nguy hiểm đối với con người. Ví dụ, khi Elizabeth I là nữ hoàng"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. ...when Elizabeth I was queen in (3) the late 1500s... Giải thích: - Khi năm, thường là tròn chục, và có đuôi ‘s’ thì chúng ta hiểu đó là trong thập niên đó và trước nó sẽ đi với mạo từ \"the\" => in the late 1500s: vào cuối những năm 1500  Tạm dịch: ...khi Elizabeth I là nữ hoàng vào cuối những năm 1500..."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\ndesigned\nB.\nhad designed\nC.\nwas designed\nD.\ndesigns",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "The dye (4) was designed to give people red hair, the same color as the queen’s hair, but over time, the dye made people’s hair fall out. Giải thích: - Dạng bị động thì quá khứ đơn: was/were + V3/V-ed Tạm dịch: Thuốc nhuộm này được thiết kế để làm tóc mọi người có màu đỏ, cùng màu với tóc của nữ hoàng, nhưng theo thời gian, thuốc nhuộm này đã khiến tóc của họ rụng dần."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nused\nB.\nusing\nC.\nuses\nD.\nuse",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. Finally, women (5) using this dye ended up bald, like the queen,and had to wear wigs. Giải thích: - Rút gọn mệnh đề quan hệ mang nghĩa chủ động => ta bỏ đại từ quan hệ , chuyển động từ thành V-ing khi rút gọn  Tạm dịch: Cuối cùng, những phụ nữ sử dụng thuốc nhuộm này đều bị hói giống như nữ hoàng và buộc phải đội tóc giả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 10"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/dd266d07-6f28-4844-ab00-d98e811ce4aa.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 55
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705568,
+ "lesson_name": "Exercise 3: Computer club",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340195,
+ "panel_name": "Exercise 1-5",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705568",
+ "captured_at": "2026-12-08T08:19:41.825Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "COMPUTER CLUB"
+  },
+  {
+   "t": "Do you like computers? Are you (1) _____ in programming? Then welcome to our computer club! We gather (2) _____ Monday in the computer lab after school from 3.30 to 5.30 We do programming, learn how to use software, and (3) _____ games online, too. It’s great fun! Don’t wait! Come to our club or visit our website for more (4) _____ ."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Do you like computers? Are you interested in programming? Then welcome to our computer club! We gather every Monday in the computer lab after school from 3.30 to 5.30 We do programming, learn how to use software, and play games online, too. It’s great fun! Don’t wait! Come to our club or visit our website for more information. => Tạm dịch: Bạn có thích máy tính không? Bạn có quan tâm đến lập trình không? Vậy thì chào mừng bạn đến với câu lạc bộ máy tính của chúng tôi! Chúng tôi gặp nhau vào mỗi thứ Hai tại phòng máy tính sau giờ học từ 3:30 đến 5:30. Chúng tôi lập trình, học cách sử dụng phần mềm, và cũng chơi game online nữa. Thật là vui! Đừng chờ đợi nữa! Hãy đến câu lạc bộ của chúng tôi hoặc truy cập trang web của chúng tôi để biết thêm thông tin."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nkeen\nB.\nfond\nC.\ninterested\nD.\nlove",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. keen /kiːn/ (adj): say mê, hứng thú (Cấu trúc: be keen on sth)"
+  },
+  {
+   "t": "B. fond /fɒnd/ (adj): thích (Cấu trúc: be fond of sth)"
+  },
+  {
+   "t": "C. interested /ˈɪntrəstɪd/ (adj): quan tâm, thích thú (Cấu trúc: be interested in sth)"
+  },
+  {
+   "t": "D. love /lʌv/ (v): yêu thích"
+  },
+  {
+   "t": "=> Chọn C vì đi được với giới từ in"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Do you like computers? Are you interested in programming?"
+  },
+  {
+   "t": "(Bạn có thích máy tính không? Bạn có quan tâm đến lập trình không?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nall\nB.\none\nC.\nsome\nD.\nevery",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. all /ɔːl/: tất cả (Đi với danh từ số nhiều)"
+  },
+  {
+   "t": "B. one /wʌn/: một (Đi với danh từ số ít => không chọn và sai về nghĩa)"
+  },
+  {
+   "t": "C. some /sʌm/: một vài (Đi với danh từ điếm được số nhiều hoặc danh từ không đếm được)"
+  },
+  {
+   "t": "D. every /ˈɛvri/: mỗi (Đi với danh từ số ít)"
+  },
+  {
+   "t": "=> Chọn D vì Monday là danh từ số ít"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We gather every Monday in the computer lab after school from 3.30 to 5.30."
+  },
+  {
+   "t": "(Chúng tôi gặp nhau vào mỗi thứ Hai trong phòng máy tính sau giờ học từ 3:30 đến 5:30.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nplaying\nB.\nplays\nC.\nplay\nD.\nplayed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc song hành:"
+  },
+  {
+   "t": "\"do\" và \"learn\" là động từ dạng nguyên thể => Động từ phía sau cũng chia nguyên thể"
+  },
+  {
+   "t": "=> Vo, Vo, and Vo"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We do programming, learn how to use software, and play games online, too. It’s great fun!"
+  },
+  {
+   "t": "(Chúng tôi lập trình, học cách sử dụng phần mềm, và cũng chơi game online nữa. Thật là vui!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\ninformed\nB.\ninformative\nC.\ninformation\nD.\ninform",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. informed /ɪnˈfɔːmd/: đã được thông báo"
+  },
+  {
+   "t": "B. informative /ɪnˈfɔːmətɪv/ (adj) cung cấp nhiều thông tin"
+  },
+  {
+   "t": "C. information /ˌɪn.fəˈmeɪ.ʃən/ (n): thông tin"
+  },
+  {
+   "t": "D. inform /ɪnˈfɔːm/ (v): thông báo"
+  },
+  {
+   "t": "=> Ta cần một danh từ vì đứng sau lượng từ more"
+  },
+  {
+   "t": "Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Don’t wait! Come to our club or visit our website for more information."
+  },
+  {
+   "t": "(Đừng chờ đợi! Hãy đến câu lạc bộ của chúng tôi hoặc truy cập trang web của chúng tôi để biết thêm thông tin.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3: Computer club"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

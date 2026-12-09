@@ -1,0 +1,250 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706049,
+ "lesson_name": "Exercise 19: Youth summer camp",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706026,
+ "panel_name": "Exercise 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706049",
+ "captured_at": "2026-12-08T09:11:12.593Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "YOUTH SUMMER CAMP"
+  },
+  {
+   "t": "Get ready for fun and (1) ____ outdoor activities! Your kids will have a chance to make (2) ____ own art and crafts, pottery, and more. Snacks, lunch boxes, and a camp T-shirt (3) _____. Receive an additional discount for each friend you refer who signs (4) _____ for the camp! Tickets are sold from 21st, May"
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: YOUTH SUMMER CAMP Get ready for fun and creative outdoor activities! Your kids will have a chance to make their own art and crafts, pottery, and more. Snacks, lunch boxes, and a camp T-shirt are included. Receive an additional discount for each friend you refer who signs up for the camp! Tickets are sold from 21st, May => Tạm dịch: CÁM TRẠI MÙA HÈ DÀNH CHO THANH THIẾU NIÊN Hãy chuẩn bị cho những hoạt động ngoài trời vui nhộn và sáng tạo! Con bạn sẽ có cơ hội tự tay làm các sản phẩm nghệ thuật và thủ công, gốm sứ, và nhiều hoạt động khác. Bữa ăn nhẹ, hộp cơm trưa và áo thun cắm trại đều đã bao gồm. Nhận thêm chiết khấu cho mỗi người bạn mà bạn giới thiệu và đăng ký tham gia cắm trại! Vé sẽ được bán từ ngày 21 tháng 5."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ncreative\nB.\ncreated\nC.\ncreation\nD.\ncreativity",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. creative /kriːˈeɪtɪv/ (adj) sáng tạo"
+  },
+  {
+   "t": "B. created /kriːˈeɪtɪd/ (v) được tạo ra (ở dạng quá khứ phân từ)"
+  },
+  {
+   "t": "C. creation /kriːˈeɪʃən/ (n) sự tạo ra"
+  },
+  {
+   "t": "D. creativity /ˌkriːeɪˈtɪvɪti/ (n) tính sáng tạo"
+  },
+  {
+   "t": "=> Chọn A vì vị trí cần điền là một tính từ vì đứng trước danh từ \"outdoor activities\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Get ready for fun and creative outdoor activities!"
+  },
+  {
+   "t": "(Người tham gia sẵn sàng cho các hoạt động ngoài trời vui nhộn và sáng tạo!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nthem\nB.\nthemselves\nC.\ntheirs\nD.\ntheir",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án: A. them: tân ngữ B. themselves: đại từ phản thân C. theirs: đại từ sở hữu D. their: tính từ sở hữu => Chọn D vì vị trí cần điền tính từ sở hữu vì đứng trước cụm danh từ => Tạm dịch: Your kids will have a chance to make their own art and crafts, pottery, and more. (Các con bạn sẽ có cơ hội tự làm các sản phẩm nghệ thuật và thủ công, gốm sứ của họ, và nhiều hơn nữa.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nincludes\nB.\nare including\nC.\nare included\nD.\nincluded",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. includes /ɪnˈkluːdz/: sai vì \"includes\" dùng cho chủ ngữ số ít, nhưng ở đây chủ ngữ là số nhiều"
+  },
+  {
+   "t": "B. are including /ɑːr ɪnˈkluːdɪŋ/: sai vì \"are including\" là dạng tiếp diễn, không phù hợp trong câu này"
+  },
+  {
+   "t": "C. are included /ɑːr ɪnˈkluːdɪd/: đúng, dùng thì hiện tại bị động, diễn tả rằng những món đồ này được bao gồm trong gói dịch vụ"
+  },
+  {
+   "t": "D. included /ɪnˈkluːdɪd/: sai vì thiếu động từ \"are\" trợ giúp, không thể đứng một mình trong câu"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Snacks, lunch boxes, and a camp T-shirt are included."
+  },
+  {
+   "t": "(Đồ ăn nhẹ, hộp cơm trưa và áo thun trại được bao gồm.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\ndown\nB.\nup\nC.\nout\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- Sign up /saɪn ʌp/: đăng ký tham gia"
+  },
+  {
+   "t": "- Sign out /saɪn aʊt/: đăng xuất"
+  },
+  {
+   "t": "- Sign on /saɪn ɒn/: tham gia hoặc bắt đầu công việc"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Receive an additional discount for each friend you refer who signs up for the camp!"
+  },
+  {
+   "t": "(Nhận thêm chiết khấu cho mỗi người bạn mà bạn giới thiệu đăng ký tham gia trại!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 19: Youth summer camp"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

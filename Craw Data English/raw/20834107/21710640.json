@@ -1,0 +1,285 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710640,
+ "lesson_name": "Passage 65",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709597,
+ "panel_name": "Passage 61-65",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710640",
+ "captured_at": "2026-12-08T10:41:13.473Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Passage 65"
+  },
+  {
+   "t": "Education in Vietnam is very important for children. The Vietnamese government believes that education helps people get better jobs and improve their lives. There are four main levels of education: primary, secondary, high school and higher education. Primary education lasts for five years, and all children must go to school during this time. In primary school, students learn basic subjects like math, Vietnamese language, and science. After primary school, students go to secondary school for four years. In secondary school, they study more subjects and can choose some electives based on their interests. Many schools in cities have good facilities and qualified teachers. However, some children in rural areas have problems. They may not have enough schools, teachers, or learning materials. The government is trying to help by building more schools and training more teachers in these areas. Education in Vietnam is getting better, but there is still work to do. By improving education, the country hopes to help children learn and grow, so they can have a bright future."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Giáo dục ở Việt Nam rất quan trọng đối với trẻ em. Chính phủ Việt Nam tin rằng giáo dục giúp người dân có công việc tốt hơn và cải thiện cuộc sống của họ. Có bốn cấp học chính: tiểu học, trung học cơ sở, trung học phổ thông và giáo dục đại học."
+  },
+  {
+   "t": "Giáo dục tiểu học kéo dài trong 5 năm, và tất cả trẻ em đều bắt buộc phải đi học trong thời gian này. Ở trường tiểu học, học sinh học các môn cơ bản như toán, tiếng Việt và khoa học. Sau tiểu học, học sinh học tiếp 4 năm trung học cơ sở. Ở cấp học này, các em được học nhiều môn hơn và có thể chọn một số môn tự chọn theo sở thích của mình."
+  },
+  {
+   "t": "Nhiều trường ở thành phố có cơ sở vật chất tốt và giáo viên có trình độ. Tuy nhiên, một số trẻ em ở vùng nông thôn gặp khó khăn. Các em có thể không có đủ trường học, giáo viên hoặc tài liệu học tập. Chính phủ đang cố gắng khắc phục bằng cách xây dựng thêm trường học và đào tạo nhiều giáo viên hơn ở những khu vực này."
+  },
+  {
+   "t": "Giáo dục ở Việt Nam đang dần được cải thiện, nhưng vẫn cần nhiều nỗ lực hơn. Bằng cách nâng cao chất lượng giáo dục, đất nước hy vọng có thể giúp trẻ em học tập và phát triển, từ đó có một tương lai tươi sáng."
+  },
+  {
+   "t": "1. How long does primary education last in Vietnam?"
+  },
+  {
+   "t": "A.\nThree years\nB.\nFive years\nC.\nSeven years\nD.\nTen years",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 1. Giáo dục tiểu học ở Việt Nam kéo dài bao lâu?"
+  },
+  {
+   "t": "A. Ba năm"
+  },
+  {
+   "t": "B. Năm năm"
+  },
+  {
+   "t": "C. Bảy năm"
+  },
+  {
+   "t": "D. Mười năm Căn cứ thông tin: \"Primary education lasts for five years, and all children must go to school during this time\" (Giáo dục tiểu học kéo dài trong năm năm, và tất cả trẻ em đều bắt buộc phải đi học trong thời gian này). => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. What problems do children in rural areas face regarding education?"
+  },
+  {
+   "t": "A.\nToo many teachers\nB.\nNot enough schools and materials\nC.\nToo much homework\nD.\nNo need for school",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Trẻ em ở khu vực nông thôn gặp phải những vấn đề gì liên quan đến giáo dục?"
+  },
+  {
+   "t": "A. Quá nhiều giáo viên"
+  },
+  {
+   "t": "B. Không đủ trường học và tài liệu học tập"
+  },
+  {
+   "t": "C. Quá nhiều bài tập về nhà"
+  },
+  {
+   "t": "D. Không cần đến trường Căn cứ thông tin: \"However, some children in rural areas have problems. They may not have enough schools, teachers, or learning materials\" (Tuy nhiên, một số trẻ em ở khu vực nông thôn gặp phải vấn đề. Chúng có thể không có đủ trường học, giáo viên hoặc tài liệu học tập). => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The word \"qualified\" is closest in meaning to ________."
+  },
+  {
+   "t": "A.\nexperienced\nB.\nuntrained\nC.\naverage\nD.\nyoung",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 3. Từ \"qualified\" có nghĩa gần nhất với ________."
+  },
+  {
+   "t": "A. experienced /ɪkˈspɪr.i.ənst/ (adj): có kinh nghiệm"
+  },
+  {
+   "t": "B. untrained /ʌnˈtreɪnd/ (adj): chưa qua đào tạo"
+  },
+  {
+   "t": "C. average /ˈæv.ɚ.ɪdʒ/ (adj): trung bình"
+  },
+  {
+   "t": "D. young /jʌŋ/ (adj): trẻ Căn cứ thông tin: \"Many schools in cities have good facilities and qualified teachers\" (Nhiều trường học ở thành phố có cơ sở vật chất tốt và giáo viên có trình độ). => Chọn A. qualified /ˈkwɑː.lə.faɪd/ (adj): có trình độ, có chuyên môn = experienced /ɪkˈspɪr.i.ənst/ (adj): có kinh nghiệm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. What does the writer imply in the underlined sentence?"
+  },
+  {
+   "t": "A.\nThe country believes that education alone will solve all problems.\nB.\nImproving education is important for the development of children and the nation.\nC.\nChildren do not need to study hard to have a bright future.\nD.\nOnly children in cities will benefit from education improvements.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi suy luận/ 4. Người viết muốn ngụ ý điều gì trong câu được gạch chân?"
+  },
+  {
+   "t": "A. Đất nước tin rằng chỉ giáo dục mới giải quyết được tất cả các vấn đề."
+  },
+  {
+   "t": "B. Cải thiện giáo dục là quan trọng đối với sự phát triển của trẻ em và đất nước."
+  },
+  {
+   "t": "C. Trẻ em không cần học tập chăm chỉ để có một tương lai tươi sáng."
+  },
+  {
+   "t": "D. Chỉ trẻ em ở thành phố mới hưởng lợi từ những cải thiện trong giáo dục. Căn cứ thông tin: \"By improving education, the country hopes to help children learn and grow, so they can have a bright future\" (Bằng cách cải thiện giáo dục, đất nước hy vọng giúp trẻ em học tập và phát triển để có một tương lai tươi sáng). => Nhấn mạnh tầm quan trọng của giáo dục đối với sự phát triển của trẻ em và cả đất nước. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. What can be inferred from the passage about education in rural areas of Vietnam?"
+  },
+  {
+   "t": "A.\nChildren in rural areas have the same educational opportunities as those in cities.\nB.\nThe government is taking steps to improve education in rural areas.\nC.\nAll schools in Vietnam have excellent facilities.\nD.\nThere are no schools in rural areas of Vietnam.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi suy luận/ 5. Có thể suy ra điều gì từ đoạn văn về giáo dục ở vùng nông thôn Việt Nam?"
+  },
+  {
+   "t": "A. Trẻ em ở vùng nông thôn có cơ hội giáo dục giống như trẻ em ở thành phố."
+  },
+  {
+   "t": "B. Chính phủ đang thực hiện các biện pháp để cải thiện giáo dục ở vùng nông thôn. C. Tất cả các trường học ở Việt Nam đều có cơ sở vật chất tuyệt vời."
+  },
+  {
+   "t": "D. Không có trường học nào ở vùng nông thôn Việt Nam."
+  },
+  {
+   "t": "Căn cứ thông tin: \"However, some children in rural areas have problems. They may not have enough schools, teachers, or learning materials. The government is trying to help by building more schools and training more teachers in these areas\" (Tuy nhiên, một số trẻ em ở vùng nông thôn gặp vấn đề. Chúng có thể không có đủ trường học, giáo viên hoặc tài liệu học tập. Chính phủ đang cố gắng giúp đỡ bằng cách xây dựng thêm trường học và đào tạo nhiều giáo viên hơn ở những khu vực này). => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 65"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

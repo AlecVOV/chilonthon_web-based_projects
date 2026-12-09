@@ -1,0 +1,211 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710637,
+ "lesson_name": "Passage 64",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709597,
+ "panel_name": "Passage 61-65",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710637",
+ "captured_at": "2026-12-08T10:40:58.317Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Air pollution is a serious problem in many cities. Motor vehicles, factories and other sources create so much air pollution that it may hang in the air like dirty fog. Air pollution threatens the health of the people who live in cities. City wastes cause water pollution when it is poured into the waterways. These wastes kill fish and make some areas unfit for swimming. In addition, many large cities have difficulties in disposing of their garbage. The amount of garbage grows each year, but places to put it are quickly filling up. Citizens, governments, industries, scientists, and businesspeople must work together in different ways to gradually reduce pollution. For example, most cities have introduced recycling programs, which cut down on garbage and the space needed to store it. Residents separate recyclable products from their garbage, and city governments provide drop-off cities or pick up the products from homes."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Ô nhiễm không khí là một vấn đề nghiêm trọng ở nhiều thành phố. Các phương tiện giao thông, nhà máy và các nguồn khác tạo ra quá nhiều ô nhiễm không khí đến mức nó có thể lơ lửng trong không khí như một lớp sương mù bẩn. Ô nhiễm không khí đe dọa sức khỏe của những người sống trong thành phố."
+  },
+  {
+   "t": "Rác thải từ thành phố gây ô nhiễm nước khi bị đổ vào các tuyến đường thủy. Những chất thải này giết chết cá và làm cho một số khu vực không thể bơi lội được. Ngoài ra, nhiều thành phố lớn gặp khó khăn trong việc xử lý rác thải. Lượng rác thải tăng lên mỗi năm, nhưng những nơi để chứa rác đang nhanh chóng bị lấp đầy."
+  },
+  {
+   "t": "Người dân, chính phủ, các ngành công nghiệp, nhà khoa học và doanh nhân phải hợp tác theo nhiều cách khác nhau để dần dần giảm ô nhiễm. Ví dụ, hầu hết các thành phố đã triển khai các chương trình tái chế, giúp giảm lượng rác thải và không gian cần thiết để lưu trữ chúng. Cư dân phân loại các sản phẩm có thể tái chế khỏi rác thải của họ, và chính quyền thành phố cung cấp các điểm thu gom hoặc thu gom trực tiếp từ nhà dân."
+  },
+  {
+   "t": "1. What is the main idea of the passage?"
+  },
+  {
+   "t": "A.\nAir pollution is a serious problem in all cities.\nB.\nAir pollution is a serious problem in countries.\nC.\nAir pollution is a serious problem in many cities.\nD.\nAir pollution is a serious problem with the governments.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ 1. Ý chính của đoạn văn là gì?"
+  },
+  {
+   "t": "A. Ô nhiễm không khí là một vấn đề nghiêm trọng ở tất cả các thành phố."
+  },
+  {
+   "t": "B. Ô nhiễm không khí là một vấn đề nghiêm trọng ở các quốc gia."
+  },
+  {
+   "t": "C. Ô nhiễm không khí là một vấn đề nghiêm trọng ở nhiều thành phố."
+  },
+  {
+   "t": "D. Ô nhiễm không khí là một vấn đề nghiêm trọng đối với các chính phủ. Căn cứ thông tin: \"Air pollution is a serious problem in many cities\" (Ô nhiễm không khí là một vấn đề nghiêm trọng ở nhiều thành phố). => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. According to the passage, city wastes cause ________."
+  },
+  {
+   "t": "A.\nair pollution\nB.\nwater pollution\nC.\nsoil pollution\nD.\nnoise pollution",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Theo đoạn văn, rác thải đô thị gây ra ________."
+  },
+  {
+   "t": "A. ô nhiễm không khí"
+  },
+  {
+   "t": "B. ô nhiễm nước"
+  },
+  {
+   "t": "C. ô nhiễm đất"
+  },
+  {
+   "t": "D. ô nhiễm tiếng ồn Căn cứ thông tin: \"City wastes cause water pollution when it is poured into the waterways\" (Rác thải đô thị gây ô nhiễm nước khi nó bị đổ vào các tuyến đường thủy) => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. What does the word \"it\" in the passage refer to?"
+  },
+  {
+   "t": "A.\ngarbage\nB.\npollution\nC.\nwater\nD.\nproblem",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về đại từ/ 3. Đại từ \"it\" trong đoạn văn đề cập tới điều gì? A. rác thải B. sự ô nhiễm C. nước D. vấn đề Căn cứ thông tin: \"The amount of garbage grows each year, but places to put it are quickly filling up\" (Lượng rác thải tăng lên mỗi năm, nhưng những nơi để chứa rác đang nhanh chóng bị lấp đầy). => Từ \"it\" ở đây thay thế cho \"the amount of garbage\" (lượng rác thải) vì câu đang nói về việc rác thải ngày càng nhiều và không còn chỗ để chứa. => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The word \"separate\" is closest in meaning to ________."
+  },
+  {
+   "t": "A.\ncombine\nB.\nsort\nC.\nmix\nD.\ncollect",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 4. Từ \"separate\" gần nghĩa nhất với từ nào sau đây? A. combine /kəmˈbaɪn/ (v): kết hợp B. sort /sɔːrt/ (v): phân loại C. mix /mɪks/ (v): trộn, kết hợp D. collect /kəˈlekt/ (v): thu thập Căn cứ thông tin: \"Residents separate recyclable products from their garbage, and city governments provide drop-off cities or pick up the products from homes\" (Cư dân phân loại các sản phẩm có thể tái chế khỏi rác thải của họ, và chính quyền thành phố cung cấp các điểm thu gom hoặc thu gom trực tiếp từ nhà dân). => Chọn B. separate /ˈsep.ɚ.ət/ (v): phân loại = sort /sɔːrt/ (v): phân loại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 64"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,725 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24117001,
+ "lesson_name": "[CD15-CCTK] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114544,
+ "group_name": "CHUYÊN ĐỀ 15: CÁC CẤU TRÚC KHÁC (OTHER COMMON STRUCTURES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24117001",
+ "captured_at": "2026-12-08T12:22:43.717Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 15,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 5. Circle the letter A, B, C or D to indicate the sentence that is closest in meaning to the original sentence in each of the following questions."
+  },
+  {
+   "t": "1. The coffee was so hot that I couldn't drink it."
+  },
+  {
+   "t": "A.\nThe coffee was too hot for me to drink.\nB.\nThe coffee was hot enough for me to drink.\nC.\nIt was such hot coffee that I could drink it.\nD.\nThe coffee was not hot enough for me to drink it.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187432]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> A. The coffee was too hot for me to drink."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: so + adj + that + S + V -> too + adj (+ for sb) + to V (quá... đến mức không thể làm gì)."
+  },
+  {
+   "t": "Tạm dịch: Cà phê quá nóng để tôi có thể uống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. I don't know what I should say to her at the party."
+  },
+  {
+   "t": "A.\nI don't know how to say to her at the party.\nB.\nI don't know what to say to her at the party.\nC.\nI don't know what saying to her at the party.\nD.\nI don't know who to say to her at the party.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187433]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> B. I don't know what to say to her at the party."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc rút gọn mệnh đề với từ để hỏi: Wh- + S + should + V -> Wh- + to V."
+  },
+  {
+   "t": "Tạm dịch: Tôi không biết nên nói điều gì với cô ấy ở buổi tiệc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. She spent two hours doing her English homework yesterday."
+  },
+  {
+   "t": "A.\nIt took her two hours doing her English homework yesterday.\nB.\nShe took two hours to do her English homework yesterday.\nC.\nIt took her two hours to do her English homework yesterday.\nD.\nIt spent her two hours to do her English homework yesterday.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187434]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> C. It took her two hours to do her English homework yesterday."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: spend + thời gian + V-ing = It takes/took + sb + thời gian + to V (tốn bao nhiêu thời gian của ai để làm gì)."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã mất hai giờ để làm bài tập tiếng Anh ngày hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The water is too cold for the children to swim in."
+  },
+  {
+   "t": "A.\nThe water is so cold that the children can swim in.\nB.\nThe water is not warm enough for the children to swim in.\nC.\nIt is such cold water that the children can swim in it.\nD.\nThe water is enough warm for the children to swim in.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187435]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> B. The water is not warm enough for the children to swim in."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: too + adj + for sb + to V -> not + adj (trái nghĩa) + enough + for sb + to V (không đủ... để ai làm gì)."
+  },
+  {
+   "t": "Tạm dịch: Nước không đủ ấm để bọn trẻ có thể bơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. It was such a boring movie that we fell asleep."
+  },
+  {
+   "t": "A.\nThe movie was too boring for us to fall asleep.\nB.\nThe movie was so boring that we fell asleep.\nC.\nThe movie was boring enough for us to fall asleep.\nD.\nIt was so boring movie that we fell asleep.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187436]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> B. The movie was so boring that we fell asleep."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: such + (a/an) + adj + N + that + S + V = so + adj + that + S + V (quá... đến nỗi mà)."
+  },
+  {
+   "t": "Tạm dịch: Bộ phim quá nhàm chán đến nỗi chúng tôi đã ngủ gật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. Could you tell me the way I can get to the nearest bank?"
+  },
+  {
+   "t": "A.\nCould you tell me what to get to the nearest bank?\nB.\nCould you tell me when to get to the nearest bank?\nC.\nCould you tell me how to get to the nearest bank?\nD.\nCould you tell me where getting to the nearest bank?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187437]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> C. Could you tell me how to get to the nearest bank?"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc rút gọn với từ để hỏi chỉ cách thức: the way + S + can + V -> how + to V."
+  },
+  {
+   "t": "Tạm dịch: Bạn có thể chỉ cho tôi cách đi đến ngân hàng gần nhất được không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. The box was very heavy, so she couldn't lift it."
+  },
+  {
+   "t": "A.\nThe box was heavy enough for her to lift.\nB.\nIt was such a heavy box that she couldn't lift it.\nC.\nThe box was too heavy for her to lift it.\nD.\nShe wasn't enough strong to lift the heavy box.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187438]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> B. It was such a heavy box that she couldn't lift it."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc chỉ kết quả: such + (a/an) + adj + N + that + S + V."
+  },
+  {
+   "t": "Tạm dịch: Đó là một chiếc hộp quá nặng đến nỗi cô ấy không thể nâng nó lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. We spent a whole week preparing for the final presentation."
+  },
+  {
+   "t": "A.\nIt took us a whole week to prepare for the final presentation.\nB.\nIt took us a whole week preparing for the final presentation.\nC.\nWe took a whole week to prepare for the final presentation.\nD.\nIt spent us a whole week to prepare for the final presentation.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187439]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> A. It took us a whole week to prepare for the final presentation."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: spend + thời gian + V-ing = It took + sb + thời gian + to V (tốn bao nhiêu thời gian của ai để làm gì)."
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã mất cả tuần để chuẩn bị cho bài thuyết trình cuối kỳ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. My mother wants me to study harder for the upcoming exam."
+  },
+  {
+   "t": "A.\nMy mother prefers me studying harder for the upcoming exam.\nB.\nMy mother prefers me to study harder for the upcoming exam.\nC.\nMy mother would rather me to study harder for the upcoming exam.\nD.\nMy mother prefers to study harder for the upcoming exam.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187440]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> B. My mother prefers me to study harder for the upcoming exam."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: want sb to V = prefer sb to V (muốn/thích ai làm gì hơn)."
+  },
+  {
+   "t": "Tạm dịch: Mẹ tôi muốn tôi học hành chăm chỉ hơn cho kỳ thi sắp tới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. I prefer staying at home to going to the cinema."
+  },
+  {
+   "t": "A.\nI would rather stay at home than go to the cinema.\nB.\nI would rather to stay at home than go to the cinema.\nC.\nI prefer stay at home than go to the cinema.\nD.\nI would rather staying at home than going to the cinema.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187441]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> A. I would rather stay at home than go to the cinema."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc chỉ sự ưu tiên: prefer V-ing to V-ing = would rather do sth than do sth (thích làm gì hơn làm gì)."
+  },
+  {
+   "t": "Tạm dịch: Tôi thích ở nhà hơn là đi đến rạp chiếu phim."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. It is very difficult for him to learn Japanese vocabulary."
+  },
+  {
+   "t": "A.\nHe finds Japanese vocabulary very difficult to learn.\nB.\nHe finds it very difficult for learning Japanese vocabulary.\nC.\nHe finds Japanese vocabulary is very difficult to learn.\nD.\nHe finds it easily to learn Japanese vocabulary.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187442]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> A. He finds Japanese vocabulary very difficult to learn."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: It + to be + adj + for sb + to V = Sb + find + sth + adj (+ to V) (ai đó thấy cái gì như thế nào)."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy thấy từ vựng tiếng Nhật rất khó học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. It was such a complicated map that she didn't know where to turn."
+  },
+  {
+   "t": "A.\nThe map was not complicated enough for her to know where to turn.\nB.\nThe map was simple enough for her to know where to turn.\nC.\nIt was so complicated map that she didn't know where to turn.\nD.\nThe map was too complicated for her to know where to turn.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1187443]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> D. The map was too complicated for her to know where to turn."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: such + a/an + adj + N + that + S + V -> too + adj (+ for sb) + to V (quá... để ai làm gì)."
+  },
+  {
+   "t": "Tạm dịch: Tấm bản đồ quá rắc rối để cô ấy có thể biết nên rẽ ở đâu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. She found learning to swim at the age of 30 quite challenging."
+  },
+  {
+   "t": "A.\nIt was quite challenging for her to learn to swim at the age of 30.\nB.\nShe found it was quite challenging to learn swimming at the age of 30.\nC.\nIt took her quite challenging to learn to swim at the age of 30.\nD.\nShe prefers learning to swim to being quite challenging at the age of 30.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187444]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> A. It was quite challenging for her to learn to swim at the age of 30."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: Sb + find + V-ing + adj = It + to be + adj + for sb + to V (thấy việc gì đó như thế nào)."
+  },
+  {
+   "t": "Tạm dịch: Thật khá thử thách đối với cô ấy khi học bơi ở tuổi 30."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. I would rather watch a documentary than play video games."
+  },
+  {
+   "t": "A.\nIt takes me time to watch a documentary than play video games.\nB.\nI prefer to watch a documentary to playing video games.\nC.\nI find watching a documentary more boring than video games.\nD.\nI prefer watching a documentary to playing video games.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1187445]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> D. I prefer watching a documentary to playing video games."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: would rather do sth than do sth = prefer V-ing to V-ing (thích làm gì hơn làm gì)."
+  },
+  {
+   "t": "Tạm dịch: Tôi thích xem phim tài liệu hơn là chơi điện tử."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. It is very dangerous for tourists to swim in this deep river."
+  },
+  {
+   "t": "A.\nTourists find it very dangerous to swim in this deep river.\nB.\nTourists prefer swimming in this deep river to dangerous.\nC.\nWhat a dangerous river for tourists swim in it!\nD.\nHow dangerous is it for tourists to swim in this river!",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187446]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> A. Tourists find it very dangerous to swim in this deep river."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "Cấu trúc: It + to be + adj + for sb + to V = Sb + find + it + adj + to V (ai đó thấy việc gì như thế nào)."
+  },
+  {
+   "t": "Tạm dịch: Du khách thấy rất nguy hiểm khi bơi ở dòng sông sâu này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD15-CCTK] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. A",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  },
+  {
+   "t": "11. A",
+   "r": "button"
+  },
+  {
+   "t": "12. D",
+   "r": "button"
+  },
+  {
+   "t": "13. A",
+   "r": "button"
+  },
+  {
+   "t": "14. D",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

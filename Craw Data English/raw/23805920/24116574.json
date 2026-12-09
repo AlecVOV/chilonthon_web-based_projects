@@ -1,0 +1,335 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116574,
+ "lesson_name": "[TOPIC 8-TOURISM] Exercise 7 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116574",
+ "captured_at": "2026-12-08T11:46:05.649Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 7. Mark the letter A, B, C, or D to indicate the word or phrase that is OPPOSITE in meaning to the underlined part in each of the following questions."
+  },
+  {
+   "t": "1. Backpackers often look for cost-effective travel options to save money."
+  },
+  {
+   "t": "A.\naffordable\nB.\ncheap\nC.\neconomical\nD.\npricey",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184405]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: cost-effective (tiết kiệm chi phí)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. affordable /əˈfɔː.də.bəl/ (adj) giá cả phải chăng"
+  },
+  {
+   "t": "B. cheap /tʃiːp/ (adj) rẻ"
+  },
+  {
+   "t": "C. economical /ˌiː.kəˈnɒm.ɪ.kəl/ (adj) tiết kiệm"
+  },
+  {
+   "t": "D. pricey /ˈpraɪ.si/ (adj) đắt đỏ, giá cao -> Chọn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khách du lịch ba lô thường tìm kiếm các lựa chọn du lịch tiết kiệm chi phí để tiết kiệm tiền."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. The tour follows a fixed itinerary, leaving little room for changes."
+  },
+  {
+   "t": "A.\nflexible\nB.\nincredible\nC.\noptional\nD.\nresponsible",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184406]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: fixed (cố định)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. flexible /ˈflek.sə.bəl/ (adj) linh hoạt, dễ thay đổi -> Chọn"
+  },
+  {
+   "t": "B. incredible /ɪnˈkred.ə.bəl/ (adj) đáng kinh ngạc"
+  },
+  {
+   "t": "C. optional /ˈɒp.ʃən.əl/ (adj) tùy chọn, không bắt buộc"
+  },
+  {
+   "t": "D. responsible /rɪˈspɒn.sə.bəl/ (adj) có trách nhiệm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Chuyến du lịch tuân theo một lịch trình cố định, có rất ít khoảng trống cho những sự thay đổi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Due to lack of maintenance, many historic buildings have become ruinous."
+  },
+  {
+   "t": "A.\nrestored\nB.\ncollapsed\nC.\ndestroyed\nD.\nunsafe",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184407]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: ruinous (đổ nát)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. restored /rɪˈstɔːd/ (adj) được trùng tu, được khôi phục -> Chọn"
+  },
+  {
+   "t": "B. collapsed /kəˈlæpst/ (adj) đổ nát, sụp đổ"
+  },
+  {
+   "t": "C. destroyed /dɪˈstrɔɪd/ (adj) bị phá hủy"
+  },
+  {
+   "t": "D. unsafe /ʌnˈseɪf/ (adj) không an toàn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Do thiếu sự bảo trì, nhiều tòa nhà lịch sử đã trở nên hoang tàn đổ nát."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The resort is considered an ideal destination for travelers who want both comfort and convenience."
+  },
+  {
+   "t": "A.\nunsuitable\nB.\nperfect\nC.\nattractive\nD.\nmodern",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184408]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: ideal (lý tưởng)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. unsuitable /ʌnˈsuː.tə.bəl/ (adj) không phù hợp, không thích hợp -> Chọn"
+  },
+  {
+   "t": "B. perfect /ˈpɜː.fekt/ (adj) hoàn hảo"
+  },
+  {
+   "t": "C. attractive /əˈtræk.tɪv/ (adj) cuốn hút, hấp dẫn"
+  },
+  {
+   "t": "D. modern /ˈmɒd.ən/ (adj) hiện đại"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khu nghỉ dưỡng này được coi là một điểm đến lý tưởng cho những du khách muốn có cả sự thoải mái và tiện nghi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Backpackers are often curious about unfamiliar cultures and ways of life."
+  },
+  {
+   "t": "A.\nenthusiastic\nB.\nunconcerned\nC.\nimpressed\nD.\ndelighted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184409]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: curious (tò mò)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. enthusiastic /ɪnˌθjuː.ziˈæs.tɪk/ (adj) nhiệt tình, hào hứng"
+  },
+  {
+   "t": "B. unconcerned /ˌʌn.kənˈsɜːnd/ (adj) thờ ơ -> Chọn"
+  },
+  {
+   "t": "C. impressed /ɪmˈprest/ (adj) bị ấn tượng"
+  },
+  {
+   "t": "D. delighted /dɪˈlaɪ.tɪd/ (adj) vui mừng, hạnh phúc"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khách du lịch ba lô thường tò mò về những nền văn hóa và lối sống xa lạ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 8-TOURISM] Exercise 7 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,274 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706085,
+ "lesson_name": "Exercise 28: Applying sunscreen effectively",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706078,
+ "panel_name": "Excercise 26-30",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706085",
+ "captured_at": "2026-12-08T09:11:40.486Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "28. APPLYING SUNSCREEN EFFECTIVELY"
+  },
+  {
+   "t": "1. Always apply sunscreen (1) ______ you go outside, regardless of the weather. 2. It is recommended to use (2) ______ SPF 30 or higher sunscreen for optimal protection. 3. Ensure you (3) ______ all exposed skin with sunscreen, paying attention to areas like your ears, nose, and the tops of your feet. 4. Remember to (4) ______ sunscreen every two hours, or more frequently if swimming or sweating heavily."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: APPLYING SUNSCREEN EFFECTIVELY 1. Always apply sunscreen before you go outside, regardless of the weather. 2. It is recommended to use  SPF 30 or higher sunscreen for optimal protection. 3. Ensure you cover all exposed skin with sunscreen, paying attention to areas like your ears, nose, and the tops of your feet. 4. Remember to reapply sunscreen every two hours, or more frequently if swimming or sweating heavily. => Tạm dịch: SỬ DỤNG KEM CHỐNG NẮNG MỘT CÁCH HIỆU QUẢ 1. Luôn luôn bôi kem chống nắng trước khi ra ngoài, bất kể thời tiết. 2. Nên sử dụng kem chống nắng có SPF 30 trở lên để bảo vệ tối ưu. 3. Đảm bảo bôi kem chống nắng cho tất cả các vùng da tiếp xúc với ánh nắng, đặc biệt là các khu vực như tai, mũi và mu bàn chân. 4. Nhớ bôi lại kem chống nắng mỗi hai giờ, hoặc thường xuyên hơn nếu bạn đi bơi hoặc đổ mồ hôi nhiều."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwhile\nB.\nbefore\nC.\nduring\nD.\nafter",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. while /waɪl/ (conj): trong khi"
+  },
+  {
+   "t": "B. before /bɪˈfɔːr/ (conj): trước khi"
+  },
+  {
+   "t": "C. during /ˈdjʊərɪŋ/ (prep): trong suốt (một khoảng thời gian)"
+  },
+  {
+   "t": "D. after /ˈɑːf.tər/ (conj): sau khi"
+  },
+  {
+   "t": "=> Chọn B vì thoa kem chống nắng là việc cần làm trước khi ra ngoài"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Always apply sunscreen before you go outside, regardless of the weather."
+  },
+  {
+   "t": "(Luôn luôn thoa kem chống nắng trước khi bạn ra ngoài trời, bất kể thời tiết như thế nào.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. a => đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "B. an => đi với danh từ số ít bắt đầu bằng nguyên âm hoặc hoặc phát âm như nguyên âm"
+  },
+  {
+   "t": "C. the => đi với các danh từ đã xác định, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "D. Ø => Đúng vì không dùng mạo từ trong câu kiểu hướng dẫn và đang nhắc loại kem chống nắng có chỉ số SPF từ 30 trở lên, không nói cụ thể loại nào"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch: It is recommended to use SPF 30 or higher sunscreen for optimal protection."
+  },
+  {
+   "t": "(Nên sử dụng kem chống nắng có chỉ số SPF 30 hoặc cao hơn để bảo vệ tối ưu.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nprotect\nB.\ncover\nC.\nleave\nD.\nmoisturize",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. protect /prəˈtekt/ (v): bảo vệ"
+  },
+  {
+   "t": "B. cover /ˈkʌvər/ (v): bao phủ, che phủ"
+  },
+  {
+   "t": "C. leave /liːv/ (v): để lại, bỏ sót"
+  },
+  {
+   "t": "D. moisturize /ˈmɔɪstʃəraɪz/ (v): dưỡng ẩm"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Ensure you cover all exposed skin with sunscreen, paying attention to areas like your ears, nose, and the tops of your feet."
+  },
+  {
+   "t": "(Đảm bảo bạn che phủ toàn bộ vùng da tiếp xúc bằng kem chống nắng, chú ý đến các khu vực như tai, mũi và mu bàn chân.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nreapply\nB.\nreplace\nC.\nredo\nD.\nrepeat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. reapply reapply /ˌriːəˈplaɪ/ (v): thoa lại, áp dụng lại"
+  },
+  {
+   "t": "B. replace /rɪˈpleɪs/ (v): thay thế"
+  },
+  {
+   "t": "C. redo /ˌriːˈduː/ (v): làm lại"
+  },
+  {
+   "t": "D. repeat /rɪˈpiːt/ (v): lặp lại"
+  },
+  {
+   "t": "=> Chọn A vì cần thoa lại kem chống nắng sau một khoảng thời gian nhất định"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Remember to reapply sunscreen every two hours, or more frequently if swimming or sweating heavily."
+  },
+  {
+   "t": "(Hãy nhớ thoa lại kem chống nắng mỗi hai giờ, hoặc thường xuyên hơn nếu bạn bơi hoặc đổ mồ hôi nhiều.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 28: Applying sunscreen effectively"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

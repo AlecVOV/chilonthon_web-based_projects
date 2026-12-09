@@ -1,0 +1,355 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21414133,
+ "lesson_name": "Passage 17",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21414123,
+ "panel_name": "[Dạng 2] - Passage 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21414133",
+ "captured_at": "2026-12-08T09:37:19.776Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "In 2004, a massive earthquake struck off the coast of Indonesia, and (1) _____. Within hours, enormous waves swept across the Indian Ocean, destroying entire towns. When survivors tried to find safety, (2) _____ because communication lines had collapsed. The tsunami caused the deaths of more than 200,000 people and (3) _____ in countries such as Thailand, Sri Lanka, and India. International aid groups arrived quickly, but (4) _____, so recovery was slow and difficult."
+  },
+  {
+   "t": "Đoạn hoàn chỉnh: In 2004, a massive earthquake struck off the coast of Indonesia, and millions of people lost their homes. Within hours, enormous waves swept across the Indian Ocean, destroying entire towns. When survivors tried to find safety, they had no way to call for help because communication lines had collapsed. The tsunami caused the deaths of more than 200,000 people and left many survivors in desperate need of food and shelter in countries such as Thailand, Sri Lanka, and India. International aid groups arrived quickly, but the destruction was too great to manage at once, so recovery was slow and difficult."
+  },
+  {
+   "t": "Dịch nghĩa: Năm 2004, một trận động đất lớn xảy ra ngoài khơi bờ biển Indonesia, và hàng triệu người đã mất nhà cửa. Chỉ trong vài giờ, những con sóng khổng lồ đã quét qua Ấn Độ Dương, phá hủy toàn bộ các thị trấn. Khi những người sống sót cố gắng tìm nơi an toàn, họ không thể gọi trợ giúp vì đường dây liên lạc đã sụp đổ. Trận sóng thần đã khiến hơn 200.000 người thiệt mạng và để lại nhiều người sống sót trong tình cảnh tuyệt vọng, thiếu thức ăn và nơi trú ẩn ở các quốc gia như Thái Lan, Sri Lanka và Ấn Độ. Các tổ chức cứu trợ quốc tế đã đến nhanh chóng, nhưng thiệt hại quá lớn để có thể xử lý ngay lập tức, nên quá trình phục hồi diễn ra chậm và đầy khó khăn."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nmillions of people lost their homes\nB.\npeople were celebrating the event\nC.\nthe disaster brought joy to the citizens\nD.\ntourists came to enjoy the waves",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068779]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Câu mở đầu nói về một trận động đất lớn ngoài khơi Indonesia → ta cần một mệnh đề diễn tả hậu quả nghiêm trọng của trận động đất đó."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. millions of people lost their homes (hàng triệu người mất nhà cửa)"
+  },
+  {
+   "t": "=> Phù hợp với ngữ cảnh “a massive earthquake struck…”, vì động đất thường khiến nhiều người mất nhà cửa."
+  },
+  {
+   "t": "B. people were celebrating the event (mọi người đang ăn mừng sự kiện đó)"
+  },
+  {
+   "t": "=> Không hợp lý vì đây là thảm họa."
+  },
+  {
+   "t": "C. the disaster brought joy to the citizens (thảm họa mang lại niềm vui cho người dân)"
+  },
+  {
+   "t": "=> Vô lý về nghĩa."
+  },
+  {
+   "t": "D. tourists came to enjoy the waves (khách du lịch đến để tận hưởng sóng biển)"
+  },
+  {
+   "t": "=> Sai ngữ cảnh hoàn toàn."
+  },
+  {
+   "t": "Chọn A"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "In 2004, a massive earthquake struck off the coast of Indonesia, and millions of people lost their homes."
+  },
+  {
+   "t": "(Năm 2004, một trận động đất lớn xảy ra ngoài khơi bờ biển Indonesia, và hàng triệu người đã mất nhà cửa.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nit was easy to contact their families\nB.\nthey had no way to call for help\nC.\nemergency phones worked perfectly\nD.\nthe rescue system responded immediately",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068780]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Câu trước nói rằng “Within hours, enormous waves swept across the Indian Ocean, destroying entire towns.” → Sau khi sóng thần ập đến, người sống sót cố tìm nơi an toàn. Tuy nhiên, mệnh đề sau có “because communication lines had collapsed” (vì đường dây liên lạc đã sập) → ta cần một ý thể hiện rằng họ không thể liên lạc hoặc cầu cứu."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. it was easy to contact their families (thật dễ để liên lạc với gia đình)"
+  },
+  {
+   "t": "=> Không phù hợp nghĩa"
+  },
+  {
+   "t": "B. they had no way to call for help (họ không có cách nào để cầu cứu)"
+  },
+  {
+   "t": "=> Phù hợp nhất với ngữ cảnh: hệ thống liên lạc sập nên không thể gọi trợ giúp."
+  },
+  {
+   "t": "C. emergency phones worked perfectly (điện thoại khẩn cấp hoạt động hoàn hảo)"
+  },
+  {
+   "t": "=> Không hợp lý, vì đã nói vì đường dây liên lạc đã sập."
+  },
+  {
+   "t": "D. the rescue system responded immediately (hệ thống cứu hộ phản ứng ngay lập tức)"
+  },
+  {
+   "t": "=> Không khớp với mạch ý"
+  },
+  {
+   "t": "Chọn B"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "When survivors tried to find safety, they had no way to call for help because communication lines had collapsed."
+  },
+  {
+   "t": "(Khi những người sống sót cố gắng tìm nơi an toàn, họ không có cách nào để cầu cứu vì hệ thống liên lạc đã sập.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nleft many survivors in desperate need of food and shelter\nB.\nbuilt stronger buildings to protect residents\nC.\nquickly repaired all damaged towns\nD.\nmade traveling easier for local people",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068781]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Câu trước có: “The tsunami caused the deaths of more than 200,000 people and (3) _____ in countries such as Thailand, Sri Lanka, and India.”"
+  },
+  {
+   "t": "→ Sau cụm “caused the deaths of…” là một hậu quả tiêu cực khác của thảm họa."
+  },
+  {
+   "t": "⇒ Cần chọn mệnh đề thể hiện nỗi khổ hoặc tình cảnh khó khăn của người sống sót."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. left many survivors in desperate need of food and shelter (để lại nhiều người sống sót trong tình cảnh tuyệt vọng, thiếu thức ăn và nơi ở)"
+  },
+  {
+   "t": "=> Phù hợp nhất với ngữ cảnh: sau thảm họa lớn, nhiều người mất hết tài sản, phải đối mặt với thiếu thốn."
+  },
+  {
+   "t": "B. built stronger buildings to protect residents (xây dựng những tòa nhà kiên cố hơn để bảo vệ người dân)"
+  },
+  {
+   "t": "=> Sai ngữ cảnh — đây là hành động phục hồi sau thảm họa, không phải hậu quả trực tiếp."
+  },
+  {
+   "t": "C. quickly repaired all damaged towns (sửa chữa nhanh chóng tất cả các thị trấn bị hư hại)"
+  },
+  {
+   "t": "=> Không hợp lý, vì mạch văn mô tả thiệt hại nghiêm trọng chứ không phải phục hồi nhanh."
+  },
+  {
+   "t": "D. made traveling easier for local people (khiến việc đi lại dễ dàng hơn cho người dân địa phương)"
+  },
+  {
+   "t": "=> Hoàn toàn sai về nghĩa, không liên quan đến “tsunami” hay hậu quả."
+  },
+  {
+   "t": "Chọn A"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "The tsunami caused the deaths of more than 200,000 people and left many survivors in desperate need of food and shelter in countries such as Thailand, Sri Lanka, and India."
+  },
+  {
+   "t": "(Trận sóng thần đã khiến hơn 200.000 người thiệt mạng và để lại nhiều người sống sót trong tình cảnh tuyệt vọng, thiếu thức ăn và nơi trú ẩn ở các quốc gia như Thái Lan, Sri Lanka và Ấn Độ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nthe destruction was too great to manage at once\nB.\neverything returned to normal in just a few days\nC.\nno serious problems were left behind\nD.\nrebuilding was finished in a few weeks",
+   "r": "radiogroup"
+  },
+  {
+   "t": "ID [1068782]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Câu trước có: “International aid groups arrived quickly, but (4) _____, so recovery was slow and difficult.”"
+  },
+  {
+   "t": "→ Mệnh đề sau “but” (nhưng) phải diễn tả nguyên nhân cản trở quá trình phục hồi, trái ngược với việc “các nhóm cứu trợ đến nhanh chóng”."
+  },
+  {
+   "t": "⇒ Cần chọn ý thể hiện rằng thiệt hại quá lớn, khó khắc phục ngay."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. the destruction was too great to manage at once (thiệt hại quá lớn để có thể xử lý ngay lập tức)"
+  },
+  {
+   "t": "=> Phù hợp nhất vì nêu rõ lý do khiến “recovery was slow and difficult” (việc phục hồi diễn ra chậm và khó khăn)."
+  },
+  {
+   "t": "B. everything returned to normal in just a few days (mọi thứ trở lại bình thường chỉ trong vài ngày)"
+  },
+  {
+   "t": "=> Sai nghĩa → loại."
+  },
+  {
+   "t": "C. no serious problems were left behind (không còn vấn đề nghiêm trọng nào tồn tại)"
+  },
+  {
+   "t": "=> Không hợp ngữ cảnh → loại."
+  },
+  {
+   "t": "D. rebuilding was finished in a few weeks (việc tái xây dựng được hoàn thành chỉ trong vài tuần)"
+  },
+  {
+   "t": "=> Mâu thuẫn với ý sau \"việc phục hồi diễn ra chậm và khó khăn\" → loại."
+  },
+  {
+   "t": "Chọn A"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "International aid groups arrived quickly, but the destruction was too great to manage at once, so recovery was slow and difficult."
+  },
+  {
+   "t": "(Các tổ chức cứu trợ quốc tế đã đến nhanh chóng, nhưng thiệt hại quá lớn để có thể xử lý ngay lập tức, nên quá trình phục hồi diễn ra chậm và khó khăn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 17"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

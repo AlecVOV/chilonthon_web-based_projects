@@ -1,0 +1,438 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116717,
+ "lesson_name": "[CD10-Mục V. Cụm động từ] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114478,
+ "group_name": "CHUYÊN ĐỀ 10: GIỚI TỪ & CỤM ĐỘNG TỪ (PREPOSITIONS AND PHRASAL VERBS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116717",
+ "captured_at": "2026-12-08T11:55:06.864Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Rewrite these following sentences using appropriate phrasal verbs."
+  },
+  {
+   "t": "1. Loren decided to reduce fast food and started cooking her own meals. → Loren decided to cut ________________________________________________________."
+  },
+  {
+   "t": "Loren decided to cut down on fast food and started cooking her own meals"
+  },
+  {
+   "t": "Đáp án Loren decided to cut down on fast food and started cooking her own meals"
+  },
+  {
+   "t": "ID [1035487]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: reduce /rɪˈdjuːs/ (v) = cut down on /kʌt daʊn ɒn/ (phr.v) cắt giảm =>  Đáp án: Loren decided to cut down on fast food and started cooking her own meals. Tạm dịch: Loren quyết định cắt giảm đồ ăn nhanh và bắt đầu tự nấu ăn cho mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Something went wrong with our car on the way to the beach. → Our car broke ____________________________________________________________."
+  },
+  {
+   "t": "Our car broke down on the way to the beach"
+  },
+  {
+   "t": "Đáp án Our car broke down on the way to the beach"
+  },
+  {
+   "t": "ID [1035488]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "go wrong with = break down /breɪk daʊn/ (phr.v): hỏng, ngừng hoạt động"
+  },
+  {
+   "t": "=> Đáp án: Our car broke down on the way to the beach."
+  },
+  {
+   "t": "Tạm dịch: Xe của chúng tôi bị hỏng trên đường ra biển."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Let’s check the plan again to make sure everything is correct. → Let’s go _________________________________________________________________."
+  },
+  {
+   "t": "Let's go over the plan again to make sure everything is correct"
+  },
+  {
+   "t": "Đáp án Let's go over the plan again to make sure everything is correct"
+  },
+  {
+   "t": "ID [1035489]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "check = go over /ɡoʊ ˈoʊvər/ (phr.v): xem lại, kiểm tra lại cái gì"
+  },
+  {
+   "t": "=> Đáp án: Let’s go over the plan again to make sure everything is correct."
+  },
+  {
+   "t": "Tạm dịch: Hãy xem lại kế hoạch để đảm bảo mọi thứ đều chính xác."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. She found an interesting article online yesterday. → She came ________________________________________________________________."
+  },
+  {
+   "t": "She came across an interesting article online yesterday"
+  },
+  {
+   "t": "Đáp án She came across an interesting article online yesterday"
+  },
+  {
+   "t": "ID [1035490]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:  find = come across /kʌm əˈkrɔːs/ (phr.v): tình cờ bắt gặp"
+  },
+  {
+   "t": "=> Đáp án: She came across an interesting article online yesterday."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy tình cờ bắt gặp một bài báo thú vị trên mạng ngày hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. I finally understood how the machine works. → I finally figured ___________________________________________________________."
+  },
+  {
+   "t": "I finally figured out how the machine works"
+  },
+  {
+   "t": "Đáp án I finally figured out how the machine works"
+  },
+  {
+   "t": "ID [1035491]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "understand /ˌʌndərˈstænd/ = figure out /ˈfɪɡjər aʊt/ (phr.v): hiểu ra, tìm ra cách giải quyết"
+  },
+  {
+   "t": "Đáp án: I finally figured out how the machine works."
+  },
+  {
+   "t": "Tạm dịch: Cuối cùng tôi cũng hiểu ra cách cái máy hoạt động."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. You should check the meaning of this phrase in the dictionary. → You should look ___________________________________________________________."
+  },
+  {
+   "t": "You should look up the meaning of this phrase in the dictionary"
+  },
+  {
+   "t": "Đáp án You should look up the meaning of this phrase in the dictionary"
+  },
+  {
+   "t": "ID [1035492]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "check = look up /lʊk ʌp/ (phr.v): tra cứu (trong từ điển, tài liệu)"
+  },
+  {
+   "t": "Đáp án: You should look up the meaning of this phrase in the dictionary."
+  },
+  {
+   "t": "Tạm dịch: Bạn nên tra nghĩa của cụm từ này trong từ điển."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. She used all the sugar when baking the cake. → She ran __________________________________________________________________."
+  },
+  {
+   "t": "She ran out of sugar when baking the cake"
+  },
+  {
+   "t": "Đáp án She ran out of sugar when baking the cake"
+  },
+  {
+   "t": "ID [1035493]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "use all = run out of /rʌn aʊt əv/ (phr.v): dùng hết, cạn kiệt"
+  },
+  {
+   "t": "Đáp án: She ran out of sugar when baking the cake."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã dùng hết đường khi nướng bánh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. She got a fever last night. → She came ________________________________________________________________."
+  },
+  {
+   "t": "She came down with a fever last night"
+  },
+  {
+   "t": "Đáp án She came down with a fever last night"
+  },
+  {
+   "t": "ID [1035494]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "come down with /kʌm daʊn wɪð/ (phrasal verb): mắc, nhiễm (bệnh nhẹ)"
+  },
+  {
+   "t": "Đáp án: She came down with a fever last night."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy bị sốt vào tối qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. The police conducted an investigation into the robbery. → The police carried _________________________________________________________."
+  },
+  {
+   "t": "The police carried out an investigation into the robbery"
+  },
+  {
+   "t": "Đáp án The police carried out an investigation into the robbery"
+  },
+  {
+   "t": "ID [1035495]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "conduct /kənˈdʌkt/ (v) = carry out /ˈkæri aʊt/ (phrasal verb): tiến hành, thực hiện"
+  },
+  {
+   "t": "Đáp án: The police carried out an investigation into the robbery."
+  },
+  {
+   "t": "Tạm dịch: Cảnh sát đã tiến hành một cuộc điều tra vụ cướp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. She travels the city by bike every day. → She gets _________________________________________________________________."
+  },
+  {
+   "t": "She gets around the city by bike every day"
+  },
+  {
+   "t": "Đáp án She gets around the city by bike every day"
+  },
+  {
+   "t": "ID [1035496]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "travel /ˈtrævəl/ (v) = get around /ɡet əˈraʊnd/ = đi lại, di chuyển (trong thành phố, nơi nào đó)."
+  },
+  {
+   "t": "=> Đáp án: She gets around the city by bike every day."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đi lại khắp thành phố bằng xe đạp mỗi ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD10-Mục V. Cụm động từ] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 Loren deci...",
+   "r": "button"
+  },
+  {
+   "t": "2 Our car br...",
+   "r": "button"
+  },
+  {
+   "t": "3 Let's go o...",
+   "r": "button"
+  },
+  {
+   "t": "4 She came a...",
+   "r": "button"
+  },
+  {
+   "t": "5 I finally ...",
+   "r": "button"
+  },
+  {
+   "t": "6 You should...",
+   "r": "button"
+  },
+  {
+   "t": "7 She ran ou...",
+   "r": "button"
+  },
+  {
+   "t": "8 She came d...",
+   "r": "button"
+  },
+  {
+   "t": "9 The police...",
+   "r": "button"
+  },
+  {
+   "t": "10 She gets a...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

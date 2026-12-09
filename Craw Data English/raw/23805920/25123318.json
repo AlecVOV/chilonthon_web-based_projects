@@ -1,0 +1,186 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 25123318,
+ "lesson_name": "[TOPIC 13-CTCĐTH] Flashcard - Thành ngữ",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114542,
+ "group_name": "TOPIC 13: CỤM TỪ CỐ ĐỊNH TỔNG HỢP",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/25123318",
+ "captured_at": "2026-12-08T13:15:18.521Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 15,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (15)"
+  },
+  {
+   "t": "1. a piece of cake\nrất dễ\nVí dụ:\nThe test was a piece of cake.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. break the ice\nphá vỡ ngại ngùng\nVí dụ:\nHe told a joke to break the ice.",
+   "r": "group"
+  },
+  {
+   "t": "3. burn the midnight oil\nthâu đêm làm việc, học tập\nVí dụ:\nShe burned the midnight oil before exams.",
+   "r": "group"
+  },
+  {
+   "t": "4. cost an arm and a leg\nrất đắt\nVí dụ:\nThis bag costs an arm and a leg.",
+   "r": "group"
+  },
+  {
+   "t": "5. couch potato\nngười ì ạch, nằm một chỗ\nVí dụ:\nHe is a couch potato, just stays at home and watches TV all day.",
+   "r": "group"
+  },
+  {
+   "t": "6. flying colors\nkết quả xuất sắc\nVí dụ:\nShe passed with flying colors.",
+   "r": "group"
+  },
+  {
+   "t": "7. hit the books\nhọc chăm\nVí dụ:\nI need to hit the books tonight.",
+   "r": "group"
+  },
+  {
+   "t": "8. on cloud nine\ncực kỳ vui\nVí dụ:\nShe was on cloud nine.",
+   "r": "group"
+  },
+  {
+   "t": "9. once in a blue moon\nhiếm khi\nVí dụ:\nWe meet once in a blue moon.",
+   "r": "group"
+  },
+  {
+   "t": "10. over the moon\nrất vui\nVí dụ:\nShe was over the moon.",
+   "r": "group"
+  },
+  {
+   "t": "11. save for a rainy day\nđể dành\nVí dụ:\nYou should save money for a rainy day.",
+   "r": "group"
+  },
+  {
+   "t": "12. see eye to eye\nđồng ý\nVí dụ:\nThey see eye to eye.",
+   "r": "group"
+  },
+  {
+   "t": "13. think outside of the box\ntư duy đột phá\nVí dụ:\nWe need to think outside the box.",
+   "r": "group"
+  },
+  {
+   "t": "14. under the weather\nkhông khỏe\nVí dụ:\nI feel under the weather.",
+   "r": "group"
+  },
+  {
+   "t": "15. ups and downs\nthăng trầm\nVí dụ:\nLife has ups and downs.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/3b42404e-e4ae-4651-b2e8-a85c5cd8f91e.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/cb4f220a-3278-4af6-b498-809464298330.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/a5bdac89-0f6a-481e-9efb-5941bb949ff9.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/9d84b6fc-d62c-4fc5-b439-dea862bfb5c3.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4157e6ff-5d1c-47ef-b9a6-41f8d657099a.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/dcd1414a-897d-4e03-9e8f-b64c1ab270ff.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/2e088738-0b4d-44a0-8191-337706418fd7.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4eca48c9-b6e5-4485-b8b8-4c1bad8590b4.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/1769b49b-c372-4310-ba1e-86e55343a1c0.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/e22f31ab-70c4-4d9c-8dbf-e709f055164d.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/0a4cea72-33a7-4518-bae3-6a9a9eebf676.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/0abbe73a-255d-4450-9bc6-a8f926d83e9e.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/1fefe83d-7928-409d-ae6d-edaa27145ad2.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/3ad008cb-bcf5-43ea-8a15-aeecbce83a0a.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/d5a119de-7dff-4f9f-80a0-240d6e4f92cf.jpg",
+   "visibleQ": null,
+   "afterNode": 23
+  }
+ ]
+}

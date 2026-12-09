@@ -1,0 +1,872 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116398,
+ "lesson_name": "[CD7-CTT] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114414,
+ "group_name": "CHUYÊN ĐỀ 7: CÂU TƯỜNG THUẬT (REPORTED SPEECH)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116398",
+ "captured_at": "2026-12-08T11:33:37.711Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 18,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Rewrite these sentences into reported speech in the form of statements."
+  },
+  {
+   "t": "1. He said, \"They are going to visit us next week.\" → _______________________________________________________."
+  },
+  {
+   "t": "ID [573094]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "KIến thức về câu tường thuật  → He said (that) they were going to visit us/them the following week. Giải thích:  - Câu trực tiếp ở thì tương lai gần (are going to) => chuyển sang câu tường thuật (were going to) - Đổi đại từ nhân xưng (us → them) - Đổi trạng từ chỉ thời gian (next week → the following week) Tạm dịch: Anh ấy nói rằng họ sẽ đến thăm họ vào tuần sau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. They said, \"We have moved to a new house.\" → _______________________________________________________."
+  },
+  {
+   "t": "They said (that) they had moved to a new house"
+  },
+  {
+   "t": "Đáp án They said (that) they had moved to a new house"
+  },
+  {
+   "t": "ID [573095]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → They said (that) they had moved to a new house.  Giải thích: - Câu trực tiếp ở thì hiện tại hoàn thành (have moved) => chuyển sang câu tường thuật là thì quá khứ hoàn thành (had moved) - Đổi đại từ chủ ngữ (we → they) Tạm dịch: Họ nói rằng họ đã chuyển đến một ngôi nhà mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. \"I'm not sure if I can attend the meeting tomorrow.\" She said. → _______________________________________________________."
+  },
+  {
+   "t": "She said (that) she was not sure if she could attend the meeting the next day"
+  },
+  {
+   "t": "Đáp án She said (that) she was not sure if she could attend the meeting the next day"
+  },
+  {
+   "t": "ID [573096]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật → She said (that) she was not sure if she could attend the meeting the next day. Giải thích: - Câu trực tiếp ở thì hiện tại đơn (I'm) => chuyển sang câu tường thuật là thì quá khứ đơn (She was) - Lùi thì động từ khuyết thiếu (can → could) - Đổi đại từ chủ ngữ (I → she) - Đổi trạng từ chỉ thời gian (tomorrow → the next day) Tạm dịch: Cô ấy nói rằng cô ấy không chắc liệu có thể tham dự cuộc họp vào ngày hôm sau hay không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Tom said, “I was told to be at the meeting at 7 o’clock yesterday.” → _______________________________________________________."
+  },
+  {
+   "t": "Tom said (that) he had been told to be at the meeting at 7 o’clock the day before."
+  },
+  {
+   "t": "Đáp án Tom said (that) he had been told to be at the meeting at 7 o’clock the day before."
+  },
+  {
+   "t": "ID [573097]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → Tom said (that) he had been told to be at the meeting at 7 o’clock the day before. Giải thích:  - Câu trực tiếp ở thì quá khứ đơn (was told) => chuyển sang câu tường thuật là thì quá khứ hoàn thành (had been told) - Đổi đại từ chủ ngữ (I → he) - Đổi trạng từ chỉ thời gian (yesterday → the day before/ the previous day) Tạm dịch: Tom nói rằng anh ấy đã được bảo đến cuộc họp vào lúc 7 giờ tối hôm trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Maya told us “My parents are very proud of my good marks.” → _______________________________________________________."
+  },
+  {
+   "t": "Maya told us (that) her parents were very proud of her good marks"
+  },
+  {
+   "t": "Đáp án Maya told us (that) her parents were very proud of her good marks"
+  },
+  {
+   "t": "ID [573098]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → Maya told us (that) her parents were very proud of her good marks. Giải thích:  - Câu trực tiếp ở thì hiện tại đơn (are) => chuyển sang câu tường thuật là thì quá khứ đơn (were)  - Đổi đại từ chủ ngữ (my parents → her parents) - Đổi đại từ sở hữu (my → her) Tạm dịch: Maya nói với chúng tôi rằng cha mẹ cô ấy rất tự hào về những điểm số tốt của cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The teacher said, “All the homework must be done carefully.” → _______________________________________________________."
+  },
+  {
+   "t": "The teacher said (that) all the homework had to be done carefully"
+  },
+  {
+   "t": "Đáp án The teacher said (that) all the homework had to be done carefully"
+  },
+  {
+   "t": "ID [573099]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → The teacher said (that) all the homework had to be done carefully. Giải thích:  - Câu trực tiếp ở dạng bị động của động từ khuyết thiếu (must be done) => chuyển sang câu tường thuật (had to be done) Tạm dịch: Giáo viên nói rằng tất cả bài tập phải được làm cẩn thận."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. “We are going to host a charity event next month.” she said → _______________________________________________________."
+  },
+  {
+   "t": "She said (that) they were going to host a charity event the following month"
+  },
+  {
+   "t": "Đáp án She said (that) they were going to host a charity event the following month"
+  },
+  {
+   "t": "ID [573100]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → She said (that) they were going to host a charity event the following month. Giải thích:  - Câu trực tiếp ở thì tương lai gần (are going to) => chuyển sang câu tường thuật (were going to)  - Đổi đại từ chủ ngữ (we → they) - Đổi trạng từ chỉ thời gian (next month → the following month) Tạm dịch: Cô ấy nói rằng họ sẽ tổ chức một sự kiện từ thiện vào tháng sau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. The boys said, “We have to try our best to win this match.” → _______________________________________________________."
+  },
+  {
+   "t": "The boys said (that) they had to try their best to win that match"
+  },
+  {
+   "t": "Đáp án The boys said (that) they had to try their best to win that match"
+  },
+  {
+   "t": "ID [573101]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → The boys said (that) they had to try their best to win that match. Giải thích:  - Câu trực tiếp ở dạng động từ khuyết thiếu (have to try) => chuyển sang câu tường thuật (had to) - Đổi đại từ chủ ngữ (we → they) - Đổi đại từ sở hữu (our → their) - Đổi trạng từ chỉ định (this → that) Tạm dịch: Các cậu bé nói rằng họ phải cố gắng hết sức để thắng trận đấu đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. His dad told him “You can not use my computer today.” → _______________________________________________________."
+  },
+  {
+   "t": "His dad told him (that) he could not use his computer that day"
+  },
+  {
+   "t": "Đáp án His dad told him (that) he could not use his computer that day"
+  },
+  {
+   "t": "ID [573102]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → His dad told him (that) he could not use his computer that day. Giải thích:  - Câu trực tiếp ở dạng động từ khuyết thiếu (can not → could not) - Đổi đại từ chủ ngữ (you → he) - Đổi đại từ sở hữu (my → his) - Đổi trạng từ chỉ thời gian (today → that day) Tạm dịch: Bố anh ấy nói rằng anh ấy không thể sử dụng máy tính của bố vào ngày hôm đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Her classmates said, “Alice is the most intelligent student in our school.” → _______________________________________________________."
+  },
+  {
+   "t": "Her classmates said (that) Alice was the most intelligent student in their school"
+  },
+  {
+   "t": "Đáp án Her classmates said (that) Alice was the most intelligent student in their school"
+  },
+  {
+   "t": "ID [573103]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → Her classmates said (that) Alice was the most intelligent student in their school. Giải thích:  - Câu trực tiếp ở thì hiện tại đơn (is) => chuyển sang câu tường thuật (was) - Đổi đại từ sở hữu (our → their) Tạm dịch: Các bạn học của cô ấy nói rằng Alice là học sinh thông minh nhất trong trường của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. \"We are decorating our house to prepare for the New Year,\" Lan and Hoa said. →________________________________________."
+  },
+  {
+   "t": "Lan and Hoa said (that) they were decorating their house to prepare for the New Year"
+  },
+  {
+   "t": "Đáp án Lan and Hoa said (that) they were decorating their house to prepare for the New Year"
+  },
+  {
+   "t": "ID [1187141]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ Lan and Hoa said (that) they were decorating their house to prepare for the New Year."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp ở thì hiện tại tiếp diễn (are decorating) => chuyển sang câu tường thuật lùi về quá khứ tiếp diễn (were decorating)."
+  },
+  {
+   "t": "- Đổi đại từ nhân xưng (We → they) và tính từ sở hữu (our → their)."
+  },
+  {
+   "t": "Tạm dịch: Lan và Hoa nói rằng họ đang trang trí ngôi nhà của họ để chuẩn bị cho năm mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. \"The students are listening to a lecture in the library now,\" the teacher said. →________________________________________."
+  },
+  {
+   "t": "The teacher said (that) the students were listening to a lecture in the library then"
+  },
+  {
+   "t": "Đáp án The teacher said (that) the students were listening to a lecture in the library then"
+  },
+  {
+   "t": "ID [1187143]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ The teacher said (that) the students were listening to a lecture in the library then."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp ở thì hiện tại tiếp diễn (are listening) => chuyển sang câu tường thuật lùi về quá khứ tiếp diễn (were listening)."
+  },
+  {
+   "t": "- Đổi trạng từ chỉ thời gian (now → then)."
+  },
+  {
+   "t": "Tạm dịch: Giáo viên nói rằng các học sinh lúc đó đang nghe một bài giảng trong thư viện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. \"My father will pick me up at the school gate after work,\" Nam said. →________________________________________."
+  },
+  {
+   "t": "Nam said (that) his father would pick him up at the school gate after work"
+  },
+  {
+   "t": "Đáp án Nam said (that) his father would pick him up at the school gate after work"
+  },
+  {
+   "t": "ID [1187144]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ Nam said (that) his father would pick him up at the school gate after work."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp ở thì tương lai đơn với (will + V) => chuyển sang câu tường thuật biến đổi thành (would + V)."
+  },
+  {
+   "t": "- Đổi tính từ sở hữu (My → his) và đại từ tân ngữ (me → him) theo chủ ngữ Nam."
+  },
+  {
+   "t": "Tạm dịch: Nam nói rằng bố của cậu ấy sẽ đón cậu ấy tại cổng trường sau giờ làm việc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. \"I have a lot of homework to finish tonight,\" Peter said. →________________________________________."
+  },
+  {
+   "t": "Peter said (that) he had a lot of homework to finish that night"
+  },
+  {
+   "t": "Đáp án Peter said (that) he had a lot of homework to finish that night"
+  },
+  {
+   "t": "ID [1187145]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ Peter said (that) he had a lot of homework to finish that night."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp ở thì hiện tại đơn (have) => chuyển sang câu tường thuật lùi về quá khứ đơn (had)."
+  },
+  {
+   "t": "- Đổi đại từ nhân xưng (I → he)."
+  },
+  {
+   "t": "- Đổi trạng từ chỉ thời gian (tonight → that night)."
+  },
+  {
+   "t": "Tạm dịch: Peter nói rằng cậu ấy có rất nhiều bài tập về nhà phải hoàn thành vào tối hôm đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. \"My sister and I are going to visit our relatives in London tomorrow,\" Lily said. →________________________________________."
+  },
+  {
+   "t": "ID [1187146]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ Lily said (that) they were going to visit their relatives in London the following day (hoặc the next day)."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp ở thì tương lai gần (are going to) => chuyển sang câu tường thuật lùi về (were going to)."
+  },
+  {
+   "t": "- Đổi tính từ sở hữu (our → their) và đại từ nhân xưng (\"My sister and I\" → they)."
+  },
+  {
+   "t": "- Đổi trạng từ chỉ thời gian (tomorrow →  the following day/ the next day)."
+  },
+  {
+   "t": "Tạm dịch: Lily nói rằng chị gái cô ấy và cô ấy sẽ đi thăm họ hàng của họ ở Luân Đôn vào ngày hôm sau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. \"I am looking for a gift for my daughter, but I haven't decided what to buy yet,\" the man told me. →________________________________________."
+  },
+  {
+   "t": "The man told me (that) he was looking for a gift for his daughter, but he hadn't decided what to buy yet"
+  },
+  {
+   "t": "Đáp án The man told me (that) he was looking for a gift for his daughter, but he hadn't decided what to buy yet"
+  },
+  {
+   "t": "ID [1187147]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ The man told me (that) he was looking for a gift for his daughter, but he hadn't decided what to buy yet."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp có hai mệnh đề:"
+  },
+  {
+   "t": "+ Mệnh đề 1 ở thì hiện tại tiếp diễn (am looking) => lùi về quá khứ tiếp diễn (was looking)."
+  },
+  {
+   "t": "+ Mệnh đề 2 ở thì hiện tại hoàn thành (haven't decided) => lùi về quá khứ hoàn thành (hadn't decided)."
+  },
+  {
+   "t": "- Đổi đại từ nhân xưng (I → he) và tính từ sở hữu (my → his) theo người đàn ông."
+  },
+  {
+   "t": "Tạm dịch: Người đàn ông bảo với tôi rằng ông ấy đang tìm một món quà cho con gái mình, nhưng ông ấy vẫn chưa quyết định nên mua gì."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. \"My parents are celebrating their 20th wedding anniversary at this restaurant tonight,\" Huy said. →________________________________________."
+  },
+  {
+   "t": "Huy said (that) his parents were celebrating their 20th wedding anniversary at that restaurant that night."
+  },
+  {
+   "t": "Đáp án Huy said (that) his parents were celebrating their 20th wedding anniversary at that restaurant that night."
+  },
+  {
+   "t": "ID [1187148]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ Huy said (that) his parents were celebrating their 20th wedding anniversary at that restaurant that night."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp ở thì hiện tại tiếp diễn (are celebrating) => chuyển sang câu tường thuật lùi về quá khứ tiếp diễn (were celebrating)."
+  },
+  {
+   "t": "- Đổi tính từ sở hữu (My → his), giữ nguyên their."
+  },
+  {
+   "t": "- Đổi đại từ chỉ định (this → that) và trạng từ thời gian (tonight → that night)."
+  },
+  {
+   "t": "Tạm dịch: Huy nói rằng bố mẹ cậu ấy đang kỷ niệm 20 năm ngày cưới tại nhà hàng đó vào tối hôm đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. \"If you don't return these books to the library today, you will have to pay a fine,\" the librarian said to the boy. →________________________________________."
+  },
+  {
+   "t": "The librarian told the boy (that) if he didn't return those books to the library that day, he would have to pay a fine"
+  },
+  {
+   "t": "Đáp án The librarian told the boy (that) if he didn't return those books to the library that day, he would have to pay a fine"
+  },
+  {
+   "t": "ID [1187149]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ The librarian told the boy (that) if he didn't return those books to the library that day, he would have to pay a fine."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Đây là câu điều kiện loại 1 lùi thì thành điều kiện loại 2 trong câu tường thuật: mệnh đề If (don't return) => lùi về (didn't return), mệnh đề chính (will have to) => biến đổi thành (would have to)."
+  },
+  {
+   "t": "- Đổi đại từ nhân xưng chỉ \"the boy\" (you → he)."
+  },
+  {
+   "t": "- Đổi từ chỉ định và trạng từ (these → those; today → that day)."
+  },
+  {
+   "t": "Tạm dịch: Thủ thư nói với cậu bé rằng nếu cậu ấy không trả những cuốn sách đó cho thư viện vào ngày hôm đó, cậu ấy sẽ phải nộp tiền phạt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. \"The technician can't fix your computer because he doesn't have the necessary parts here,\" the clerk told the customer. →________________________________________."
+  },
+  {
+   "t": "The clerk told the customer (that) the technician couldn't fix his/ her computer because he didn't have the necessary parts there"
+  },
+  {
+   "t": "Đáp án The clerk told the customer (that) the technician couldn't fix his/ her computer because he didn't have the necessary parts there"
+  },
+  {
+   "t": "ID [1187150]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ The clerk told the customer (that) the technician couldn't fix his/ her computer because he didn't have the necessary parts there."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp chứa động từ khuyết thiếu (can't) => đổi thành (couldn't) và thì hiện tại đơn (doesn't have) => lùi về quá khứ đơn (didn't have)."
+  },
+  {
+   "t": "- Đổi tính từ sở hữu (your → his hoặc her tùy thuộc giới tính của vị khách hàng)."
+  },
+  {
+   "t": "- Đổi trạng từ chỉ nơi chốn (here → there)."
+  },
+  {
+   "t": "Tạm dịch: Nhân viên nói với khách hàng rằng kỹ thuật viên không thể sửa máy tính của ông ấy/ bà ấy vì anh ta không có các linh kiện cần thiết ở đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. \"We are going to move to our new apartment next week, so we are very busy packing everything now,\" they said. →________________________________________."
+  },
+  {
+   "t": "They said (that) they were going to move to their new apartment the following week (the next week), so they were very busy packing everything then"
+  },
+  {
+   "t": "Đáp án They said (that) they were going to move to their new apartment the following week (the next week), so they were very busy packing everything then"
+  },
+  {
+   "t": "ID [1187151]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ They said (that) they were going to move to their new apartment the following week (the next week), so they were very busy packing everything then."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu trực tiếp có hai vế: Vế đầu dùng tương lai gần (are going to) => lùi về (were going to). Vế sau dùng hiện tại đơn (are) => lùi về quá khứ đơn (were)."
+  },
+  {
+   "t": "- Đổi đại từ nhân xưng (We → they) và tính từ sở hữu (our → their)."
+  },
+  {
+   "t": "- Đổi các trạng từ chỉ thời gian (next week → the following week / the next week; now → then)."
+  },
+  {
+   "t": "Tạm dịch: Họ nói rằng họ sẽ chuyển đến căn hộ mới vào tuần sau, vì vậy lúc đó họ đang rất bận rộn đóng gói mọi thứ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD7-CTT] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 -",
+   "r": "button"
+  },
+  {
+   "t": "2 They said ...",
+   "r": "button"
+  },
+  {
+   "t": "3 She said (...",
+   "r": "button"
+  },
+  {
+   "t": "4 Tom said (...",
+   "r": "button"
+  },
+  {
+   "t": "5 Maya told ...",
+   "r": "button"
+  },
+  {
+   "t": "6 The teache...",
+   "r": "button"
+  },
+  {
+   "t": "7 She said (...",
+   "r": "button"
+  },
+  {
+   "t": "8 The boys s...",
+   "r": "button"
+  },
+  {
+   "t": "9 His dad to...",
+   "r": "button"
+  },
+  {
+   "t": "10 Her classm...",
+   "r": "button"
+  },
+  {
+   "t": "11 Lan and Ho...",
+   "r": "button"
+  },
+  {
+   "t": "12 The teache...",
+   "r": "button"
+  },
+  {
+   "t": "13 Nam said (...",
+   "r": "button"
+  },
+  {
+   "t": "14 Peter said...",
+   "r": "button"
+  },
+  {
+   "t": "15 -",
+   "r": "button"
+  },
+  {
+   "t": "16 The man to...",
+   "r": "button"
+  },
+  {
+   "t": "17 Huy said (...",
+   "r": "button"
+  },
+  {
+   "t": "18 The librar...",
+   "r": "button"
+  },
+  {
+   "t": "19 The clerk ...",
+   "r": "button"
+  },
+  {
+   "t": "20 They said ...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

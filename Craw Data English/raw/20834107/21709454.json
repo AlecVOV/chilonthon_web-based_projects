@@ -1,0 +1,216 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709454,
+ "lesson_name": "Passage 36",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706581,
+ "panel_name": "Passage 36-40",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709454",
+ "captured_at": "2026-12-08T10:20:13.392Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "One electronic device that I find extremely (1) _______ in my daily life is my smartphone. It's an essential tool (2) _________ allows me to stay connected with friends, family, and colleagues. I use it to make phone calls, send text messages, and check my email on the go. It's also my primary camera for (3) ________ photos and recording videos. In addition to these basic functions, my smartphone is loaded with a variety of apps that help me (4) ________ everything from navigation to productivity. Whether I need to book a ride, order food, or check the weather, my smartphone is always there to help me get things done quickly and efficiently. I can't (5) _______ going a day without it!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nuseless\nB.\nusefully\nC.\nuseful\nD.\nuse",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. One electronic device that I find extremely (1) useful in my daily life is my smartphone. Xét các đáp án: A. useless /ˈjuːsləs/ (adj): vô ích – Sai, trái nghĩa với ngữ cảnh tích cực. B. usefully /ˈjuːsfəli/ (adv): một cách hữu ích – Sai, cần tính từ chứ không phải trạng từ. C. useful /ˈjuːsfl/ (adj): hữu ích – Đúng, phù hợp với ngữ cảnh nói về tầm quan trọng của điện thoại thông minh.  D. use /juːs/ (n): sự sử dụng – Sai, vị trí cần điền là tính từ thay vì danh từ. Tạm dịch: Một thiết bị điện tử mà tôi thấy cực kỳ hữu ích trong cuộc sống hàng ngày là điện thoại thông minh của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwho\nB.\nwhich\nC.\nwhere\nD.\nwhat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. It's an essential tool (2) which allows me to stay connected with friends, family, and colleagues. Giải thích: - Đại từ quan hệ \"which\" thay thế cho danh từ chỉ vật (essential tool) trong mệnh đề quan hệ  Tạm dịch: Đây là một công cụ cần thiết cái mà cho phép tôi kết nối với bạn bè, gia đình và đồng nghiệp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nshowing\nB.\nmaking\nC.\ntaking\nD.\ncatching",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. It's also my primary camera for (3) taking photos and recording videos. Giải thích:  - take photos: chụp ảnh  Tạm dịch: Đây cũng là máy ảnh chính của tôi để chụp ảnh và quay video."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nwith\nB.\nfor\nC.\non\nD.\nof",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. In addition to these basic functions, my smartphone is loaded with a variety of apps that help me (4) with everything from navigation to productivity. Giải thích: - help sb with sth: giúp ai với cái gì  Tạm dịch: Ngoài những chức năng cơ bản này, điện thoại thông minh của tôi được tích hợp nhiều ứng dụng giúp tôi với mọi việc từ định vị đến năng suất làm việc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nguess\nB.\nthink\nC.\nhelp\nD.\nimagine",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. I can't (5) imagine going a day without it! Xét các đáp án: A. guess /ɡes/ (v): đoán – Sai, không phù hợp ngữ cảnh. B. think /θɪŋk/ (v): nghĩ – Sai, không đúng động từ diễn tả khả năng hình dung. C. help /hɛlp/ (v): giúp – Sai, không phù hợp về nghĩa. D. imagine /ɪˈmædʒɪn/ (v): tưởng tượng – Đúng, diễn tả việc không thể hình dung ra được cuộc sống mà không có smartphone. Tạm dịch: Tôi không thể tưởng tượng nổi việc sống một ngày mà không có nó! Dịch đoạn văn  One electronic device that I find extremely (1) useful in my daily life is my smartphone.It's an essential tool (2) which allows me to stay connected with friends, family, andcolleagues. I use it to make phone calls, send text messages, and check my email on the go. It'salso my primary camera for (3) taking photos and recording videos. In addition to thesebasic functions, my smartphone is loaded with a variety of apps that help me (4) witheverything from navigation to productivity. Whether I need to book a ride, order food, or checkthe weather, my smartphone is always there to help me get things done quickly and efficiently.I can't (5) imagine going a day without it! Một thiết bị điện tử mà tôi thấy cực kỳ hữu ích trong cuộc sống hàng ngày là điện thoại thông minh của tôi. Đây là một công cụ cần thiết cái mà cho phép tôi kết nối với bạn bè, gia đình và đồng nghiệp. Tôi sử dụng nó để gọi điện, gửi tin nhắn và kiểm tra email khi di chuyển. Đây cũng là máy ảnh chính của tôi để chụp ảnh và quay video. Ngoài những chức năng cơ bản này, điện thoại thông minh của tôi được tích hợp nhiều ứng dụng giúp tôi với mọi việc từ định vị đến năng suất làm việc. Cho dù tôi cần đặt xe, gọi đồ ăn hay kiểm tra thời tiết, điện thoại thông minh của tôi luôn giúp tôi hoàn thành mọi việc một cách nhanh chóng và hiệu quả. Tôi không thể tưởng tượng nổi việc sống một ngày mà không có nó!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 36"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/a380bb52-8221-40d0-9a0b-4c54a1d22a5e.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 53
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709515,
+ "lesson_name": "Passage 49",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706585,
+ "panel_name": "Passage 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709515",
+ "captured_at": "2026-12-08T10:23:19.135Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "RICE"
+  },
+  {
+   "t": "Did you know that for half the people in the world? Rice is (1) _____ most important food. Most of these people live in Asia (2) _____ a person might eat 90 to 180 kilograms of rice in one year! But where did rice come from? Indian people (3) _____ growing rice 5,000 years ago, but we think that people first grew rice in China. The first Europeans that grew rice lived in Spain. American settlers (4) _____ growing rice about 400 years ago. (5) _____ are thousands of different kinds of rice. Wild rice grows in lakes in Canada and you can sometimes find 'hill rice' growing like grass in dry fields. (6) _____ most rice grows in about 15 centimetres of water in special flat fields called 'paddies!"
+  },
+  {
+   "t": "Adapted from Oxford A2 Key Exam Trainer"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\none\nB.\na\nC.\nan\nD.\nthe",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. Did you know that for half the people in the world? Rice is (1) the most important food. Giải thích:  - Dùng mạo từ \"the\" trước so sánh nhất: \"the most important food\" (thực phẩm quan trọng nhất) Tạm dịch: Bạn có biết rằng đối với một nửa dân số thế giới, gạo là thực phẩm quan trọng nhất không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwhich\nB.\nwhere\nC.\nwhen\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. Most of these people live in Asia (2) where a person might eat 90 to 180 kilograms of rice in one year! Giải thích: - Vị trí cần điền là trạng từ quan hệ thay thế danh từ chỉ nơi chốn (\"Asia\") trong mệnh đề quan hệ => đáp án B là đáp án phù hợp  Tạm dịch: Hầu hết những người này sống ở châu Á, nơi mà một người có thể ăn từ 90 đến 180 kg gạo trong một năm!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nare\nB.\nhad\nC.\nwere\nD.\ndid",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. Indian people (3) were growing rice 5,000 years ago, but we think that people first grew rice in China. Giải thích: - \"5,000 years ago\" (5,000 năm trước) => chỉ hành động đã xảy ra trong quá khứ  - Thì quá khứ tiếp diễn là thì phù hợp nhất trong ngữ cảnh này (diễn tả một hành động đang diễn ra tại thời điểm cụ thể trong quá khứ, nhấn mạnh quá trình của hành động, sự việc diễn ra mang tính chất kéo dài): S + was/were + V-ing Tạm dịch: Người Ấn Độ đã bắt đầu trồng lúa cách đây 5.000 năm, nhưng chúng ta cho rằng lúa lần đầu tiên được trồng ở Trung Quốc"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nwanted\nB.\ndecided\nC.\nstarted\nD.\nbegun",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. American settlers (4) started growing rice about 400 years ago. Giải thích: - start + V-ing: bắt đầu làm gì  Tạm dịch: Những người định cư Mỹ bắt đầu trồng lúa cách đây khoảng 400 năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nThey\nB.\nThese\nC.\nThe\nD.\nThere",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. (5) There are thousands of different kinds of rice. Giải thích:  - There are + danh từ số nhiều: có.. Tạm dịch: Có hàng nghìn loại gạo khác nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nAnd\nB.\nSo\nC.\nBut\nD.\nYet",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. Wild rice grows in lakes in Canada and you can sometimes find 'hill rice' growing like grass in dry fields. (6) But most rice grows in about 15 centimetres of waterin special flat fields called 'paddies! Xét các đáp án: A. And: và (dùng để bổ sung thông tin) => không phù hợp vì trong ngữ cảnh này, hai ý không bổ sung cho nhau mà đối lập nhau  B. So: vì vậy (diễn tả kết quả) => không phù hợp vì không có mối quan hệ nguyên nhân - kết quả trong ngữ cảnh này  C. But: nhưng (chỉ sự đối lập) => phù hợp để nhấn mạnh sự khác biệt giữa hai cách gạo mọc: lúa hoang mọc ở hồ tự nhiên, còn lúa trồng trong ruộng nước do con người tạo ra D. Yet: nhưng, tuy nhiên (diễn tả sự tương phản) => không phù hợp vì thường đứng giữa câu sau dấu phẩy hoặc đứng sau từ \"and\" và thường được dùng trong ngữ cảnh chỉ một điều trái ngược với kỳ vọng Tạm dịch: Lúa hoang mọc ở các hồ tại Canada, và đôi khi bạn có thể tìm thấy \"lúa nương\" mọc như cỏ trên các cánh đồng khô. Nhưng hầu hết lúa mọc trong khoảng 15 cm nước ở những cánh đồng bằng phẳng gọi là \"ruộng lúa!\" Dịch đoạn văn: Did you know that for half the people in the world? Rice is (1) the most important food. Most of these people live in Asia (2) where a person might eat 90 to 180 kilograms of rice in one year! But where did rice come from? Indian people (3) were growing rice 5,000 years ago, but we think that people first grew rice in China. The first Europeans that grew rice lived in Spain. American settlers (4) started growing rice about 400 years ago. (5) There are thousands of different kinds of rice. Wild rice grows in lakes in Canada and you can sometimes find 'hill rice' growing like grass in dry fields. (6) But most rice grows in about 15 centimetres of water in special flat fields called 'paddies! Bạn có biết rằng với một nửa dân số trên thế giới, gạo là lương thực quan trọng nhất không? Hầu hết những người này sống ở châu Á, nơi mà mỗi người có thể tiêu thụ từ 90 đến 180 kg gạo mỗi năm! Nhưng bạn có bao giờ tự hỏi gạo có nguồn gốc từ đâu không? Người Ấn Độ đã bắt đầu trồng lúa cách đây 5.000 năm, nhưng chúng ta cho rằng lúa lần đầu tiên được trồng ở Trung Quốc. Những người châu Âu đầu tiên trồng lúa sống ở Tây Ban Nha, còn những người định cư ở Mỹ bắt đầu trồng lúa khoảng 400 năm trước. Có hàng ngàn loại gạo khác nhau. Lúa hoang mọc tự nhiên trong các hồ ở Canada, và đôi khi bạn có thể tìm thấy \"lúa nương\" mọc giống như cỏ trên các cánh đồng khô. Tuy nhiên, phần lớn lúa mọc trong khoảng 15 cm nước trên những cánh đồng bằng phẳng gọi là ruộng lúa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 49"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

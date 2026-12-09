@@ -1,0 +1,275 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116281,
+ "lesson_name": "[TOPIC 6-VL] Flash Card - Từ vựng bảng 1.1",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114410,
+ "group_name": "TOPIC 6: VIETNAMESE LIFESTYLE: THEN AND NOW",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24116281",
+ "captured_at": "2026-12-08T11:30:09.565Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 31,
+ "keyCount": 31,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (31)"
+  },
+  {
+   "t": "1. agriculture\nn /ˈæɡrɪkʌltʃər/\nnông nghiệp\nVí dụ:\nAgriculture and tourism are both important to the region’s economy.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. buffalo-drawn carts\nn /ˈbʌfələʊ/ /drɔːn/ /kɑːrt/\nxe trâu kéo\nVí dụ:\nIn the old days, transportation in my village mainly depended on buffalo-drawn carts.",
+   "r": "group"
+  },
+  {
+   "t": "3. conical hat\nn /ˈkɑːnɪkl/ /hæt/\nnón lá\nVí dụ:\nThe Vietnamese conical hat is a traditional symbol of Vietnam. ",
+   "r": "group"
+  },
+  {
+   "t": "4. countryside\nn /ˈkʌntrisaɪd/\nvùng nông thôn\nVí dụ:\nMany people prefer living in the countryside for its peaceful atmosphere and fresh air.",
+   "r": "group"
+  },
+  {
+   "t": "5. depend\nv /dɪˈpend/\nphụ thuộc\nVí dụ:\nI know I can depend on your help when I really need it.",
+   "r": "group"
+  },
+  {
+   "t": "6. dependent\nadj /dɪˈpendənt/\nlệ thuộc",
+   "r": "button"
+  },
+  {
+   "t": "7. independent\nadj /ˌɪndɪˈpendənt/\nđộc lập",
+   "r": "button"
+  },
+  {
+   "t": "8. dependence\nn /dɪˈpendəns/\nsự phụ thuộc",
+   "r": "button"
+  },
+  {
+   "t": "9. independence\nn /ˌɪndɪˈpendəns/\nsự độc lập\nHọ từ:\ndepend, independent, independence, dependent, independently",
+   "r": "group"
+  },
+  {
+   "t": "10. DYE\nn /daɪ/\nthuốc nhuộm; nhuộm\nVí dụ:\nShe decided to dye her hair black.\nHọ từ:\ndye, dyed\nCụm từ liên quan:\nnatural dye, dye from plants, use natural dye\nĐồng nghĩa / Trái nghĩa:\ncolorant / bleach",
+   "r": "group"
+  },
+  {
+   "t": "11. extended family\nnp /ɪkˌstendɪd ˈfæməli/\nđại gia đình, gia đình từ 3 thế hệ\nVí dụ:\nIn an extended family, children often grow up with grandparents, aunts, uncles, and cousins around them.",
+   "r": "group"
+  },
+  {
+   "t": "12. family-oriented\nadj /ˌfæməli ɔːrientɪd/\nhướng về gia đình\nVí dụ:\nThe company is known for its family-oriented policies, which allow employees to maintain a healthy work–life balance.",
+   "r": "group"
+  },
+  {
+   "t": "13. gap\nn /ɡæp/\nkhoảng cách, sự khác biệt\nVí dụ:\nThe gap between parents and children becomes wider when technology changes faster than family habits.",
+   "r": "group"
+  },
+  {
+   "t": "14. generation\n(n) /ˌdʒenəˈreɪʃn/\nthế hệ; sự tạo ra\nHọ từ:\ngenerate, generation, generational, generational, generator, intergenerational",
+   "r": "group"
+  },
+  {
+   "t": "15. hide-and-seek\nnp /ˌhaɪd ən ˈsiːk/\ntrốn tìm\nVí dụ:\nThe children spent the afternoon playing hide-and-seek in the garden.",
+   "r": "group"
+  },
+  {
+   "t": "16. leisure\nn /ˈleʒə(r)/\nthời gian rảnh\nVí dụ:\nPeople should use their leisure time to relax and pursue their hobbies.",
+   "r": "group"
+  },
+  {
+   "t": "17. livestock\nn /ˈlaɪvstɑːk/\nchăn nuôi\nVí dụ:\nFarmers in this region raise livestock for milk and meat production.",
+   "r": "group"
+  },
+  {
+   "t": "18. living standard\nnp /ˈlɪvɪŋ ˈstændərd/\nmức sống",
+   "r": "button"
+  },
+  {
+   "t": "19. marble\nn /ˈmɑːrbl/\nhòn bi\nVí dụ:\nHe won all my marbles in the game.",
+   "r": "group"
+  },
+  {
+   "t": "20. Material\nn /məˈtɪəriəl/\nVật chất",
+   "r": "button"
+  },
+  {
+   "t": "21. monk\nn /mʌŋk/\nnhà sư\nVí dụ:\nThe monk spent years meditating in solitude to achieve inner peace.",
+   "r": "group"
+  },
+  {
+   "t": "22. natural\nadj /ˈnætʃrəl/\ntự nhiên",
+   "r": "button"
+  },
+  {
+   "t": "23. nuclear family\nnp /ˌnjuːkliə ˈfæməli/\ngia đình hạt nhân\nVí dụ:\nBy 1960, almost 78 percent of children were raised in nuclear families, and there was heavy pressure to conform to this way of living.",
+   "r": "group"
+  },
+  {
+   "t": "24. outdoor\na /ˌaʊtˈdɔː(r)/\nở ngoài trời\nVí dụ:\nI love outdoor activities like hiking and camping.",
+   "r": "group"
+  },
+  {
+   "t": "25. outdoors\nadv /ˌaʊtˈdɔːz/\nngoài trời\nVí dụ:\nIt is very healthy to play sports outdoors.",
+   "r": "group"
+  },
+  {
+   "t": "26. previous\na /ˈpriːviəs/\ntrước đó; trước đây\nVí dụ:\nThis task requires less time than the previous one.\nCụm từ liên quan:\nprevious experience\nĐồng nghĩa / Trái nghĩa:\nprior, preceding / subsequent, following",
+   "r": "group"
+  },
+  {
+   "t": "27. relationship\nn /rɪˈleɪʃnʃɪp/\nmối quan hệ",
+   "r": "button"
+  },
+  {
+   "t": "28. tradition\n(n) /trəˈdɪʃn/\ntruyền thống\nHọ từ:\ntraditionally, traditionalist, non-traditional, tradition, traditional",
+   "r": "group"
+  },
+  {
+   "t": "29. traditional\nadj /trəˈdɪʃənl/\ntruyền thống\nVí dụ:\nNow I just need to get some traditional food.",
+   "r": "group"
+  },
+  {
+   "t": "30. tug of war\nnp /ˌtʌɡ əv ˈwɔːr/\nkéo co\nVí dụ:\nThe children organized a tug of war during the school sports day.",
+   "r": "group"
+  },
+  {
+   "t": "31. value\nv/n /ˈvæljuː/\ncoi trọng; đánh giá cao; giá trị\nVí dụ:\nI value his friendship more than I can ever say.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/aa98c607-4584-423a-9da7-60806594ccb8.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/ddb12b42-da88-48a1-b503-c7217bd562fc.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4df8748a-ac0a-456d-afd1-f78d160c7f54.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/12ad83cd-a9f6-4e0e-b1ac-32c18b24c1a9.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/6f36dac0-c303-4479-a9c5-aabce63b5419.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/5d428499-6d3b-4e81-bfec-d81b4e3ca747.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/e2b80f03-1ca6-47db-86d4-a117f36c8c0c.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/1/3501eae2-4d15-4f8c-9748-f7348ba6476d.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/38e81c49-faa4-4c83-9a03-3e0fbe321931.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/9f969833-976b-4ad9-80f5-05d2c31c5745.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/d77bb486-5f99-4e47-8e89-9229c8853733.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/3e717b0b-db53-49e3-8fa5-5142e76d1e14.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/f3f30de3-aaa8-49ed-ba6f-5f119e6087a8.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/c6b03b3d-2bc0-475f-b8c7-3bd8602ad45f.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/ea30f44b-2142-4ae3-b6cc-4539dac53c2e.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/fcc15953-7fed-4614-bf84-c483dfaef025.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/608207b1-8d3c-4b7c-bbfd-85110b5b9c6f.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/65330c9b-61db-4a9d-9b01-3c9614f497b8.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/545de390-99a3-4ebd-8f7e-cce46cb34ea5.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/12/9924ed16-acc5-408b-817c-cd8a14dcdb16.jpg",
+   "visibleQ": null,
+   "afterNode": 39
+  }
+ ]
+}

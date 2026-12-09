@@ -1,0 +1,527 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116311,
+ "lesson_name": "[TOPIC 6-VL] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114410,
+ "group_name": "TOPIC 6: VIETNAMESE LIFESTYLE: THEN AND NOW",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116311",
+ "captured_at": "2026-12-08T11:32:57.304Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful paragraph/letter for the following questions."
+  },
+  {
+   "t": "1. a. Secondly, people often had strong connections with their surroundings and relied on local resources to meet life’s demands."
+  },
+  {
+   "t": "b. Life in the past was often simpler and more challenging compared to today."
+  },
+  {
+   "t": "c. Without modern technology, life revolved around local customs and routines."
+  },
+  {
+   "t": "d. Therefore, people in the past seem to be more close knit to each other."
+  },
+  {
+   "t": "e. To start with, people relied heavily on traditional skills for daily tasks, such as farming and crafting."
+  },
+  {
+   "t": "A.\nb – e – a – c – d\nB.\nb – d – e – a – c\nC.\nb – e – d – a – c\nD.\nb – e – c – a – d",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [581942]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Simpler /ˈsɪmplər/ (adj): đơn giản hơn"
+  },
+  {
+   "t": "- Challenging /ˈʧælɪnʤɪŋ/ (adj): nhiều thử thách"
+  },
+  {
+   "t": "- Traditional skill /trəˈdɪʃənl skɪl/ (n): kỹ năng truyền thống"
+  },
+  {
+   "t": "- Farming /ˈfɑːrmɪŋ/ (n): nông nghiệp"
+  },
+  {
+   "t": "- Crafting /ˈkrɑːftɪŋ/ (n): thủ công"
+  },
+  {
+   "t": "- Connection /kəˈnɛkʃən/ (n): mối liên kết"
+  },
+  {
+   "t": "- Local resources /ˈloʊkəl rɪˈsɔːrsɪz/ (n): tài nguyên địa phương"
+  },
+  {
+   "t": "- Modern technology /ˈmɒdərn tɛkˈnɒləʤi/ (n): công nghệ hiện đại"
+  },
+  {
+   "t": "- Custom /ˈkʌstəm/ (n): phong tục"
+  },
+  {
+   "t": "- Close-knit /ˌkloʊsˈnɪt/ (adj): gắn bó chặt chẽ"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Life in the past was often simpler and more challenging compared to today. To start with, people relied heavily on traditional skills for daily tasks, such as farming and crafting. Secondly, people often had strong connections with their surroundings and relied on local resources to meet life’s demands. Without modern technology, life revolved around local customs and routines. Therefore, people in the past seem to be more close-knit to each other."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cuộc sống trong quá khứ thường đơn giản hơn và nhiều thử thách hơn so với ngày nay. Đầu tiên, con người phụ thuộc nhiều vào các kỹ năng truyền thống cho các công việc hàng ngày, chẳng hạn như nông nghiệp và thủ công. Thứ hai, họ thường có mối liên kết chặt chẽ với môi trường xung quanh và phụ thuộc vào tài nguyên địa phương để đáp ứng nhu cầu cuộc sống. Không có công nghệ hiện đại, cuộc sống xoay quanh các phong tục và thói quen địa phương. Do đó, dường như con người trong quá khứ gắn bó với nhau hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. a. People often sent letters by post."
+  },
+  {
+   "t": "b. When you think of communication 100 years ago, the first thing that comes to mind is speaking face-to-face."
+  },
+  {
+   "t": "c. However, there were other ways to communicate, too."
+  },
+  {
+   "t": "d. These ways of communication delivered messages across long distances, even hundred of kilometers."
+  },
+  {
+   "t": "e. They also used the telephone, the telegraph machine and carrier pigeons."
+  },
+  {
+   "t": "A.\nb – e – c – a – d\nB.\nb – c – a – e – d\nC.\nb – c – e – a – d\nD.\nb – a – e – c – d",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [581943]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ  sau:"
+  },
+  {
+   "t": "- However /haʊˈɛvər/ (adv) tuy nhiên"
+  },
+  {
+   "t": "- Communication /kəˌmjuː.nɪˈkeɪ.ʃən/ (n): cách giao tiếp, liên lạc"
+  },
+  {
+   "t": "- Telephone /ˈtelɪfəʊn/ (n): điện thoại"
+  },
+  {
+   "t": "- Telegraph /ˈtelɪɡræf/ (n): máy điện báo"
+  },
+  {
+   "t": "- Carrier pigeon /ˈkæriər ˈpɪdʒɪn/ (n): bồ câu đưa thư"
+  },
+  {
+   "t": "- Letter /ˈlɛtə/ (n): thư từ"
+  },
+  {
+   "t": "- Post /pəʊst/ (n): bưu điện"
+  },
+  {
+   "t": "- Distance /ˈdɪstəns/ (n): khoảng cách"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "When you think of communication 100 years ago, the first thing that comes to mind is speaking face-to-face. However, there were other ways to communicate, too. People often sent letters by post. They also used the telephone, the telegraph machine and carrier pigeons. These ways of communication delivered messages across long distances, even hundreds of kilometers."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi nghĩ về cách giao tiếp cách đây 100 năm, điều đầu tiên xuất hiện trong tâm trí là việc trò chuyện trực tiếp. Tuy nhiên, còn nhiều cách giao tiếp khác nữa. Người ta thường gửi thư qua bưu điện. Họ cũng sử dụng điện thoại, máy điện báo và bồ câu đưa thư. Những cách liên lạc này đã truyền tải thông điệp qua những khoảng cách dài, thậm chí hàng trăm kilômét."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. a. Without modern machines, farming was quite hard."
+  },
+  {
+   "t": "b. First of all, people lived in small villages where everyone knew each other."
+  },
+  {
+   "t": "c. In summary, they had fewer comforts, they found happiness in their close relationships and simple routines."
+  },
+  {
+   "t": "d. Life in the past was very different from today."
+  },
+  {
+   "t": "e. Second, they worked hard every day, growing their own food and making things by hand."
+  },
+  {
+   "t": "f. Lastly, people depended on each other and spent a lot of time together, helping one another and sharing stories."
+  },
+  {
+   "t": "A.\nd – b – e – a – f – c\nB.\nd – b – a – e – c – f\nC.\na – b – d – e – f – c\nD.\nd – b – e – a – c – f",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [581944]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng sau:"
+  },
+  {
+   "t": "- First of all (adv) đầu tiên là"
+  },
+  {
+   "t": "- Second (adv) thứ hai là"
+  },
+  {
+   "t": "- Lastly (adv) cuối cùng"
+  },
+  {
+   "t": "- In summary (adv) nói tóm lại"
+  },
+  {
+   "t": "- Comfort /ˈkʌmfərt/ (n): tiện nghi"
+  },
+  {
+   "t": "- Relationship /rɪˈleɪʃənʃɪp/ (n): mối quan hệ"
+  },
+  {
+   "t": "- Routine /ruːˈtiːn/ (n): thói quen, nề nếp"
+  },
+  {
+   "t": "- Dependent /dɪˈpɛndənt/ (adj): phụ thuộc"
+  },
+  {
+   "t": "- Farming /ˈfɑːrmɪŋ/ (n): nông nghiệp"
+  },
+  {
+   "t": "- Modern /ˈmɒdərn/ (adj): hiện đại"
+  },
+  {
+   "t": "- Machine /məˈʃiːn/ (n): máy móc"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Life in the past was very different from today. First of all, people lived in small villages where everyone knew each other. Second, they worked hard every day, growing their own food and making things by hand. Without modern machines, farming was quite hard. Lastly, people depended on each other and spent a lot of time together, helping one another and sharing stories. In summary, they had fewer comforts, they found happiness in their close relationships and simple routines."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cuộc sống trong quá khứ rất khác biệt so với ngày nay. Trước hết, người ta sống trong những ngôi làng nhỏ, nơi mọi người đều quen biết nhau. Thứ hai, họ làm việc chăm chỉ mỗi ngày, tự trồng trọt thực phẩm và làm đồ bằng tay. Không có máy móc hiện đại, việc nông nghiệp khá vất vả. Cuối cùng, mọi người phụ thuộc vào nhau và dành nhiều thời gian cùng nhau, giúp đỡ lẫn nhau và chia sẻ câu chuyện. Tóm lại, họ có ít tiện nghi hơn, nhưng họ tìm thấy hạnh phúc trong các mối quan hệ gần gũi và thói quen đơn giản của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. a. We use phones and computers every day, and information is always at our fingertips."
+  },
+  {
+   "t": "b. Besides, I go to school by bus every day and it’s very convenient. What about your city?"
+  },
+  {
+   "t": "c. Dear Peter, I want to you about the life in the city that I am living."
+  },
+  {
+   "t": "d. Write to me soon, Henry"
+  },
+  {
+   "t": "e. While these electronic devices can make life easier, it can also be overwhelming."
+  },
+  {
+   "t": "f. Modern life in this city is full of new technology and fast changes."
+  },
+  {
+   "t": "A.\nc – e – f – a – b – d\nB.\nc – f – b – e – a – d\nC.\nc – f – a – e – b – d\nD.\nc – f – e – a – b – d",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [581945]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Modern /ˈmɒdərn/ (adj): hiện đại"
+  },
+  {
+   "t": "- Technology /tɛkˈnɒlədʒi/ (n): công nghệ"
+  },
+  {
+   "t": "- Convenient /kənˈviːniənt/ (adj): tiện lợi"
+  },
+  {
+   "t": "- Electronic devices /ɪˌlɛkˈtrɒnɪk dɪˈvaɪsɪz/ (n): thiết bị điện tử"
+  },
+  {
+   "t": "- Overwhelming /ˌəʊvəˈwɛlmɪŋ/ (adj): choáng ngợp"
+  },
+  {
+   "t": "- Information /ˌɪnfəˈmeɪʃən/ (n): thông tin"
+  },
+  {
+   "t": "- Fingertips /ˈfɪŋɡərtɪps/ (n): trong tầm tay"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Dear Peter, I want to you about the life in the city that I am living. Modern life in this city is full of new technology and fast changes. We use phones and computers every day, and information is always at our fingertips. While these electronic devices can make life easier, it can also be overwhelming. Besides, I go to school by bus every day and it’s very convenient. What about your city? Write to me soon, Henry"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Gửi Peter, tôi muốn nói với bạn về cuộc sống ở thành phố mà tôi đang sống. Cuộc sống hiện đại ở thành phố này đầy ắp công nghệ mới và thay đổi nhanh chóng. Chúng tôi sử dụng điện thoại và máy tính mỗi ngày, và thông tin luôn nằm trong tầm tay. Mặc dù những thiết bị điện tử này có thể làm cho cuộc sống dễ dàng hơn, nhưng nó cũng có thể khiến người ta cảm thấy choáng ngợp. Hơn nữa, tôi đi học bằng xe buýt mỗi ngày và điều đó rất tiện lợi. Còn thành phố của bạn thì sao? Viết thư cho tôi sớm nhé, Henry"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. a. I miss the old experiences."
+  },
+  {
+   "t": "b. And the way we used to entertain ourselves—board games and outdoor play."
+  },
+  {
+   "t": "c. Right, Jim! Back then, you had to wait to see your pictures, and now it’s instant with digital cameras."
+  },
+  {
+   "t": "d. Hey Jordan, I was looking through old photo albums and realized how different everything used to be."
+  },
+  {
+   "t": "e. Me too, there’s something special about that. But I guess we have to adapt to new modern life."
+  },
+  {
+   "t": "f. Now it’s all about screens and streaming services. It’s convenient but sometimes feels less engaging."
+  },
+  {
+   "t": "A.\nd – f – c – a – e – b\nB.\nd – c – a – b – e – f\nC.\nd – c – a – b – f – e\nD.\nd – c – b – f – a – e",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [581946]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Photo albums /ˈfəʊtəʊ ˈælbəmz/ (n): album ảnh"
+  },
+  {
+   "t": "- Digital cameras /ˈdɪdʒɪtəl ˈkæmərəz/ (n): máy ảnh kỹ thuật số"
+  },
+  {
+   "t": "- Entertain /ˌɛntəˈteɪn/ (v): giải trí"
+  },
+  {
+   "t": "- Board games /bɔːd ɡeɪmz/ (n): trò chơi bàn (như cờ, trò chơi nhóm)"
+  },
+  {
+   "t": "- Outdoor play /ˈaʊtdɔː pleɪ/ (n): hoạt động ngoài trời"
+  },
+  {
+   "t": "- Streaming services /ˈstriːmɪŋ ˈsɜːvɪsɪz/ (n): dịch vụ phát trực tuyến"
+  },
+  {
+   "t": "- Convenient /kənˈviːniənt/ (adj): tiện lợi"
+  },
+  {
+   "t": "- Engaging /ɪnˈɡeɪdʒɪŋ/ (adj): cuốn hút"
+  },
+  {
+   "t": "- Experiences /ɪkˈspɪəriənsɪz/ (n): trải nghiệm"
+  },
+  {
+   "t": "- Adapt /əˈdæpt/ (v): thích nghi"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "- Hey Jordan, I was looking through old photo albums and realized how different everything used to be."
+  },
+  {
+   "t": "- Right, Jim! Back then, you had to wait to see your pictures, and now it’s instant with digital cameras."
+  },
+  {
+   "t": "- And the way we used to entertain ourselves—board games and outdoor play."
+  },
+  {
+   "t": "- Now it’s all about screens and streaming services. It’s convenient but sometimes feels less engaging."
+  },
+  {
+   "t": "- I miss the old experiences."
+  },
+  {
+   "t": "- Me too, there’s something special about that. But I guess we have to adapt to new modern life."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "- Này Jordan, tôi vừa xem lại những album ảnh cũ và nhận ra mọi thứ đã từng khác biệt như thế nào."
+  },
+  {
+   "t": "- Đúng vậy, Jim! Hồi đó, bạn phải đợi một thời gian để xem ảnh, còn bây giờ thì chụp là có ngay nhờ máy ảnh kỹ thuật số."
+  },
+  {
+   "t": "- Và cách chúng ta từng giải trí—chơi trò chơi bàn cờ và hoạt động ngoài trời."
+  },
+  {
+   "t": "- Giờ thì tất cả chỉ xoay quanh màn hình và các dịch vụ phát trực tuyến. Nó tiện lợi, nhưng đôi khi cảm thấy ít cuốn hút hơn."
+  },
+  {
+   "t": "- Tôi nhớ những trải nghiệm cũ."
+  },
+  {
+   "t": "- Tôi cũng vậy, có điều gì đó thật đặc biệt về chúng. Nhưng tôi đoán chúng ta phải thích nghi với cuộc sống hiện đại thôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 6-VL] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

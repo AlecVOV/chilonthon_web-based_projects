@@ -1,0 +1,452 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24115828,
+ "lesson_name": "[CD5-Mục II. Các thì còn lại (Nâng cao)] Exercise 3 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114391,
+ "group_name": "CHUYÊN ĐỀ 5: THÌ VÀ SỰ PHỐI THÌ (TENSES AND SEQUENCE OF TENSES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24115828",
+ "captured_at": "2026-12-08T11:21:09.721Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. He breaks his father’s antique vase in the living room last night."
+  },
+  {
+   "t": "A.\nbreaks\nB.\nantique\nC.\nthe\nD.\nnight",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572154]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - \"last night\" => dấu hiệu nhận biết thì quá khứ đơn (diễn tả hành động đã xảy ra và chấm dứt trong quá khứ) - Câu khẳng định thì quá khứ đơn: S + V2/ed => Do đó: A => broke Tạm dịch: Anh ấy đã làm vỡ chiếc bình cổ của cha mình trong phòng khách tối qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. They have been waiting for the bus since over an hour."
+  },
+  {
+   "t": "A.\nhave been waiting\nB.\nthe\nC.\nsince\nD.\nan",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572155]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - for + khoảng thời gian  - since + mốc thời gian  => \"over an hour\" là khoảng thời gian, nên phải dùng \"for\" => Do đó: C => for  Tạm dịch: Họ đã đợi xe buýt hơn một giờ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. She worked here ever since she graduated from college."
+  },
+  {
+   "t": "A.\nworked\nB.\never\nC.\nsince\nD.\ngraduated",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572156]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - \"ever since she graduated from college\" => dấu hiệu nhận biết thì hiện tại hoàn thành  - Câu khẳng định thì hiện tại hoàn thành: S + have/has + V3/ed => Do đó: A => has worked Tạm dịch: Cô ấy đã làm việc ở đây từ khi tốt nghiệp đại học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. I didn’t use to go swimming when I live in the countryside."
+  },
+  {
+   "t": "A.\nuse to\nB.\nwhen\nC.\nlive\nD.\ncountryside",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572157]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - \"I didn’t use to go swimming\" => diễn tả thói quen trong quá khứ nên động từ \"live\" phải chia thì quá khứ đơn - Câu khẳng định thì quá khứ đơn: S + V2/ed => Do đó: C => lived Tạm dịch: Tôi không thường đi bơi khi sống ở nông thôn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. We have finished our homework for 2 hours before she came."
+  },
+  {
+   "t": "A.\nhave finished\nB.\nhomework\nC.\nfor\nD.\nshe",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572158]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - Thì quá khứ hoàn thành diễn tả một hành động xảy ra trước một hành động trong quá khứ - Câu khẳng định thì quá khứ hoàn thành: S + had + V3/ed => Do đó: A => had finished Tạm dịch: Chúng tôi đã làm xong bài tập về nhà trong 2 giờ trước khi cô ấy đến."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. She haven’t finished the project although she worked all day."
+  },
+  {
+   "t": "A.\nhaven’t finished\nB.\nproject\nC.\nalthough\nD.\nworked",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572159]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - Câu phủ định thì hiện tại hoàn thành: S + have/has + not + V3/ed - \"She\" là chủ ngữ số ít, nên cần dùng \"hasn't\" thay vì \"haven't\" => Do đó: A => hasn't finished Tạm dịch: Cô ấy vẫn chưa hoàn thành dự án dù đã làm việc cả ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. Caroline has worn her new yellow dress only once since she buys it."
+  },
+  {
+   "t": "A.\nhas worn\nB.\nonce\nC.\nsince\nD.\nbuys",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572160]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - Cấu trúc: S + have/has + V3/ed + since + S + V2/ed => Do đó: D => bought  Tạm dịch: Caroline chỉ mặc chiếc váy vàng mới một lần kể từ khi cô mua nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. When he returned, he realized that he left his key in the office."
+  },
+  {
+   "t": "A.\nreturned\nB.\nrealized\nC.\nleft\nD.\nhis",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572161]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì quá khứ hoàn thành"
+  },
+  {
+   "t": "Khi diễn tả một hành động xảy ra trước một hành động khác trong quá khứ, ta dùng quá khứ hoàn thành (had + P2) cho hành động xảy ra trước. Hành động xảy ra sau dùng quá khứ đơn (V2/V-ed). Tạm dịch: Khi anh ấy quay lại, anh ấy nhận ra rằng mình đã để quên chìa khóa trong văn phòng."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. returned (verb) /rɪˈtɜːrnd/ – đã quay lại"
+  },
+  {
+   "t": "B. realized (verb) /ˈriːə.laɪzd/ – đã nhận ra"
+  },
+  {
+   "t": "C. left (verb) /left/ – đã để quên"
+  },
+  {
+   "t": "D. his (possessive adjective) /hɪz/ – của anh ấy"
+  },
+  {
+   "t": "=> Chọn C. Hành động để quên chìa khóa (left) phải xảy ra trước khi anh ấy nhận ra (realized). Vì vậy, động từ \"left\" cần được chia ở quá khứ hoàn thành \"had left\"."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. When I lived with my grandparents, I used to played badminton every afternoon."
+  },
+  {
+   "t": "A.\nlived\nB.\ngrandparents\nC.\nplayed\nD.\nafternoon",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572162]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì quá khứ đơn"
+  },
+  {
+   "t": "- Diễn tả một hành động đã xảy ra và kết thúc trong quá khứ. - Cấu trúc: S + V-ed/V2 + (O)."
+  },
+  {
+   "t": "Tạm dịch: Khi tôi sống với ông bà, tôi đã chơi cầu lông mỗi buổi chiều."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. lived /lɪvd/: đã sống"
+  },
+  {
+   "t": "B. grandparents /ˈɡræn.pe.rənts/: ông bà"
+  },
+  {
+   "t": "C. played /pleɪd/: đã chơi"
+  },
+  {
+   "t": "D. afternoon /ˌæf.tɚˈnuːn/: buổi chiều"
+  },
+  {
+   "t": "=> Chọn C. Vì sau \"used to\" cần dùng động từ nguyên thể, cần sửa \"played\" thành \"play\"."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. My nephew usually ask me for help when he has difficult homework."
+  },
+  {
+   "t": "A.\nusually\nB.\nask\nC.\nfor\nD.\nhas",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572163]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thì  - Câu khẳng định thì hiện tại đơn: S + V(inf/s/es) - \"my nephew\" là chủ ngữ số ít => động từ \"ask\" cần thêm \"s\" => Do đó: B => asks Tạm dịch: Cháu trai tôi thường hỏi tôi giúp đỡ khi có bài tập khó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD5-Mục II. Các thì còn lại (Nâng cao)] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. D",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. C",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

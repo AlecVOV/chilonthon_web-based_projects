@@ -1,0 +1,328 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705914,
+ "lesson_name": "Passage 8",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340215,
+ "panel_name": "[Dạng 2] - Passage 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705914",
+ "captured_at": "2026-12-08T09:33:03.274Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "There are many websites on the Internet, (1) _____ the world's best cities to visit, live, or work in. These lists typically rank the cities in order, from 'best' to 'worst,' based on facts and figures provided by local or national organizations. The City Brands Index (CBI) also offers a list of the best and worst cities. However, (2) _____ that cities are similar to products in shops. It invites ordinary people from other countries to grade cities as they would a product, such as a soft drink or a car. What makes the CBI particularly different is that (3) _____ may not have visited the cities. Instead, they are asked to express what they think the cities are like, basing their opinions on things like news stories, magazine articles, or television programs they have encountered. Each year, approximately 10,000 people in 20 countries participate in the CBI survey, grading a total of 50 cities across several categories, including (4) _____."
+  },
+  {
+   "t": "Adapted from Complete IELTS by Rawdon Wyatt"
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh:"
+  },
+  {
+   "t": "There are many websites on the Internet, which provide lists of the world's best cities to visit, live, or work in. These lists typically rank the cities in order, from 'best' to 'worst,' based on facts and figures provided by local or national organizations. The City Brands Index (CBI) also offers a list of the best and worst cities. However, it is different from other surveys because it assumes that cities are similar to products in shops. It invites ordinary people from other countries to grade cities as they would a product, such as a soft drink or a car. What makes the CBI particularly different is that the participants in the survey may not have visited the cities. Instead, they are asked to express what they think the cities are like, basing their opinions on things like news stories, magazine articles, or television programs they have encountered. Each year, approximately 10,000 people in 20 countries participate in the CBI survey, grading a total of 50 cities across several categories, including the economy, education, environment, and local culture."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Có rất nhiều trang web trên Internet cung cấp danh sách các thành phố tốt nhất thế giới để tham quan, sinh sống hoặc làm việc. Những danh sách này thường xếp hạng các thành phố theo thứ tự từ \"tốt nhất\" đến \"tệ nhất,\" dựa trên số liệu và thông tin do các tổ chức địa phương hoặc quốc gia cung cấp. Chỉ số Thương hiệu Thành phố (City Brands Index - CBI) cũng đưa ra một danh sách các thành phố tốt nhất và tệ nhất. Tuy nhiên, nó khác với các cuộc khảo sát khác vì giả định rằng các thành phố giống như các sản phẩm trong cửa hàng. CBI mời những người bình thường từ các quốc gia khác đánh giá các thành phố giống như cách họ đánh giá một sản phẩm, chẳng hạn như một loại nước ngọt hoặc một chiếc xe hơi. Điều khiến CBI đặc biệt khác biệt là những người tham gia khảo sát có thể chưa từng đến thăm các thành phố này. Thay vào đó, họ được yêu cầu bày tỏ ý kiến về những gì họ nghĩ các thành phố này như thế nào, dựa trên những điều như tin tức, bài báo trên tạp chí hoặc các chương trình truyền hình mà họ đã xem. Mỗi năm, khoảng 10.000 người từ 20 quốc gia tham gia vào cuộc khảo sát của CBI, đánh giá tổng cộng 50 thành phố dựa trên nhiều tiêu chí, bao gồm kinh tế, giáo dục, môi trường và văn hóa địa phương."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwhich lists some\nB.\nwhere list many\nC.\nthat provide lists of\nD.\nwhich provide lists of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. which lists some"
+  },
+  {
+   "t": "-> loại vì sau some không có mạo từ \"the\" nữa"
+  },
+  {
+   "t": "B. where list many"
+  },
+  {
+   "t": "-> loại vì where thay cho trạng ngữ chỉ nơi chốn, không thay cho chủ ngữ"
+  },
+  {
+   "t": "C. that provide lists of"
+  },
+  {
+   "t": "-> loại vì that không đứng sau dấu phẩy"
+  },
+  {
+   "t": "D. which provide lists of"
+  },
+  {
+   "t": "-> chọn vì which thay cho chủ ngữ là vật \"websites\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "There are many websites on the Internet, which provide lists of the world's best cities to visit, live, or work in. These lists typically rank the cities in order, from 'best' to 'worst,' based on facts and figures provided by local or national organizations."
+  },
+  {
+   "t": "(Có rất nhiều trang web trên Internet cung cấp danh sách các thành phố tốt nhất thế giới để tham quan, sinh sống hoặc làm việc. Những danh sách này thường xếp hạng các thành phố theo thứ tự từ \"tốt nhất\" đến \"tệ nhất,\" dựa trên số liệu và thông tin do các tổ chức địa phương hoặc quốc gia cung cấp.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nunlike others surveys, it assumes\nB.\nit is different from other surveys because it assumes\nC.\nthe method used by other surveys is different, as it assumes\nD.\nit assumes that, unlike other surveys,",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. unlike others surveys, it assumes"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, others là đại từ nên không đi kèm danh từ phía sau"
+  },
+  {
+   "t": "B. it is different from other surveys because it assumes: nó khác với các cuộc khảo sát trước vì nó giả định rằng"
+  },
+  {
+   "t": "-> chọn vì phù hợp về nghĩa"
+  },
+  {
+   "t": "C. the method used by other surveys is different, as it assumes: phương pháp được sử dụng bởi các cuộc khảo sát khác thì khác nhau, vì nó cho rằng"
+  },
+  {
+   "t": "-> loại vì \"as it assumes\" làm câu bị mơ hồ và không diễn đạt rõ rằng CBI là chủ thể khác biệt"
+  },
+  {
+   "t": "D. it assumes that, unlike other surveys,"
+  },
+  {
+   "t": "-> loại vì phía sau đã có \"that\" rồi nên không cần \"that\" sau assumes"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The City Brands Index (CBI) also offers a list of the best and worst cities. However, it is different from other surveys because it assumes that cities are similar to products in shops"
+  },
+  {
+   "t": "(Chỉ số Thương hiệu Thành phố (City Brands Index - CBI) cũng đưa ra một danh sách các thành phố tốt nhất và tệ nhất. Tuy nhiên, nó khác với các cuộc khảo sát khác vì giả định rằng các thành phố giống như các sản phẩm trong cửa hàng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nthe participants in the survey\nB.\nmany participants who\nC.\nthe people took part in the survey\nD.\nthose take part in the survey",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> Vị trí cần điền là chủ ngữ"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. the participants in the survey: những người tham gia khảo sát"
+  },
+  {
+   "t": "-> chọn vì đây là danh từ, đóng vai trò làm chủ ngữ"
+  },
+  {
+   "t": "B. many participants who: nhiều người tham gia, những người mà"
+  },
+  {
+   "t": "-> loại vì đây không phải mệnh đề quan hệ nên không dùng \"who\""
+  },
+  {
+   "t": "C. the people took part in the survey: những người đã tham gia khảo sát"
+  },
+  {
+   "t": "-> loại vì đây là mệnh đề"
+  },
+  {
+   "t": "D. those take part in the survey: những người tham gia vào khảo sát"
+  },
+  {
+   "t": "-> loại vì đây là mệnh đề"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "It invites ordinary people from other countries to grade cities as they would a product, such as a soft drink or a car. What makes the CBI particularly different is that the participants in the survey may not have visited the cities."
+  },
+  {
+   "t": "(Nó mời những người bình thường từ các quốc gia khác đánh giá các thành phố giống như cách họ đánh giá một sản phẩm, chẳng hạn như một loại nước ngọt hoặc một chiếc xe hơi. Điều khiến CBI đặc biệt khác biệt là những người tham gia khảo sát có thể chưa từng đến thăm các thành phố này.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nthe economy, education, environment, and local culture\nB.\neconomic, educational, environmental, and local culture\nC.\nthings such economy, education, local culture, and environment\nD.\nlocal culture, the environment, climate, education",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. the economy, education, environment, and local culture"
+  },
+  {
+   "t": "-> chọn vì cụm từ liệt kê chính xác với các danh từ đứng riêng rẽ và sử dụng mạo từ \"the\" để chỉ những khía cạnh cụ thể (the economy, the education, the environment...)."
+  },
+  {
+   "t": "B. economic, educational, environmental, and local culture"
+  },
+  {
+   "t": "-> loại vì các tính từ \"economic,\" \"educational,\" \"environmental\" không đồng nhất với danh từ \"local culture\", tạo sự không nhất quán trong cách liệt kê"
+  },
+  {
+   "t": "C. things such economy, education, local culture, and environment"
+  },
+  {
+   "t": "-> loại vì thiếu giới từ \"as\" trong cụm \"such as economy...\" khiến câu sai cấu trúc"
+  },
+  {
+   "t": "D. local culture, the environment, climate, education"
+  },
+  {
+   "t": "-> loại vì thêm \"climate\" (khí hậu) vào danh sách, làm sai lệch nội dung đoạn văn gốc"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Each year, approximately 10,000 people in 20 countries participate in the CBI survey, grading a total of 50 cities across several categories, including the economy, education, environment, and local culture."
+  },
+  {
+   "t": "(Mỗi năm, khoảng 10.000 người từ 20 quốc gia tham gia vào cuộc khảo sát của CBI, đánh giá tổng cộng 50 thành phố dựa trên nhiều tiêu chí, bao gồm kinh tế, giáo dục, môi trường và văn hóa địa phương.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 8"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

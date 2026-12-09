@@ -1,0 +1,1100 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116954,
+ "lesson_name": "[CD14-CTT] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114543,
+ "group_name": "CHUYÊN ĐỀ 14: CẤU TẠO TỪ (WORD FORMATION)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116954",
+ "captured_at": "2026-12-08T12:19:34.149Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 30,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Circle the correct prefix or suffix to match the meaning of the words below. You can circle more than one word."
+  },
+  {
+   "t": "1. act (v) – active (adj) – action / actness / activity (n)"
+  },
+  {
+   "t": "action, activity"
+  },
+  {
+   "t": "Đáp án action, activity"
+  },
+  {
+   "t": "ID [1189351]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> action, activity (act không đi với hậu tố -ness)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. kind (adj) – kindly (adv) – kindness / kindment (n)"
+  },
+  {
+   "t": "kindness"
+  },
+  {
+   "t": "Đáp án kindness"
+  },
+  {
+   "t": "ID [1189352]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> kindness (kind không đi với hậu tố -ment)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. appear (v) – appearance (n) – disappear / unappear (v - trái nghĩa)"
+  },
+  {
+   "t": "disappear"
+  },
+  {
+   "t": "Đáp án disappear"
+  },
+  {
+   "t": "ID [1189353]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> disappear (appear không đi với tiền tố un-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. use (v) – useful (adj) – useless / unuse (adj - trái nghĩa)"
+  },
+  {
+   "t": "useless"
+  },
+  {
+   "t": "Đáp án useless"
+  },
+  {
+   "t": "ID [1189354]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> useless (use không đi với tiền tố un- để tạo tính từ trái nghĩa)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. happy (adj) – happiness (n) – unhappy / dishappy (adj - trái nghĩa)"
+  },
+  {
+   "t": "unhappy"
+  },
+  {
+   "t": "Đáp án unhappy"
+  },
+  {
+   "t": "ID [1189355]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> unhappy (happy không đi với tiền tố dis-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. manage (v) – manager (n) – management / managion (n)"
+  },
+  {
+   "t": "management"
+  },
+  {
+   "t": "Đáp án management"
+  },
+  {
+   "t": "ID [1189356]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> management (manage không đi với hậu tố -ion)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. help (v) – helper (n) – helpful / helpable (adj)"
+  },
+  {
+   "t": "helpful"
+  },
+  {
+   "t": "Đáp án helpful"
+  },
+  {
+   "t": "ID [1189357]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> helpful (help không đi với hậu tố -able)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. honest (adj) – honestly (adv) – honesty / honestness (n)"
+  },
+  {
+   "t": "honesty"
+  },
+  {
+   "t": "Đáp án honesty"
+  },
+  {
+   "t": "ID [1189358]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> honesty (honest không đi với hậu tố -ness)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. possible (adj) – possibility (n) – impossible / unpossible (adj - trái nghĩa)"
+  },
+  {
+   "t": "impossible"
+  },
+  {
+   "t": "Đáp án impossible"
+  },
+  {
+   "t": "ID [1189359]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> impossible (possible không đi với tiền tố un-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. beauty (n) – beautiful (adj) – beautify / beauten (v)"
+  },
+  {
+   "t": "beautify"
+  },
+  {
+   "t": "Đáp án beautify"
+  },
+  {
+   "t": "ID [1189360]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> beautify (beauty không đi với hậu tố -en)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. create (v) – creative (adj) – creation / createment / creator (n)"
+  },
+  {
+   "t": "creation, creator"
+  },
+  {
+   "t": "Đáp án creation, creator"
+  },
+  {
+   "t": "ID [1189361]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> creation, creator (create không đi với hậu tố -ment)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. agree (v) – agreement (n) – disagree / misagree (v - trái nghĩa)"
+  },
+  {
+   "t": "disagree"
+  },
+  {
+   "t": "Đáp án disagree"
+  },
+  {
+   "t": "ID [1189362]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> disagree (agree không đi với tiền tố mis-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. friend (n) – friendly (adj) – friendship / friendment (n)"
+  },
+  {
+   "t": "friendship"
+  },
+  {
+   "t": "Đáp án friendship"
+  },
+  {
+   "t": "ID [1189363]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> friendship (friend không đi với hậu tố -ment)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. patient (adj) – patiently (adv) – impatient / dispatient (adj - trái nghĩa)"
+  },
+  {
+   "t": "impatient"
+  },
+  {
+   "t": "Đáp án impatient"
+  },
+  {
+   "t": "ID [1189364]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> impatient (patient không đi với tiền tố dis-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. educate (v) – education (n) – educational / educatous (adj)"
+  },
+  {
+   "t": "educational"
+  },
+  {
+   "t": "Đáp án educational"
+  },
+  {
+   "t": "ID [1189365]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> educational (educate không đi với hậu tố -ous)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. understand (v) – understandable (adj) – misunderstand / disunderstand (v - trái nghĩa)"
+  },
+  {
+   "t": "misunderstand"
+  },
+  {
+   "t": "Đáp án misunderstand"
+  },
+  {
+   "t": "ID [1189366]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> misunderstand (understand không đi với tiền tố dis-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. dark (adj) – darkly (adv) – darkness / darkity (n)"
+  },
+  {
+   "t": "darkness"
+  },
+  {
+   "t": "Đáp án darkness"
+  },
+  {
+   "t": "ID [1189367]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> darkness (dark không đi với hậu tố -ity)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. success (n) – succeed (v) – successful / successy (adj)"
+  },
+  {
+   "t": "successful"
+  },
+  {
+   "t": "Đáp án successful"
+  },
+  {
+   "t": "ID [1189368]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> successful (success không đi với hậu tố -y)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. danger (n) – dangerous (adj) – endanger / indanger (v)"
+  },
+  {
+   "t": "endanger"
+  },
+  {
+   "t": "Đáp án endanger"
+  },
+  {
+   "t": "ID [1189369]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> endanger (danger không đi với tiền tố in-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. relation (n) – related (adj) – relationship / relativeness (n)"
+  },
+  {
+   "t": "relationship"
+  },
+  {
+   "t": "Đáp án relationship"
+  },
+  {
+   "t": "ID [1189370]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> relationship (relativeness không dùng để chỉ mối quan hệ giữa người với người)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. satisfy (v) – satisfied (adj) – satisfaction / satisfyment (n)"
+  },
+  {
+   "t": "satisfaction"
+  },
+  {
+   "t": "Đáp án satisfaction"
+  },
+  {
+   "t": "ID [1189371]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> satisfaction (satisfy không đi với hậu tố -ment)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. standard (n) – standardize (v) – non-standard / un-standard (adj)"
+  },
+  {
+   "t": "non-standard"
+  },
+  {
+   "t": "Đáp án non-standard"
+  },
+  {
+   "t": "ID [1189372]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> non-standard (standard không đi với tiền tố un-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. vary (v) – various (adj) – variety / variable (n - sự đa dạng)"
+  },
+  {
+   "t": "variety"
+  },
+  {
+   "t": "Đáp án variety"
+  },
+  {
+   "t": "ID [1189373]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> variety (variable mang nghĩa là biến số, không mang nghĩa sự đa dạng)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. legal (adj) – legally (adv) – illegal / unlegal (adj - trái nghĩa)"
+  },
+  {
+   "t": "illegal"
+  },
+  {
+   "t": "Đáp án illegal"
+  },
+  {
+   "t": "ID [1189374]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> illegal (legal không đi với tiền tố un-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. economy (n) – economic (adj) – economical / economious (adj - tiết kiệm)"
+  },
+  {
+   "t": "economical"
+  },
+  {
+   "t": "Đáp án economical"
+  },
+  {
+   "t": "ID [1189375]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> economical (economious là từ không tồn tại trong tiếng Anh)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "26. differ (v) – different (adj) – differentiate / differize (v - phân biệt)"
+  },
+  {
+   "t": "differentiate"
+  },
+  {
+   "t": "Đáp án differentiate"
+  },
+  {
+   "t": "ID [1189376]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> differentiate (differ không đi với hậu tố -ize)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "27. admire (v) – admiration (n) – admirable / admirous (adj)"
+  },
+  {
+   "t": "admirable"
+  },
+  {
+   "t": "Đáp án admirable"
+  },
+  {
+   "t": "ID [1189377]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> admirable (admire không đi với hậu tố -ous)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "28. broad (adj) – broadly (adv) – broaden / enbroad (v - mở rộng)"
+  },
+  {
+   "t": "broaden"
+  },
+  {
+   "t": "Đáp án broaden"
+  },
+  {
+   "t": "ID [1189378]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> broaden (broad không đi với tiền tố en-)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "29. disappoint (v) – disappointed (adj) – disappointment / disappointion (n)"
+  },
+  {
+   "t": "disappointment"
+  },
+  {
+   "t": "Đáp án disappointment"
+  },
+  {
+   "t": "ID [1189379]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> disappointment (disappoint không đi với hậu tố -ion)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "30. necessary (adj) – necessarily (adv) – necessity / necessariness (n - sự cần thiết)"
+  },
+  {
+   "t": "necessity"
+  },
+  {
+   "t": "Đáp án necessity"
+  },
+  {
+   "t": "ID [1189380]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> necessity (necessary không đi với hậu tố -ness)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD14-CTT] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 action, ac...",
+   "r": "button"
+  },
+  {
+   "t": "2 kindness",
+   "r": "button"
+  },
+  {
+   "t": "3 disappear",
+   "r": "button"
+  },
+  {
+   "t": "4 useless",
+   "r": "button"
+  },
+  {
+   "t": "5 unhappy",
+   "r": "button"
+  },
+  {
+   "t": "6 management",
+   "r": "button"
+  },
+  {
+   "t": "7 helpful",
+   "r": "button"
+  },
+  {
+   "t": "8 honesty",
+   "r": "button"
+  },
+  {
+   "t": "9 impossible",
+   "r": "button"
+  },
+  {
+   "t": "10 beautify",
+   "r": "button"
+  },
+  {
+   "t": "11 creation, ...",
+   "r": "button"
+  },
+  {
+   "t": "12 disagree",
+   "r": "button"
+  },
+  {
+   "t": "13 friendship",
+   "r": "button"
+  },
+  {
+   "t": "14 impatient",
+   "r": "button"
+  },
+  {
+   "t": "15 educationa...",
+   "r": "button"
+  },
+  {
+   "t": "16 misunderst...",
+   "r": "button"
+  },
+  {
+   "t": "17 darkness",
+   "r": "button"
+  },
+  {
+   "t": "18 successful",
+   "r": "button"
+  },
+  {
+   "t": "19 endanger",
+   "r": "button"
+  },
+  {
+   "t": "20 relationsh...",
+   "r": "button"
+  },
+  {
+   "t": "21 satisfacti...",
+   "r": "button"
+  },
+  {
+   "t": "22 non-standa...",
+   "r": "button"
+  },
+  {
+   "t": "23 variety",
+   "r": "button"
+  },
+  {
+   "t": "24 illegal",
+   "r": "button"
+  },
+  {
+   "t": "25 economical",
+   "r": "button"
+  },
+  {
+   "t": "26 differenti...",
+   "r": "button"
+  },
+  {
+   "t": "27 admirable",
+   "r": "button"
+  },
+  {
+   "t": "28 broaden",
+   "r": "button"
+  },
+  {
+   "t": "29 disappoint...",
+   "r": "button"
+  },
+  {
+   "t": "30 necessity",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

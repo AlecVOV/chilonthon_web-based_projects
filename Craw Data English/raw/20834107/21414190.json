@@ -1,0 +1,321 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21414190,
+ "lesson_name": "Passage 20",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21414123,
+ "panel_name": "[Dạng 2] - Passage 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21414190",
+ "captured_at": "2026-12-08T10:42:53.878Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Recent research in education has shown that students (1) __________when they combine listening and visual learning. According to the multimedia principle, learners understand better (2) __________ . In practice, teachers might display diagrams or short animations while giving spoken explanations. Students, in turn, are encouraged to attend both the narration and the pictures (3) __________ . When learners engage in active processing, they usually get stronger memory and (4) __________the knowledge in new situations. However, when too much information is presented at the same time, many teenagers become overwhelmed. To improve learning, materials (5) ______ and present sound and visuals in a clear, simple way."
+  },
+  {
+   "t": "Đoạn văn hoàn chỉnh: Recent research in education has shown that students often learn English more effectively when they combine listening and visual learning. According to the multimedia principle, learners understand better when words and pictures are presented together. In practice, teachers might display diagrams or short animations while giving spoken explanations. Students, in turn, are encouraged to attend both the narration and the pictures rather than focusing only on one. When learners engage in active processing, they usually get stronger memory and are able to use the knowledge in new situations. However, when too much information is presented at the same time, many teenagers become overwhelmed. To improve learning, materials should remove unnecessary details and present sound and visuals in a clear, simple way. Tạm dịch: Các nghiên cứu gần đây trong lĩnh vực giáo dục đã chỉ ra rằng học sinh thường học tiếng Anh hiệu quả hơn khi họ kết hợp việc nghe và học qua hình ảnh. Theo nguyên tắc đa phương tiện, người học hiểu bài tốt hơn khi từ ngữ và hình ảnh được trình bày cùng nhau. Trong thực tế, giáo viên có thể hiển thị sơ đồ hoặc các đoạn phim ngắn trong khi giải thích bằng lời nói. Về phần mình, học sinh được khuyến khích chú ý cả phần thuyết minh và hình ảnh thay vì chỉ tập trung vào một trong hai. Khi người học tham gia vào quá trình xử lý chủ động, họ thường có trí nhớ tốt hơn và có thể sử dụng kiến thức trong các tình huống mới. Tuy nhiên, khi quá nhiều thông tin được trình bày cùng lúc, nhiều thanh thiếu niên cảm thấy quá tải. Để cải thiện việc học, tài liệu nên loại bỏ các chi tiết không cần thiết và trình bày âm thanh cùng hình ảnh một cách rõ ràng, đơn giản."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\noften learning English more effectively\nB.\nlearn English often most effective\nC.\noften learn English more effectively\nD.\nlearn often English more effective",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068791]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:  Trong câu đã có chủ ngữ \"students\" -> thiếu động từ  Xét các đáp án: A. often learning English more effectively → sai, vì “learning” không chia theo chủ ngữ “students”. B. learn English often most effective → sai, vì sai trật tự từ và thiếu trạng từ “more”. C. often learn English more effectively → đúng, vì “often” đứng trước động từ thường “learn” và “more effectively” là trạng từ chỉ mức độ. D. learn often English more effective → sai, vì “effective” phải là “effectively” và “often” đặt sai vị trí."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch: Recent research in education has shown that students often learn English more effectively when they combine listening and visual learning. (Nghiên cứu gần đây trong giáo dục đã chỉ ra rằng học sinh thường học tiếng Anh hiệu quả hơn khi họ kết hợp việc nghe và học qua hình ảnh.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwhen words and pictures are presented together\nB.\nwhen words and pictures will be presented together\nC.\nwhen words and pictures presented together\nD.\nwhen words and pictures presented each other",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068792]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. when words and pictures are presented together → đúng, vì “are presented” là bị động (từ được trình bày), phù hợp với ngữ cảnh “từ ngữ và hình ảnh được trình bày cùng nhau”. Cấu trúc bị động thì hiện tại đơn: is/am/are + P2"
+  },
+  {
+   "t": "B. when words and pictures will be presented together → sai, vì dùng “will” không hợp thì; câu đang nói một nguyên tắc chung, nên phải ở hiện tại đơn hoặc bị động hiện tại."
+  },
+  {
+   "t": "C. when words and pictures presented together → sai, thiếu động từ “are”."
+  },
+  {
+   "t": "D. when words and pictures presented each other → sai, “each other” (lẫn nhau) không phù hợp nghĩa."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "According to the multimedia principle, learners understand better when words and pictures are presented together."
+  },
+  {
+   "t": "(Theo nguyên tắc đa phương tiện, người học hiểu rõ hơn khi từ ngữ và hình ảnh được trình bày cùng nhau.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nfor achieving the best result\nB.\nto make progress slowly\nC.\nwhen focusing on both\nD.\nrather than focusing only on one",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068793]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Câu nói rằng học sinh được khuyến khích chú ý cả phần thuyết minh và hình ảnh → Mục đích là để không chỉ tập trung vào một trong hai, mà phối hợp cả hai nguồn thông tin."
+  },
+  {
+   "t": "Do đó, cụm phía sau phải thể hiện sự so sánh/đối lập, không phải thời gian hay mục đích."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. for achieving the best result → sai, không diễn tả mối quan hệ giữa hai yếu tố “narration” và “pictures”."
+  },
+  {
+   "t": "B. to make progress slowly → sai nghĩa hoàn toàn."
+  },
+  {
+   "t": "C. when focusing on both → sai nghĩa."
+  },
+  {
+   "t": "D. rather than focusing only on one → đúng, vì “rather than” diễn tả sự đối lập: “thay vì chỉ tập trung vào một (thứ)”."
+  },
+  {
+   "t": "=> Đáp án đúng: D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Students, in turn, are encouraged to attend both the narration and the pictures rather than focusing only on one."
+  },
+  {
+   "t": "(Học sinh, đến lượt mình, được khuyến khích chú ý cả lời thuyết minh và hình ảnh thay vì chỉ tập trung vào một trong hai.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nis able to use\nB.\nare able to use\nC.\nbe able using\nD.\nable to use",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068794]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "“They usually get stronger memory and … the knowledge in new situations” → hai vế song song nhau, đều là kết quả tích cực của việc học chủ động. => Sau “and” cần một động từ cùng dạng với “get” hoặc một cụm động từ hoàn chỉnh."
+  },
+  {
+   "t": "Cụm hợp lý nhất phải mang nghĩa “có khả năng sử dụng kiến thức” → dùng cấu trúc be able to + V (có thể làm gì đó)."
+  },
+  {
+   "t": "Chủ ngữ là “they” → động từ to be phải chia là are."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. is able to use → sai, vì chủ ngữ “they” là số nhiều, không thể dùng “is”."
+  },
+  {
+   "t": "B. are able to use → đúng, vì “they are able to use” nghĩa là “họ có thể sử dụng”."
+  },
+  {
+   "t": "C. be able using → sai, vì “able” phải đi với “to + V”, không dùng “V-ing”."
+  },
+  {
+   "t": "D. able to use → sai, vì thiếu động từ “be”. => Chọn B"
+  },
+  {
+   "t": "Tạm dịch: Khi người học tham gia vào quá trình xử lý chủ động, họ thường có trí nhớ mạnh hơn và có thể sử dụng kiến thức trong các tình huống mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nshould remove unnecessary details\nB.\nremoved unnecessary details\nC.\nshould remove necessary details\nD.\nshould be removed unnecessary details",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068795]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. should remove unnecessary details (nên loại bỏ các chi tiết không cần thiết) → đúng về nghĩa và cấu trúc song song với “present”"
+  },
+  {
+   "t": "B. removed unnecessary details → sai thì, không dùng quá khứ đơn vì động từ present phía sau chia hiện tại đơn."
+  },
+  {
+   "t": "C. should remove necessary details (nên loại bỏ các chi tiết cần thiết) → sai nghĩa"
+  },
+  {
+   "t": "D. should be removed unnecessary details → sai ngữ pháp, “be removed” (bị động) không đi được với tân ngữ “details” ở vị trí này"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "To improve learning, materials should remove unnecessary details and present sound and visuals in a clear, simple way."
+  },
+  {
+   "t": "(Để cải thiện việc học, tài liệu nên loại bỏ các chi tiết không cần thiết và trình bày âm thanh, hình ảnh một cách rõ ràng, đơn giản.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 20"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

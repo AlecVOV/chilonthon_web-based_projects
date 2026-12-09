@@ -1,0 +1,265 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706214,
+ "lesson_name": "Exercise 55",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706199,
+ "panel_name": "Exercise 51-55",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706214",
+ "captured_at": "2026-12-08T09:17:10.244Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Join the new team at BAKERS DELIGHT, (1) _____ we aim to make freshly baked goods every day for our customers. At BAKERS DELIGHT, we work (2) _____ each other to create a friendly environment for our team and customers. We welcome applicants from (3) _____ backgrounds who are passionate about food and service. Begin your career with us (4) _____ you’re ready to make a difference!"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Join the new team at BAKERS DELIGHT, where we aim to make freshly baked goods every day for our customers. At BAKERS DELIGHT, we work with each other to create a friendly environment for our team and customers. We welcome applicants from various backgrounds who are passionate about food and service. Begin your career with us if you’re ready to make a difference! => Tạm dịch: Hãy tham gia vào đội ngũ mới tại BAKERS DELIGHT, nơi chúng tôi hướng tới việc làm ra những sản phẩm bánh tươi ngon mỗi ngày cho khách hàng. Tại BAKERS DELIGHT, chúng tôi cùng nhau xây dựng một môi trường thân thiện cho cả đội ngũ và khách hàng. Chúng tôi chào đón những ứng viên đến từ nhiều xuất thân khác nhau, những người có niềm đam mê với ẩm thực và dịch vụ. Hãy bắt đầu sự nghiệp của bạn cùng chúng tôi nếu bạn sẵn sàng tạo ra sự khác biệt!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwhen\nB.\nwhere\nC.\nthat\nD.\nwhat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. when: khi mà (thay cho trạng ngữ chỉ thời gian)"
+  },
+  {
+   "t": "B. where: nơi mà (thay cho trạng ngữ chỉ nơi chốn)"
+  },
+  {
+   "t": "C. that: thay thế cho who, which hoặc cho danh từ có cả người lẫn vật"
+  },
+  {
+   "t": "D. what: cái mà"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Join the new team at BAKERS DELIGHT, where we aim to make freshly baked goods every day for our customers."
+  },
+  {
+   "t": "(Tham gia đội ngũ mới tại BAKERS DELIGHT, nơi chúng tôi nhắm tới việc làm các sản phẩm bánh tươi mỗi ngày cho khách hàng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwith\nB.\nalongside\nC.\nto\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- work with sb: làm việc cùng với ai đó"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "At BAKERS DELIGHT, we work with each other to create a friendly environment for our team and customers."
+  },
+  {
+   "t": "(Tại BAKERS DELIGHT, chúng tôi hợp tác cùng nhau để tạo ra một môi trường thân thiện cho đội ngũ của mình và khách hàng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nvarious\nB.\nvary\nC.\nvarying\nD.\nvariation",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. various /ˈveəriəs/ (n): đa dạng, khác nhau"
+  },
+  {
+   "t": "B. vary /ˈveəri/ (v): thay đổi, biến đổi"
+  },
+  {
+   "t": "C. varying /ˈveəriɪŋ/ (adj): thay đổi, biến thiên, không cố định"
+  },
+  {
+   "t": "D. variation /ˌveəriˈeɪʃən/ (n): Sự thay đổi, sự biến đổi"
+  },
+  {
+   "t": "=> Chọn A vì cần một tính từ trước danh từ \"backgrounds\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We welcome applicants from various backgrounds who are passionate about food and service."
+  },
+  {
+   "t": "(Chúng tôi chào đón các ứng viên từ nhiều xuất thân khác nhau, những người có đam mê với ẩm thực và dịch vụ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nif\nB.\nunless\nC.\nwhile\nD.\nbecause",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. if: nếu"
+  },
+  {
+   "t": "B. unless: trừ khi"
+  },
+  {
+   "t": "C. while: trong khi"
+  },
+  {
+   "t": "D. because: bởi vì"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Begin your career with us if you’re ready to make a difference!"
+  },
+  {
+   "t": "(Hãy bắt đầu sự nghiệp của bạn cùng chúng tôi nếu bạn sẵn sàng tạo ra sự khác biệt!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 55"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

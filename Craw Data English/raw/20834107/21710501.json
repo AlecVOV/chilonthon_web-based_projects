@@ -1,0 +1,285 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710501,
+ "lesson_name": "Passage 46",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709591,
+ "panel_name": "Passage 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710501",
+ "captured_at": "2026-12-08T10:36:55.915Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Hunting is a very old activity. Hundreds of years ago, kings and their families hunted deer. In the 1800s, fox- hunting became more popular. The hunters used groups of dogs to chase the foxes while they followed on horses. This tradition continued through the 1800s and 1900s, especially in rural areas. However, many people in the UK were unhappy about the tradition of fox-hunting. It was especially unpopular among people who lived in cities. They thought it was a cruel and out-dated activity and argued that it is wrong to kill animals for fun. The government agreed with the city dwellers, and on 15 September 2004, they made new laws to ban hunting with dogs. The traditional fox hunts had to stop. They were now illegal. Some people in the countryside feel very strongly that the hunting ban is unfair. They argue that the government stopped the hunts only because they disliked upper-class rural traditions. They say that: foxes eat farm animals so farmers need help to protect their animals. In the countryside, 62% of people want fox-hunting to continue. ‘We should respect rural traditions, and not allow people from cities to stop them.’ So, which is more important: respecting a rural tradition or protecting foxes? It's still a question that divides town and country in Britain."
+  },
+  {
+   "t": "Adapted from Solutions by Paul Davies"
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Săn bắn là một hoạt động rất lâu đời. Hàng trăm năm trước, các vị vua và gia đình hoàng gia săn hươu. Vào những năm 1800, săn cáo trở nên phổ biến hơn. Những người thợ săn sử dụng bầy chó để đuổi theo cáo trong khi họ cưỡi ngựa theo sau. Truyền thống này tiếp tục kéo dài suốt thế kỷ 19 và 20, đặc biệt ở các vùng nông thôn."
+  },
+  {
+   "t": "Tuy nhiên, nhiều người ở Vương quốc Anh không hài lòng với truyền thống săn cáo. Đặc biệt, nó không được ưa chuộng trong số những người sống ở thành phố. Họ cho rằng đây là một hoạt động tàn nhẫn và lỗi thời, đồng thời lập luận rằng giết động vật để giải trí là sai trái. Chính phủ đồng tình với những cư dân thành phố, và vào ngày 15 tháng 9 năm 2004, họ ban hành luật mới cấm săn bắn bằng chó. Những cuộc săn cáo truyền thống phải chấm dứt. Chúng đã trở thành hành vi phạm pháp."
+  },
+  {
+   "t": "Một số người ở vùng nông thôn cảm thấy lệnh cấm săn bắn là không công bằng. Họ lập luận rằng chính phủ ngăn chặn việc săn bắn chỉ vì họ không thích các truyền thống của tầng lớp thượng lưu ở nông thôn. Họ cũng cho rằng cáo ăn thịt gia súc, vì vậy nông dân cần được giúp đỡ để bảo vệ vật nuôi của họ. Ở vùng nông thôn, 62% người dân muốn tiếp tục săn cáo. Họ nói: \"Chúng ta nên tôn trọng các truyền thống nông thôn và không để những người từ thành phố ngăn cản chúng.\" Vậy điều gì quan trọng hơn: tôn trọng một truyền thống nông thôn hay bảo vệ loài cáo? Đây vẫn là một câu hỏi gây tranh cãi giữa cư dân thành thị và nông thôn ở nước Anh."
+  },
+  {
+   "t": "1. Why did some people oppose fox hunting?"
+  },
+  {
+   "t": "A.\nThey believed it was a traditional and necessary practice.\nB.\nThey thought it was a cruel activity that should be banned.\nC.\nThey felt it was an effective way to control animal populations.\nD.\nThey were primarily concerned about the economic benefits of hunting.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 1. Tại sao một số người phản đối việc săn cáo?"
+  },
+  {
+   "t": "A. Họ tin rằng đó là một tập tục truyền thống và cần thiết. B. Họ cho rằng đó là một hoạt động tàn nhẫn và nên bị cấm."
+  },
+  {
+   "t": "C. Họ cảm thấy đó là một cách hiệu quả để kiểm soát quần thể động vật."
+  },
+  {
+   "t": "D. Họ chủ yếu lo lắng về lợi ích kinh tế của việc săn bắn."
+  },
+  {
+   "t": "Căn cứ thông tin: \"They thought it was a cruel and out-dated activity and argued that it is wrong to kill animals for fun\" (Họ cho rằng đây là một hoạt động tàn nhẫn và lỗi thời, đồng thời lập luận rằng giết động vật để giải trí là sai trái).  => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. In the passage, the word “cruel” is opposite in meaning to _________."
+  },
+  {
+   "t": "A.\nkind\nB.\nsevere\nC.\nsimple\nD.\ndifferent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng trái nghĩa/ 2. Trong đoạn văn, từ \"cruel\" có nghĩa trái ngược với từ nào?"
+  },
+  {
+   "t": "A. kind /kaɪnd/ (adj): tử tế, nhân từ"
+  },
+  {
+   "t": "B. severe /səˈvɪr/ (adj): khắc nghiệt, nghiêm trọng"
+  },
+  {
+   "t": "C. simple /ˈsɪm.pəl/ (adj): đơn giản"
+  },
+  {
+   "t": "D. different /ˈdɪf.ɚ.ənt/ (adj): khác biệt Căn cứ thông tin: \"They thought it was a cruel and out-dated activity and argued that it is wrong to kill animals for fun\" (Họ cho rằng đây là một hoạt động tàn nhẫn và lỗi thời, đồng thời lập luận rằng giết động vật để giải trí là sai trái). => Chọn A. cruel /ˈkruː.əl/ (adj): độc ác, tàn nhẫn >< kind /kaɪnd/ (adj): tử tế, nhân từ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Which of the followings is TRUE according to the passage?"
+  },
+  {
+   "t": "A.\nNearly 60% of people living in rural areas agree on continuing fox-hunting.\nB.\nGoverment made hunting illegal.\nC.\nPeople in the countryside kill foxes to protect their house.\nD.\nBefore fox-hunting, kings used to hunt deer.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 3. Câu nào sau đây là ĐÚNG theo bài đọc?"
+  },
+  {
+   "t": "A. Gần 60% người sống ở nông thôn đồng ý tiếp tục săn cáo. => Sai. Căn cứ thông tin: \"In the countryside, 62% of people want fox-hunting to continue\" (Ở vùng nông thôn, 62% người dân muốn tiếp tục săn cáo). Con số chính xác là 62%, không phải gần 60%."
+  },
+  {
+   "t": "B. Chính phủ đã làm cho việc săn bắt trở thành bất hợp pháp. => Sai. Căn cứ thông tin: \"The government agreed with the city dwellers, and on 15 September 2004, they made new laws to ban hunting with dogs\" (Chính phủ đồng tình với những cư dân thành phố, và vào ngày 15 tháng 9 năm 2004, họ ban hành luật mới cấm săn bắt bằng chó). Chính phủ chỉ cấm săn bắt bằng chó, không phải mọi hình thức săn bắt."
+  },
+  {
+   "t": "C. Người dân ở vùng nông thôn giết cáo để bảo vệ nhà cửa. => Sai. Bài viết chỉ đề cập đến việc cáo ăn gia súc của nông dân, không nói rằng chúng gây hại cho nhà cửa."
+  },
+  {
+   "t": "D. Trước khi săn cáo, các vị vua từng săn hươu. => Đúng. Căn cứ thông tin: \"Hunting is a very old activity. Hundreds of years ago, kings and their families hunted deer. In the 1800s, fox-hunting became more popular\" (Săn bắn là một hoạt động rất lâu đời. Hàng trăm năm trước, các vị vua và gia đình hoàng gia săn hươu. Vào những năm 1800, săn cáo trở nên phổ biến hơn). => Chọn D."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. What is the central conflict presented in the passage?"
+  },
+  {
+   "t": "A.\nThe conflict between hunters and non-hunters.\nB.\nThe conflict over the legality of all forms of hunting.\nC.\nThe conflict between urban and rural opinions on hunting traditions.\nD.\nThe conflict between animal rights activists and farmers.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 4. Xung đột chính được trình bày trong bài là gì?"
+  },
+  {
+   "t": "A. Xung đột giữa thợ săn và người không săn."
+  },
+  {
+   "t": "B. Xung đột về tính hợp pháp của mọi hình thức săn bắn."
+  },
+  {
+   "t": "C. Xung đột giữa quan điểm của người thành thị và nông thôn về truyền thống săn bắn."
+  },
+  {
+   "t": "D. Xung đột giữa các nhà hoạt động bảo vệ quyền động vật và nông dân. Bài viết đề cập đến việc người dân thành phố phản đối săn cáo vì cho rằng nó tàn nhẫn và lỗi thời, trong khi người dân nông thôn (đặc biệt là nông dân) muốn duy trì truyền thống này vì họ coi nó là một phần của văn hóa và là cách bảo vệ gia súc. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The word ‘they’ in the passage refers to _____."
+  },
+  {
+   "t": "A.\ncity dwellers\nB.\ngovernment\nC.\nlaws\nD.\ndogs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về đại từ/ 5. Từ \"they\" trong bài đọc đề cập đến ai?"
+  },
+  {
+   "t": "A. Người dân thành phố"
+  },
+  {
+   "t": "B. Chính phủ"
+  },
+  {
+   "t": "C. Các đạo luật"
+  },
+  {
+   "t": "D. Những con chó Căn cứ thông tin: \"The government agreed with the city dwellers, and on 15 September 2004, they made new laws to ban hunting with dogs. The traditional fox hunts had to stop\" (Chính phủ đồng tình với những cư dân thành phố, và vào ngày 15 tháng 9 năm 2004, họ ban hành luật mới cấm săn bắn bằng chó)."
+  },
+  {
+   "t": "=> Chủ ngữ chính trong câu là \"the government\", còn \"they\" xuất hiện ngay sau đó trong câu \"they made new laws\". Vì \"làm luật\" là hành động của chính phủ, từ \"they\" ở đây chắc chắn phải đề cập đến \"the government\". => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 46"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

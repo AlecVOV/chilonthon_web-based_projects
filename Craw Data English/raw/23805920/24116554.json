@@ -1,0 +1,1370 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116554,
+ "lesson_name": "[TOPIC 8-TOURISM] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116554",
+ "captured_at": "2026-12-08T11:45:11.276Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 25,
+ "keyCount": 25,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Circle the best correct answer (A, B, C or D) for each of the following questions."
+  },
+  {
+   "t": "1. If you want to explore a country’s wildlife, let’s go on a __________, which offers a chance to see animals in their natural habitat."
+  },
+  {
+   "t": "A.\nsafari\nB.\nroller coaster\nC.\ntunnel\nD.\nbusiness",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574300]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. safari /səˈfɑːri/ (n) cuộc hành trình, đi săn, chuyến đi ngắm động vật hoang dã"
+  },
+  {
+   "t": "B. roller coaster /ˈroʊlər ˌkoʊstər/ (n) tàu lượn siêu tốc"
+  },
+  {
+   "t": "C. tunnel /ˈtʌnəl/ (n) đường hầm"
+  },
+  {
+   "t": "D. business /ˈbɪznəs/ (n) kinh doanh"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nếu bạn muốn khám phá động vật hoang dã của một quốc gia, hãy đi một chuyến đi ngắm động vật hoang dã, nơi cung cấp cơ hội để thấy các loài động vật trong môi trường sống tự nhiên của chúng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. After seeing the ___________ pictures of the food, I couldn’t wait to try it."
+  },
+  {
+   "t": "A.\nunappealing\nB.\ntasteless\nC.\nboring\nD.\nmouth-watering",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574301]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. unappealing /ˌʌnəˈpiːlɪŋ/ (adj) không hấp dẫn, cuốn hút"
+  },
+  {
+   "t": "B. tasteless /ˈteɪstləs/ (adj) vô vị"
+  },
+  {
+   "t": "C. boring /ˈbɔːrɪŋ/ (adj) buồn chán"
+  },
+  {
+   "t": "D. mouth-watering /ˈmaʊθˌwɔːtərɪŋ/ (adj) ngon miệng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sau khi nhìn thấy những bức ảnh ngon miệng của món ăn, tôi không thể chờ để thử nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Tourists often seek for __________ experiences, which they can explore new places and enjoy activities that are not commonly found at home."
+  },
+  {
+   "t": "A.\nunique\nB.\nluxurious\nC.\nancient\nD.\nflexible",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574303]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. unique /juˈniːk/ (adj) độc đáo"
+  },
+  {
+   "t": "B. luxurious /lʌkˈʒʊəriəs/ (adj) sang trọng"
+  },
+  {
+   "t": "C. ancient /ˈeɪnʃənt/ (adj) cổ xưa"
+  },
+  {
+   "t": "D. flexible /ˈflɛksɪbəl/ (adj) linh hoạt"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Du khách thường tìm kiếm những trải nghiệm độc đáo, nơi họ có thể khám phá những địa điểm mới và tận hưởng các hoạt động không thường thấy ở quê nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. Tourists will receive a _______ at the airport or in hotels, which provides information about local attractions and activities."
+  },
+  {
+   "t": "A.\nnapkin\nB.\nbrochure\nC.\nbackpack\nD.\nluggage",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184374]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. napkin /ˈnæp.kɪn/ (n) khăn ăn"
+  },
+  {
+   "t": "B. brochure /ˈbrəʊ.ʃər/ (n) tờ quảng cáo"
+  },
+  {
+   "t": "C. backpack /ˈbæk.pæk/ (n) ba lô"
+  },
+  {
+   "t": "D. luggage /ˈlʌɡ.ɪdʒ/ (n) hành lý"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Du khách sẽ nhận được một tờ quảng cáo tại sân bay hoặc trong các khách sạn, nơi cung cấp thông tin về các địa điểm tham quan và hoạt động tại địa phương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. I will do this project for you in exchange _____ the flight ticket."
+  },
+  {
+   "t": "A.\nto\nB.\nwith\nC.\nfor\nD.\nof",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574306]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "in exchange (for sth)  /ɪksˈtʃeɪndʒ/: đổi lấy"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi sẽ thực hiện dự án này cho bạn để đổi lấy vé máy bay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. It's important for tourists to know the location of the __________ for assistance with visas, emergencies, and local information."
+  },
+  {
+   "t": "A.\nembassy\nB.\ngallery\nC.\nbakery\nD.\nstadium",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574308]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. embassy /ˈɛm.bə.si/ (n) đại sứ quán"
+  },
+  {
+   "t": "B. gallery /ˈɡæl.ər.i/ (n) phòng trưng bày"
+  },
+  {
+   "t": "C. bakery /ˈbeɪ.kər.i/ (n) tiệm bánh"
+  },
+  {
+   "t": "D. stadium /ˈsteɪ.di.əm/ (n) sân vận động"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Điều quan trọng đối với du khách là biết vị trí của đại sứ quán để được hỗ trợ về visa, trường hợp khẩn cấp và thông tin địa phương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. If you’re traveling during the __________ season, you may have to pay more for the flight tickets."
+  },
+  {
+   "t": "A.\ntop\nB.\nlow\nC.\nsmall\nD.\npeak",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574309]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. top /tɒp/ (adj) cao nhất"
+  },
+  {
+   "t": "B. low /loʊ/ (adj) thấp"
+  },
+  {
+   "t": "C. small /smɔːl/ (adj) nhỏ"
+  },
+  {
+   "t": "D. peak /piːk/ (n) đỉnh"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "peak season /piːk ˈsiː.zən/ (n) mùa cao điểm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nếu bạn đang du lịch trong mùa cao điểm, bạn có thể phải trả nhiều hơn cho vé máy bay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. This __________ holiday to Bali includes a meal plan, a 5-star hotel and guided tours to enhance the overall travel experience."
+  },
+  {
+   "t": "A.\nself-guided\nB.\npacked\nC.\npackage\nD.\nself-reliant",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574310]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. self-guided /ˈsɛlfˈɡaɪdɪd/ (adj) tự hướng dẫn, tự tổ chức"
+  },
+  {
+   "t": "B. packed /pækt/ (adj) đông đúc, đầy ắp"
+  },
+  {
+   "t": "C. package /ˈpækɪdʒ/ (n) gói du lịch"
+  },
+  {
+   "t": "D. self-reliant /ˈsɛlf rɪˈlaɪənt/ (adj) tự lập"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Du lịch trọn gói này đến Bali bao gồm một kế hoạch bữa ăn, khách sạn 5 sao và các tour có hướng dẫn viên để nâng cao trải nghiệm du lịch tổng thể."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. I’d like to stay in ________ hotels that offer exceptional comfort and amenities."
+  },
+  {
+   "t": "A.\nluxurious\nB.\nancient\nC.\ncheap\nD.\nlocal",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574313]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. luxurious /lʌkˈʒʊəriəs/ (adj) sang trọng"
+  },
+  {
+   "t": "B. ancient /ˈeɪnʃənt/ (adj) cổ xưa"
+  },
+  {
+   "t": "C. cheap /tʃiːp/ (adj) rẻ"
+  },
+  {
+   "t": "D. local /ˈloʊ.kəl/ (adj) địa phương"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi muốn ở trong những khách sạn sang trọng cung cấp sự thoải mái và tiện nghi đặc biệt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Travelers might _______ the breathtaking landscapes on their journey."
+  },
+  {
+   "t": "A.\nbe required\nB.\nbe amazed at\nC.\nbe amazing at\nD.\nbe curious on",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184375]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "be amazed at sth: kinh ngạc về"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Du khách có thể sẽ kinh ngạc trước những phong cảnh đẹp đến ngỡ ngàng trên hành trình của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. Some tourists prefer to travel _______ to avoid the crowd of guided tours."
+  },
+  {
+   "t": "A.\nby their own\nB.\non themselves\nC.\nby myself\nD.\non their own",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574316]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "On sb's own = by oneself: tự làm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Một số khách du lịch thích đi du lịch một mình để tránh sự đông đúc của các tour du lịch có hướng dẫn viên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. To get the best travel experience, many travelers _______ hidden gems and lesser-known attractions."
+  },
+  {
+   "t": "A.\nhunt to\nB.\nhunt in\nC.\nhunt with\nD.\nhunt for",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574317]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "hunt for sth: săn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Để có được trải nghiệm du lịch tốt nhất, nhiều du khách săn lùng những viên ngọc ẩn và các điểm tham quan ít người biết đến."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. Tourists might choose a _______, which allows visiting sites on their own."
+  },
+  {
+   "t": "A.\nself-guided tour\nB.\npackage holiday\nC.\nshared tour\nD.\ntravel agency",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574320]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. self-guided tour /ˈsɛlfˈɡaɪdɪd tʊr/ (n) tour tự hướng dẫn, tự tổ chức"
+  },
+  {
+   "t": "B. package holiday /ˈpækɪdʒ ˈhɒlɪdeɪ/ (n) kỳ nghỉ trọn gói"
+  },
+  {
+   "t": "C. shared tour /ʃɛrd tʊr/ (n) chuyến tham quan chung"
+  },
+  {
+   "t": "D. travel agency /ˈtrævəl ˈeɪdʒənsi/ (n) đại lý du lịch"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Du khách có thể chọn một tour tự hướng dẫn, cho phép họ tự tham quan các địa điểm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. In recent years, there has been a growing trend in ___________ holiday as people look to explore destinations closer to home."
+  },
+  {
+   "t": "A.\ninternational\nB.\nremote\nC.\ndomestic\nD.\nbusiness",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574321]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. international /ˌɪntəˈnæʃənl/ (adj) quốc tế"
+  },
+  {
+   "t": "B. remote /rɪˈmoʊt/ (adj) hẻo lánh, xa xôi"
+  },
+  {
+   "t": "C. domestic /dəˈmɛstɪk/ (adj) nội địa, trong nước"
+  },
+  {
+   "t": "D. business /ˈbɪznəs/ (adj) kinh doanh"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trong những năm gần đây, đã có một xu hướng ngày càng tăng trong kỳ nghỉ trong nước khi mọi người tìm cách khám phá những điểm đến gần nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. A ___________ allows travelers to live with a local family and experience the culture more closely."
+  },
+  {
+   "t": "A.\nhotel\nB.\nhomestay\nC.\nresort\nD.\nhostel",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574322]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. hotel /hoʊˈtɛl/ (n) khách sạn"
+  },
+  {
+   "t": "B. homestay /ˈhoʊmˌsteɪ/ (n) chỗ ở tại nhà dân"
+  },
+  {
+   "t": "C. resort /rɪˈzɔːrt/ (n) khu nghỉ dưỡng"
+  },
+  {
+   "t": "D. hostel /ˈhɑːstəl/ (n) nhà trọ giá rẻ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Một chỗ ở tại nhà dân cho phép du khách sống cùng một gia đình địa phương và trải nghiệm văn hóa một cách gần gũi hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. Before planning a trip, remember to set a ___________ to ensure you don’t overspend."
+  },
+  {
+   "t": "A.\nschedule\nB.\ndestination\nC.\nbudget\nD.\nitinerary",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574323]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. schedule /ˈskɛdʒuːl/ (n) lịch trình"
+  },
+  {
+   "t": "B. destination /ˌdɛstɪˈneɪʃən/ (n) điểm đến"
+  },
+  {
+   "t": "C. budget /ˈbʌdʒɪt/ (n) ngân sách"
+  },
+  {
+   "t": "D. itinerary /aɪˈtɪnəˌrɛri/ (n) lịch trình chuyến đi"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trước khi lên kế hoạch cho một chuyến đi, hãy nhớ lâp một ngân sách để đảm bảo bạn không chi tiêu quá mức."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. The government is trying to ______ tourism in rural areas to boost the local economy."
+  },
+  {
+   "t": "A.\ndestroy\nB.\npromote\nC.\nhesitate\nD.\nestimate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184376]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. destroy /dɪˈstrɔɪ/ (v) phá hủy, tàn phá"
+  },
+  {
+   "t": "B. promote /prəˈməʊt/ (v) thúc đẩy, quảng bá"
+  },
+  {
+   "t": "C. hesitate /ˈhez.ɪ.teɪt/ (v) do dự, ngập ngừng"
+  },
+  {
+   "t": "D. estimate /ˈes.tɪ.meɪt/ (v) ước tính, đánh giá"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Chính phủ đang cố gắng thúc đẩy du lịch ở các vùng nông thôn để tăng cường nền kinh tế địa phương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. The old temple is one of the most important cultural ______ in the city."
+  },
+  {
+   "t": "A.\nlandmarks\nB.\nvendors\nC.\nitineraries\nD.\nbudgets",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184377]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. landmarks /ˈlænd.mɑːks/ (n) địa danh"
+  },
+  {
+   "t": "B. vendors /ˈven.dərz/ (n) người bán hàng rong"
+  },
+  {
+   "t": "C. itineraries /aɪˈtɪn.ər.ər.iz/ (n) lịch trình"
+  },
+  {
+   "t": "D. budgets /ˈbʌdʒ.ɪts/ (n) ngân sách"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Ngôi đền cổ là một trong những địa danh văn hóa quan trọng nhất trong thành phố."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. Tourists are advised to make a hotel ______ in advance during peak season."
+  },
+  {
+   "t": "A.\nestimation\nB.\nexploration\nC.\npermission\nD.\nreservation",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184378]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. estimation /ˌes.tɪˈmeɪ.ʃən/ (n) sự ước tính"
+  },
+  {
+   "t": "B. exploration /ˌek.spləˈreɪ.ʃən/ (n) sự thám hiểm, sự khám phá"
+  },
+  {
+   "t": "C. permission /pəˈmɪʃ.ən/ (n) sự cho phép"
+  },
+  {
+   "t": "D. reservation /ˌrez.əˈveɪ.ʃən/ (n) sự đặt trước"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Du khách được khuyên nên đặt phòng khách sạn trước vào mùa cao điểm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. Many tourists enjoy taking a ______ to explore the bay."
+  },
+  {
+   "t": "A.\ntunnel\nB.\ncruise\nC.\nterminal\nD.\nvendor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184379]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. tunnel /ˈtʌn.əl/ (n) hầm"
+  },
+  {
+   "t": "B. cruise /kruːz/ (n) chuyến du ngoạn bằng tàu thuyền"
+  },
+  {
+   "t": "C. terminal /ˈtɜː.mɪ.nəl/ (n) khu chức năng (sân bay)"
+  },
+  {
+   "t": "D. vendor /ˈven.dər/ (n) người bán hàng rong"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nhiều du khách thích đi một chuyến du thuyền để khám phá vịnh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. The village is famous for its ______ market, where goods are sold on boats."
+  },
+  {
+   "t": "A.\nfloating\nB.\nancient\nC.\ncrowded\nD.\nsmooth",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184380]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. floating /ˈfləʊ.tɪŋ/ (adj) nổi"
+  },
+  {
+   "t": "B. ancient /ˈeɪn.ʃənt/ (adj) cổ xưa"
+  },
+  {
+   "t": "C. crowded /ˈkraʊ.dɪd/ (adj) đông đúc"
+  },
+  {
+   "t": "D. smooth /smuːð/ (adj) trôi chảy"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Ngôi làng nổi tiếng với chợ nổi, nơi hàng hóa được bán trên những chiếc thuyền."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. The travel guide gave a clear ______ of the daily activities."
+  },
+  {
+   "t": "A.\nitinerary\nB.\nluggage\nC.\nbudget\nD.\nlandmark",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184381]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. itinerary /aɪˈtɪn.ər.ər.i/ (n) lịch trình"
+  },
+  {
+   "t": "B. luggage /ˈlʌɡ.ɪdʒ/ (n) hành lý"
+  },
+  {
+   "t": "C. budget /ˈbʌdʒ.ɪt/ (n) ngân sách"
+  },
+  {
+   "t": "D. landmark /ˈlænd.mɑːk/ (n) địa danh"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Hướng dẫn viên du lịch đã đưa ra một lịch trình rõ ràng về các hoạt động hàng ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. This island is located just ______ the coast of Thailand."
+  },
+  {
+   "t": "A.\nin\nB.\nat\nC.\non\nD.\noff",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184382]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. in /ɪn/ (prep) trong, ở trong"
+  },
+  {
+   "t": "B. at /æt/ (prep) tại, ở tại"
+  },
+  {
+   "t": "C. on /ɒn/ (prep) trên, ở trên"
+  },
+  {
+   "t": "D. off /ɒf/ (prep) ngoài khơi, cách không xa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Hòn đảo này nằm ngay vùng biển ngoài khơi của đất nước Thái Lan."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. The sudden flight ______ caused inconvenience to many passengers."
+  },
+  {
+   "t": "A.\ndeparture\nB.\narrival\nC.\ndelay\nD.\nreservation",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184383]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. departure /dɪˈpɑː.tʃər/ (n) sự khởi hành"
+  },
+  {
+   "t": "B. arrival /əˈraɪ.vəl/ (n) sự đến nơi"
+  },
+  {
+   "t": "C. delay /dɪˈleɪ/ (n) sự trì hoãn, chậm trễ"
+  },
+  {
+   "t": "D. reservation /ˌrez.əˈveɪ.ʃən/ (n) sự đặt chỗ trước"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự trì hoãn chuyến bay đột ngột đã gây ra sự bất tiện cho nhiều hành khách."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. Many backpackers travel on a tight budget, so they look for _____accommodation."
+  },
+  {
+   "t": "A.\nluxurious\nB.\naffordable\nC.\nancient\nD.\nmysterious",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184384]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. luxurious /lʌɡˈʒʊə.ri.əs/ (adj) sang trọng, xa hoa"
+  },
+  {
+   "t": "B. affordable /əˈfɔː.də.bəl/ (adj) có thể chi trả, hợp lý"
+  },
+  {
+   "t": "C. ancient /ˈeɪn.ʃənt/ (adj) cổ kính, cổ xưa"
+  },
+  {
+   "t": "D. mysterious /mɪˈstɪə.ri.əs/ (adj) bí ẩn, huyền bí"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nhiều khách du lịch ba lô đi du lịch với ngân sách eo hẹp, vì vậy họ tìm kiếm chỗ ở có giá cả phải chăng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 8-TOURISM] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. D",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. A",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "11. D",
+   "r": "button"
+  },
+  {
+   "t": "12. D",
+   "r": "button"
+  },
+  {
+   "t": "13. A",
+   "r": "button"
+  },
+  {
+   "t": "14. C",
+   "r": "button"
+  },
+  {
+   "t": "15. B",
+   "r": "button"
+  },
+  {
+   "t": "16. C",
+   "r": "button"
+  },
+  {
+   "t": "17. B",
+   "r": "button"
+  },
+  {
+   "t": "18. A",
+   "r": "button"
+  },
+  {
+   "t": "19. D",
+   "r": "button"
+  },
+  {
+   "t": "20. B",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. A",
+   "r": "button"
+  },
+  {
+   "t": "23. D",
+   "r": "button"
+  },
+  {
+   "t": "24. C",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

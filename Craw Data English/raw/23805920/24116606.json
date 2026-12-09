@@ -1,0 +1,987 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116606,
+ "lesson_name": "[CD9-SS] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114427,
+ "group_name": "CHUYÊN ĐỀ 9: SO SÁNH (COMPARISON)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116606",
+ "captured_at": "2026-12-08T11:46:40.402Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 20,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Give the correct form of the adjectives in Comparative or Superlative"
+  },
+  {
+   "t": "1. Living in the city is _______________ (noisy) than living in the countryside."
+  },
+  {
+   "t": "noisier"
+  },
+  {
+   "t": "Đáp án noisier"
+  },
+  {
+   "t": "ID [1187293]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> noisier"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Vì noisy là tính từ ngắn (kết thúc bằng đuôi \"-y\"), ta đổi \"-y\" thành \"-ier\"."
+  },
+  {
+   "t": "Tạm dịch: Sống ở thành phố thì ồn ào hơn sống ở nông thôn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. This is _______________ (boring) movie I have ever seen!"
+  },
+  {
+   "t": "the most boring"
+  },
+  {
+   "t": "Đáp án the most boring"
+  },
+  {
+   "t": "ID [1187294]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> the most boring"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc S + be + the + so sánh nhất + N + I have ever seen (Đây là... nhất mà tôi từng thấy)."
+  },
+  {
+   "t": "- Vì boring là tính từ dài nên ta dùng the most boring."
+  },
+  {
+   "t": "Tạm dịch: Đây là bộ phim nhàm chán nhất mà tôi từng xem!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Is your house _______________ (big) than mine?"
+  },
+  {
+   "t": "bigger"
+  },
+  {
+   "t": "Đáp án bigger"
+  },
+  {
+   "t": "ID [1187295]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> bigger"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Vì big là tính từ ngắn có một nguyên âm ở giữa hai phụ âm, ta nhân đôi phụ âm cuối trước khi thêm \"-er\"."
+  },
+  {
+   "t": "Tạm dịch: Nhà của bạn có to hơn nhà của tớ không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. She is _______________ (intelligent) student in my class."
+  },
+  {
+   "t": "the most intelligent"
+  },
+  {
+   "t": "Đáp án the most intelligent"
+  },
+  {
+   "t": "ID [1187296]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> the most intelligent"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ngữ cảnh so sánh một người trong phạm vi một tập thể in my class -> dùng so sánh nhất."
+  },
+  {
+   "t": "- Vì intelligent là tính từ dài nên ta thêm the most phía trước."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy là học sinh thông minh nhất trong lớp của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Yesterday was hot, but today is even _______________ (hot)."
+  },
+  {
+   "t": "hotter"
+  },
+  {
+   "t": "Đáp án hotter"
+  },
+  {
+   "t": "ID [1187297]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> hotter"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ngữ cảnh giữa hai mốc thời gian yesterday và today -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Ta nhân đôi phụ âm cuối của tính từ ngắn hot thành hotter."
+  },
+  {
+   "t": "Tạm dịch: Hôm qua đã nóng rồi, nhưng hôm nay thậm chí còn nóng hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. My new room is _______________ (small) than the old one."
+  },
+  {
+   "t": "smaller"
+  },
+  {
+   "t": "Đáp án smaller"
+  },
+  {
+   "t": "ID [1187298]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> smaller"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Vì small là tính từ ngắn, thêm đuôi \"-er\""
+  },
+  {
+   "t": "Tạm dịch: Phòng mới của tôi thì nhỏ hơn phòng cũ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. This shirt is _______________ (cheap) than that one."
+  },
+  {
+   "t": "cheaper"
+  },
+  {
+   "t": "Đáp án cheaper"
+  },
+  {
+   "t": "ID [1187299]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> cheaper"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Vì cheap là tính từ ngắn, thêm đuôi \"-er\""
+  },
+  {
+   "t": "Tạm dịch: Cái áo sơ mi này thì rẻ hơn cái kia."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Summer is the _______________ (sunny) season of the year."
+  },
+  {
+   "t": "sunniest"
+  },
+  {
+   "t": "Đáp án sunniest"
+  },
+  {
+   "t": "ID [1187300]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> sunniest"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Có mạo từ the phía trước và phạm vi so sánh of the year -> dùng so sánh nhất."
+  },
+  {
+   "t": "- Tính từ sunny kết thúc bằng đuôi \"-y\" nên ta đổi thành \"-iest\"."
+  },
+  {
+   "t": "Tạm dịch: Mùa hè là mùa ngập tràn ánh nắng nhất trong năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. My father is _______________ (busy) than my mother."
+  },
+  {
+   "t": "busier"
+  },
+  {
+   "t": "Đáp án busier"
+  },
+  {
+   "t": "ID [1187301]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> busier"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Tính từ busy kết thúc bằng đuôi \"-y\" nên ta đổi thành \"-ier\"."
+  },
+  {
+   "t": "Tạm dịch: Bố tôi thì bận rộn hơn mẹ tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Who is the _______________ (rich) person in your team?"
+  },
+  {
+   "t": "richest"
+  },
+  {
+   "t": "Đáp án richest"
+  },
+  {
+   "t": "ID [1187302]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> richest"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Có mạo từ the phía trước và phạm vi so sánh in your team -> dùng so sánh nhất."
+  },
+  {
+   "t": "- Vì rich là tính từ ngắn, thêm đuôi \"-est\""
+  },
+  {
+   "t": "Tạm dịch: Ai là người giàu nhất trong đội của bạn?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. Travelling by plane is _______________ (comfortable) than by bus."
+  },
+  {
+   "t": "more comfortable"
+  },
+  {
+   "t": "Đáp án more comfortable"
+  },
+  {
+   "t": "ID [1187303]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> more comfortable"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Vì comfortable là tính từ dài nên ta dùng cấu trúc more + adj."
+  },
+  {
+   "t": "Tạm dịch: Đi du lịch bằng máy bay thì thoải mái hơn đi bằng xe buýt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. This is _______________ (exciting) game I've ever played."
+  },
+  {
+   "t": "the most exciting"
+  },
+  {
+   "t": "Đáp án the most exciting"
+  },
+  {
+   "t": "ID [1187304]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> the most exciting"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc This is + the + so sánh nhất + N + ... -> dùng so sánh nhất."
+  },
+  {
+   "t": "- Vì exciting là tính từ dài nên ta thêm the most."
+  },
+  {
+   "t": "Tạm dịch: Đây là trò chơi thú vị nhất mà tôi từng chơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. Learning English is _______________ (easy) than learning Japanese."
+  },
+  {
+   "t": "easier"
+  },
+  {
+   "t": "Đáp án easier"
+  },
+  {
+   "t": "ID [1187305]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> easier"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Tính từ easy kết thúc bằng đuôi \"-y\" nên ta đổi thành \"-ier\"."
+  },
+  {
+   "t": "Tạm dịch: Học tiếng Anh thì dễ hơn học tiếng Nhật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. Is she _______________ (pretty) than her sister?"
+  },
+  {
+   "t": "prettier"
+  },
+  {
+   "t": "Đáp án prettier"
+  },
+  {
+   "t": "ID [1187306]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> prettier"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Tính từ pretty kết thúc bằng đuôi \"-y\" nên ta đổi thành \"-ier\"."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy có xinh đẹp hơn chị/em gái của cô ấy không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. This suitcase is _______________ (heavy) than it looks."
+  },
+  {
+   "t": "heavier"
+  },
+  {
+   "t": "Đáp án heavier"
+  },
+  {
+   "t": "ID [1187307]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> heavier"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Tính từ heavy kết thúc bằng đuôi \"-y\" nên ta đổi thành \"-ier\"."
+  },
+  {
+   "t": "Tạm dịch: Cái va li này nặng hơn là nhìn bề ngoài đấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. The weather today is _______________ (bad) than yesterday."
+  },
+  {
+   "t": "worse"
+  },
+  {
+   "t": "Đáp án worse"
+  },
+  {
+   "t": "ID [1187308]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> worse"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Tính từ bad là trường hợp đặc biệt (bất quy tắc), dạng so sánh hơn -> worse."
+  },
+  {
+   "t": "Tạm dịch: Thời tiết hôm nay tệ hơn hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. This is the _______________ (little) amount of money I’ve ever spent."
+  },
+  {
+   "t": "least"
+  },
+  {
+   "t": "Đáp án least"
+  },
+  {
+   "t": "ID [1187309]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> least"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Có mạo từ the phía trước và cấu trúc I've ever spent -> dùng so sánh nhất."
+  },
+  {
+   "t": "- Tính từ little là trường hợp bất quy tắc, dạng so sánh nhất -> least."
+  },
+  {
+   "t": "Tạm dịch: Đây là số tiền ít nhất mà tôi từng chi tiêu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. He is the _______________ (old) of the three brothers."
+  },
+  {
+   "t": "oldest"
+  },
+  {
+   "t": "Đáp án oldest"
+  },
+  {
+   "t": "ID [1187310]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> oldest"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Có mạo từ the phía trước và phạm vi so sánh giữa 3 người \"of the three brothers\" -> dùng so sánh nhất."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy là người lớn tuổi nhất trong ba anh em."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. My result was _______________ (good) than I expected."
+  },
+  {
+   "t": "better"
+  },
+  {
+   "t": "Đáp án better"
+  },
+  {
+   "t": "ID [1187311]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> better"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dấu hiệu nhận biết là từ than -> dùng so sánh hơn."
+  },
+  {
+   "t": "- Tính từ good là trường hợp bất quy tắc, dạng so sánh hơn -> better."
+  },
+  {
+   "t": "Tạm dịch: Kết quả của tôi tốt hơn tôi kỳ vọng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. The _______________ (far) you go, the more tired you feel."
+  },
+  {
+   "t": "farther / further"
+  },
+  {
+   "t": "Đáp án farther / further"
+  },
+  {
+   "t": "ID [1187312]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> farther / further"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc so sánh lũy tiến (so sánh kép): The + so sánh hơn + S + V, the + so sánh hơn + S + V."
+  },
+  {
+   "t": "- Dạng so sánh hơn của tính từ bất quy tắc far là farther (khoảng cách địa lý) hoặc further (khoảng cách địa lý/ mức độ sâu xa)."
+  },
+  {
+   "t": "Tạm dịch: Bạn càng đi xa, bạn càng cảm thấy mệt mỏi hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD9-SS] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 noisier",
+   "r": "button"
+  },
+  {
+   "t": "2 the most b...",
+   "r": "button"
+  },
+  {
+   "t": "3 bigger",
+   "r": "button"
+  },
+  {
+   "t": "4 the most i...",
+   "r": "button"
+  },
+  {
+   "t": "5 hotter",
+   "r": "button"
+  },
+  {
+   "t": "6 smaller",
+   "r": "button"
+  },
+  {
+   "t": "7 cheaper",
+   "r": "button"
+  },
+  {
+   "t": "8 sunniest",
+   "r": "button"
+  },
+  {
+   "t": "9 busier",
+   "r": "button"
+  },
+  {
+   "t": "10 richest",
+   "r": "button"
+  },
+  {
+   "t": "11 more comfo...",
+   "r": "button"
+  },
+  {
+   "t": "12 the most e...",
+   "r": "button"
+  },
+  {
+   "t": "13 easier",
+   "r": "button"
+  },
+  {
+   "t": "14 prettier",
+   "r": "button"
+  },
+  {
+   "t": "15 heavier",
+   "r": "button"
+  },
+  {
+   "t": "16 worse",
+   "r": "button"
+  },
+  {
+   "t": "17 least",
+   "r": "button"
+  },
+  {
+   "t": "18 oldest",
+   "r": "button"
+  },
+  {
+   "t": "19 better",
+   "r": "button"
+  },
+  {
+   "t": "20 farther / ...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

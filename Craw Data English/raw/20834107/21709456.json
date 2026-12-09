@@ -1,0 +1,248 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709456,
+ "lesson_name": "Passage 37",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706581,
+ "panel_name": "Passage 36-40",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709456",
+ "captured_at": "2026-12-08T10:20:29.074Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Today, computer companies sell many different programs for computers. First, there are programs for doing math problems. Second, there are programs for (1) ________ studies. Third, some programs are like fancy typewriters. They (2) _______ by writers and business people. (3) ________ programs are made for courses in schools and universities. And finally, there are programs for fun. They include word games and puzzles for children and adults. There are many wonderful new computer programs, but there are other reasons to like computers. Some people like the way computers hum and sing when they (4) ______. It is a happy sound, like the sounds of toy and childhood. Computers also have lights and pretty pictures. And computers even seem to have personalities. That may sound strange, but computers (5) _____ feelings. Sometimes they seem happy, sometimes they seem angry. It is easy (6) _______ they are like people."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nscientifically\nB.\nscientist\nC.\nscientific\nD.\nscience",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. First, there are programs for doing math problems. Second, there are programs for (1) scientific studies.  Xét các đáp án: A. scientifically (adv) /ˌsaɪənˈtɪfɪkli/: một cách khoa học B. scientist (n) /ˈsaɪəntɪst/: nhà khoa học C. scientific (adj) /ˌsaɪənˈtɪfɪk/: thuộc về khoa học D. science (n) /ˈsaɪəns/: khoa học => Vị trí cần điền là một tính từ, mang nghĩa \"thuộc về khoa học\": scientific study (nghiên cứu khoa học) Tạm dịch: Đầu tiên, có những chương trình để giải các bài toán. Thứ hai, có các chương trình dành cho nghiên cứu khoa học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nare used often\nB.\noften use\nC.\nare often used\nD.\nused often",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. Third, some programs are like fancy typewriters. They (2) are often used by writers and business people. Xét các đáp án: A. are used often => sai vị trí (trạng từ chỉ tần suất đứng sau động từ tobe và trước động từ thường) B. often use: thường sử dụng: sai vì câu mang nghĩa bị động (be + VPII) C. are often used: thường được sử dụng  D. used often => sai vị trí (trạng từ chỉ tần suất đứng trước động từ thường) Tạm dịch: Thứ ba, một số chương trình giống như những chiếc máy đánh chữ hiện đại. Chúng được các nhà văn và nhân viên kinh doanh sử dụng thường xuyên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nother\nB.\nthe other\nC.\nothers\nD.\nanother",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. (3) Other programs are made for courses in schools and universities. And finally, there are programs for fun. A. Other + danh từ số nhiều/ danh từ không đếm được: những cái khác  B. The other + danh từ số nhiều: những cái còn lại (trong số các đối tượng đã đề cập trước đo) => không phù hợp ngữ cảnh (trong câu không giới thiệu nhóm cụ thể nào trước đó) C. Others (= other + danh từ số nhiều): những cái khác => sai vì sau vị trí cần điền là danh từ số nhiều (programs) D. Another + danh từ số ít: một cái nữa, một cái khác => sai vì sau vị trí cần điền là danh từ số nhiều (programs) Tạm dịch: Các chương trình khác được tạo ra dành cho các khóa học ở trường học và đại học. Và cuối cùng, có những chương trình để giải trí."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nwork\nB.\nhave worked\nC.\nare working\nD.\nworking",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Some people like the way computers hum and sing when they (4) are working. Xét các đáp án: A. work (hiện tại đơn) => sai vì thì hiện tại đơn diễn tả một sự thật chung hoặc thói quen, nhưng câu này mô tả một hành động đang xảy ra tại thời điểm cụ thể. B. have worked (hiện tại hoàn thành) => sai vì thì hiện tại hoàn thành diễn tả một hành động đã hoàn thành hoặc có liên quan đến hiện tại, không phù hợp với ngữ cảnh. C. are working (hiện tại tiếp diễn) => câu mô tả một hành động đang xảy ra, vì vậy cần sử dụng thì hiện tại tiếp diễn để chỉ hành động xảy ra tại thời điểm nói  D. working => sai cấu trúc ngữ pháp (thiếu động từ tobe) Tạm dịch: Một số người thích âm thanh mà máy tính phát ra khi chúng đang hoạt động."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nseem to have\nB.\nseem having\nC.\nhave to seem\nD.\nhave seem",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. That may sound strange, but computers (5) seem to have feelings. Giải thích: - seem + to V-inf: có vẻ, dường như làm gì đó Tạm dịch: Nghe có vẻ lạ, nhưng máy tính dường như có cảm xúc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nthinking\nB.\nto be thought\nC.\nto thinking\nD.\nto think",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. Sometimes they seem happy, sometimes they seem angry. It is easy (6) to think they are like people. Giải thích: - It is + adj + to V-inf: thật là...để làm gì Tạm dịch: Đôi khi chúng có vẻ vui, đôi khi chúng có vẻ giận dữ. Thật dễ dàng để nghĩ rằng chúng giống con người. Dịch đoạn văn: Today, computer companies sell many different programs for computers. First, there are programs for doing math problems. Second, there are programs for (1) scientific studies. Third, some programs are like fancy typewriters. They (2) are often used by writers and business people. (3) Other programs are made for courses in schools and universities. And finally, there are programs for fun. They include word games and puzzles for children and adults. There are many wonderful new computer programs, but there are other reasons to like computers. Some people like the way computers hum and sing when they (4) are working. It is a happy sound, like the sounds of toys and childhood. Computers also have lights and pretty pictures. And computers even seem to have personalities. That may sound strange, but computers (5) seem to have feelings. Sometimes they seem happy, sometimes they seem angry. It is easy (6) to think they are like people. Ngày nay nay, các công ty máy tính bán rất nhiều chương trình khác nhau dành cho máy tính. Đầu tiên, có những chương trình để giải các bài toán. Thứ hai, có các chương trình dành cho nghiên cứu khoa học. Thứ ba, một số chương trình giống như những chiếc máy đánh chữ hiện đại. Chúng được các nhà văn và nhân viên kinh doanh sử dụng thường xuyên. Các chương trình khác được tạo ra dành cho các khóa học ở trường học và đại học. Và cuối cùng, có những chương trình để giải trí. Chúng bao gồm các trò chơi chữ và câu đố dành cho cả trẻ em và người lớn. Có rất nhiều chương trình máy tính tuyệt vời, nhưng còn có những lý do khác để thích máy tính. Một số người thích âm thanh mà máy tính phát ra khi chúng đang hoạt động. Đó là một âm thanh vui vẻ, giống như âm thanh của đồ chơi và tuổi thơ. Máy tính cũng có đèn và những hình ảnh đẹp mắt. Và thậm chí, máy tính dường như còn có cá tính riêng. Nghe có vẻ lạ, nhưng máy tính dường như có cảm xúc. Đôi khi chúng có vẻ vui, đôi khi chúng có vẻ giận dữ. Thật dễ dàng để nghĩ rằng chúng giống con người."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 37"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/6ca44c5a-9af0-4c19-8100-af24dd0c0dca.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 62
+  }
+ ]
+}

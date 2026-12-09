@@ -1,0 +1,332 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710516,
+ "lesson_name": "Passage 49",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709591,
+ "panel_name": "Passage 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710516",
+ "captured_at": "2026-12-08T10:37:33.864Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "THE GRAND CANYON"
+  },
+  {
+   "t": "The Grand Canyon is a large river canyon in Arizona. It is over 220 miles long and over a mile deep in some places. Its widest point is 18 miles wide. The canyon is considered one of the Seven Natural Wonders of the World. Over millions of years, the Colorado River passed through the area. Slowly, the river made its path deeper and deeper. Now, the canyon is surrounded by steep walls on either side, while the river continues to flow at the bottom of the canyon. Besides its large size, the Grand Canyon is also known for its magnificent colors. The canyon is made of layers of rock, and each layer of rock has a different depth and color. Geologists have identified almost 40 different layers of rock exposed by the river's erosion. The climate in the canyon area is primarily deserted, with both high and low temperatures. The air quality is usually very high. Although dust storms and smoke from fires can change the air. The Grand Canyon is home to a variety of plants and animals. Plants range from various species of cactus to pine forests. Many types of animals live in the area, including the bald eagle, bobcats, bats and gila monsters. Six different kinds of rattlesnakes have been identified in the area. Today, the canyon is part of the Grand Canyon National Park. About five million tourists visit the park each year."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Hẻm núi Grand Canyon"
+  },
+  {
+   "t": "Grand Canyon là một hẻm núi sông lớn ở bang Arizona. Nó dài hơn 220 dặm (khoảng 354 km) và có độ sâu hơn 1 dặm (khoảng 1,6 km) ở một số nơi. Điểm rộng nhất của hẻm núi lên tới 18 dặm (khoảng 29 km). Grand Canyon được coi là một trong bảy kỳ quan thiên nhiên của thế giới."
+  },
+  {
+   "t": "Trong hàng triệu năm, sông Colorado đã chảy qua khu vực này. Dần dần, con sông đào sâu lòng của mình ngày càng sâu hơn. Giờ đây, hẻm núi được bao quanh bởi những bức tường dốc đứng hai bên, trong khi dòng sông vẫn tiếp tục chảy ở đáy hẻm núi. Bên cạnh kích thước khổng lồ, Grand Canyon còn nổi tiếng với màu sắc rực rỡ. Hẻm núi được tạo thành từ các tầng đá khác nhau, và mỗi tầng có độ sâu và màu sắc khác nhau. Các nhà địa chất đã xác định được gần 40 lớp đá khác nhau bị lộ ra do sự xói mòn của dòng sông."
+  },
+  {
+   "t": "Khí hậu ở khu vực hẻm núi chủ yếu là khí hậu hoang mạc, với sự thay đổi nhiệt độ lớn giữa ngày và đêm. Chất lượng không khí thường rất tốt, nhưng có thể bị ảnh hưởng bởi bão bụi và khói từ các đám cháy. Grand Canyon là nơi sinh sống của nhiều loài thực vật và động vật. Thực vật ở đây rất đa dạng, từ các loài xương rồng đến rừng thông. Nhiều loài động vật cũng sinh sống trong khu vực này, bao gồm đại bàng hói, mèo rừng bobcat, dơi và quái vật Gila. Sáu loài rắn đuôi chuông khác nhau cũng đã được phát hiện tại đây."
+  },
+  {
+   "t": "Ngày nay, hẻm núi là một phần của Công viên Quốc gia Grand Canyon. Mỗi năm, khoảng 5 triệu du khách ghé thăm công viên này."
+  },
+  {
+   "t": "1. What caused the formation of the Grand Canyon?"
+  },
+  {
+   "t": "A.\nErosion by the Colorado River over millions of years.\nB.\nThe flood of Colorado River from the past.\nC.\nWindstorms quickly blow.\nD.\nBroken rocks forming the canyon walls.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 1. Điều gì đã gây ra sự hình thành của Grand Canyon?"
+  },
+  {
+   "t": "A. Sự xói mòn do sông Colorado trong hàng triệu năm."
+  },
+  {
+   "t": "B. Trận lụt của sông Colorado trong quá khứ."
+  },
+  {
+   "t": "C. Những cơn bão gió thổi mạnh."
+  },
+  {
+   "t": "D. Những tảng đá vỡ tạo thành vách núi hẻm. Căn cứ thông tin: \"Over millions of years, the Colorado River passed through the area. Slowly, the river made its path deeper and deeper\" (Trong hàng triệu năm, sông Colorado chảy qua khu vực này. Dần dần, dòng sông đã đào sâu con đường của nó hơn và hơn nữa). => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Which of the following best describes the climate of the Grand Canyon area?"
+  },
+  {
+   "t": "A.\nTropical and humid\nB.\nMild and rainy\nC.\nDeserted with extreme temperatures\nD.\nCold and snowy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Khí hậu của khu vực Grand Canyon được mô tả tốt nhất như thế nào?"
+  },
+  {
+   "t": "A. Nhiệt đới và ẩm ướt"
+  },
+  {
+   "t": "B. Ôn hòa và mưa nhiều"
+  },
+  {
+   "t": "C. Hoang mạc với nhiệt độ khắc nghiệt"
+  },
+  {
+   "t": "D. Lạnh và có tuyết Căn cứ thông tin: \"The climate in the canyon area is primarily deserted, with both high and low temperatures\" (Khí hậu ở khu vực hẻm núi chủ yếu là hoang mạc, với cả nhiệt độ cao và thấp). => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Based on the passage, which of the following is true about the climate in the Grand Canyon area?"
+  },
+  {
+   "t": "A.\nIt experiences cold temperatures year-round.\nB.\nAir quality is usually poor due to frequent storms.\nC.\nDust storms can occasionally discontinue the high air quality.\nD.\nThe climate supports a rainforest ecosystem.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 3. Dựa vào đoạn văn, điều nào sau đây là đúng về khí hậu ở khu vực Grand Canyon?"
+  },
+  {
+   "t": "A. Khu vực này có nhiệt độ lạnh quanh năm. => Sai. Grand Canyon không có khí hậu lạnh quanh năm, mà có nhiệt độ cao và thấp tùy thời điểm \"The climate in the canyon area is primarily deserted, with both high and low temperatures\" (Khí hậu ở khu vực hẻm núi chủ yếu là khí hậu hoang mạc, với sự thay đổi nhiệt độ lớn giữa ngày và đêm)."
+  },
+  {
+   "t": "B. Chất lượng không khí thường kém do bão xảy ra thường xuyên. => Sai. Chất lượng không khí thường tốt \"The air quality is usually very high\" (Chất lượng không khí thường rất tốt)."
+  },
+  {
+   "t": "C. Bão bụi đôi khi có thể làm giảm chất lượng không khí cao. => Đúng. Căn cứ thông tin: \"The air quality is usually very high. Although dust storms and smoke from fires can change the air\" (Chất lượng không khí thường rất tốt, nhưng có thể bị ảnh hưởng bởi bão bụi và khói từ các đám cháy)."
+  },
+  {
+   "t": "D. Khí hậu hỗ trợ một hệ sinh thái rừng mưa nhiệt đới. => Sai. Bài đọc mô tả khí hậu hoang mạc, không phải rừng mưa nhiệt đới. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. In the passage, the word “identified” is closest in meaning to _________."
+  },
+  {
+   "t": "A.\nconfused\nB.\ncreated\nC.\nignored\nD.\ndiscovered",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 4. Trong đoạn văn, từ \"identified\" có nghĩa gần nhất với từ nào sau đây?"
+  },
+  {
+   "t": "A. confused /kənˈfjuːzd/ (v): nhầm lẫn"
+  },
+  {
+   "t": "B. created /kriˈeɪtɪd/ (v): tạo ra"
+  },
+  {
+   "t": "C. ignored /ɪgˈnɔːrd/ (v): phớt lờ"
+  },
+  {
+   "t": "D. discovered /dɪsˈkʌvəd/ (v): khám phá Căn cứ thông tin: \"Six different kinds of rattlesnakes have been identified in the area\" (Sáu loài rắn đuôi chuông khác nhau cũng đã được phát hiện tại đây). => Chọn D. identified /aɪˈden.t̬ə.faɪd/ (v): khám phá, phát hiện = discovered /dɪsˈkʌvəd/ (v): khám phá."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Which of the following best paraphrases the underlined sentence?"
+  },
+  {
+   "t": "A.\nThe Grand Canyon is famous not only for its size but also for its vibrant colors.\nB.\nKnown for its size; the Grand Canyon is less famous for its colors.\nC.\nThe size of the Grand Canyon is more impressive than its colors.\nD.\nThe Grand Canyon is primarily well-known for its large area and not its colors.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi diễn đạt lại/ 5. Câu nào dưới đây diễn đạt lại câu in đậm một cách tốt nhất? Câu in đậm: \"Besides its large size, the Grand Canyon is also known for its magnificent colors\" (Bên cạnh kích thước khổng lồ, Grand Canyon còn nổi tiếng với màu sắc rực rỡ). => Câu in đậm trong bài nhấn mạnh rằng ngoài kích thước lớn, Grand Canyon còn được biết đến vì màu sắc của nó."
+  },
+  {
+   "t": "A. Grand Canyon nổi tiếng không chỉ vì kích thước mà còn vì màu sắc rực rỡ của nó."
+  },
+  {
+   "t": "B. Grand Canyon được biết đến vì kích thước của nó, nhưng ít nổi tiếng hơn về màu sắc."
+  },
+  {
+   "t": "C. Kích thước của Grand Canyon ấn tượng hơn màu sắc của nó."
+  },
+  {
+   "t": "D. Grand Canyon chủ yếu nổi tiếng vì diện tích rộng lớn chứ không phải vì màu sắc của nó. => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Which of the following animals does not live in The Grand Canyon?"
+  },
+  {
+   "t": "A.\ncactus\nB.\ngila monsters\nC.\nbats\nD.\nbobcats",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 6. Loài động vật nào sau đây không sống ở Grand Canyon?"
+  },
+  {
+   "t": "A. xương rồng"
+  },
+  {
+   "t": "B. quái vật Gila (một loài thằn lằn độc)"
+  },
+  {
+   "t": "C. dơi"
+  },
+  {
+   "t": "D. mèo rừng Căn cứ thông tin: - \"Many types of animals live in the area, including the bald eagle, bobcats, bats and gila monsters\" (Nhiều loài động vật cũng sinh sống trong khu vực này, bao gồm đại bàng hói, mèo rừng, dơi và quái vật Gila). - Xương rồng là thực vật, không phải động vật. => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 49"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,285 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710557,
+ "lesson_name": "Passage 57",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709596,
+ "panel_name": "Passage 56-60",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710557",
+ "captured_at": "2026-12-08T10:39:29.797Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "People today have many choices for leisure activities. Watching TV is the most popular way to relax in Britain. The average person watches a few hours of TV every day. Many people enjoy soap operas and news programs, often watching the news while eating dinner or before bed. Collecting things is also a common hobby in Britain. Many people collect stamps, and some collect specific types, like animal stamps or stamps from certain countries. Other collectors enjoy matchboxes, dolls, and toys from fast-food restaurants. Some see collecting as an investment because some items can be worth a lot of money. Playing sports is popular too. Many British people love football (soccer), rugby, cricket, and tennis. While few play at a high level, many play just for fun. Socialising with friends is another way British people enjoy their free time. They often go to pubs or coffee shops to talk and have fun. Contrary to popular belief, British people are friendly and enjoy meeting new people who share their interests."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Ngày nay, mọi người có nhiều lựa chọn cho các hoạt động giải trí. Xem TV là cách thư giãn phổ biến nhất ở Anh. Trung bình, một người xem TV vài giờ mỗi ngày. Nhiều người thích phim truyền hình dài tập và chương trình tin tức, thường xem tin tức trong lúc ăn tối hoặc trước khi đi ngủ."
+  },
+  {
+   "t": "Sưu tầm đồ vật cũng là một sở thích phổ biến ở Anh. Nhiều người sưu tầm tem, và một số người chỉ sưu tầm những loại tem cụ thể, như tem động vật hoặc tem từ một số quốc gia nhất định. Những người khác lại thích sưu tầm hộp diêm, búp bê và đồ chơi từ các nhà hàng thức ăn nhanh. Một số người coi việc sưu tầm là một khoản đầu tư vì một số món đồ có thể có giá trị lớn."
+  },
+  {
+   "t": "Chơi thể thao cũng rất phổ biến. Nhiều người Anh yêu thích bóng đá (soccer), bóng bầu dục, cricket và quần vợt. Mặc dù ít người chơi ở trình độ cao, nhưng nhiều người chơi chỉ để giải trí."
+  },
+  {
+   "t": "Giao lưu với bạn bè là một cách khác mà người Anh tận hưởng thời gian rảnh rỗi. Họ thường đến quán rượu hoặc quán cà phê để trò chuyện và vui vẻ. Trái với suy nghĩ của nhiều người, người Anh rất thân thiện và thích gặp gỡ những người có chung sở thích."
+  },
+  {
+   "t": "1. What do many people in Britain often do while watching the news?"
+  },
+  {
+   "t": "A.\nRead books\nB.\nEat dinner\nC.\nPlay sports\nD.\nGo to the pub",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 1. Nhiều người ở Anh thường làm gì khi xem tin tức?"
+  },
+  {
+   "t": "A. Đọc sách"
+  },
+  {
+   "t": "B. Ăn tối"
+  },
+  {
+   "t": "C. Chơi thể thao"
+  },
+  {
+   "t": "D. Đến quán rượu Căn cứ thông tin: \"Many people enjoy soap operas and news programs, often watching the news while eating dinner or before bed\" (Nhiều người thích phim truyền hình dài tập và chương trình tin tức, thường xem tin tức trong lúc ăn tối hoặc trước khi đi ngủ). => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Why do some people see collecting as an investment?"
+  },
+  {
+   "t": "A.\nBecause it is a fun activity.\nB.\nBecause some items can be worth a lot of money.\nC.\nBecause it requires a lot of time.\nD.\nBecause it is easy to find items.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Tại sao một số người coi việc sưu tầm như một khoản đầu tư?"
+  },
+  {
+   "t": "A. Vì đó là một hoạt động thú vị."
+  },
+  {
+   "t": "B. Vì một số món đồ có thể đáng giá rất nhiều tiền."
+  },
+  {
+   "t": "C. Vì nó đòi hỏi nhiều thời gian."
+  },
+  {
+   "t": "D. Vì dễ dàng tìm thấy các món đồ. Căn cứ thông tin: \"Some see collecting as an investment because some items can be worth a lot of money\" (Một số người coi việc sưu tầm là một khoản đầu tư vì một số món đồ có thể đáng giá rất nhiều tiền). => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Which of the following best paraphrases the underlined sentence in the last paragraph?"
+  },
+  {
+   "t": "A.\nMany think British people are unfriendly, but they enjoy meeting others.\nB.\nIt is believed that British people are unfriendly, but they prefer to be alone.\nC.\nSome believe British individuals are cold, but they enjoy being with others.\nD.\nMany think British people are shy and avoid socializing.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi diễn đạt lại/ 3. Câu gạch chân trong đoạn cuối có thể được diễn đạt lại tốt nhất bằng cách nào? Căn cứ thông tin: \"Contrary to popular belief, British people are friendly and enjoy meeting new people who share their interests\" (Trái với suy nghĩ của nhiều người, người Anh rất thân thiện và thích gặp gỡ những người có chung sở thích). A. Nhiều người nghĩ rằng người Anh không thân thiện, nhưng họ thích gặp gỡ người khác."
+  },
+  {
+   "t": "B. Người ta tin rằng người Anh không thân thiện, nhưng họ thích ở một mình."
+  },
+  {
+   "t": "C. Một số người tin rằng người Anh lạnh lùng, nhưng họ thích ở bên người khác."
+  },
+  {
+   "t": "D. Nhiều người nghĩ rằng người Anh nhút nhát và tránh giao tiếp xã hội. => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. What can be inferred from the passage about leisure activities in Britain?"
+  },
+  {
+   "t": "A.\nBritish people prefer to spend their free time alone rather than with others.\nB.\nMany British people are unfriendly and dislike socializing with new individuals.\nC.\nSports are the only way British people socialize and enjoy their leisure time.\nD.\nCollecting items is seen as a popular hobby and a way to connect with others.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi suy luận/ 4. Có thể suy ra điều gì từ bài đọc về các hoạt động giải trí ở Anh?"
+  },
+  {
+   "t": "A. Người Anh thích dành thời gian rảnh một mình hơn là với người khác. => Sai. Căn cứ thông tin: \"Socialising with friends is another way British people enjoy their free time. They often go to pubs or coffee shops to talk and have fun\" (Giao lưu với bạn bè là một cách khác mà người Anh tận hưởng thời gian rảnh rỗi. Họ thường đến quán rượu hoặc quán cà phê để trò chuyện và vui vẻ)."
+  },
+  {
+   "t": "B. Nhiều người Anh không thân thiện và không thích giao tiếp với người mới. => Sai. Căn cứ thông tin: \"Contrary to popular belief, British people are friendly and enjoy meeting new people who share their interests\" (Trái với suy nghĩ của nhiều người, người Anh rất thân thiện và thích gặp gỡ những người có chung sở thích)."
+  },
+  {
+   "t": "C. Thể thao là cách duy nhất để người Anh giao lưu và tận hưởng thời gian rảnh. => Sai. Mặc dù thể thao là một hoạt động phổ biến, bài đọc cũng đề cập đến nhiều sở thích khác như xem TV, sưu tầm, và giao lưu với bạn bè."
+  },
+  {
+   "t": "D. Sưu tầm đồ vật được coi là một sở thích phổ biến và là một cách để kết nối với người khác. => Đúng. Căn cứ thông tin: \"Collecting things is also a common hobby in Britain. [...] Some see collecting as an investment because some items can be worth a lot of money\" (Sưu tầm đồ vật cũng là một sở thích phổ biến ở Anh. [...] Một số người coi việc sưu tầm là một khoản đầu tư vì một số món đồ có thể có giá trị lớn)."
+  },
+  {
+   "t": "=> Chọn D."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. What is the main idea of the passage?"
+  },
+  {
+   "t": "A.\nWhy leissure activities are famous in Britain.\nB.\nHow Brishtish spend their leisure time.\nC.\nThe most popular hobbies at work.\nD.\nSports are more important than socializing for British people.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ 5. Nội dung chính của đoạn văn là gì?"
+  },
+  {
+   "t": "A. Tại sao các hoạt động giải trí lại nổi tiếng ở Anh."
+  },
+  {
+   "t": "B. Cách người Anh sử dụng thời gian rảnh."
+  },
+  {
+   "t": "C. Những sở thích phổ biến nhất tại nơi làm việc."
+  },
+  {
+   "t": "D. Thể thao quan trọng hơn giao tiếp xã hội đối với người Anh. Toàn bộ bài đọc mô tả các hoạt động giải trí phổ biến của người Anh, từ xem TV, sưu tầm, chơi thể thao đến giao tiếp xã hội. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 57"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

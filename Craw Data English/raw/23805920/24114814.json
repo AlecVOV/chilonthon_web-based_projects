@@ -1,0 +1,476 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24114814,
+ "lesson_name": "[TOPIC 3-HLFT] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114278,
+ "group_name": "TOPIC 3: HEALTHY LIVING FOR TEENS",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24114814",
+ "captured_at": "2026-12-08T11:11:00.995Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 8,
+ "keyCount": 8,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Odd one out."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nnutrition\nB.\nexercise\nC.\ncaffeine\nD.\nhydration",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574249]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. nutrition /njuːˈtrɪʃən/ (n): dinh dưỡng"
+  },
+  {
+   "t": "B. exercise /ˈɛksərsaɪz/ (n): bài tập, vận động"
+  },
+  {
+   "t": "C. caffeine /ˈkæfiːn/ (n): caffein (chất kích thích có trong cà phê, trà)"
+  },
+  {
+   "t": "D. hydration /haɪˈdreɪʃən/ (n): sự cung cấp nước, sự giữ nước trong cơ thể"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "\"caffeine\" là một chất cụ thể, các đáp án còn lại liên quan đến khía cạnh sức khỏe và lối sống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nvegetable\nB.\nwhole grain\nC.\nfruit\nD.\nchips",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574250]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. vegetable /ˈvɛdʒtəbl/ (n): rau quả"
+  },
+  {
+   "t": "B. whole grain /hoʊl ɡreɪn/ (n): ngũ cốc nguyên hạt"
+  },
+  {
+   "t": "C. fruit /fruːt/ (n): trái cây"
+  },
+  {
+   "t": "D. chips /tʃɪps/ (n): khoai tây chiên"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "Từ \"chips\" là từ khác biệt vì nó thường không được coi là thực phẩm lành mạnh, trong khi ba từ còn lại đều là thực phẩm dinh dưỡng tốt cho sức khỏe."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nanxious\nB.\nvaccinate\nC.\ndepressed\nD.\nangry",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574251]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. anxious /ˈæŋkʃəs/ (adj): lo âu"
+  },
+  {
+   "t": "B. vaccinate /ˈvæksɪneɪt/ (v): tiêm phòng"
+  },
+  {
+   "t": "C. depressed /dɪˈprɛst/ (adj): trầm cảm"
+  },
+  {
+   "t": "D. angry /ˈæŋɡri/ (adj): tức giận"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "\"vaccinate\" khác biệt vì nó là một động từ, trong khi ba từ còn lại đều là tính từ mô tả trạng thái cảm xúc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nalcohol\nB.\nsmoking\nC.\nnutrients\nD.\nstress",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574257]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. alcohol /ˈæl.kə.hɔːl/ (n): rượu"
+  },
+  {
+   "t": "B. smoking /ˈsmoʊ.kɪŋ/ (n): hút thuốc"
+  },
+  {
+   "t": "C. nutrients /ˈnjuː.tri.ənts/ (n): chất dinh dưỡng"
+  },
+  {
+   "t": "D. stress /strɛs/ (n): căng thẳng"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "\"nutrients\" khác biệt vì nó chỉ đến các chất cần thiết cho cơ thể, trong khi ba từ còn lại đều liên quan đến thói quen hoặc yếu tố có thể gây hại cho sức khỏe."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nmeditation\nB.\nrest\nC.\nexercise\nD.\nburnout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183956]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. meditation /ˌmed.ɪˈteɪ.ʃən/ (n): sự thiền định"
+  },
+  {
+   "t": "B. rest /rest/ (n): sự nghỉ ngơi"
+  },
+  {
+   "t": "C. exercise /ˈek.sə.saɪz/ (n): sự tập thể dục, sự rèn luyện"
+  },
+  {
+   "t": "D. burnout /ˈbɜːn.aʊt/ (n): sự kiệt sức"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "\"burnout\" là trạng thái xấu của cơ thể, các đáp án còn lại là các hoạt động hoặc trạng thái tích cực giúp phục hồi và nâng cao sức khỏe."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\ncounsellor\nB.\ncalendar\nC.\ndiary\nD.\nschedule",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183957]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. counsellor /ˈkaʊn.səl.ər/ (n): người cố vấn, người tư vấn"
+  },
+  {
+   "t": "B. calendar /ˈkæl.ən.dər/ (n): lịch"
+  },
+  {
+   "t": "C. diary /ˈdaɪ.ə.ri/ (n): nhật ký"
+  },
+  {
+   "t": "D. schedule /ˈʃedj.uːl/ (n): lịch trình, thời gian biểu"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "\"counsellor\" là từ chỉ người, các đáp án còn lại là các công cụ hoặc vật dụng được dùng để quản lý và ghi chép thời gian."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7."
+  },
+  {
+   "t": "A.\nsupportive\nB.\nhelpful\nC.\noptimistic\nD.\nnegative",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183958]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. supportive /səˈpɔː.tɪv/ (adj): hay giúp đỡ, ủng hộ"
+  },
+  {
+   "t": "B. helpful /ˈhelp.fəl/ (adj): có ích, hay giúp đỡ"
+  },
+  {
+   "t": "C. optimistic /ˌɒp.tɪˈmɪs.tɪk/ (adj): lạc quan"
+  },
+  {
+   "t": "D. negative /ˈneɡ.ə.tɪv/ (adj): tiêu cực"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "\"negative\" là từ chỉ sự tiêu cực, các đáp án còn lại mang ý nghĩa tích cực để miêu tả tính cách hoặc thái độ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8."
+  },
+  {
+   "t": "A.\nincrease\nB.\nreduce\nC.\nminimize\nD.\nshorten",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183959]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. increase /ɪnˈkriːs/ (v): tăng lên, làm tăng thêm"
+  },
+  {
+   "t": "B. reduce /rɪˈdʒuːs/ (v): giảm bớt, làm giảm"
+  },
+  {
+   "t": "C. minimize /ˈmɪn.ɪ.maɪz/ (v): giảm đến mức tối thiểu"
+  },
+  {
+   "t": "D. shorten /ˈʃɔː.tən/ (v): làm ngắn lại, thu ngắn"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "\"increase\" mang ý nghĩa tăng trưởng, đi lên, các đáp án còn lại là đều mang ý nghĩa làm giảm bớt đi hoặc thu hẹp lại về số lượng, kích thước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 3-HLFT] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. D",
+   "r": "button"
+  },
+  {
+   "t": "8. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

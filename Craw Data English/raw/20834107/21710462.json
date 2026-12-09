@@ -1,0 +1,213 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710462,
+ "lesson_name": "Passage 38",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709587,
+ "panel_name": "Passage 36-40",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710462",
+ "captured_at": "2026-12-08T10:35:02.497Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "In southern Australia, there is a town where chimneys rise from the sand and there are big red signs warning people of \"unmarked holes\". This town is Coober Pedy, often known as the \"underground\" town. Coober Pedy is a small town over 1,000 miles from Canberra, the country's capital. Today it has about 1,800 residents. Original residents of Coober Pedy were opal miners, and even today it is still a mining town. The Coober Pedy region is mostly a treeless desert. Very little plant life exists due to the region's low rainfall and intense heat, so most of the residents live underground to escape the heat. They call their underground homes \"dugout”. These dugouts remain at a constant temperature, while surface buildings need air conditioning. The average maximum temperature is 30-32°C, but it can get quite cool in the winter. There are a number of underground hotels and tourist shops in the town. The town has become a popular stopover point and tourist destination."
+  },
+  {
+   "t": "Adapted from SBT Global Sucess"
+  },
+  {
+   "t": "Bài dịch tham khảo: Ở miền nam nước Úc, có một thị trấn nơi những ống khói nhô lên từ cát và có những biển báo màu đỏ lớn cảnh báo về \"những hố không được đánh dấu\". Thị trấn này là Coober Pedy, thường được gọi là \"thị trấn dưới lòng đất\". Coober Pedy là một thị trấn nhỏ, cách hơn 1.000 dặm so với Canberra, thủ đô của nước Úc. Hiện tại, thị trấn có khoảng 1.800 cư dân. Những cư dân ban đầu của Coober Pedy là những thợ mỏ khai thác đá opal, và ngay cả ngày nay, nơi đây vẫn là một thị trấn khai thác mỏ. Khu vực Coober Pedy chủ yếu là một sa mạc không có cây cối. Rất ít thực vật có thể tồn tại do lượng mưa thấp và nhiệt độ cao, vì vậy hầu hết cư dân sống dưới lòng đất để tránh nóng. Họ gọi những ngôi nhà dưới lòng đất này là \"dugout\". Những dugout này luôn duy trì nhiệt độ ổn định, trong khi các tòa nhà trên mặt đất cần điều hòa không khí. Nhiệt độ tối đa trung bình vào khoảng 30-32°C, nhưng vào mùa đông có thể khá lạnh. Thị trấn có một số khách sạn và cửa hàng du lịch dưới lòng đất. Coober Pedy đã trở thành một điểm dừng chân phổ biến và một địa điểm du lịch hấp dẫn."
+  },
+  {
+   "t": "1. What is special about people in Coober Pedy?"
+  },
+  {
+   "t": "A.\nThey are coal miners.\nB.\nThey live underground.\nC.\nThey need air conditioning.\nD.\nThey receive many tourists.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 1. Điều gì đặc biệt về con người ở Coober Pedy? Căn cứ thông tin: \"\"Most of the residents live underground to escape the heat. They call their underground homes 'dugout'\" (Hầu hết cư dân sống dưới lòng đất để tránh nóng. Họ gọi những ngôi nhà dưới lòng đất này là 'dugout'). => B. Họ sống dưới lòng đất A. Họ là thợ mỏ than => Sai. Bài đọc nói rằng họ là thợ mỏ khai thác đá opal, không phải than \"Original residents of Coober Pedy were opal miners\". C. Họ cần điều hòa không khí => Sai. chỉ có những tòa nhà trên mặt đất mới cần điều hòa, còn các dugout thì không cần vì nhiệt độ luôn ổn định \"These dugouts remain at a constant temperature, while surface buildings need air conditioning\". D. Họ đón nhiều khách du lịch => Sai. bài đọc có nhắc đến du lịch, nhưng đây không phải điều đặc biệt nhất về con người ở thị trấn này. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. People in Coober Pedy live in \"dugouts\" because _____."
+  },
+  {
+   "t": "A.\nvery little plant life exists\nB.\nthey can do the mining there\nC.\nit is much cooler there\nD.\nthere are many hotels there",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Người dân Coober Pedy sống trong \"dugout\" vì...? Căn cứ thông tin: \"Most of the residents live underground to escape the heat. They call their underground homes 'dugout'. These dugouts remain at a constant temperature, while surface buildings need air conditioning\" (Hầu hết cư dân sống dưới lòng đất để tránh nóng. Họ gọi những ngôi nhà dưới lòng đất này là 'dugout'. Những dugout này luôn duy trì nhiệt độ ổn định, trong khi các tòa nhà trên mặt đất cần điều hòa không khí). => C. Ở đó mát hơn nhiều A. Có rất ít thực vật tồn tại => Sai. Điều này chỉ là một đặc điểm của môi trường ở Coober Pedy, không phải là lý do khiến họ sống trong dugout. B. Họ có thể khai thác mỏ ở đó => Sai. Họ không khai thác mỏ trong dugout. Dugout là nơi họ sống, còn việc khai thác mỏ diễn ra bên ngoài. D. Có rất nhiều khách sạn ở đó. => Sai. Dù thị trấn có khách sạn dưới lòng đất, nhưng đây không phải là lý do chính khiến người dân sống trong dugout. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The underlined word \"it\" in the passage refers to _____."
+  },
+  {
+   "t": "A.\nCanberra\nB.\ncapital city\nC.\nopal\nD.\nCoober Pedy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về đại từ/ 3. Từ \"it\" được gạch chân đề cập đến điều gì? Căn cứ thông tin: \"Original residents of Coober Pedy were opal miners, and even today it is still a mining town\" (Những cư dân ban đầu của Coober Pedy là những thợ mỏ khai thác đá opal, và ngay cả ngày nay, nơi đây vẫn là một thị trấn khai thác mỏ). A. Canberra B. thủ đô C. đá opal D. Coober Pedy => Chọn D. Vì cả câu đang nói về Coober Pedy và nhấn mạnh rằng thị trấn này vẫn là một thị trấn khai thác mỏ đến ngày nay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The underlined word \"intense\" in the passage probably means _____."
+  },
+  {
+   "t": "A.\nstrong\nB.\nquiet\nC.\nweak\nD.\ninteresting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng/ 4. Từ \"intense\" được gạch chân trong bài đọc có nghĩa gần nhất với từ nào? Căn cứ thông tin: \"Very little plant life exists due to the region's low rainfall and intense heat, so most of the residents live underground to escape the heat\" (Rất ít thực vật có thể tồn tại do lượng mưa thấp và nhiệt độ cao, vì vậy hầu hết cư dân sống dưới lòng đất để tránh nóng). A. strong /strɑːŋ/ (adj): mạnh B. quiet /ˈkwaɪ.ət/ (adj): yên lặng C. weak /wiːk/ (adj): yếu D. interesting /ˈɪn.trɪ.stɪŋ/ (adj): thú vị => Chọn A. intense /ɪnˈtens/ (adj): dữ dội, mạnh mẽ ~ strong /strɑːŋ/ (adj): mạnh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Which of the following is NOT true, according to the passage?"
+  },
+  {
+   "t": "A.\nThere are big red warning signs in Coober Pedy.\nB.\nHouses underground in Coober Pedy are called \"dugouts\".\nC.\nThe average temperature in Coober Pedy region is 30-32°C.\nD.\nThere are a lot of tourist shops in the town.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 5. Theo đoạn văn, thông tin nào sau đây KHÔNG đúng? A. Có các biển cảnh báo màu đỏ lớn ở Coober Pedy => Đúng. Căn cứ thông tin: \"there are big red signs warning people of 'unmarked holes'\" (có những biển báo màu đỏ lớn cảnh báo về 'những hố không được đánh dấu'). B. Nhà dưới lòng đất ở Coober Pedy được gọi là \"dugout\" => Đúng. Căn cứ thông tin: \"They call their underground homes 'dugout'\" (Họ gọi những ngôi nhà dưới lòng đất này là 'dugout'). C. Nhiệt độ trung bình ở khu vực Coober Pedy là 30-32°C => Đúng. Căn cứ thông tin: \"The average maximum temperature is 30-32°C\" (Nhiệt độ tối đa trung bình vào khoảng 30-32°C). D. Có rất nhiều cửa hàng du lịch trong thị trấn => Sai. Căn cứ thông tin: \"There are a number of underground hotels and tourist shops in the town\" (Thị trấn có một số khách sạn và cửa hàng du lịch dưới lòng đất). Chỉ có một số, không phải rất nhiều. => Chọn D."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 38"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

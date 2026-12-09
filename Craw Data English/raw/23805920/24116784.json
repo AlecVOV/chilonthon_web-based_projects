@@ -1,0 +1,520 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116784,
+ "lesson_name": "[TOPIC 10-PE] Exercise 6 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114447,
+ "group_name": "TOPIC 10: PLANET EARTH",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116784",
+ "captured_at": "2026-12-08T11:59:30.387Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 20,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 6. Give the correct form of the words given to complete the sentences."
+  },
+  {
+   "t": "1. She wants to become an ___________ to help maintain the balance of ecosystems. (ECOLOGY)"
+  },
+  {
+   "t": "ecologist"
+  },
+  {
+   "t": "Đáp án ecologist"
+  },
+  {
+   "t": "ID [1184489]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "ecologist /ɪˈkɑːlədʒɪst/ (n): nhà sinh thái học"
+  },
+  {
+   "t": "=> Vị trí cần điền là một danh từ chỉ người (số ít) vì đứng sau mạo từ \"an\" và động từ \"become\" (trở thành ai đó)."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cô ấy muốn trở thành một nhà sinh thái học để giúp duy trì sự cân bằng của các hệ sinh thái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. It’s difficult for the government to prevent poachers from poaching __________ animals. (DANGER)"
+  },
+  {
+   "t": "endangered"
+  },
+  {
+   "t": "Đáp án endangered"
+  },
+  {
+   "t": "ID [573986]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "endangered /ɪnˈdeɪndʒərd/ (adj) đang bị đe dọa, có nguy cơ tuyệt chủng"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng trước danh từ ( Cấu trúc: tính từ+ danh từ)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Rất khó cho chính phủ để ngăn chặn những kẻ săn trộm khỏi việc săn bắn các loài động vật đang bị đe dọa tuyệt chủng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Tiger habitat is __________ by the result of global warming. (AFFECT)"
+  },
+  {
+   "t": "affected"
+  },
+  {
+   "t": "Đáp án affected"
+  },
+  {
+   "t": "ID [573987]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "affected /əˈfɛk.tɪd/ (v) bị ảnh hưởng"
+  },
+  {
+   "t": "=> Ta có: câu bị động hiện tại đơn (Cấu trúc: is/am/are + Vp2)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Môi trường sống của hổ bị ảnh hưởng bởi kết quả của hiện tượng ấm lên toàn cầu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The temperature dropped ___________ low at night in the polar regions. (EXTREME)"
+  },
+  {
+   "t": "extremely"
+  },
+  {
+   "t": "Đáp án extremely"
+  },
+  {
+   "t": "ID [1184490]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "extremely /ɪkˈstriːmli/ (adv): cực kỳ, hết sức"
+  },
+  {
+   "t": "=> Vị trí cần điền là một trạng từ để đứng trước để bổ nghĩa cho tính từ \"low\"."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nhiệt độ đã giảm xuống mức cực kỳ thấp vào ban đêm ở các vùng cực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Although people cut down most of the pine forest in the North, luckily, this area is still __________. (HARM)"
+  },
+  {
+   "t": "unharmed"
+  },
+  {
+   "t": "Đáp án unharmed"
+  },
+  {
+   "t": "ID [573989]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "unharmed /ʌnˈhɑːrmd/ (adj) không bị tổn hại"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng sau động từ tobe (Cấu trúc: tobe +adj)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mặc dù mọi người đã chặt hầu hết rừng thông ở miền Bắc, may mắn thay, khu vực này vẫn không bị tổn hại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. This area has a great ___________ of landforms, including valleys and plateaus. (VARY)"
+  },
+  {
+   "t": "variety"
+  },
+  {
+   "t": "Đáp án variety"
+  },
+  {
+   "t": "ID [1184491]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "variety /vəˈraɪəti/ (n): sự đa dạng"
+  },
+  {
+   "t": "=> Vị trí cần điền là một danh từ vì đứng sau tính từ \"great\" và nằm trong cụm cấu trúc \"a/an + tính từ + danh từ + of...\"."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khu vực này có một sự đa dạng lớn về các loại địa hình, bao gồm cả các thung lũng và cao nguyên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. Many ___________ studies show that climate change is affecting the planet. (SCIENCE)"
+  },
+  {
+   "t": "scientific"
+  },
+  {
+   "t": "Đáp án scientific"
+  },
+  {
+   "t": "ID [1184515]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "scientific /ˌsaɪənˈtɪfɪk/ (adj): thuộc về khoa học"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng trước bổ nghĩa cho danh từ \"studies\" (Cấu trúc: tính từ + danh từ)."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nhiều nghiên cứu khoa học chỉ ra rằng biến đổi khí hậu đang ảnh hưởng đến hành tinh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Climate change __________ ecosystems globally, endangering countless species. (THREAT)"
+  },
+  {
+   "t": "threatens"
+  },
+  {
+   "t": "Đáp án threatens"
+  },
+  {
+   "t": "ID [573992]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "threatens /ˈθrɛt.ənz/ (v) đe dọa"
+  },
+  {
+   "t": "=> Vị trí cần điền là động từ thêm đuôi \"s\" vì chủ ngữ là số it"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Biến đổi khí hậu đe dọa các hệ sinh thái trên toàn cầu, làm nguy hiểm đến vô số loài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Some insects are actually ___________ and do not cause any danger to humans. (HARM)"
+  },
+  {
+   "t": "harmless"
+  },
+  {
+   "t": "Đáp án harmless"
+  },
+  {
+   "t": "ID [1184492]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "harmless /ˈhɑːrmləs/ (adj): vô hại"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng sau động từ tobe \"are\" và trạng từ \"actually\" (Cấu trúc: tobe + trạng từ + tính từ). Dựa vào vế sau \"do not cause any danger\" (không gây ra bất kỳ nguy hiểm nào) ta chọn tính từ mang nghĩa phủ định."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Một số loài côn trùng thực chất lại vô hại và không gây ra bất kỳ nguy hiểm nào cho con người."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Scientists are concerned about the loss of ___________ around the world. (DIVERSE)"
+  },
+  {
+   "t": "biodiversity"
+  },
+  {
+   "t": "Đáp án biodiversity"
+  },
+  {
+   "t": "ID [1184493]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án:"
+  },
+  {
+   "t": "biodiversity /ˌbaɪəʊdaɪˈvɜːrsəti/ (n): sự đa dạng sinh học"
+  },
+  {
+   "t": "=> Vị trí cần điền là một danh từ vì đứng sau giới từ \"of\". Kết hợp với ngữ cảnh môi trường của bài học, ta cần danh từ ghép \"biodiversity\"."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Các nhà khoa học đang lo ngại về sự mất đi của đa dạng sinh học trên toàn thế giới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 10-PE] Exercise 6 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 ecologist",
+   "r": "button"
+  },
+  {
+   "t": "2 endangered",
+   "r": "button"
+  },
+  {
+   "t": "3 affected",
+   "r": "button"
+  },
+  {
+   "t": "4 extremely",
+   "r": "button"
+  },
+  {
+   "t": "5 unharmed",
+   "r": "button"
+  },
+  {
+   "t": "6 variety",
+   "r": "button"
+  },
+  {
+   "t": "7 scientific",
+   "r": "button"
+  },
+  {
+   "t": "8 threatens",
+   "r": "button"
+  },
+  {
+   "t": "9 harmless",
+   "r": "button"
+  },
+  {
+   "t": "10 biodiversi...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,229 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113775,
+ "lesson_name": "[TOPIC 2-CL] Flash Card - Từ vựng bảng 1.1",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24094995,
+ "group_name": "TOPIC 2: CITY LIFE",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24113775",
+ "captured_at": "2026-12-08T11:02:07.352Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 27,
+ "keyCount": 27,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (27)"
+  },
+  {
+   "t": "1. accommodation\nn /əˌkɒməˈdeɪʃn/\nsự dàn xếp; điều chỉnh để thỏa hiệp",
+   "r": "button"
+  },
+  {
+   "t": "2. apartment\nn /əˈpɑːtmənt/\ncăn hộ; chung cư\nVí dụ:\nHe isn't going to move from this apartment because he hasn’t packed clothes yet. ",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "3. authority\nn /ɔːˈθɒrəti/\nquyền lực, thẩm quyền; cơ quan có thẩm quyền\nHọ từ:\nauthority, authorize, authoritative, authoritarian, authorization",
+   "r": "group"
+  },
+  {
+   "t": "4. concrete jungle\nn /ˌkɑːnkriːt ˈdʒʌŋɡl/\nrừng bê tông (nơi nhiều tòa nhà xung quanh)\nVí dụ:\nThe city center is a concrete jungle with tall buildings and no green spaces.",
+   "r": "group"
+  },
+  {
+   "t": "5. commute\nv /kəˈmjuːt/\nđi làm; di chuyển giữa nhà và nơi làm việc\nVí dụ:\nImmigrants are not the people who come temporarily or commute because of their work.",
+   "r": "group"
+  },
+  {
+   "t": "6. commuter\nn /kəˈmjuːtə(r)/\nngười đi làm xa",
+   "r": "button"
+  },
+  {
+   "t": "7. construct\nv /ˈkɒnstrʌkt/\nkhái niệm được xây dựng về mặt lý thuyết",
+   "r": "button"
+  },
+  {
+   "t": "8. construction\nn  /kənˈstrʌkʃn/\n(việc) xây dựng",
+   "r": "button"
+  },
+  {
+   "t": "9. construction site\nn /kənˈstrʌkʃn saɪt/\nkhu công trường\nVí dụ:\nIn fact, this building should have been a construction site by now.",
+   "r": "group"
+  },
+  {
+   "t": "10. downtown\nn /ˌdaʊnˈtaʊn/\ntrung tâm thành phố\nVí dụ:\nMany future transport projects aim to reduce the number of private vehicles entering the downtown area.\n",
+   "r": "group"
+  },
+  {
+   "t": "11. gallery\nn /ˈɡæləri/\nphòng trưng bày\nVí dụ:\nLondon is famous for its museums and art galleries.",
+   "r": "group"
+  },
+  {
+   "t": "12. metro\nn /ˈmetrəʊ/\ntàu điện ngầm",
+   "r": "button"
+  },
+  {
+   "t": "13. pavement\nn /ˈpeɪvmənt/\nvỉa hè; mặt đường lát\nHọ từ:\npavement, pave, paved",
+   "r": "group"
+  },
+  {
+   "t": "14. sidewalk\nn /ˈsaɪdwɔːk/\nvỉa hè",
+   "r": "button"
+  },
+  {
+   "t": "15. pedestrian\nn /pəˈdestriən/\nngười đi bộ",
+   "r": "button"
+  },
+  {
+   "t": "16. public amenity\nn /ˈpʌblɪk/ /əˈmenəti/\ntiện nghi công cộng\nVí dụ:\nPublic parks and libraries are important public amenities in modern cities.",
+   "r": "group"
+  },
+  {
+   "t": "17. public transport\nnp /ˌpʌblɪk ˈtrænspɔːt/\ngiao thông công cộng\nVí dụ:\nI prefer using public transport to reduce pollution.",
+   "r": "group"
+  },
+  {
+   "t": "18. railway\nn /ˈreɪlweɪ/\nđường sắt",
+   "r": "button"
+  },
+  {
+   "t": "19. route\nnoun /ruːt/\nlộ trình, tuyến đường\nVí dụ:\nWe must take another route.",
+   "r": "group"
+  },
+  {
+   "t": "20. shopping mall\nphrase /ˈʃɒpɪŋ mɔːl/\ntrung tâm mua sắm; trung tâm thương mại\nVí dụ:\nStella dislikes buying clothes at the shopping mall.",
+   "r": "group"
+  },
+  {
+   "t": "21. sky train\nn /skaɪ//treɪn/\ntàu trên cao\nVí dụ:\nThe sky train is a convenient way to travel.",
+   "r": "group"
+  },
+  {
+   "t": "22. suburb\nn\t /ˈsʌbɜːrb/\nngoại ô",
+   "r": "button"
+  },
+  {
+   "t": "23. traffic jam\nnoun /ˈtræfɪk dʒæm/\ntắc đường",
+   "r": "button"
+  },
+  {
+   "t": "24. traffic congestion\nn /træfɪk kənˈdʒestʃən/\ntắc đường\nVí dụ:\nI was late for the meeting because I got stuck in heavy traffic congestion.",
+   "r": "group"
+  },
+  {
+   "t": "25. tram\nn /træm/\nxe điện",
+   "r": "button"
+  },
+  {
+   "t": "26. underground\nn /ˌʌndərˈɡraʊnd/\ntàu điện ngầm\nVí dụ:\nThe city has a modern underground train system.",
+   "r": "group"
+  },
+  {
+   "t": "27. vehicle\nn /ˈviːəkl/\nphương tiện\nVí dụ:\nA submersible is a specialized underwater vehicle.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/303b69a0-e1b8-4125-af73-8c9752fb503b.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/11/ca9add99-a90e-473b-b7f5-1adb6526f056.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/4b5c1001-685f-4c2d-9609-64b888703eac.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/9e3ce3d5-faa8-4a67-a400-21d65a614ccb.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/12046180-4e7b-4b35-ac5e-83ca9604fd98.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/00a2bd39-b821-4c30-90c9-f09c4aa124b9.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/70cde22a-3304-4443-afe7-ee1aa631714f.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/8d446c53-db2b-40ac-9da4-5f63380f7871.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2025/2/406a258b-30b8-44a8-9765-2e4da7e0edf6.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/2/08bfb42b-352f-4c50-9d70-5afe6ad114f7.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2025/1/56cde4ab-f0ad-4ca0-bf69-bd10847a8bdc.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/73bf4a29-2971-40b2-bdba-7cc7d7fab5a3.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2024/8/f130e640-31e0-48e8-bb28-9a564c01cc7c.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/b48e0084-066b-46e1-bc35-bf24d338e6ea.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  }
+ ]
+}

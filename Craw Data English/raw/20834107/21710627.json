@@ -1,0 +1,273 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710627,
+ "lesson_name": "Passage 62",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709597,
+ "panel_name": "Passage 61-65",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710627",
+ "captured_at": "2026-12-08T10:40:36.168Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "One key to getting along well with people is to know when and how to say you are sorry. Sometimes little comments or actions can hurt others. However, we failed to see how our actions make others feel. In most cases, if someone is hurt by something you do or say, it is much better to apologize right away. That solves the small problem and keeps it from getting bigger. It is not easy to apologize. Many of us are ashamed or have too much pride. Sometimes we do not know how to do it. Here are some tips that may make it easier to say you are sorry: - Take responsibility. The first step in apologizing is to admit that you have done something wrong and take responsibility for your action. - Explain. It is important to let the person you hurt know that you didn't mean to do harm. At the same time, you must show that you take your mistake seriously. - Show your regret. Say that you are sorry or ashamed: I’m sorry. I am ashamed of myself. - Repair the damage. If you damaged someone’s property, offer to fix it. If the damage is not so obvious, ask: what can I do to make it up to you? There may be nothing you can do but the offer must be sincere. Another way to repair the damage is to send a note or a small gift. Apologizing doesn’t mean that who “won” or who “lost\". It is a good way to keep a strong friendship."
+  },
+  {
+   "t": "Đề vào 10 Sở Cần Thơ 2020"
+  },
+  {
+   "t": "Bài dịch tham khảo: Một chìa khóa quan trọng để hòa hợp với mọi người là biết khi nào và cách nào để nói lời xin lỗi. Đôi khi, những lời nói hay hành động nhỏ có thể làm tổn thương người khác. Tuy nhiên, chúng ta lại không nhận ra cách mà hành động của mình ảnh hưởng đến cảm xúc của người khác. Trong hầu hết các trường hợp, nếu ai đó bị tổn thương bởi những gì bạn làm hoặc nói, tốt nhất là nên xin lỗi ngay lập tức. Điều đó giúp giải quyết vấn đề nhỏ và ngăn nó trở nên nghiêm trọng hơn. Xin lỗi không phải là điều dễ dàng. Nhiều người trong chúng ta cảm thấy xấu hổ hoặc có quá nhiều lòng tự trọng. Đôi khi, chúng ta không biết cách làm điều đó. Dưới đây là một số mẹo có thể giúp bạn dễ dàng nói lời xin lỗi hơn: - Chịu trách nhiệm. Bước đầu tiên trong việc xin lỗi là thừa nhận rằng bạn đã làm sai và chịu trách nhiệm về hành động của mình. - Giải thích. Điều quan trọng là cho người mà bạn đã làm tổn thương biết rằng bạn không cố ý làm hại họ. Đồng thời, bạn cũng phải thể hiện rằng bạn nghiêm túc với lỗi lầm của mình. - Thể hiện sự hối lỗi. Hãy nói rằng bạn xin lỗi hoặc cảm thấy xấu hổ: Tôi xin lỗi. Tôi cảm thấy xấu hổ về bản thân. - Khắc phục hậu quả. Nếu bạn làm hư hại tài sản của ai đó, hãy đề nghị sửa chữa. Nếu thiệt hại không rõ ràng, hãy hỏi: Tôi có thể làm gì để bù đắp cho bạn? Có thể không có gì bạn có thể làm được, nhưng lời đề nghị phải chân thành. Một cách khác để khắc phục là gửi một tấm thiệp hoặc một món quà nhỏ. Xin lỗi không có nghĩa là ai “thắng” hay ai “thua\". Đó là cách tốt để duy trì một tình bạn bền vững."
+  },
+  {
+   "t": "1. What is the main idea of the passage?"
+  },
+  {
+   "t": "A.\nGetting information about when to repair the damage\nB.\nTaking responsibility when you make a mistake\nC.\nGiving advice on when and how to apologize\nD.\nShowing regrets when you make a mistake",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ 1. Ý chính của đoạn văn là gì?"
+  },
+  {
+   "t": "A. Nhận thông tin về thời điểm khắc phục hậu quả"
+  },
+  {
+   "t": "B. Chịu trách nhiệm khi mắc lỗi"
+  },
+  {
+   "t": "C. Đưa ra lời khuyên về thời điểm và cách xin lỗi"
+  },
+  {
+   "t": "D. Thể hiện sự hối tiếc khi mắc lỗi Đoạn văn tập trung vào việc hướng dẫn cách xin lỗi khi làm tổn thương ai đó, bao gồm thời điểm phù hợp và cách thức thực hiện. Các mẹo như chịu trách nhiệm, giải thích, thể hiện sự hối tiếc và khắc phục hậu quả đều hướng đến việc giúp mọi người biết cách xin lỗi đúng cách. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The word “it” in paragraph 1 refers to"
+  },
+  {
+   "t": "A.\nthe apology\nB.\nsomeone’s mistake\nC.\nsomeone’s property\nD.\nthe small problem",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về đại từ/ 2. Từ \"it\" trong đoạn 1 ám chỉ điều gì?"
+  },
+  {
+   "t": "A. lời xin lỗi"
+  },
+  {
+   "t": "B. lỗi lầm của ai đó"
+  },
+  {
+   "t": "C. tài sản của ai đó"
+  },
+  {
+   "t": "D. vấn đề nhỏ Căn cứ thông tin: \"That solves the small problem and keeps it from getting bigger\" (Điều đó giúp giải quyết vấn đề nhỏ và ngăn nó trở nên nghiêm trọng hơn). => Từ \"it\" ở đây ám chỉ \"the small problem\" đã được nhắc đến ngay trước đó. => Chọn D."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Which of the following statements is NOT true?"
+  },
+  {
+   "t": "A.\nAn apology sometimes makes you feel difficult to say.\nB.\nSome people just do not know how to apologize.\nC.\nWe all know how to apologize but we don’t want to do.\nD.\nSome people have too much pride in apologizing.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 3. Câu nào sau đây KHÔNG đúng?"
+  },
+  {
+   "t": "A. Lời xin lỗi đôi khi khiến bạn cảm thấy khó nói. => Đúng. Căn cứ thông tin: \"It is not easy to apologize\" (Xin lỗi không phải là điều dễ dàng)."
+  },
+  {
+   "t": "B. Một số người đơn giản là không biết cách xin lỗi. => Đúng. Căn cứ thông tin: \"Sometimes we do not know how to do it\" (Đôi khi, chúng ta không biết cách làm điều đó)."
+  },
+  {
+   "t": "C. Tất cả chúng ta đều biết cách xin lỗi nhưng không muốn làm điều đó. => Sai. Bài viết chỉ đề cập đến việc một số người không biết cách xin lỗi chứ không khẳng định ai cũng biết nhưng không muốn làm."
+  },
+  {
+   "t": "D. Một số người có quá nhiều lòng tự trọng để xin lỗi. => Đúng. Căn cứ thông tin: \"Many of us are ashamed or have too much pride\" (Nhiều người trong chúng ta cảm thấy xấu hổ hoặc có quá nhiều lòng tự trọng). => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. What should you do when you do something that has hurt someone?"
+  },
+  {
+   "t": "A.\nYou should show that you take your mistake seriously.\nB.\nYon should not admit that it is your mistake.\nC.\nYou should let him or her know that you meant to do harm.\nD.\nYou should not assume responsibility for what you have done.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 4. Bạn nên làm gì khi bạn làm điều gì đó khiến ai đó bị tổn thương?"
+  },
+  {
+   "t": "A. Bạn nên cho thấy rằng bạn coi sai lầm của mình là nghiêm trọng. => Đúng. Căn cứ thông tin: \"At the same time, you must show that you take your mistake seriously.\" (Đồng thời, bạn phải cho thấy rằng bạn coi sai lầm của mình là nghiêm trọng)."
+  },
+  {
+   "t": "B. Bạn không nên thừa nhận đó là lỗi của mình. => Sai. Căn cứ thông tin: \"The first step in apologizing is to admit that you have done something wrong and take responsibility for your action\" (Bước đầu tiên để xin lỗi là thừa nhận rằng bạn đã làm sai và chịu trách nhiệm về hành động của mình)."
+  },
+  {
+   "t": "C. Bạn nên cho họ biết rằng bạn cố ý làm tổn thương họ. => Sai. Căn cứ thông tin: \"It is important to let the person you hurt know that you didn’t mean to do harm\" (Điều quan trọng là cho người mà bạn làm tổn thương biết rằng bạn không cố ý làm hại họ)."
+  },
+  {
+   "t": "D. Bạn không nên chịu trách nhiệm cho những gì bạn đã làm. => Sai. Căn cứ thông tin: \"The first step in apologizing is to admit that you have done something wrong and take responsibility for your action\" (Bước đầu tiên trong việc xin lỗi là thừa nhận rằng bạn đã làm sai và chịu trách nhiệm về hành động của mình). => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The word “show” in paragraph 4 is closest in meaning to “make something ______”."
+  },
+  {
+   "t": "A.\nclear\nB.\nboring\nC.\neasy\nD.\nbad",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 5. Từ \"show\" trong đoạn 4 có nghĩa gần nhất với \"làm cho điều gì đó trở nên...\"."
+  },
+  {
+   "t": "A. clear /klɪr/ (adj): rõ ràng"
+  },
+  {
+   "t": "B. boring /ˈbɔː.rɪŋ/ (adj): nhàm chán"
+  },
+  {
+   "t": "C. easy /ˈiː.zi/ (adj): dễ dàng"
+  },
+  {
+   "t": "D. bad /bæd/ (adj): tồi tệ Căn cứ thông tin: \"It is important to let the person you hurt know that you didn't mean to do harm. At the same time, you must show that you take your mistake seriously\" (Điều quan trọng là cho người mà bạn đã làm tổn thương biết rằng bạn không cố ý làm hại họ. Đồng thời, bạn cũng phải thể hiện rằng bạn nghiêm túc với lỗi lầm của mình). => Chọn A. show /ʃoʊ/ (v): thể hiện = make something clear: làm rõ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 62"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

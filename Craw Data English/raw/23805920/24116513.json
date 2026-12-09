@@ -1,0 +1,527 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116513,
+ "lesson_name": "[CD8-MĐQH] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114422,
+ "group_name": "CHUYÊN ĐỀ 8: MỆNH ĐỀ QUAN HỆ (RELATIVE CLAUSES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116513",
+ "captured_at": "2026-12-08T11:41:44.722Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Combine two sentences using relative clauses."
+  },
+  {
+   "t": "1. This man is an IT developer. He lives next door. → _______________________________________________________________."
+  },
+  {
+   "t": "The man who lives next door is an IT developer"
+  },
+  {
+   "t": "Đáp án The man who lives next door is an IT developer"
+  },
+  {
+   "t": "ID [573415]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The man who lives next door is an IT developer. Giải thích:  - Đại từ quan hệ \"who\" thay thế cho \"this man\" - danh từ chỉ người và làm chủ ngữ trong mệnh đề quan hệ không xác định   - \"Who lives next door\" là mệnh đề quan hệ xác định vì nó dùng để xác định người đàn ông nào đang được nói đến Tạm dịch: Người đàn ông sống cạnh nhà là một nhà lập trình viên IT."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The book was a lovely story. I was reading it yesterday. → _______________________________________________________________."
+  },
+  {
+   "t": "The book which/that I was reading yesterday was a lovely story"
+  },
+  {
+   "t": "Đáp án The book which/that I was reading yesterday was a lovely story"
+  },
+  {
+   "t": "ID [573416]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The book which/that I was reading yesterday was a lovely story. Giải thích: - Đại từ quan hệ \"which/that\" thay thế cho \"the book\" -  danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ xác định   - Mệnh đề quan hệ xác định \"which/that I was reading yesterday\" trò cung cấp thông tin quan trọng giúp xác định rõ danh từ mà nó bổ nghĩa Tạm dịch: Cuốn sách mà tôi đã đọc hôm qua là một câu chuyện rất dễ thương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The boy was Tom. I met him at school yesterday. → _______________________________________________________________."
+  },
+  {
+   "t": "The boy whom/who/that I met at school yesterday was Tom"
+  },
+  {
+   "t": "Đáp án The boy whom/who/that I met at school yesterday was Tom"
+  },
+  {
+   "t": "ID [573417]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The boy whom/who/that I met at school yesterday was Tom. Giải thích: - Đại từ quan hệ \"whom/who/that\" thay thế cho \"the boy\" - danh từ chỉ người và làm tân ngữ trong mệnh đề quan hệ xác định  - Mệnh đề quan hệ xác định \"whom I met at school yesterday\" cung cấp thông tin quan trọng giúp xác định rõ danh từ mà nó bổ nghĩa  Tạm dịch: Cậu bé mà tôi gặp ở trường hôm qua là Tom."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Miami often has hurricanes. My aunt lives here. → _______________________________________________________________."
+  },
+  {
+   "t": "where"
+  },
+  {
+   "t": "Đáp án where"
+  },
+  {
+   "t": "ID [573418]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  Miami, where my aunt lives, often has hurricanes. Giải thích: - Trạng từ quan hệ \"where\" thay thế cho \"Miami\" - danh từ chỉ địa điểm và làm trạng từ trong mệnh đề quan hệ   - Mệnh đề quan hệ không xác định \"where my aunt lives\" cung cấp thông tin bổ sung cho danh từ mà nó bổ nghĩa nhưng không làm thay đổi ý nghĩa chính của câu  Tạm dịch: Miami, nơi dì tôi sống, thường có bão."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The man is very rich. His car is a Ferrari. → _______________________________________________________________."
+  },
+  {
+   "t": "The man whose car is a Ferrari is very rich"
+  },
+  {
+   "t": "Đáp án The man whose car is a Ferrari is very rich"
+  },
+  {
+   "t": "ID [573419]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The man whose car is a Ferrari is very rich. Giải thích: - Dùng đại từ quan hệ \"whose\" để chỉ sự sở hữu  - Mệnh đề quan hệ xác định (whose car is a Ferrari) cung cấp thông tin quan trọng giúp xác định rõ danh từ mà nó bổ nghĩa  Tạm dịch: Người đàn ông có chiếc xe là Ferrari thì rất giàu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The flight was canceled. We were going to take it. → _______________________________________________________________."
+  },
+  {
+   "t": "The flight which/that we were going to take was canceled"
+  },
+  {
+   "t": "Đáp án The flight which/that we were going to take was canceled"
+  },
+  {
+   "t": "ID [573420]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The flight which/that we were going to take was canceled. Giải thích: - Đại từ quan hệ \"which/that\" thay thế cho \"the flight\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ xác định  - Mệnh đề quan hệ xác định (that we were going to take) cung cấp thông tin quan trọng giúp xác định rõ danh từ mà nó bổ nghĩa  Tạm dịch: Chuyến bay mà chúng tôi dự định đi đã bị hủy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The manager employed the violinist. Sarah introduced him. → _______________________________________________________________."
+  },
+  {
+   "t": "The violinist whom Sarah introduced was employed by the manager"
+  },
+  {
+   "t": "Đáp án The violinist whom Sarah introduced was employed by the manager"
+  },
+  {
+   "t": "ID [573421]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ"
+  },
+  {
+   "t": "→ The violinist whom Sarah introduced was employed by the manager."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Danh từ chung giữa hai câu là \"the violinist\" và đại từ \"him\". Vì \"him\" chỉ người và làm tân ngữ trong mệnh đề phụ, ta dùng đại từ quan hệ whom."
+  },
+  {
+   "t": "- Chia động từ bị động ở thì quá khứ đơn \"was employed\"."
+  },
+  {
+   "t": "- Đưa chủ ngữ cũ về sau by \"by the manager\"."
+  },
+  {
+   "t": "Tạm dịch: Quản lý đã thuê người chơi vĩ cầm mà Sarah đã giới thiệu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. We stayed at Moonlight Hotel. We first met here. → _______________________________________________________________."
+  },
+  {
+   "t": "We stayed at Moonlight Hotel, where we first met"
+  },
+  {
+   "t": "Đáp án We stayed at Moonlight Hotel, where we first met"
+  },
+  {
+   "t": "ID [573422]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → We stayed at Moonlight Hotel, where we first met. Giải thích: - Trạng từ quan hệ \"where\" thay thế cho \"Moonlight Hotel\" - danh từ chỉ địa điểm, nơi chốn và làm trạng từ trong mệnh đề quan hệ - Mệnh đề quan hệ không xác định \"where we first met\" cung cấp thông tin bổ sung cho danh từ mà nó bổ nghĩa nhưng không làm thay đổi ý chính của câu  Tạm dịch: Chúng tôi đã ở khách sạn Moonlight, nơi chúng tôi lần đầu gặp nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Christmas is a special occasion in Western countries. Christmas happens in December. → _______________________________________________________________."
+  },
+  {
+   "t": "Christmas, which happens in December, is a special occasion in Western countries"
+  },
+  {
+   "t": "Đáp án Christmas, which happens in December, is a special occasion in Western countries"
+  },
+  {
+   "t": "ID [573423]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → Christmas, which happens in December, is a special occasion in Western countries. Giải thích: - Đại từ quan hệ \"which\" thay thế cho \"Christmas\" - danh từ chỉ vật và làm chủ ngữ trong mệnh đề quan hệ không xác định  - Mệnh đề quan hệ không xác định \"which happens in December\" cung cấp thông tin bổ sung cho danh từ mà nó bổ sung nghĩa nhưng không làm thay đổi ý chính của câu  Tạm dịch: Giáng sinh, diễn ra vào tháng Mười Hai, là một dịp đặc biệt ở các nước phương Tây."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Elly sent me a letter. It was very funny. → _______________________________________________________________."
+  },
+  {
+   "t": "The letter which/that Elly sent me was very funny"
+  },
+  {
+   "t": "Đáp án The letter which/that Elly sent me was very funny"
+  },
+  {
+   "t": "ID [573424]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The letter which/that Elly sent me was very funny. Giải thích: - Đại từ quan hệ \"which/that\" thay thế cho \"the ketter\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ xác định  - Mệnh đề quan hệ xác định (which/that Elly sent me) cung cấp thông tin quan trọng giúp xác định rõ danh từ mà nó bổ nghĩa  Tạm dịch: Bức thư mà Elly gửi cho tôi rất buồn cười."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. Elly sent me a letter. She is very funny. → _______________________________________________________________."
+  },
+  {
+   "t": "Elly, who is very funny, sent me a letter"
+  },
+  {
+   "t": "Đáp án Elly, who is very funny, sent me a letter"
+  },
+  {
+   "t": "ID [573425]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → Elly, who is very funny, sent me a letter. Giải thích:  - Đại từ quan hệ \"who\" thay thế cho \"Elly\" - danh từ chỉ người và làm chủ ngữ trong mệnh đề quan hệ không xác định  - Mệnh đề quan hệ không xác định (who is very funny) cung cấp thông tin bổ sung cho danh từ mà nó bổ sung nghĩa nhưng không làm thay đổi ý chính của câu  Tạm dịch: Elly, người rất hài hước, đã gửi cho tôi một lá thư."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. Jim plays the main character in the film. His mom is the director. → _______________________________________________________________."
+  },
+  {
+   "t": "Jim, whose mom is the director, plays the main character in the film."
+  },
+  {
+   "t": "Đáp án Jim, whose mom is the director, plays the main character in the film."
+  },
+  {
+   "t": "ID [573426]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → Jim, whose mom is the director, plays the main character in the film. Giải thích: - Đại từ quan hệ \"whose\" chỉ sự sở hữu  - Mệnh đề quan hệ không xác định (whose mom is the director) cung cấp thông tin bổ sung cho danh từ mà nó bổ sung nghĩa nhưng không làm thay đổi ý chính của câu  Tạm dịch: Jim, người có có mẹ là đạo diễn, đóng vai chính trong bộ phim."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. The bakery sells delicious pastries. I visit it every weekend. → _______________________________________________________________."
+  },
+  {
+   "t": "The bakery which/that I visit every weekend sells delicious pastries"
+  },
+  {
+   "t": "Đáp án The bakery which/that I visit every weekend sells delicious pastries"
+  },
+  {
+   "t": "ID [573427]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề → The bakery which/that I visit every weekend sells delicious pastries. Giải thích:  - Đại từ quan hệ \"which/that\" thay thế cho \"the bakery\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ xác định - Mệnh đề quan hệ xác định (which/that I visit every weekend) cung cấp thông tin quan trọng giúp xác định rõ danh từ mà nó bổ nghĩa  Tạm dịch: Tiệm bánh mà tôi ghé thăm mỗi cuối tuần bán bánh ngọt rất ngon."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. My uncle bought a boat. The boat costs thirty thousand dollars. → _______________________________________________________________."
+  },
+  {
+   "t": "The boat which/that my uncle bought costs thirty thousand dollars"
+  },
+  {
+   "t": "Đáp án The boat which/that my uncle bought costs thirty thousand dollars"
+  },
+  {
+   "t": "ID [573428]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The boat which/that my uncle bought costs thirty thousand dollars. Giải thích:  - Đại từ quan hệ \"which/that\" thay thế cho \"the boat\" - danh từ chỉ vật và làm tân ngữ trong mệnh đề quan hệ xác định  - Mệnh đề quan hệ xác định (which/that my uncle bought) cung cấp thông tin quan trọng giúp xác định rõ danh từ mà nó bổ nghĩa  Tạm dịch: Chiếc thuyền mà chú tôi mua có giá ba mươi ngàn đô."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. The doctor is very famous. My mother knows him very well. → _______________________________________________________________."
+  },
+  {
+   "t": "The doctor whom/who/that my mother knows very well is very famous"
+  },
+  {
+   "t": "Đáp án The doctor whom/who/that my mother knows very well is very famous"
+  },
+  {
+   "t": "ID [573429]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The doctor whom/who/that my mother knows very well is very famous. Giải thích: - Đại từ quan hệ \"whom/who/that\" thay thế cho \"the doctor\" - danh từ chỉ người và làm tân ngữ trong mệnh đề quan hệ xác định  - Mệnh đề quan hệ xác định (whom/who/that my mother knows very well) cung cấp thông tin quan trọng giúp xác định rõ danh từ mà nó bổ nghĩa  Tạm dịch: Bác sĩ mà mẹ tôi biết rất rõ thì rất nổi tiếng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD8-MĐQH] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 The man wh...",
+   "r": "button"
+  },
+  {
+   "t": "2 The book w...",
+   "r": "button"
+  },
+  {
+   "t": "3 The boy wh...",
+   "r": "button"
+  },
+  {
+   "t": "4 where",
+   "r": "button"
+  },
+  {
+   "t": "5 The man wh...",
+   "r": "button"
+  },
+  {
+   "t": "6 The flight...",
+   "r": "button"
+  },
+  {
+   "t": "7 The violin...",
+   "r": "button"
+  },
+  {
+   "t": "8 We stayed ...",
+   "r": "button"
+  },
+  {
+   "t": "9 Christmas,...",
+   "r": "button"
+  },
+  {
+   "t": "10 The letter...",
+   "r": "button"
+  },
+  {
+   "t": "11 Elly, who ...",
+   "r": "button"
+  },
+  {
+   "t": "12 Jim, whose...",
+   "r": "button"
+  },
+  {
+   "t": "13 The bakery...",
+   "r": "button"
+  },
+  {
+   "t": "14 The boat w...",
+   "r": "button"
+  },
+  {
+   "t": "15 The doctor...",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

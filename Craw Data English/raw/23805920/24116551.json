@@ -1,0 +1,450 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116551,
+ "lesson_name": "[TOPIC 8-TOURISM] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116551",
+ "captured_at": "2026-12-08T11:44:44.491Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Fill in the blanks with the suitable given words."
+  },
+  {
+   "t": "1. We made a hotel ___________ before arriving in Da Nang."
+  },
+  {
+   "t": "resevation"
+  },
+  {
+   "t": "Đáp án resevation"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một danh từ kết hợp với \"hotel\" tạo thành cụm từ mang nghĩa \"đặt phòng khách sạn\""
+  },
+  {
+   "t": "- Ta có: make a hotel resevation"
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã đặt phòng khách sạn trước khi đến Đà Nẵng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The old town is usually very ___________ during the holiday season."
+  },
+  {
+   "t": "crowded"
+  },
+  {
+   "t": "Đáp án crowded"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một tính từ đứng sau \"very\" để mô tả tình trạng của phố cổ vào mùa lễ hội."
+  },
+  {
+   "t": "- Ta có: crowded (đông đúc)"
+  },
+  {
+   "t": "Tạm dịch: Phố cổ thường rất đông đúc vào mùa lễ hội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Tourists love to ___________ new cultures and try local food."
+  },
+  {
+   "t": "explore"
+  },
+  {
+   "t": "Đáp án explore"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một động từ nguyên thể đứng sau \"to\" mang ý nghĩa tìm hiểu, trải nghiệm."
+  },
+  {
+   "t": "- Ta có explore (khám phá)"
+  },
+  {
+   "t": "Tạm dịch: Du khách thích khám phá những nền văn hóa mới và thử các món ăn địa phương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Ha Long Bay is a famous natural ___________ in Vietnam."
+  },
+  {
+   "t": "landmark"
+  },
+  {
+   "t": "Đáp án landmark"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một danh từ đứng sau tính từ \"natural\" để mô tả về Hạ Long Bay."
+  },
+  {
+   "t": "- Ta có: landmark (địa danh)"
+  },
+  {
+   "t": "Tạm dịch: Vịnh Hạ Long là một địa danh thiên nhiên nổi tiếng ở Việt Nam."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The tour guide showed us the full ___________ for the trip."
+  },
+  {
+   "t": "itinerary"
+  },
+  {
+   "t": "Đáp án itinerary"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một danh từ chỉ kế hoạch chuyến đi."
+  },
+  {
+   "t": "- Ta có: itinerary (lịch trình)"
+  },
+  {
+   "t": "Tạm dịch: Hướng dẫn viên du lịch đã cho chúng tôi xem toàn bộ lịch trình của chuyến đi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. This hotel is quite ___________, so many students choose it."
+  },
+  {
+   "t": "affordable"
+  },
+  {
+   "t": "Đáp án affordable"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một tính từ phù hợp để giải thích lý do vì sao nhiều học sinh/ sinh viên lại chọn khách sạn này."
+  },
+  {
+   "t": "- Ta có: affordable (có thể chi trả, hợp lý)"
+  },
+  {
+   "t": "Tạm dịch: Khách sạn này có giá khá phải chăng, vì vậy nhiều sinh viên chọn nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The street ___________sells delicious local snacks."
+  },
+  {
+   "t": "street vendor"
+  },
+  {
+   "t": "Đáp án street vendor"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một danh từ chỉ người thực hiện hành động \"sells\" (bán)"
+  },
+  {
+   "t": "- Ta có: street vendor (người bán hàng rong)"
+  },
+  {
+   "t": "Tạm dịch: Người bán hàng rong trên phố bán những món ăn vặt địa phương rất ngon."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. We took a ___________ around the bay and enjoyed the view."
+  },
+  {
+   "t": "cruise"
+  },
+  {
+   "t": "Đáp án cruise"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một danh từ phù hợp với bối cảnh \"around the bay\" (quanh vịnh)"
+  },
+  {
+   "t": "- Ta có: cruise (du ngoạn trên biển)"
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã thực hiện một chuyến du ngoạn bằng tàu quanh vịnh và thưởng thức cảnh đẹp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. You should keep your ___________ safe at the airport."
+  },
+  {
+   "t": "luggage"
+  },
+  {
+   "t": "Đáp án luggage"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một danh từ chỉ vật dụng mang theo khi ra sân bay."
+  },
+  {
+   "t": "- Ta có: luggage (hành lý)"
+  },
+  {
+   "t": "Tạm dịch: Bạn nên giữ hành lý của mình an toàn tại sân bay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Our travel plan is very ___________, so we can change it anytime."
+  },
+  {
+   "t": "flexible"
+  },
+  {
+   "t": "Đáp án flexible"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cần một tính từ giải thích cho việc \"có thể thay đổi bất cứ lúc nào\"."
+  },
+  {
+   "t": "- Ta có: flexible (linh hoạt)"
+  },
+  {
+   "t": "Tạm dịch: Kế hoạch du lịch của chúng tôi rất linh hoạt, vì vậy chúng tôi có thể thay đổi nó bất cứ lúc nào."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 8-TOURISM] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 resevation",
+   "r": "button"
+  },
+  {
+   "t": "2 crowded",
+   "r": "button"
+  },
+  {
+   "t": "3 explore",
+   "r": "button"
+  },
+  {
+   "t": "4 landmark",
+   "r": "button"
+  },
+  {
+   "t": "5 itinerary",
+   "r": "button"
+  },
+  {
+   "t": "6 affordable",
+   "r": "button"
+  },
+  {
+   "t": "7 street ven...",
+   "r": "button"
+  },
+  {
+   "t": "8 cruise",
+   "r": "button"
+  },
+  {
+   "t": "9 luggage",
+   "r": "button"
+  },
+  {
+   "t": "10 flexible",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

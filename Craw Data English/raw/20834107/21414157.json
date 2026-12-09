@@ -1,0 +1,343 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21414157,
+ "lesson_name": "Passage 19",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21414123,
+ "panel_name": "[Dạng 2] - Passage 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21414157",
+ "captured_at": "2026-12-08T10:42:38.279Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Adolescence is a time of profound change, both internal and external. In many societies, young people feel (1) _____ their traditional cultural expectations and the modern ideals they see online. Peer relationships become central; teenagers (2) _____ approval from their peers more than from their family. Emotional ups and downs are common, and many teens report that they (3) _____ by academic and social pressures. To support mental health, schools and communities should create environments (4) _____ themselves without fear of judgment."
+  },
+  {
+   "t": "Adapted from Cambridge Press - The Kaleidoscope of Adolescence"
+  },
+  {
+   "t": "Đoạn văn hoàn chỉnh:"
+  },
+  {
+   "t": "Adolescence is a time of profound change, both internal and external. In many societies, young people feel torn apart between their traditional cultural expectations and the modern ideals they see online. Peer relationships become central; teenagers often seek approval from their peers more than from their family. Emotional ups and downs are common, and many teens report that they feel stressed or overwhelmed by academic and social pressures. To support mental health, schools and communities should create environments in which teens feel safe to express themselves without fear of judgment."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Tuổi vị thành niên là giai đoạn có nhiều thay đổi sâu sắc, cả bên trong lẫn bên ngoài. Ở nhiều xã hội, những người trẻ cảm thấy bị giằng xé giữa những kỳ vọng văn hóa truyền thống và các lý tưởng hiện đại mà họ thấy trên mạng. Các mối quan hệ bạn bè trở nên quan trọng; thanh thiếu niên thường tìm kiếm sự công nhận từ bạn bè hơn là từ gia đình. Những biến động cảm xúc là điều thường thấy, và nhiều bạn trẻ cho biết họ cảm thấy căng thẳng hoặc quá tải vì áp lực học tập và xã hội. Để hỗ trợ sức khỏe tinh thần, các trường học và cộng đồng nên tạo ra những môi trường mà thanh thiếu niên cảm thấy an toàn khi thể hiện bản thân mà không sợ bị phán xét."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ntearing apart among\nB.\npulled up between\nC.\npulling apart among\nD.\ntorn apart between",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068787]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. tearing apart among (đang bị xé toạc giữa)"
+  },
+  {
+   "t": "→ “tearing” là V-ing, không phù hợp với cấu trúc “feel + V-ed” (diễn tả cảm xúc bị động: cảm thấy bị …)."
+  },
+  {
+   "t": "→ “among” dùng cho nhiều hơn hai yếu tố, trong khi ở đây là giữa hai điều (cultural expectations & modern ideals)."
+  },
+  {
+   "t": "=> Sai cả ngữ pháp lẫn giới từ."
+  },
+  {
+   "t": "B. pulled up between"
+  },
+  {
+   "t": "=> Sai nghĩa. “pulled up” nghĩa là “bị kéo lên”, sai hoàn toàn về nghĩa (không diễn tả cảm giác bị giằng xé giữa hai điều)."
+  },
+  {
+   "t": "C. pulling apart among"
+  },
+  {
+   "t": "=> Sai ngữ pháp. “pulling” là V-ing, sai vì sau “feel” ta cần một tính từ hoặc phân từ quá khứ (V-ed) để mô tả trạng thái."
+  },
+  {
+   "t": "→ “among” cũng sai vì chỉ có hai yếu tố."
+  },
+  {
+   "t": "D. torn apart between (bị giằng xé giữa)"
+  },
+  {
+   "t": "=> Đúng ngữ pháp, đúng nghĩa. “torn apart” là phân từ quá khứ của “tear apart” → mang nghĩa bị giằng xé giữa hai điều đối lập. “between” dùng đúng vì chỉ có hai thứ: traditional expectations và modern ideals."
+  },
+  {
+   "t": "Chọn D"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "In many societies, young people feel torn apart between their traditional cultural expectations and the modern ideals they see online."
+  },
+  {
+   "t": "(Ở nhiều xã hội, giới trẻ cảm thấy bị giằng xé giữa những kỳ vọng văn hóa truyền thống và các lý tưởng hiện đại mà họ thấy trên mạng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nseek often\nB.\noften seeking\nC.\noften seek\nD.\nis often seeking",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068788]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét lần lượt từng đáp án:"
+  },
+  {
+   "t": "A. seek often"
+  },
+  {
+   "t": "→ Trật tự trạng từ sai. Trong tiếng Anh, trạng từ tần suất (often) thường đứng trước động từ thường."
+  },
+  {
+   "t": "B. often seeking"
+  },
+  {
+   "t": "→ Sai dạng động từ. Cần động từ chia theo thì hiện tại đơn \"Vs/es\", vì câu mô tả thói quen."
+  },
+  {
+   "t": "C. often seek"
+  },
+  {
+   "t": "→ Đúng ngữ pháp: “often” (trạng từ tần suất) + “seek” (động từ nguyên thể). Hợp nghĩa vì câu diễn tả thói quen của thanh thiếu niên (thường tìm kiếm sự công nhận)."
+  },
+  {
+   "t": "D. is often seeking"
+  },
+  {
+   "t": "→ Sai thì. “is seeking” là hiện tại tiếp diễn → diễn tả hành động đang xảy ra tại thời điểm nói nhưng câu nói về thói quen chung, nên phải dùng hiện tại đơn chứ không phải tiếp diễn."
+  },
+  {
+   "t": "Chọn C"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "Peer relationships become central; teenagers often seek approval from their peers more than from their family."
+  },
+  {
+   "t": "(Các mối quan hệ bạn bè trở nên trung tâm; thanh thiếu niên thường tìm kiếm sự công nhận từ bạn bè hơn là từ gia đình.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nfeel stressed or overwhelmed\nB.\nfeels stressed or overwhelmed\nC.\nfeeling stressing and overwhelming\nD.\nfelt stressful and overwhelming",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068789]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét lần lượt từng đáp án:"
+  },
+  {
+   "t": "A. feel stressed or overwhelmed"
+  },
+  {
+   "t": "→  Đúng ngữ pháp. Sau “report that” → mệnh đề theo sau chia thì hiện tại đơn vì đây là điều được cho là đúng hiện nay. Chủ ngữ “many teens” (số nhiều) → động từ “feel”. “stressed” và “overwhelmed” là tính từ mô tả cảm xúc → đúng nghĩa “cảm thấy căng thẳng hoặc bị choáng ngợp”."
+  },
+  {
+   "t": "B. feels stressed or overwhelmed"
+  },
+  {
+   "t": "→ Sai chủ ngữ. “many teens” là số nhiều → không dùng “feels”"
+  },
+  {
+   "t": "C. feeling stressing and overwhelming"
+  },
+  {
+   "t": "→ Sai. “stressing” và “overwhelming” là tính từ gây ra cảm xúc, không phải mô tả cảm xúc của người → phải dùng “stressed” và “overwhelmed”."
+  },
+  {
+   "t": "D. felt stressful and overwhelming"
+  },
+  {
+   "t": "→ Sai thì và sai tính từ. “felt” là quá khứ → không hợp với “report that” (hiện tại). “stressful” và “overwhelming” là tính từ miêu tả vật/gây căng thẳng, không dùng cho người cảm thấy."
+  },
+  {
+   "t": "Chọn A"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "Emotional ups and downs are common, and many teens report that they feel stressed or overwhelmed by academic and social pressures."
+  },
+  {
+   "t": "(Những thăng trầm cảm xúc là điều thường thấy, và nhiều thanh thiếu niên cho biết họ cảm thấy căng thẳng hoặc bị choáng ngợp bởi áp lực học tập và xã hội.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nin that teens feel safe expressing\nB.\nthat teens feel safe expressing\nC.\nwhere teens feel safely to express\nD.\nin which teens feel safe to express",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068790]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền là một mệnh đề quan hệ. Xét lần lượt từng đáp án:"
+  },
+  {
+   "t": "A. in that teens feel safe expressing"
+  },
+  {
+   "t": "→ Sai vì đại từ quan hệ \"that\" không đứng sau giới từ \"in\""
+  },
+  {
+   "t": "B. that teens feel safe expressing"
+  },
+  {
+   "t": "→ Sai cấu trúc. “that” dùng thay cho chủ ngữ hoặc tân ngữ, nhưng ở đây cần một trạng ngữ chỉ nơi chốn để nối với “environments” → phải dùng “where” hoặc “in which”."
+  },
+  {
+   "t": "C. where teens feel safely to express"
+  },
+  {
+   "t": "→ Sai cả từ loại: “safely” là trạng từ → phải dùng “safe” (tính từ) vì bổ nghĩa cho “feel”."
+  },
+  {
+   "t": "D. in which teens feel safe to express"
+  },
+  {
+   "t": "→ Đúng ngữ pháp và hợp nghĩa. “in which” = “where” → mệnh đề quan hệ chỉ nơi chốn thay cho \"environments\""
+  },
+  {
+   "t": "“feel safe to express themselves” → đúng cấu trúc “feel + adj + to V”."
+  },
+  {
+   "t": "Chọn D"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "To support mental health, schools and communities should create environments in which teens feel safe to express themselves without fear of judgment."
+  },
+  {
+   "t": "(Để hỗ trợ sức khỏe tinh thần, các trường học và cộng đồng nên tạo ra những môi trường trong đó thanh thiếu niên cảm thấy an toàn khi thể hiện bản thân mà không sợ bị phán xét.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 19"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

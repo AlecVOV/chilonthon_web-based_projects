@@ -1,0 +1,523 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116557,
+ "lesson_name": "[TOPIC 8-TOURISM] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116557",
+ "captured_at": "2026-12-08T11:45:26.165Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Make complete sentences using the given words."
+  },
+  {
+   "t": "1. We / decide / book / package holiday / because / it / be / convenient → ___________________________________________________________________"
+  },
+  {
+   "t": "We decided to book a package holiday because it was convenient"
+  },
+  {
+   "t": "Đáp án We decided to book a package holiday because it was convenient"
+  },
+  {
+   "t": "ID [1184385]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- decide to do sth (quyết định làm gì)"
+  },
+  {
+   "t": "- Cụm từ \"package holiday\" cần thêm mạo từ a."
+  },
+  {
+   "t": "→ We decided to book a package holiday because it was convenient."
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã quyết định đặt một kỳ nghỉ trọn gói vì nó rất tiện lợi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. She / recommend / visit / floating market / early morning → ___________________________________________________________________"
+  },
+  {
+   "t": "She recommended visiting the floating market in the early morning"
+  },
+  {
+   "t": "Đáp án She recommended visiting the floating market in the early morning"
+  },
+  {
+   "t": "ID [1184386]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- recommend + V-ing (gợi ý làm gì)"
+  },
+  {
+   "t": "- Cụm từ chỉ thời gian trong ngày cần thêm giới từ và mạo từ \"in the early morning\""
+  },
+  {
+   "t": "→ She recommended visiting the floating market in the early morning."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã khuyên nên đi chợ nổi vào sáng sớm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Tourists / often / hunt / cheap / accommodation / when / travel / tight budget → ___________________________________________________________________"
+  },
+  {
+   "t": "Tourists often hunt for cheap accommodation when traveling on a tight budget"
+  },
+  {
+   "t": "Đáp án Tourists often hunt for cheap accommodation when traveling on a tight budget"
+  },
+  {
+   "t": "ID [1184387]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- hunt for sth (săn cái gì)"
+  },
+  {
+   "t": "- Trạng từ chỉ tần suất \"often\" đứng trước động từ thường."
+  },
+  {
+   "t": "- Cụm từ cố định \"on a tight budget\" (với ngân sách eo hẹp)"
+  },
+  {
+   "t": "- Mệnh đề thời gian rút gọn \"when traveling\""
+  },
+  {
+   "t": "→ Tourists often hunt for cheap accommodation when traveling on a tight budget."
+  },
+  {
+   "t": "Tạm dịch: Khách du lịch thường săn tìm chỗ ở giá rẻ khi đi du lịch với ngân sách eo hẹp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. He / give / me / map / in exchange / some information → ___________________________________________________________________"
+  },
+  {
+   "t": "He gave me a map in exchange for some information"
+  },
+  {
+   "t": "Đáp án He gave me a map in exchange for some information"
+  },
+  {
+   "t": "ID [1184388]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- in exchange (for sth) (đổi lại cái gì)"
+  },
+  {
+   "t": "- Danh từ đếm được số ít \"map\" cần thêm mạo từ a."
+  },
+  {
+   "t": "→ He gave me a map in exchange for some information."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy đã đưa cho tôi một tấm bản đồ để đổi lại một số thông tin."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. This region / be / rich / natural resources / cultural heritage → ___________________________________________________________________"
+  },
+  {
+   "t": "This region is rich in natural resources and cultural heritage"
+  },
+  {
+   "t": "Đáp án This region is rich in natural resources and cultural heritage"
+  },
+  {
+   "t": "ID [1184389]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- be rich in (giàu về cái gì)"
+  },
+  {
+   "t": "- Kết nối hai danh từ bằng liên từ \"and\"."
+  },
+  {
+   "t": "→ This region is rich in natural resources and cultural heritage."
+  },
+  {
+   "t": "Tạm dịch: Vùng này rất giàu tài nguyên thiên nhiên và di sản văn hóa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. Foreign visitors / be amazed / the beauty / Ban Gioc Waterfall → ___________________________________________________________________"
+  },
+  {
+   "t": "Foreign visitors were amazed at the beauty of Ban Gioc Waterfall"
+  },
+  {
+   "t": "Đáp án Foreign visitors were amazed at the beauty of Ban Gioc Waterfall"
+  },
+  {
+   "t": "ID [1184390]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- be amazed at sth (kinh ngạc về cái gì)"
+  },
+  {
+   "t": "- Nối \"the beauty\" và tên thác nước bằng giới từ \"of\"."
+  },
+  {
+   "t": "→ Foreign visitors were amazed at the beauty of Ban Gioc Waterfall."
+  },
+  {
+   "t": "Tạm dịch: Khách du lịch nước ngoài đã kinh ngạc trước vẻ đẹp của thác Bản Giốc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. Cat Ba island / become / more popular / young travelers. → ___________________________________________________________________"
+  },
+  {
+   "t": "Cat Ba island is becoming/ has become more popular with young travelers"
+  },
+  {
+   "t": "Đáp án Cat Ba island is becoming/ has become more popular with young travelers"
+  },
+  {
+   "t": "ID [1184391]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- be popular with (phổ biến, được yêu thích bởi ai)"
+  },
+  {
+   "t": "(Câu này có thể dùng thì hiện tại tiếp diễn hoặc hiện tại hoàn thành để diễn tả sự thay đổi/ xu hướng.)"
+  },
+  {
+   "t": "→ Cat Ba island is becoming/ has become more popular with young travelers."
+  },
+  {
+   "t": "Tạm dịch: Đảo Cát Bà đang trở nên phổ biến hơn đối với các du khách trẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. My family / plan / travel around / central Vietnam / next month → ___________________________________________________________________"
+  },
+  {
+   "t": "My family is planning to travel around central Vietnam next month"
+  },
+  {
+   "t": "Đáp án My family is planning to travel around central Vietnam next month"
+  },
+  {
+   "t": "ID [1184392]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Dùng thì hiện tại tiếp diễn để chỉ một dự định chắc chắn trong tương lai gần."
+  },
+  {
+   "t": "→ My family is planning to travel around central Vietnam next month."
+  },
+  {
+   "t": "Tạm dịch: Gia đình tôi đang lên kế hoạch đi du lịch quanh miền Trung Việt Nam vào tháng tới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Thanks / modern transportation, / travelers / be able / reach / remote areas / easily → ___________________________________________________________________"
+  },
+  {
+   "t": "Thanks to modern transportation, travelers are able to reach remote areas easily"
+  },
+  {
+   "t": "Đáp án Thanks to modern transportation, travelers are able to reach remote areas easily"
+  },
+  {
+   "t": "ID [1184393]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cụm từ cố định Thanks to (Nhờ vào)"
+  },
+  {
+   "t": "- be able to V (có thể làm gì)"
+  },
+  {
+   "t": "→ Thanks to modern transportation, travelers are able to reach remote areas easily."
+  },
+  {
+   "t": "Tạm dịch: Nhờ có phương tiện giao thông hiện đại, du khách có thể tiếp cận các vùng sâu vùng xa một cách dễ dàng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. In spite / the long journey / visitors / not mind / wait / to explore the cave → ___________________________________________________________________"
+  },
+  {
+   "t": "In spite of the long journey, visitors did not mind waiting to explore the cave."
+  },
+  {
+   "t": "Đáp án In spite of the long journey, visitors did not mind waiting to explore the cave."
+  },
+  {
+   "t": "ID [1184394]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- In spite of (Mặc dù) + N/NP/V-ing"
+  },
+  {
+   "t": "- don't mind + V-ing (không phiền làm gì)"
+  },
+  {
+   "t": "→ In spite of the long journey, visitors did not mind waiting to explore the cave."
+  },
+  {
+   "t": "Tạm dịch: Bất chấp hành trình dài, du khách không phiền lòng chờ đợi để khám phá hang động."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 8-TOURISM] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 We decided...",
+   "r": "button"
+  },
+  {
+   "t": "2 She recomm...",
+   "r": "button"
+  },
+  {
+   "t": "3 Tourists o...",
+   "r": "button"
+  },
+  {
+   "t": "4 He gave me...",
+   "r": "button"
+  },
+  {
+   "t": "5 This regio...",
+   "r": "button"
+  },
+  {
+   "t": "6 Foreign vi...",
+   "r": "button"
+  },
+  {
+   "t": "7 Cat Ba isl...",
+   "r": "button"
+  },
+  {
+   "t": "8 My family ...",
+   "r": "button"
+  },
+  {
+   "t": "9 Thanks to ...",
+   "r": "button"
+  },
+  {
+   "t": "10 In spite o...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

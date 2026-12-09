@@ -1,0 +1,277 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706149,
+ "lesson_name": "Exercise 41: One-bedroom flat $1100/week",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706146,
+ "panel_name": "Exersice 41-45",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706149",
+ "captured_at": "2026-12-08T09:14:17.695Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "One-bedroom flat $1100/week"
+  },
+  {
+   "t": "A few new one–bedroom flats are now (1) _____ near the centre of Greenton. These flats all (2) _____ a lot of space and there are good reasons to live in this area.  • There are shops in the same street and in the (3) _____ shopping centre.  • There isn’t much noise at night (4) _____ the lack of restaurants and nightclubs. Come and have a look!"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: A few new one–bedroom flats are now available near the centre of Greenton. These flats all offer a lot of space and there are good reasons to live in this area. • There are shops in the same street and in the nearby shopping centre. • There isn’t much noise at night because of the lack of restaurants and nightclubs. Come and have a look! => Tạm dịch: Một vài căn hộ một phòng ngủ mới hiện đã có sẵn gần trung tâm Greenton. Tất cả các căn hộ này đều cung cấp nhiều không gian và có những lý do chính đáng để sống trong khu vực này. • Có các cửa hàng ngay trên cùng con phố và trong trung tâm mua sắm gần đó. • Không có nhiều tiếng ồn vào ban đêm do thiếu các nhà hàng và câu lạc bộ đêm. Hãy đến và xem ngay!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nsuitable\nB.\npossible\nC.\navailable\nD.\nincredible",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. suitable /ˈsuːtəbl/ (adj): phù hợp"
+  },
+  {
+   "t": "B. possible /ˈpɒsɪbl/ (adj): có thể, khả thi"
+  },
+  {
+   "t": "C. available /əˈveɪləbl/ (adj): có sẵn"
+  },
+  {
+   "t": "D. incredible /ɪnˈkrɛdəbl/ (adj): đáng kinh ngạc"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "A few new one-bedroom flats are now available near the centre of Greenton."
+  },
+  {
+   "t": "(Một vài căn hộ một phòng ngủ mới hiện đang có sẵn gần trung tâm của Greenton.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\noffer\nB.\ndemand\nC.\nrequire\nD.\nask",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. offer /ˈɒfə/ (v): cung cấp, đưa ra"
+  },
+  {
+   "t": "B. demand /dɪˈmænd/ (v): yêu cầu, đòi hỏi"
+  },
+  {
+   "t": "C. require /rɪˈkwaɪə/ (v): yêu cầu"
+  },
+  {
+   "t": "D. ask /ɑːsk/ (v): hỏi"
+  },
+  {
+   "t": "=>  Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "These flats all offer a lot of space and there are good reasons to live in this area."
+  },
+  {
+   "t": "(Tất cả các căn hộ này đều cung cấp nhiều không gian và có những lý do chính đáng để sống trong khu vực này.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nby\nB.\nnearby\nC.\nfaraway\nD.\nnext to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. by /baɪ/ (prep): bên cạnh"
+  },
+  {
+   "t": "B. nearby /ˈnɪəbaɪ/ (adj): gần đây"
+  },
+  {
+   "t": "C. faraway /ˌfɑːrəˈweɪ/ (adj): xa xôi"
+  },
+  {
+   "t": "D. next to /nɛkst tuː/ (prep): bên cạnh"
+  },
+  {
+   "t": "=> Chọn B vì vị trí cần điền là một tính từ vì đứng trước danh từ \"shopping centre\" (Adj+ N)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "There are shops in the same street and in the nearby shopping centre."
+  },
+  {
+   "t": "(Có các cửa hàng trên cùng một con phố và trong trung tâm mua sắm gần đó.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nbecause\nB.\ndespite\nC.\nin spite\nD.\nbecause of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. because: bởi vì (theo sau là một mệnh đề)"
+  },
+  {
+   "t": "B. despite: mặc dù (theo sau là một cụm danh từ hoặc V-ing)"
+  },
+  {
+   "t": "C. in spite: sai cụm (ta có cụm từ đúng: in spite of)"
+  },
+  {
+   "t": "D. because of: bởi vì (theo sau là một cụm danh từ hoặc V-ing)"
+  },
+  {
+   "t": "=> Chọn D vì \"the lack\" là danh từ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "There isn’t much noise at night because of the lack of restaurants and nightclubs."
+  },
+  {
+   "t": "(Không có nhiều tiếng ồn vào ban đêm do thiếu các nhà hàng và câu lạc bộ đêm.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 41: One-bedroom flat $1100/week"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

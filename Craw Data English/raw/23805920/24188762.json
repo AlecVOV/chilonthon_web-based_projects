@@ -1,0 +1,150 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24188762,
+ "lesson_name": "[TOPIC 4-RTP] Flash Card - Cấu trúc",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24121283,
+ "group_name": "TOPIC 4: REMEMBERING THE PAST",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24188762",
+ "captured_at": "2026-12-08T12:56:51.239Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 11,
+ "keyCount": 11,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (11)"
+  },
+  {
+   "t": "1. be proud of sth/sb\ntự hào về\nVí dụ:\nI am very proud of how much I have grown this year. ",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. take pride in sth/sb\ntự hào về điều gì/ai đó\nVí dụ:\nParents always take pride in their children’s achievements.",
+   "r": "group"
+  },
+  {
+   "t": "3. pride oneself on sth/V-ing\ntự hào bản thân về điều gì\nVí dụ:\nShe prides herself on her excellent cooking skills.",
+   "r": "group"
+  },
+  {
+   "t": "4. thanks to + N\nnhờ có\nVí dụ:\nThanks to the good weather, we had a wonderful picnic.",
+   "r": "group"
+  },
+  {
+   "t": "5. be able to V-inf\ncó khả năng làm gì\nVí dụ:\nShe is able to speak three languages fluently.",
+   "r": "group"
+  },
+  {
+   "t": "6. used to + V-inf\ntừng làm gì\nVí dụ:\nI used to play tennis every weekend when I was young.",
+   "r": "group"
+  },
+  {
+   "t": "7. no longer + V hiện tại đơn\nkhông còn làm gì nữa\nVí dụ:\nI no longer work for that company.",
+   "r": "group"
+  },
+  {
+   "t": "8. not ... any longer\nkhông còn làm gì nữa\nVí dụ:\nI don't live in this city any longer.",
+   "r": "group"
+  },
+  {
+   "t": "9. show gratitude to sb\nbày tỏ lòng biết ơn đến\nVí dụ:\nI would like to show my gratitude to the entire team for their hard work on this project.",
+   "r": "group"
+  },
+  {
+   "t": "10. keep sth alive\ngiữ gì đó còn sống\nVí dụ:\nWe should do more to keep our traditional customs alive. ",
+   "r": "group"
+  },
+  {
+   "t": "11. be associated with\nliên quan đến\nVí dụ:\nHigh blood pressure is associated with a high intake of salt.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/b406f34d-848c-4d5d-b405-7435b5ddabf1.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/511070e1-f161-4428-b17e-009c56ecc1a9.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/12/a8ef5ad0-d840-44de-9880-24da11427009.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/9919fc63-5945-44f4-81ed-5ea03a593e09.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/03015678-541b-4635-ab6f-c9f4a8bd161c.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/ddacdd91-9052-4250-abe4-05f6d024b7aa.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/ee3a59cc-f25f-407b-8820-4b8bf9f6b49f.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/c02f4123-27e4-407f-b99f-ef143cd40461.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/47613f62-ae9a-497a-981f-7729d0110913.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/12593034-d07f-41c8-bc22-9afd8684065e.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/25de0fd0-e6d3-43a0-b53f-5fa487133172.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24233124,
+ "lesson_name": "[TOPIC 4-RTP] Flash Card - Từ vựng bảng 1.2",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24121283,
+ "group_name": "TOPIC 4: REMEMBERING THE PAST",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24233124",
+ "captured_at": "2026-12-08T12:55:39.885Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 59,
+ "keyCount": 59,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (59)"
+  },
+  {
+   "t": "1. ancestor\nn /ˈænsestə(r)/\ntổ tiên\nHọ từ:\nancestral, ancestor, ancestral, ancestor, ancestry, ancestry, ancestress",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. anniversary\nn /ˌænɪˈvɜːrsəri/\nlễ kỉ niệm\nVí dụ:\nThey booked a private box to celebrate their wedding anniversary.",
+   "r": "group"
+  },
+  {
+   "t": "3. appear\nv /əˈpɪə/\nxuất hiện\nVí dụ:\nA rainbow appeared in the sky after the storm.",
+   "r": "group"
+  },
+  {
+   "t": "4. disappear\nv /ˌdɪsəˈpɪə/\nbiến mất",
+   "r": "button"
+  },
+  {
+   "t": "5. basic\nadj /ˈbeɪsɪk/\ncơ bản; đơn giản",
+   "r": "button"
+  },
+  {
+   "t": "6. century\nn /ˈsentʃəri/\nthế kỉ\nVí dụ:\nWe are living in the twenty-first century.",
+   "r": "group"
+  },
+  {
+   "t": "7. consider\nv /kânˈsɪdə(r)/\ncân nhắc; xem xét",
+   "r": "button"
+  },
+  {
+   "t": "8. contribute\nv /kənˈtrɪbjuːt/\nĐóng góp; quyên góp",
+   "r": "button"
+  },
+  {
+   "t": "9. contribution\nn /ˌkɑːntrɪˈbjuːʃn/\nsự đóng góp\nVí dụ:\nHe made a very positive contribution to the success of the project.",
+   "r": "group"
+  },
+  {
+   "t": "10. custom\nn /kˈʌstəm/\nphong tục; thói quen\nHọ từ:\ncustomary, custom, customarily, customs",
+   "r": "group"
+  },
+  {
+   "t": "11. dedicated\nadj /ˈdedɪkeɪtɪd/\ntận tâm, hết lòng\nVí dụ:\nShe is a highly dedicated teacher who always goes the extra mile to support her students.",
+   "r": "group"
+  },
+  {
+   "t": "12. deep-rooted\nadj /ˌdiːp ˈruːtɪd/\năn sâu\nVí dụ:\nRespect for elders is a deep-rooted value in many traditional families.",
+   "r": "group"
+  },
+  {
+   "t": "13. delightful\nadj /dɪˈlaɪtfl/\nthú vị, vui vẻ",
+   "r": "button"
+  },
+  {
+   "t": "14. develop\nv /dɪˈveləp/\nphát triển",
+   "r": "button"
+  },
+  {
+   "t": "15. die\nverb  /daɪ/\nchết\nVí dụ:\nFlowers die without water.",
+   "r": "group"
+  },
+  {
+   "t": "16. dead\nadj /ded/\nchết\nVí dụ:\nHe was shot dead by a gunman outside his home. ",
+   "r": "group"
+  },
+  {
+   "t": "17. death\nn /deθ/\ncái chết",
+   "r": "button"
+  },
+  {
+   "t": "18. duty\nn /ˈdjuːti/\nbổn phận; trách nhiệm",
+   "r": "button"
+  },
+  {
+   "t": "19. dynasty\nn /ˈdɪnəsti/\ntriều đại\nVí dụ:\nA Ming dynasty vase.",
+   "r": "group"
+  },
+  {
+   "t": "20. emerge\nv /ɪˈmɜːdʒ/\nnổi lên",
+   "r": "button"
+  },
+  {
+   "t": "21. emperor\n/ˈempərə(r n\nhoàng đế\nVí dụ:\nThe emperor ordered the construction of a vast garden to display rare plants from distant provinces.",
+   "r": "group"
+  },
+  {
+   "t": "22. enormous\nadj /ɪˈnɔːməs/\nkhổng lồ",
+   "r": "button"
+  },
+  {
+   "t": "23. fantastic\nadj /fænˈtæstɪk/\ntuyệt vời; kỳ ảo",
+   "r": "button"
+  },
+  {
+   "t": "24. folk\nn /fəʊk/\ndân gian; thuộc về dân gian\nVí dụ:\nShe loves listening to traditional Irish folk. \nHọ từ:\nfolklore, folk\nCụm từ liên quan:\nfolk music, folk culture of Vietnam, preserve folk traditions",
+   "r": "group"
+  },
+  {
+   "t": "25. foreign\nadj /ˈfɒrən/\nngoại quốc; xa lạ",
+   "r": "button"
+  },
+  {
+   "t": "26. generation\n(n) /ˌdʒenəˈreɪʃn/\nthế hệ; sự tạo ra\nHọ từ:\ngenerate, generation, generational, generational, generator, intergenerational",
+   "r": "group"
+  },
+  {
+   "t": "27. historic\n(adj) /hɪˈstɒrɪk/\ncó tính lịch sử\nVí dụ:\nIt was a great fight, a historic moment in Irish sport.",
+   "r": "group"
+  },
+  {
+   "t": "28. historical\nadj /hɪˈstɔːrɪkl/\nthuộc lịch sử\nVí dụ:\nYou must place these events in their historical context.",
+   "r": "group"
+  },
+  {
+   "t": "29. history\nn /ˈhɪstri/\nlịch sử có ghi chép",
+   "r": "button"
+  },
+  {
+   "t": "30. historian\nn /hɪˈstɔːriən/\nnhà sử học\nVí dụ:\nSome historians think the ancestors used ropes and wood and pulled the statues along the ground",
+   "r": "group"
+  },
+  {
+   "t": "31. ignore\nv /ɪɡˈnɔː/\nphớt lờ",
+   "r": "button"
+  },
+  {
+   "t": "32. imperial\na /ɪmˈpɪəriəl/\nthuộc đế quốc; thuộc thực dân",
+   "r": "button"
+  },
+  {
+   "t": "33. lotus\nn /ˈloʊtəs/\nhoa sen\nVí dụ:\nThe lotus flowers bloomed beautifully on the surface of the pond.",
+   "r": "group"
+  },
+  {
+   "t": "34. magnificent\na /mæɡˈnɪfɪsnt/\ntráng lệ; lộng lẫy\nVí dụ:\nThe hall was decorated in a magnificent style.",
+   "r": "group"
+  },
+  {
+   "t": "35. maintain\nv /meɪnˈteɪn/\nduy trì",
+   "r": "button"
+  },
+  {
+   "t": "36. must-see\nadj /mʌst/ /siː/\nphải xem\nVí dụ:\nThis art can be quite enjoyable and is a must-see performance when visiting this country.",
+   "r": "group"
+  },
+  {
+   "t": "37. observe\nv /əbˈzɜːrv/\nquan sát\nVí dụ:\nThe scientists observe the behavior of the monkeys in their natural habitat.",
+   "r": "group"
+  },
+  {
+   "t": "38. observation\nn /ˌɒbzəˈveɪʃn/\nsự quan sát\nVí dụ:\nMost information was collected by direct observation of the animals' behaviour.",
+   "r": "group"
+  },
+  {
+   "t": "39. occupy\nv /ˈɒkjupaɪ/\nchiếm giữ; sử dụng",
+   "r": "button"
+  },
+  {
+   "t": "40. performance\nn /pəˈfɔːməns/\nbuổi biểu diễn; sự thực hiện\nHọ từ:\nperformance, performer, perform, performative, performing",
+   "r": "group"
+  },
+  {
+   "t": "41. practice\nn /ˈpræktɪs/\nphong tục, thông lệ\nVí dụ:\nIt is a common practice in Vietnam to offer incense to ancestors on special occasions.",
+   "r": "group"
+  },
+  {
+   "t": "42. pray\n/preɪ/ v\ncầu nguyện\nVí dụ:\nShe prayed to God for her family's health.",
+   "r": "group"
+  },
+  {
+   "t": "43. preserve\nv /prɪˈzɜːv/\nbảo tồn; giữ gìn\nVí dụ:\nWe want to preserve the character of the town while improving the facilities.",
+   "r": "group"
+  },
+  {
+   "t": "44. preservation\nn /ˌprezərˈveɪʃn/\nsự bảo tồn\nVí dụ:\nPreservation of natural habitats helps maintain biodiversity and secure clean water for future generations.",
+   "r": "group"
+  },
+  {
+   "t": "45. promote\nv /prəˈməʊt/\nquảng bá",
+   "r": "button"
+  },
+  {
+   "t": "46. promotion\nn /prəˈməʊʃn/\nsự thúc đẩy\nVí dụ:\nReading extensively plays a vital role in the promotion of language skills.",
+   "r": "group"
+  },
+  {
+   "t": "47. recite\nv\t /rɪˈsaɪt/\nkể lại\nVí dụ:\nEach child had to recite a story to the class.",
+   "r": "group"
+  },
+  {
+   "t": "48. recognise\nv /ˈrekəɡnaɪz/\nNhận ra",
+   "r": "button"
+  },
+  {
+   "t": "49. recognition\nn /ˌrekəɡˈnɪʃn/\nsự công nhận\nVí dụ:\nAfterwards, supported by the royal grant in recognition of his work, he was able to devote himself entirely to astronomy. ",
+   "r": "group"
+  },
+  {
+   "t": "50. region\nn /ˈriːdʒən/\nkhu vực",
+   "r": "button"
+  },
+  {
+   "t": "51. regional\nadj /ˈriːdʒənl/\nthuộc khu vực",
+   "r": "button"
+  },
+  {
+   "t": "52. renovate\nv /ˈrenəveɪt/\ncải tạo; phục hồi",
+   "r": "button"
+  },
+  {
+   "t": "53. sight\nn /saɪt/\nthắng cảnh; tầm nhìn",
+   "r": "button"
+  },
+  {
+   "t": "54. Significant\n(adj) /sɪɡˈnɪfɪkənt/\nQuan trọng\nVí dụ:\nThis is a significant improvement compared to last year’s results.\nHọ từ:\nSignificant, insignificant, significantly, Significantly, insignificance, Signify, significance, significance",
+   "r": "group"
+  },
+  {
+   "t": "55. significance\nn /sɪɡnˈɪfɪkəns/\ný nghĩa; tầm quan trọng\nHọ từ:\nSignificant, Significantly, Significance, Signify",
+   "r": "group"
+  },
+  {
+   "t": "56. splendid\nadj /ˈsplendɪd/\ntuyệt vời",
+   "r": "button"
+  },
+  {
+   "t": "57. standard\nn /ˈstændəd/\ntiêu chuẩn",
+   "r": "button"
+  },
+  {
+   "t": "58. tradition\nn /trəˈdɪʃn/\ntruyền thống\nVí dụ:\nThe company has a long tradition of fine design.",
+   "r": "group"
+  },
+  {
+   "t": "59. worship\nn, v /ˈwɜːʃɪp/\nsự thờ phụng; thờ phụng",
+   "r": "button"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/96cf6c03-914d-42b3-939e-3f006d4087e8.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/924d9889-4e94-494a-a4a1-682551b53245.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/28d55832-930a-468a-a840-858a26a30000.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/49449ae9-aae8-4ae0-b6ff-c640d146294f.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/6b32aa43-bf6d-4d1e-bf3d-e42c8bb59cf7.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/da673dd7-d8d3-4619-95c9-e970780954e1.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/5c91090a-028f-4217-8b05-10c809cf174b.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/3e95bc2a-4d7f-40fb-8077-64072ba44f69.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/245136c9-2248-4484-9265-d0dd79376819.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/08b71dfc-5977-4442-a53e-9f5ed75c118f.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/80073bf3-9e77-459f-97b3-83a00c6a355c.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/c0282b94-4bdf-44cc-992a-ab3db6f4fc0d.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/2d8db7ef-e743-4232-85b9-2519e5b0427f.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/3651dc34-6f5f-4ffe-a4f5-62654d9c3a6e.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/92ccb5fa-0600-4da9-a764-7e6617df6d01.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/fba4581c-c8cc-4047-985f-ecce05fe74d3.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/82a806df-5c12-4688-a26b-7f52c15e9cb8.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/0bf5e0a4-d949-4e76-9cdc-817001cfa15e.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/081d6398-9c61-44e1-abd9-e23ae4ac8df7.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/02a82900-e3f0-4537-9dcc-7e7093c0ae7b.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/d5f88759-2699-4858-837c-ce440b57e811.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/32ecb489-f092-4b2f-915b-fcd4f8b60423.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/463a2171-212e-4e1d-9a39-9f7424623840.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/3d646da5-6e1f-4f2f-9454-318f82eac8dc.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/d87fc6ae-db8b-42bc-8d8f-f06640460fac.jpg",
+   "visibleQ": null,
+   "afterNode": 67
+  }
+ ]
+}

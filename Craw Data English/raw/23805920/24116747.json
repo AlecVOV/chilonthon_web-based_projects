@@ -1,0 +1,308 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116747,
+ "lesson_name": "[TOPIC 10-PE] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114447,
+ "group_name": "TOPIC 10: PLANET EARTH",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116747",
+ "captured_at": "2026-12-08T11:58:17.371Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Fill in the blanks with the suitable given words."
+  },
+  {
+   "t": "1. Cutting down too many trees can destroy the natural ________ of many species."
+  },
+  {
+   "t": "habitat"
+  },
+  {
+   "t": "Đáp án habitat"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Sau tính từ \"natural\" ta cần một danh từ."
+  },
+  {
+   "t": "- Dựa vào ngữ cảnh \"chặt quá nhiều cây sẽ phá hủy...\" -> danh từ phù hợp nhất là môi trường sống."
+  },
+  {
+   "t": "=> habitat"
+  },
+  {
+   "t": "Tạm dịch: Chặt hạ quá nhiều cây cối có thể phá hủy môi trường sống tự nhiên của nhiều loài sinh vật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Water is __________ for all living things on our planet."
+  },
+  {
+   "t": "crucial"
+  },
+  {
+   "t": "Đáp án crucial"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Sau động từ tobe \"is\" ta cần một tính từ."
+  },
+  {
+   "t": "- Ngữ cảnh của câu nói về tầm quan trọng của nước đối với sinh vật sống."
+  },
+  {
+   "t": "=> crucial"
+  },
+  {
+   "t": "Tạm dịch: Nước rất quan trọng đối với tất cả các sinh vật sống trên hành tinh của chúng ta."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Human activities are causing __________ problems such as global warming."
+  },
+  {
+   "t": "ecological"
+  },
+  {
+   "t": "Đáp án ecological"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Trước danh từ \"problems\" ta cần một tính từ để bổ nghĩa."
+  },
+  {
+   "t": "- Cụm từ \"ecological problems\" có nghĩa là \"các vấn đề thuộc về sinh thái\"."
+  },
+  {
+   "t": "=> ecological"
+  },
+  {
+   "t": "Tạm dịch: Các hoạt động của con người đang gây ra các vấn đề sinh thái như hiện tượng nóng lên toàn cầu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. We need to keep a natural ________ between humans and nature."
+  },
+  {
+   "t": "balance"
+  },
+  {
+   "t": "Đáp án balance"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Sau mạo từ \"a\" và tính từ \"natural\", ta cần một danh từ."
+  },
+  {
+   "t": "- Cụm từ cố định \"keep a balance\" nghĩa là giữ sự cân bằng."
+  },
+  {
+   "t": "=> balance"
+  },
+  {
+   "t": "Tạm dịch: Chúng ta cần giữ một sự cân bằng tự nhiên giữa con người và thiên nhiên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Animals in Antarctica must survive in very ________ conditions."
+  },
+  {
+   "t": "extreme"
+  },
+  {
+   "t": "Đáp án extreme"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Trước danh từ \"conditions\" và sau trạng từ chỉ mức độ \"very\", ta cần một tính từ."
+  },
+  {
+   "t": "- Thời tiết ở Nam Cực (Antarctica) thì đi kèm với \"extreme conditions\" (điều kiện khắc nghiệt)."
+  },
+  {
+   "t": "=> extreme"
+  },
+  {
+   "t": "Tạm dịch: Động vật ở Nam Cực phải sinh tồn trong những điều kiện rất khắc nghiệt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The oceans play a __________ role in regulating the Earth’s temperature."
+  },
+  {
+   "t": "major"
+  },
+  {
+   "t": "Đáp án major"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Trước danh từ \"role\", ta cần một tính từ."
+  },
+  {
+   "t": "- Cụm từ cố định \"play a major role\" có nghĩa là đóng một vai trò chính/ chủ yếu."
+  },
+  {
+   "t": "=> major"
+  },
+  {
+   "t": "Tạm dịch: Đại dương đóng một vai trò chủ yếu trong việc điều hòa nhiệt độ của Trái Đất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 10-PE] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 habitat",
+   "r": "button"
+  },
+  {
+   "t": "2 crucial",
+   "r": "button"
+  },
+  {
+   "t": "3 ecological",
+   "r": "button"
+  },
+  {
+   "t": "4 balance",
+   "r": "button"
+  },
+  {
+   "t": "5 extreme",
+   "r": "button"
+  },
+  {
+   "t": "6 major",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

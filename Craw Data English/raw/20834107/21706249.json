@@ -1,0 +1,274 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706249,
+ "lesson_name": "Exercise 62: Public transport announcement",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706245,
+ "panel_name": "Exercise 61-65",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706249",
+ "captured_at": "2026-12-08T09:18:42.233Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "PUBLIC TRANSPORT ANNOUNCEMENT"
+  },
+  {
+   "t": "Welcome to City Bus Service! To have a safe trip, please (1) _____ these rules: • Always have your (2) _____ ready for checking. • (3) _____ to the announcements for important news. • If you (4) _____ any bags left alone, tell the staff right away."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Welcome to City Bus Service! To have a safe trip, please follow these rules: • Always have your ticket ready for checking. • Listen to the announcements for important news. • If you see any bags left alone, tell the staff right away. => Tạm dịch: Chào mừng bạn đến với Dịch vụ Xe Buýt Thành Phố! Để có một chuyến đi an toàn, vui lòng tuân thủ những quy định sau: • Luôn chuẩn bị vé của bạn để kiểm tra. • Lắng nghe các thông báo để cập nhật những tin tức quan trọng. • Nếu bạn thấy bất kỳ chiếc túi nào còn sót lại, hãy thông báo ngay cho nhân viên."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nignore\nB.\nfollow\nC.\nbreak\nD.\nforget",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. ignore /ɪɡˈnɔːr/ (v) phớt lờ, bỏ qua"
+  },
+  {
+   "t": "B. follow /ˈfɑːloʊ/ (v) theo dõi, đi theo"
+  },
+  {
+   "t": "C. break /breɪk/ (v) làm vỡ, phá vỡ"
+  },
+  {
+   "t": "D. forget /fərˈɡet/ (v) quên"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Welcom to City Bus Service! To have a safe trip, please follow these rules"
+  },
+  {
+   "t": "(Chào mừng đến với Dịch vụ Xe buýt Thành phố! Để có một chuyến đi an toàn, vui lòng tuân thủ các quy định sau)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nbag\nB.\nmoney\nC.\nticket\nD.\nmap",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. bag /bæɡ/ (n) túi xách"
+  },
+  {
+   "t": "B. money /ˈmʌni/ (n) tiền"
+  },
+  {
+   "t": "C. ticket /ˈtɪkɪt/ (n) vé"
+  },
+  {
+   "t": "D. map /mæp/ (n) bản đồ"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Always have your ticket ready for checking."
+  },
+  {
+   "t": "(Luôn chuẩn bị sẵn vé của bạn để kiểm tra.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nShout\nB.\nListen\nC.\nSpeak\nD.\nTurn",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Shout /ʃaʊt/ (v) la hét, hét lên"
+  },
+  {
+   "t": "B. Listen /ˈlɪsn/ (v) lắng nghe"
+  },
+  {
+   "t": "C. Speak /spiːk/ (v) nói chuyện"
+  },
+  {
+   "t": "D. Turn /tɜːrn/ (v) xoay, chuyển hướng"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Listen to the announcements for important news."
+  },
+  {
+   "t": "(Lắng nghe các thông báo để biết tin tức quan trọng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nsee\nB.\nhide\nC.\nlose\nD.\nwant",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. see /siː/ (v) nhìn thấy"
+  },
+  {
+   "t": "B. hide /haɪd/ (v) giấu"
+  },
+  {
+   "t": "C. lose /luːz/ (v) làm mất"
+  },
+  {
+   "t": "D. want /wɑːnt/ (v) muốn"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "If you see any bags left alone, tell the staff right away. (Nếu bạn thấy bất kỳ túi xách nào còn sót lại, hãy thông báo ngay cho nhân viên.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 62: Public transport announcement"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

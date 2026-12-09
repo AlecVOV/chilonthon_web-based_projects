@@ -1,0 +1,359 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 25046958,
+ "lesson_name": "[TOPIC 11-ED] Flash Card - Từ vựng bảng 1.2",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114531,
+ "group_name": "TOPIC 11: ELECTRONIC DEVICES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/25046958",
+ "captured_at": "2026-12-08T13:07:13.355Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 52,
+ "keyCount": 52,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (52)"
+  },
+  {
+   "t": "1. access\n(n) /ˈækses/\nsự tiếp cận; quyền truy cập",
+   "r": "button"
+  },
+  {
+   "t": "2. affect\nv /əˈfekt/\nảnh hưởng",
+   "r": "button"
+  },
+  {
+   "t": "3. effect\nn/v /ɪˈfekt/\nảnh hưởng; tác động\nVí dụ:\nThe effect of using e-readers is that students can carry thousands of books easily.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "4. effective\nadj /ɪˈfektɪv/\nhiệu quả\nHọ từ:\neffect, effective, effectively, ineffective, effectiveness",
+   "r": "group"
+  },
+  {
+   "t": "5. aluminium\nn /ˌæl.jəˈmɪn.i.əm/\nnhôm\nVí dụ:\nMany lightweight laptops are made from aluminium.",
+   "r": "group"
+  },
+  {
+   "t": "6. anxious\nadj /ˈæŋkʃəs/\nlo lắng",
+   "r": "button"
+  },
+  {
+   "t": "7. anxiety\nn /æŋˈzaɪəti/\nsự lo lắng; nỗi lo âu",
+   "r": "button"
+  },
+  {
+   "t": "8. assist\nv /əˈsɪst/\nhỗ trợ; giúp đỡ\nVí dụ:\nVolunteers often assist medical staff during large public health campaigns.",
+   "r": "group"
+  },
+  {
+   "t": "9. assistant\nn /əˈsɪstənt/\ntrợ lý\nVí dụ:\nShe works as an executive assistant to the CEO of a large corporation.",
+   "r": "group"
+  },
+  {
+   "t": "10. assistance\nn /əˈsɪstəns/\nsự hỗ trợ",
+   "r": "button"
+  },
+  {
+   "t": "11. bright\nadj /braɪt/\nsáng",
+   "r": "button"
+  },
+  {
+   "t": "12. cardboard\nn /ˈkɑːdbɔːd/\nbìa các-tông\nVí dụ:\nThe headphones came in a simple cardboard box.",
+   "r": "group"
+  },
+  {
+   "t": "13. carry\nverb /ˈkæri/\nmang; xách\nVí dụ:\nShe carries a big bag every day.",
+   "r": "group"
+  },
+  {
+   "t": "14. collaborate\n(v) /kəˈlæbəreɪt/\nhợp tác",
+   "r": "button"
+  },
+  {
+   "t": "15. convenient\nadj /kənˈviːniənt/\nthuận lợi, thuận tiện\nVí dụ:\nOnline booking is extremely convenient because fans can buy concert tickets without standing in a long queue.",
+   "r": "group"
+  },
+  {
+   "t": "16. convenience\nnoun /kənˈviːniəns/\nsự thuận tiện",
+   "r": "button"
+  },
+  {
+   "t": "17. inconvenient\na /ˌɪnkənˈviːniənt/\nbất tiện",
+   "r": "button"
+  },
+  {
+   "t": "18. cooperate\nv /kəʊˈɒpəreɪt/\nhợp tác",
+   "r": "button"
+  },
+  {
+   "t": "19. copper\nn /ˈkɑːpər/\nđồng (kim loại)\nVí dụ:\nHer father worked in a copper mine.",
+   "r": "group"
+  },
+  {
+   "t": "20. cyberbullying\nn /ˈsaɪbəbʊliɪŋ/\nsự bắt nạt trên mạng\nHọ từ:\ncyberbullying, cyberbullying, cyberbully",
+   "r": "group"
+  },
+  {
+   "t": "21. diagram\nn /ˈdaɪ.ə.ɡræm/\nbiểu đồ, sơ đồ\nVí dụ:\nThe manual includes a diagram showing how to connect the laptop to the projector.",
+   "r": "group"
+  },
+  {
+   "t": "22. distract\n(v) /dɪˈstrækt/\nlàm xao nhãng",
+   "r": "button"
+  },
+  {
+   "t": "23. entertain\nv\t /en.təˈteɪn/\ngiải trí\nVí dụ:\nWe hired a magician to entertain the children.",
+   "r": "group"
+  },
+  {
+   "t": "24. entertainment\nn /ˌentəˈteɪnmənt/\nsự giải trí\nVí dụ:\nDifferent forms of entertainment can widen generation gaps when parents dismiss online games as useless.",
+   "r": "group"
+  },
+  {
+   "t": "25. eye strain\nnp /ˈaɪ streɪn/\nmỏi mắt; căng mắt\nVí dụ:\nStaring at screens for too long can cause eyestrain.",
+   "r": "group"
+  },
+  {
+   "t": "26. immediately\nadv /ɪˈmiːdiətli/\nngay lập tức\nVí dụ:\nA large number of tickets were sold almost immediately this morning.",
+   "r": "group"
+  },
+  {
+   "t": "27. interact\nv /ˌɪntərˈækt/\ntương tác\nHọ từ:\ninteraction, interact, interactive",
+   "r": "group"
+  },
+  {
+   "t": "28. interactive\nadj /ˌɪn.t̬ɚˈræk.tɪv/\ncó tính tương tác\nVí dụ:\nThe museum has many interactive displays for kids.",
+   "r": "group"
+  },
+  {
+   "t": "29. interaction\nn /ˌɪntərˈækʃn/\nsự tương tác\nVí dụ:\nRegular interaction between grandparents and grandchildren can reduce stereotypes on both sides.",
+   "r": "group"
+  },
+  {
+   "t": "30. isolate\nv /ˈaɪsəleɪt/\ntách riêng; cô lập",
+   "r": "button"
+  },
+  {
+   "t": "31. isolation\nn /ˌaɪ.səlˈeɪ.ʃən/\nsự cô lập",
+   "r": "button"
+  },
+  {
+   "t": "32. material\nn /məˈtɪəriəl/\nquan trọng và liên quan trực tiếp",
+   "r": "button"
+  },
+  {
+   "t": "33. motivate\nv /mˈəʊtɪvˌeɪt/\nthúc đẩy; tạo động lực",
+   "r": "button"
+  },
+  {
+   "t": "34. motivated\n(adj) /ˈməʊtɪveɪtɪd/\ncó động lực",
+   "r": "button"
+  },
+  {
+   "t": "35. motivation\nn /ˌməʊtɪˈveɪʃn/\nđộng lực",
+   "r": "button"
+  },
+  {
+   "t": "36. posture\nn /ˈpɒstʃər/\ntư thế\nVí dụ:\nPoor posture can lead to long-term back pain.",
+   "r": "group"
+  },
+  {
+   "t": "37. private\nadj /ˈpraɪvət/\nriêng tư",
+   "r": "button"
+  },
+  {
+   "t": "38. privacy\nn /ˈprɪvəsi/\nquyền riêng tư",
+   "r": "button"
+  },
+  {
+   "t": "39. prolong\nv /prəˈlɒŋ/\nkéo dài",
+   "r": "button"
+  },
+  {
+   "t": "40. real-time\nadj /ˈriː.əl.taɪm/\ntrực tiếp (sự kiện)\nVí dụ:\nThe smartwatch shows your heart rate in real-time.",
+   "r": "group"
+  },
+  {
+   "t": "41. relax\nv /rɪˈlæks/\nthư giãn\nVí dụ:\nI like to relax by listening to lo-fi music in my bedroom.",
+   "r": "group"
+  },
+  {
+   "t": "42. relaxation\nn /ˌriːlækˈseɪʃn/\nsự thư giãn\nVí dụ:\nYoga is a great way to achieve deep relaxation.",
+   "r": "group"
+  },
+  {
+   "t": "43. replace\nv /rɪˈpleɪs/\nthay thế\nVí dụ:\nYou need to replace the old battery in your phone.",
+   "r": "group"
+  },
+  {
+   "t": "44. replacement\nn /rɪˈpleɪsmənt/\nsự thay thế",
+   "r": "button"
+  },
+  {
+   "t": "45. store\nv /stɔː(r)/\nlưu trữ; cất giữ\nVí dụ:\nThis memory card can store thousands of photos.",
+   "r": "group"
+  },
+  {
+   "t": "46. stress\nn /stres/\nsự căng thẳng",
+   "r": "button"
+  },
+  {
+   "t": "47. stressed\nadj /strest/\ncăng thẳng\nHọ từ:\nstressed, stress, stressful",
+   "r": "group"
+  },
+  {
+   "t": "48. stressful\nadj /ˈstresfl/\ngây căng thẳng",
+   "r": "button"
+  },
+  {
+   "t": "49. stylish\nadj /ˈstaɪlɪʃ/\nsành điệu; có phong cách",
+   "r": "button"
+  },
+  {
+   "t": "50. toxic\nadj /ˈtɒksɪk/\nđộc hại",
+   "r": "button"
+  },
+  {
+   "t": "51. webinar\nn /ˈwebɪnɑːr/\nhội thảo trực tuyến\nVí dụ:\nOur teacher organized a webinar on digital safety.",
+   "r": "group"
+  },
+  {
+   "t": "52. wise\nadj /waɪz/\nkhôn ngoan",
+   "r": "button"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/6f8c4b72-df98-4c94-8eb6-b0dc95612543.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/713d4b15-a357-4bc5-8346-9fa1cd8d1849.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/3da0bb60-5b17-403b-915d-18360e9abfee.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/ab1dcde3-5e4d-4489-bd06-5590c1b8c204.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/94214962-e4b2-48a2-96aa-411259df511e.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/69627ec0-cb85-46b5-9242-4e9328206fdc.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/10a53b51-6d37-4bca-8751-fbe0826124ca.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2024/10/17cff6a0-e7d0-487d-9776-deffdcc3e1e1.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/2957c0fd-df0b-4c9a-a232-1f5b5ee30597.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/bac205ba-3cac-4f01-8238-72437fe4bdd0.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/16e8388a-832b-45dd-974d-f0581ca8cf04.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/c63b601d-1c68-4ec0-9435-89cb774c8106.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/888a3361-4879-444e-9b40-078f20500267.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/8cdb4091-c3d5-4cdc-b177-003ae34a6d32.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/2/706f181e-0a3b-4c03-a4b9-80a8cef4c234.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/a630d1d5-0c87-4e03-a850-2faa76d7a90f.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/fe4ffd75-1e50-4300-bc25-b84674d45b9a.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/dd6f4c07-e34b-4a98-afbc-7c768abd80b9.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/60021552-7b56-4df2-9966-ae909d2ca143.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/2ceb7c9e-2cc2-469f-bdb0-3e631d9c6726.jpg",
+   "visibleQ": null,
+   "afterNode": 60
+  }
+ ]
+}

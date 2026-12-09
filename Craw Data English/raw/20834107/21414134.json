@@ -1,0 +1,358 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21414134,
+ "lesson_name": "Passage 18",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21414123,
+ "panel_name": "[Dạng 2] - Passage 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21414134",
+ "captured_at": "2026-12-08T12:38:08.023Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "According to a review published in The Lancet Diabetes & Endocrinology, childhood obesity is increasing globally and now affects millions of children. Research shows that obesity (1) _____ genetic factors, lifestyle choices, and environmental influences. Many children become overweight because they (2) _____ and engage in little physical activity. Health authorities warn that the (3) _____ of childhood obesity extend beyond mere weight gain: it can lead to diabetes, hypertension, and psychological problems. Governments must (4) _____ healthy diets, physical exercise, and limitations on junk-food advertising to children."
+  },
+  {
+   "t": "Adapted from The Lancet - 2022 “Obesity in children and adolescents: epidemiology, causes …”"
+  },
+  {
+   "t": "Đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "According to a review published in The Lancet Diabetes & Endocrinology, childhood obesity is increasing globally and now affects millions of children. Research shows that obesity (1) is influenced by genetic factors, lifestyle choices, and environmental influences. Many children become overweight because they (2) take in too many calories and engage in little physical activity. Health authorities warn that the (3) influences of childhood obesity extend beyond mere weight gain: it can lead to diabetes, hypertension, and psychological problems. Governments must (4) implement policies that promote healthy diets, physical exercise, and limitations on junk-food advertising to children."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Theo một bài đánh giá được công bố trên Tạp chí The Lancet Diabetes & Endocrinology, béo phì ở trẻ em đang gia tăng trên toàn cầu và hiện nay ảnh hưởng đến hàng triệu trẻ em. Các nghiên cứu cho thấy bệnh béo phì bị ảnh hưởng bởi các yếu tố di truyền, lựa chọn lối sống và các tác động từ môi trường. Nhiều trẻ em trở nên thừa cân vì nạp vào quá nhiều calo và ít tham gia các hoạt động thể chất. Các cơ quan y tế cảnh báo rằng những tác động của bệnh béo phì ở trẻ em không chỉ dừng lại ở việc tăng cân; nó còn có thể dẫn đến bệnh tiểu đường, cao huyết áp và các vấn đề tâm lý. Chính phủ phải thực thi các chính sách khuyến khích chế độ ăn uống lành mạnh, tập thể dục thường xuyên và hạn chế quảng cáo đồ ăn vặt cho trẻ em."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nis influenced by\nB.\ninfluence by\nC.\nare influenced with\nD.\nis influenced with",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068783]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Câu gốc: Research shows that obesity (1) _____ genetic factors, lifestyle choices, and environmental influences."
+  },
+  {
+   "t": "→ Dịch: “Nghiên cứu cho thấy béo phì _____ các yếu tố di truyền, lựa chọn lối sống và ảnh hưởng môi trường.”"
+  },
+  {
+   "t": "=> Ta cần một cấu trúc bị động (vì “obesity” là chủ ngữ bị ảnh hưởng chứ không phải chủ thể gây ảnh hưởng)."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. is influenced by (bị ảnh hưởng bởi)"
+  },
+  {
+   "t": "=> Phù hợp nhất, đúng cấu trúc “be P2 + by O” (bị động của thì hiện tại đơn). Chủ ngữ là số ít \"obesity\" nên động từ chia \"is\""
+  },
+  {
+   "t": "B. influence by"
+  },
+  {
+   "t": "=> Sai ngữ pháp (thiếu động từ “to be”)."
+  },
+  {
+   "t": "C. are influenced with"
+  },
+  {
+   "t": "=> Sai ngữ pháp (chủ ngữ “obesity” là số ít → không dùng “are”), và “influenced with” không tự nhiên."
+  },
+  {
+   "t": "D. is influenced with"
+  },
+  {
+   "t": "=> Không dùng trong nghĩa này, phải là “influenced by”."
+  },
+  {
+   "t": "Chọn A"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "Research shows that obesity is influenced by genetic factors, lifestyle choices, and environmental influences."
+  },
+  {
+   "t": "(Nghiên cứu cho thấy béo phì bị ảnh hưởng bởi các yếu tố di truyền, lựa chọn lối sống và tác động môi trường.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ntake in too much calories\nB.\ntake in exces­sively calories\nC.\nto take in calories\nD.\ntaking in too many calories",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068784]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc:"
+  },
+  {
+   "t": "Many children become overweight because they (2) _____ and engage in little physical activity."
+  },
+  {
+   "t": "(Nhiều trẻ em trở nên thừa cân vì chúng (2) _____ và tham gia rất ít hoạt động thể chất.)"
+  },
+  {
+   "t": "→ Ta cần một cụm động từ chỉ nguyên nhân gây tăng cân (ăn nạp quá nhiều calo)."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. take in too many calories (nạp quá nhiều calo)"
+  },
+  {
+   "t": "=> Đúng ngữ pháp: “calories” là danh từ đếm được → dùng “too many”"
+  },
+  {
+   "t": "B. take in excessively calories"
+  },
+  {
+   "t": "=> Sai trật tự từ: trạng từ “excessively” không đứng trước danh từ như vậy (phải là “take in an excessive amount of calories”)."
+  },
+  {
+   "t": "C. to take in calories"
+  },
+  {
+   "t": "=> Sai ngữ pháp trong câu này, vì sau “because they” cần một mệnh đề có động từ chia thì hiện tại đơn, không phải dạng \"to V\"  (to take)."
+  },
+  {
+   "t": "D. taking in too many calories"
+  },
+  {
+   "t": "=> Sai vì không dùng \"Ving\""
+  },
+  {
+   "t": "Chọn A"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "Many children become overweight because they take in too many calories and engage in little physical activity."
+  },
+  {
+   "t": "(Nhiều trẻ em trở nên thừa cân vì chúng nạp quá nhiều calo và tham gia rất ít hoạt động thể chất.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\neffect\nB.\ninfluences\nC.\naffects\nD.\nimpact",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068785]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: Vị trí cần điền là một danh từ, vì đứng sau mạo từ \"the\" (Cấu trúc: the + N). Động từ theo sau chủ ngữ là \"extend\" nên chủ ngữ phải là danh từ số nhiều Xét các đáp án:"
+  },
+  {
+   "t": "A. effect (n) tác động, ảnh hưởng, hậu quả"
+  },
+  {
+   "t": "=> Sai vì đây là danh từ số ít"
+  },
+  {
+   "t": "B. influences (n) ảnh hưởng, tác động"
+  },
+  {
+   "t": "=> Phù hợp vì đây là danh từ số nhiều"
+  },
+  {
+   "t": "C. affects (v) ảnh hưởng đến"
+  },
+  {
+   "t": "=> Sai từ loại — “affects” là động từ, nhưng ta cần một danh từ"
+  },
+  {
+   "t": "D. impact (n) tác động, ảnh hưởng mạnh"
+  },
+  {
+   "t": "=> Sai vì đây là danh từ số ít"
+  },
+  {
+   "t": "Chọn B"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "Health authorities warn that the influences of childhood obesity extend beyond mere weight gain: it can lead to diabetes, hypertension, and psychological problems."
+  },
+  {
+   "t": "(Các cơ quan y tế cảnh báo rằng những tác động của béo phì ở trẻ em vượt xa việc chỉ tăng cân: nó có thể dẫn đến bệnh tiểu đường, cao huyết áp và các vấn đề tâm lý.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nimplement policies that promote\nB.\nbe implemented policies that promote\nC.\nimplementing policy that promote\nD.\nimplement the policy that promoted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068786]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét lần lượt từng đáp án:"
+  },
+  {
+   "t": "A. implement policies that promote (thực thi các chính sách khuyến khích)"
+  },
+  {
+   "t": "=> Sau “must” → cần động từ nguyên thể (must + Vo: phải làm gì). Động từ \"promote\" phù hợp với chủ ngữ \"policies\""
+  },
+  {
+   "t": "→ Đúng ngữ pháp và hợp nghĩa."
+  },
+  {
+   "t": "B. be implemented policies that promote"
+  },
+  {
+   "t": "=> Sai vì “be implemented” là dạng bị động, trong khi sau “must” cần động từ nguyên thể dạng chủ động"
+  },
+  {
+   "t": "C. implementing policy that promote"
+  },
+  {
+   "t": "=> Sai vì “implementing” là V-ing, không thể đứng sau “must”"
+  },
+  {
+   "t": "D. implement the policy that promoted"
+  },
+  {
+   "t": "=> Sai vì \"promoted\" chia thì quá khứ → diễn tả hành động đã xảy ra, trong khi câu nói về việc cần làm trong hiện tại hoặc tương lai."
+  },
+  {
+   "t": "Chọn A"
+  },
+  {
+   "t": "Câu hoàn chỉnh:"
+  },
+  {
+   "t": "Governments must implement policies that promote healthy diets, physical exercise, and limitations on junk-food advertising to children."
+  },
+  {
+   "t": "(Chính phủ phải thực thi các chính sách khuyến khích chế độ ăn uống lành mạnh, rèn luyện thể chất và hạn chế quảng cáo đồ ăn vặt cho trẻ em.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 18"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,222 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709558,
+ "lesson_name": "Passage 58",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706589,
+ "panel_name": "Passage 56-62",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709558",
+ "captured_at": "2026-12-08T10:25:25.873Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "It seems strange that although we know a lot about how to live healthily, many people continue to do things (1) _____ to their health. The modern world offers us plenty of opportunities to live healthily. For instance, we all know about the importance of eating with a balanced diet and taking regular exercise. Moreover, in rich countries we have easy access to good-quality fresh food and suitable sports (2) _____, so it should be easy to (3) _____ healthy living habits. However, there are things which prevent many people (3) _____ having a healthy lifestyle. For example, industry and traffic have led to serious environmental pollution. What is more, we spend a lot of time sitting down, and this often means we have less time for activities which keep us fit. For example, there are many people (5) _____in front of computers working, studying, or playing computer games every day. In addition, many people do not eat the right sort of food."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nthat can be harmed\nB.\nwhich may be harmful\nC.\nwhich can be unharmed\nD.\nthat is harmful",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. It seems strange that although we know a lot about how to live healthily, many people continue to do things (1) which may be harmful to their health. Xét các đáp án: A. that can be harmed: có thể bị tổn hại => không phù hợp về nghĩa, \"that can be harmed\" ám chỉ bản thân những điều này bị tổn hại, không phù hợp khi nói về hành động của con người gây hại cho sức khỏe B. which may be harmful: có thể gây hại  C. which can be unharmed => không phù hợp về nghĩa, \"which can be unharmed\" không thể diễn tả ý nghĩa về các hành động gây hại đến sức khỏe  D. that is harmful: có hại => không phù hợp về nghĩa, diễn tả hành động luôn luôn gây hại => Trong ngữ cảnh này, tác giả nói rằng mặc dù chúng ta biết nhiều về cách sống lành mạnh, nhưng nhiều người vẫn tiếp tục làm những việc có thể gây hại cho sức khỏe của họ. \"Which may be harmful\" mang nghĩa \"có thể gây hại,\" diễn tả khả năng gây hại chứ không khẳng định chắc chắn rằng tất cả những hành động này đều gây hại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nfacilities\nB.\ngadgets\nC.\nitems\nD.\nproduce",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. Moreover, in rich countries we have easy access to good-quality fresh food and suitable sports (2) facilities,.. Xét các đáp án: A. facilities /fəˈsɪl.ə.tiz/ (n.plural): cơ sở vật chất B. gadgets /ˈɡædʒ.ɪts/ (n.plural): các thiết bị nhỏ, tiện ích C. items /ˈaɪ.təmz/ (n.plural): các món đồ D. produce /ˈprɒd.juːs/ (n.un): nông sản Tạm dịch: Hơn nữa, ở các nước giàu, chúng ta có thể dễ dàng tiếp cận thực phẩm tươi sống chất lượng cao và các cơ sở vật chất thể thao phù hợp,.."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nachieve\nB.\ncontrol\nC.\nadopt\nD.\nincrease",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. Moreover, in rich countries we have easy access to good-quality fresh food and suitable sports (2) facilities, so it should be easy to (3) adopt healthy living habits. Xét các đáp án: A. achieve /əˈtʃiːv/ (v): đạt được B. control /kənˈtrəʊl/ (v): kiểm soát C. adopt /əˈdɒpt/ (v): áp dụng, làm theo D. increase /ɪnˈkriːs/ (v): tăng => Câu này đang nói về việc dễ dàng tiếp cận thực phẩm và cơ sở vật chất thể thao ở các nước giàu, nên việc bắt đầu hoặc áp dụng các thói quen sống lành mạnh trở nên dễ dàng hơn. \"adopt healthy living habits\": áp dụng các thói quen sống lành mạnh.  Tạm dịch: Hơn nữa, ở các nước giàu, chúng ta có thể dễ dàng tiếp cận thực phẩm tươi sống chất lượng cao và các cơ sở vật chất thể thao phù hợp, vì vậy nên việc áp dụng thói quen sống lành mạnh sẽ dễ dàng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nfrom\nB.\nof\nC.\nto\nD.\nabout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. However, there are things which prevent many people (4) from having a healthy lifestyle. Giải thích: - Cấu trúc: prevent sb from doing sth: ngăn cản ai làm gì  Tạm dịch: Tuy nhiên, có những điều ngăn cản nhiều người khỏi việc có một lối sống lành mạnh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nthat spent many hours sitting\nB.\nwhose spend much hours to sit\nC.\nwho spend many hours to sit\nD.\nthat spend many hours sitting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. For example, there are many people (5) that spend many hours sitting in front of computers working, studying, or playing computer games every day. Xét các đáp án: A. that spent many hours sitting => sai ngữ pháp (dùng thì quá khứ)  B. whose spend much hours to sit => sai ngữ pháp: đại từ quan hệ \"whose\" chỉ sự sở hữu nên không phù hợp, sai cấu trúc: spend + time + V-ing C. who spend many hours to sit => sai cấu trúc: spend + time + V-ing  D. that spend many hours sitting: dành nhiều giờ ngồi  => \"That spend many hours sitting\" là mệnh đề quan hệ xác định (defining relative clause), bổ sung thông tin cho \"people\" (nhiều người). \"That\": đại từ quan hệ được dùng để chỉ \"nhiều người.\"\"Spend many hours sitting\": cụm động từ chỉ hành động dành nhiều thời gian ngồi làm việc. Tạm dịch: Ví dụ, có nhiều người dành nhiều giờ ngồi trước máy tính để làm việc, học tập hoặc chơi game mỗi ngày. Dịch đoạn văn: It seems strange that although we know a lot about how to live healthily, many people continue to do things (1) which may be harmful to their health. The modern world offers us plenty of opportunities to live healthily. For instance, we all know about the importance of eating a balanced diet and taking regular exercise. Moreover, in rich countries we have easy access to good-quality fresh food and suitable sports (2) facilities, so it should be easy to (3) adopt healthy living habits. However, there are things which prevent many people (4) from having a healthy lifestyle. For example, industry and traffic have led to serious environmental pollution. What is more, we spend a lot of time sitting down, and this often means we have less time for activities which keep us fit. For example, there are many people (5) that spend many hours sitting in front of computers working, studying, or playing computer games every day. In addition, many people do not eat the right sort of food. Dường như thật lạ rằng mặc dù chúng ta biết rất nhiều về cách sống lành mạnh, nhiều người vẫn tiếp tục làm những điều có thể gây hại cho sức khỏe của họ. Thế giới hiện đại mang đến cho chúng ta rất nhiều cơ hội để sống lành mạnh. Ví dụ, tất cả chúng ta đều biết về tầm quan trọng của việc ăn một chế độ ăn uống cân bằng và tập thể dục thường xuyên. Hơn nữa, ở các nước giàu, chúng ta có thể dễ dàng tiếp cận thực phẩm tươi sống chất lượng cao và các cơ sở vật chất thể thao phù hợp, vì vậy nên việc áp dụng thói quen sống lành mạnh sẽ dễ dàng. Tuy nhiên, có những điều ngăn cản nhiều người khỏi việc có một lối sống lành mạnh. Ví dụ, công nghiệp và giao thông đã dẫn đến ô nhiễm môi trường nghiêm trọng. Hơn nữa, chúng ta dành rất nhiều thời gian ngồi, và điều này thường có nghĩa là chúng ta có ít thời gian hơn cho các hoạt động giúp giữ dáng. Ví dụ, có nhiều người dành nhiều giờ ngồi trước máy tính để làm việc, học tập hoặc chơi game mỗi ngày. Ngoài ra, nhiều người không ăn đúng loại thực phẩm cần thiết."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 58"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/89cd2f75-d941-4123-bc3c-c3c44f8b0541.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 53
+  }
+ ]
+}

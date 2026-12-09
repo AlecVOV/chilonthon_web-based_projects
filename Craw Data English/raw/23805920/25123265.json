@@ -1,0 +1,132 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 25123265,
+ "lesson_name": "[TOPIC 13-CTCĐTH] Flashcard - Ý kiến - Liên kết",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114542,
+ "group_name": "TOPIC 13: CỤM TỪ CỐ ĐỊNH TỔNG HỢP",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/25123265",
+ "captured_at": "2026-12-08T13:13:29.060Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 9,
+ "keyCount": 9,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (9)"
+  },
+  {
+   "t": "1. all in all\nnhìn chung\nVí dụ:\nAll in all, the trip was great.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. as a result\nkết quả là\nVí dụ:\nHe worked hard; as a result, he passed.",
+   "r": "group"
+  },
+  {
+   "t": "3. as well as\ncũng như\nVí dụ:\nShe speaks English as well as French.",
+   "r": "group"
+  },
+  {
+   "t": "4. for example\nví dụ\nVí dụ:\nMany countries, for example, Japan, are developed.",
+   "r": "group"
+  },
+  {
+   "t": "5. however\ntuy nhiên\nVí dụ:\nHe is rich; however, he is unhappy.",
+   "r": "group"
+  },
+  {
+   "t": "6. in addition\nthêm vào đó\nVí dụ:\nIn addition, the price is reasonable.",
+   "r": "group"
+  },
+  {
+   "t": "7. in conclusion\nkết luận\nVí dụ:\nIn conclusion, this plan is effective.",
+   "r": "group"
+  },
+  {
+   "t": "8. in my opinion\ntheo ý kiến của tôi\nVí dụ:\nIn my opinion, this is the best choice.",
+   "r": "group"
+  },
+  {
+   "t": "9. on the other hand\nmặt khác\nVí dụ:\nOn the other hand, it is expensive.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/db0f8101-ea9e-431e-a255-fadf47b76d3b.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/8baa81e8-09d5-41aa-aec7-2eb8409a90ac.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/49c28f41-a9fe-40fa-b647-ede653db3e51.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/3ca589be-70b0-4622-8563-998e1e3c5594.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/2179a0b9-42a1-4db9-a75e-ec7bac619075.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/fd85fa15-e5d0-4e45-97b0-89a6734f37e4.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/80e05cb8-b844-4711-8d63-cac0f53a16fa.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/2637645c-7dd0-46ec-8e69-780a3b46e6df.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/5b754909-aace-4256-a75d-b879b6de98b0.jpg",
+   "visibleQ": null,
+   "afterNode": 17
+  }
+ ]
+}

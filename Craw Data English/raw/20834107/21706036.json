@@ -1,0 +1,236 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706036,
+ "lesson_name": "Exercise 16: Take action to protect our environment!",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706026,
+ "panel_name": "Exercise 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706036",
+ "captured_at": "2026-12-08T09:10:36.096Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "TAKE ACTION TO PROTECT OUR ENVIRONMENT!"
+  },
+  {
+   "t": "Join (1) _____ to conserve our ecosystem for a (2) _____ future: • Put trash in the right places • Reduce plastic waste to protect marine life • Learn about environment and raise people’s (3) _____ about conservation. Together, we will make difference."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Join hands to conserve our ecosystem for a brighter future: • Put trash in the right places • Reduce plastic waste to protect marine life • Learn about environment and raise people’s awareness about conservation. Together, we will make difference. => Tạm dịch: Chung tay bảo tồn hệ sinh thái vì một tương lai tươi sáng: • Bỏ rác đúng nơi quy định • Giảm rác thải nhựa để bảo vệ sinh vật biển • Tìm hiểu về môi trường và nâng cao nhận thức của mọi người về bảo tồn Cùng nhau, chúng ta sẽ tạo nên sự khác biệt."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\neyes\nB.\nmouth\nC.\nheads\nD.\nhands",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. eyes /aɪz/ (n): đôi mắt"
+  },
+  {
+   "t": "B. mouth /maʊθ/ (n): miệng"
+  },
+  {
+   "t": "C. heads /hɛdz/ (n) cái đầu"
+  },
+  {
+   "t": "D. hands /hændz/ (n) đôi tay"
+  },
+  {
+   "t": "=> Cụm từ cố định:"
+  },
+  {
+   "t": "- join hands /dʒɔɪn hændz/: chung tay"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Join hands to conserve our ecosystem"
+  },
+  {
+   "t": "(Chung tay bảo vệ hệ sinh thái)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nbrightest\nB.\nbrightly\nC.\nbrighter\nD.\nbrightless",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. brightest /ˈbraɪtɪst/ (adj): sáng nhất (so sánh hơn nhất)"
+  },
+  {
+   "t": "B. brightly /ˈbraɪtli/ (adv): sáng sủa"
+  },
+  {
+   "t": "C. brighter /ˈbraɪtər/ (adj): tươi sáng hơn (so sánh hơn)"
+  },
+  {
+   "t": "D. brightless: không tồn tại từ này"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng trước danh từ \"future\""
+  },
+  {
+   "t": "=> Chọn C vì câu này dùng dạng so sánh hơn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Join hands to conserve our ecosystem for a brighter future."
+  },
+  {
+   "t": "(Cùng chung tay để bảo tồn hệ sinh thái vì một tương lai tươi sáng hơn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nawared\nB.\nawareness\nC.\naware\nD.\nawaring",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. awared: không tồn tại từ này"
+  },
+  {
+   "t": "B. awareness /əˈwɛrnəs/ (n): sự nhận thức, ý thức"
+  },
+  {
+   "t": "C. aware /əˈwɛr/ (adj): nhận thức, ý thức"
+  },
+  {
+   "t": "D. awaring: không tồn tại từ này"
+  },
+  {
+   "t": "=> Vị trí cần điền là một danh từ vì đứng sau sở hữu cách \"people's\""
+  },
+  {
+   "t": "=> Ta có cụm từ:"
+  },
+  {
+   "t": "Raise sb's awareness: tăng nhận thức của ai"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Learn about environment and raise people’s about conservation."
+  },
+  {
+   "t": "(Học về môi trường và nâng cao nhận thức của mọi người về việc bảo tồn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 16: Take action to protect our environment!"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

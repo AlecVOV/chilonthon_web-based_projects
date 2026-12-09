@@ -1,0 +1,399 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705890,
+ "lesson_name": "Passage 1",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340101,
+ "panel_name": "[Dạng 2] - Passage 1-5. Đọc điền nhiều vế câu/ câu (mỗi câu hỏi gồm 4 lựa chọn)",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705890",
+ "captured_at": "2026-12-08T09:31:14.841Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "The rubbish problem is becoming very serious in many countries. Every day, we produce a lot of waste, and (1) ______. This waste can harm our environment and affect our health. In some cities, rubbish piles up on the streets, and animals can get hurt by it. To solve this problem, many people are trying to recycle more. Recycling means (2) ______. For example, we can turn old paper into new paper or plastic bottles into new products. By recycling, we can reduce the amount of rubbish we create. Another way to help is to use less plastic (3) ______. Instead of using plastic bags, we can take our own bags when we go shopping. This small change can make a big difference. Education is also important. Schools are teaching students about the rubbish problem and how to help, (4) ______. When young people learn about this, they can tell their families and friends. Finally, it’s essential for everyone to work. (5) ______. When we all take action, we can make our world cleaner and healthier."
+  },
+  {
+   "t": "Ta có bài văn hoàn chỉnh:"
+  },
+  {
+   "t": "The rubbish problem is becoming very serious in many countries. Every day, we produce a lot of waste, and many people don't know what to do with it. This waste can harm our environment and affect our health. In some cities, rubbish piles up on the streets, and animals can get hurt by it."
+  },
+  {
+   "t": "To solve this problem, many people are trying to recycle more. Recycling means taking old things and making them new. For example, we can turn old paper into new paper or plastic bottles into new products. By recycling, we can reduce the amount of rubbish we create."
+  },
+  {
+   "t": "Another way to help is to use less plastic which does harm to the environment. Instead of using plastic bags, we can take our own bags when we go shopping. This small change can make a big difference."
+  },
+  {
+   "t": "Education is also important. Schools are teaching students about the rubbish problem and how to help, raising awareness about living green. When young people learn about this, they can tell their families and friends."
+  },
+  {
+   "t": "Finally, it’s essential for everyone to work. Together, we can make a big change. When we all take action, we can make our world cleaner and healthier."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Vấn đề về rác đang trở nên rất nghiêm trọng ở nhiều quốc gia. Mỗi ngày, chúng ta tạo ra rất nhiều rác, và nhiều người không biết phải làm gì với nó. Điều này có thể gây hại cho môi trường của chúng ta và ảnh hưởng đến sức khỏe. Ở một vài thành phố, rác chất đống ở trên những con đường, và các loài động vật có thể làm bị đau bởi nó."
+  },
+  {
+   "t": "Để giải quyết vấn đề này, nhiều người đang cố gắng tái chế nhiều hơn. Tái chế có nghĩa là biến những thứ cũ thành mới. Ví dụ, chúng ta có thể biến giấy cũ thành giấy mới hoặc chai nhựa thành các sản phẩm mới. Bằng cách tái chế, chúng ta có thể giảm lượng rác thải mà mình tạo ra."
+  },
+  {
+   "t": "Một cách khác để giúp đỡ là sử dụng ít nhựa hơn cái mà gây hại cho môi trường. Thay vì sử dụng túi nhựa, chúng ta có thể mang theo túi riêng khi đi mua sắm. Thay đổi nhỏ này có thể tạo ra sự khác biệt lớn."
+  },
+  {
+   "t": "Giáo dục cũng rất quan trọng. Các trường học đang dạy học sinh về vấn đề rác thải và cách giúp đỡ, qua đó nâng cao nhận thức về lối sống xanh. Khi những người trẻ học được điều này, họ có thể nói cho gia đình và bạn bè của mình."
+  },
+  {
+   "t": "Cuối cùng, điều quan trọng là mọi người cần chung tay hành động. Cùng nhau, chúng ta có thể tạo ra một sự thay đổi lớn. Khi tất cả chúng ta hành động, chúng ta có thể làm cho thế giới của mình sạch hơn và khỏe mạnh hơn."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nmany people do not know what to do with it\nB.\nneeded to throw it all away\nC.\ncan be recycled easily\nD.\nthere is too much of them in the ocean",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. many people do not know what to do with it: nhiều người không biết phải làm gì với nó"
+  },
+  {
+   "t": "=> chọn vì ở đây cần một mệnh đề và phù hợp về nghĩa"
+  },
+  {
+   "t": "B. needed to throw it all away: cần vứt nó đi"
+  },
+  {
+   "t": "=> loại vì câu này không dùng thì quá khứ đơn \"needed\", phải dùng hiện tại đơn"
+  },
+  {
+   "t": "C. can be recycled easily: có thể được tái chế dễ dàng"
+  },
+  {
+   "t": "=> loại vì câu này không phải bị động (Chủ ngữ là người \"We\" nên không thể được tái chế)"
+  },
+  {
+   "t": "D. there is too much of them in the ocean: có quá nhiều chúng trong đại dương"
+  },
+  {
+   "t": "=> loại vì \"them\" không phù hợp ngữ pháp vì đang nói về \"waste\" (danh từ không đếm được), nên phải dùng \"it\". Hơn nữa không phù hợp về nghĩa"
+  },
+  {
+   "t": "Do đó chọn A => Tạm dịch:"
+  },
+  {
+   "t": "The rubbish problem is becoming very serious in many countries. Every day, we produce a lot of waste, and many people don't know what to do with it. This waste can harm our environment and affect our health. In some cities, rubbish piles up on the streets, and animals can get hurt by it. (Vấn đề về rác đang trở nên rất nghiêm trọng ở nhiều quốc gia. Mỗi ngày, chúng ta tạo ra rất nhiều rác, và nhiều người không biết phải làm gì với nó. Điều này có thể gây hại cho môi trường của chúng ta và ảnh hưởng đến sức khỏe. Ở một vài thành phố, rác chất đống ở trên những con đường, và các loài động vật có thể làm bị đau bởi nó.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ntaking old things and making them new\nB.\nthrowing everything in the trash\nC.\nto make new rubbish from old things\nD.\nto buy more things we don’t need",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. taking old things and making them new: biến những thứ cũ thành mới"
+  },
+  {
+   "t": "B. throwing everything in the trash: vứt mọi thứ vào thùng rác"
+  },
+  {
+   "t": "C. to make new rubbish from old things: tạo ra rác mới từ những thứ cũ"
+  },
+  {
+   "t": "D. to buy more things we don’t need: mua thêm những thứ chúng ta không cần"
+  },
+  {
+   "t": "=> Chọn A vì phù hợp nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "To solve this problem, many people are trying to recycle more. Recycling means taking old things and making them new. For example, we can turn old paper into new paper or plastic bottles into new products. By recycling, we can reduce the amount of rubbish we create. (Để giải quyết vấn đề này, nhiều người đang cố gắng tái chế nhiều hơn. Tái chế có nghĩa là biến những thứ cũ thành mới. Ví dụ, chúng ta có thể biến giấy cũ thành giấy mới hoặc chai nhựa thành các sản phẩm mới. Bằng cách tái chế, chúng ta có thể giảm lượng rác thải mà mình tạo ra.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nwhat is bad for the environment\nB.\nwhich we should avoid using it\nC.\nthat are always the best option\nD.\nwhich does harm to the environment",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. what is bad for the environment: điều gì gây hại cho môi trường"
+  },
+  {
+   "t": "-> loại vì \"what\" không phải đại từ quan hệ"
+  },
+  {
+   "t": "B. which we should avoid using it: điều mà chúng ta nên tránh sử dụng"
+  },
+  {
+   "t": "-> loại vì \"which\" đã thay thế cho tân ngữ rồi nên khồng cần \"it\""
+  },
+  {
+   "t": "C. that are always the best option: điều mà luôn là lựa chọn tốt nhất"
+  },
+  {
+   "t": "-> loại vì sai nghĩa"
+  },
+  {
+   "t": "D. which does harm to the environment: cái mà gây hại cho môi trường"
+  },
+  {
+   "t": "-> Chọn vì \"which\" thay cho chủ ngữ và đúng về nghĩa"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Another way to help is to use less plastic which does harm to the environment. Instead of using plastic bags, we can take our own bags when we go shopping. This small change can make a big difference."
+  },
+  {
+   "t": "(Một cách khác để giúp đỡ là sử dụng ít nhựa hơn cái mà gây hại cho môi trường. Thay vì sử dụng túi nhựa, chúng ta có thể mang theo túi riêng khi đi mua sắm. Thay đổi nhỏ này có thể tạo ra sự khác biệt lớn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nhelping to clean the living area\nB.\nlearned how to make more rubbish\nC.\nraising awareness about living green\nD.\nhelped their families recycle better",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. helping to clean the living area: giúp làm sạch khu vực sinh sống"
+  },
+  {
+   "t": "-> loại vì đoạn văn không đề cập đến việc học sinh trực tiếp làm sạch khu vực sinh sống"
+  },
+  {
+   "t": "B. learned how to make more rubbish: học cách tạo ra nhiều rác hơn"
+  },
+  {
+   "t": "-> loại vì sai nghĩa và không phải rút gọn mệnh đề quan hệ ở dạng bị động"
+  },
+  {
+   "t": "C. raising awareness about living green: nâng cao nhận thức về sống xanh"
+  },
+  {
+   "t": "-> chọn vì đúng về nghĩa và là mệnh đề quan hệ rút gọn ở dạng chủ động \"Ving\""
+  },
+  {
+   "t": "D. helped their families recycle better: giúp gia đình họ tái chế tốt hơn"
+  },
+  {
+   "t": "-> loại vì câu này không phải rút gọn mệnh đề quan hệ ở dạng bị động"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Education is also important. Schools are teaching students about the rubbish problem and how to help, raising awareness about living green. When young people learn about this, they can tell their families and friends."
+  },
+  {
+   "t": "(Giáo dục cũng rất quan trọng. Các trường học đang dạy học sinh về vấn đề rác thải và cách giúp đỡ, qua đó nâng cao nhận thức về lối sống xanh. Khi những người trẻ học được điều này, họ có thể nói cho gia đình và bạn bè của mình.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nIf we all do nothing, it will be better\nB.\nWork together is the best way to help\nC.\nTogether, we can make a big change\nD.\nIt’s no important to think about waste",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. If we all do nothing, it will be better: nếu chúng ta không làm gì, nó sẽ tốt hơn"
+  },
+  {
+   "t": "-> loại vì sai nghĩa"
+  },
+  {
+   "t": "B. Work together is the best way to help: làm việc cùng nhau là cách giúp đỡ tốt nhất"
+  },
+  {
+   "t": "-> loại vì động từ \"work\" làm chủ ngữ thì phải chia ở dạng Ving \"working\""
+  },
+  {
+   "t": "C. Together, we can make a big change: cùng với nhau, chúng ta có thể tạo ra sự thay đổi lớn"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa"
+  },
+  {
+   "t": "D. It’s no important to think about waste: không quan trọng để nghĩ về rác"
+  },
+  {
+   "t": "-> loại vì sai nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Finally, it’s essential for everyone to work. Together, we can make a big change. When we all take action, we can make our world cleaner and healthier."
+  },
+  {
+   "t": "(Cuối cùng, điều quan trọng là mọi người cần chung tay hành động. Cùng nhau, chúng ta có thể tạo ra một sự thay đổi lớn. Khi tất cả chúng ta hành động, chúng ta có thể làm cho thế giới của mình sạch hơn và khỏe mạnh hơn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 1"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

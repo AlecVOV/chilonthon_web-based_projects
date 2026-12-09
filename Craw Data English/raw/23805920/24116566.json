@@ -1,0 +1,335 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116566,
+ "lesson_name": "[TOPIC 8-TOURISM] Exercise 6 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116566",
+ "captured_at": "2026-12-08T11:45:53.011Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 6. Mark the letter A, B, C, or D to indicate the word or phrase that is CLOSEST in meaning to the underlined part in each of the following questions."
+  },
+  {
+   "t": "1. The ancient ruins are one of the most significant landmarks in the region."
+  },
+  {
+   "t": "A.\npopular\nB.\nimportant\nC.\nattractive\nD.\nfamous",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184400]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: significant (quan trọng)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. popular /ˈpɒp.jʊ.lər/ (adj) phổ biến, được yêu thích"
+  },
+  {
+   "t": "B. important /ɪmˈpɔː.tənt/ (adj) quan trọng, ý nghĩa -> Chọn"
+  },
+  {
+   "t": "C. attractive /əˈtræk.tɪv/ (adj) cuốn hút, hấp dẫn"
+  },
+  {
+   "t": "D. famous /ˈfeɪ.məs/ (adj) nổi tiếng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Di tích cổ kính là một trong những địa danh quan trọng nhất trong vùng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. The island has a mysterious atmosphere that fascinates visitors."
+  },
+  {
+   "t": "A.\nunclear\nB.\nfrightening\nC.\nunknown\nD.\nstrange",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184401]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: mysterious (bí ẩn)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. unclear /ʌnˈklɪər/ (adj) không rõ ràng"
+  },
+  {
+   "t": "B. frightening /ˈfraɪ.tən.ɪŋ/ (adj) đáng sợ, kinh hãi"
+  },
+  {
+   "t": "C. unknown /ʌnˈnəʊn/ (adj) không được biết tới"
+  },
+  {
+   "t": "D. strange /streɪndʒ/ (adj) kỳ lạ, lạ lùng -> Chọn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Hòn đảo mang một bầu không khí bí ẩn đầy cuốn hút du khách."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The tour was well-organised and everything went smoothly."
+  },
+  {
+   "t": "A.\nfreely\nB.\nquickly\nC.\neasily\nD.\nsuccessfully",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184402]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: smoothly (trôi chảy)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. freely /ˈfriː.li/ (adv) một cách tự do"
+  },
+  {
+   "t": "B. quickly /ˈkwɪk.li/ (adv) một cách nhanh chóng"
+  },
+  {
+   "t": "C. easily /ˈiː.zəl.i/ (adv) một cách dễ dàng, suôn sẻ"
+  },
+  {
+   "t": "D. successfully /səkˈses.fəl.i/ (adv) một cách thành công -> Chọn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Chuyến đi được tổ chức rất tốt và mọi thứ diễn ra vô cùng suôn sẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The travel agency provided a highly detailed itinerary, including every activity and time slot."
+  },
+  {
+   "t": "A.\nprecise\nB.\nlong\nC.\ncomplex\nD.\ninformative",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184403]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: detailed (chi tiết)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. precise /prɪˈsaɪs/ (adj) chính xác, tỉ mỉ, rõ ràng"
+  },
+  {
+   "t": "B. long /lɒŋ/ (adj) dài"
+  },
+  {
+   "t": "C. complex /ˈkɒm.pleks/ (adj) phức tạp"
+  },
+  {
+   "t": "D. informative /ɪnˈfɔː.mə.tɪv/ (adj) hữu ích -> Chọn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Đại lí du lịch đã cung cấp một lịch trình cực kỳ chi tiết, bao gồm mọi hoạt động và khung giờ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. The village is quite ancient, with many buildings dating back centuries."
+  },
+  {
+   "t": "A.\nmodern\nB.\nrecent\nC.\ndeveloped\nD.\nold",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184404]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có: ancient (cổ kính)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. modern /ˈmɒd.ən/ (adj) hiện đại"
+  },
+  {
+   "t": "B. recent /ˈriː.sənt/ (adj) gần đây"
+  },
+  {
+   "t": "C. developed /dɪˈvel.əpt/ (adj) phát triển"
+  },
+  {
+   "t": "D. old /əʊld/ (adj) cũ, già, cổ kính -> Chọn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Ngôi làng này khá cổ kính, với nhiều tòa nhà có niên đại hàng thế kỷ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 8-TOURISM] Exercise 6 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

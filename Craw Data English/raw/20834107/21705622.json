@@ -1,0 +1,247 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705622,
+ "lesson_name": "Exercise 9",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340198,
+ "panel_name": "Exercise 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705622",
+ "captured_at": "2026-12-08T08:51:22.527Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "From: William To: Harry Hi Harry, We talked about going to the pop concert last night. It's on 15th February and the tickets cost £20 each. They're (1) _____ expensive than tickets for the disco, but it will be a really great night! (2) _____ you like to come with us? My brother will take us there in his new car! Dad's (3) _____ the tickets online tomorrow, so write back (4) _____ or call me on my mobile. William"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: From: William To: Harry Hi Harry, We talked about going to the pop concert last night. It's on 15th February and the tickets cost £20 each. They're more expensive than tickets for the disco, but it will be a really great night! Would you like to come with us? My brother will take us there in his new car! Dad's buying the tickets online tomorrow, so write back quickly or call me on my mobile. William => Tạm dịch: Từ: William Đến: Harry Chào Harry, Tối qua chúng ta đã nói về việc đi xem buổi hòa nhạc pop. Buổi diễn sẽ diễn ra vào ngày 15 tháng 2 và vé có giá £20 mỗi chiếc. Giá vé đắt hơn vé cho buổi khiêu vũ, nhưng chắc chắn sẽ là một đêm tuyệt vời! Bạn có muốn đi cùng chúng tôi không? Anh trai mình sẽ chở chúng ta đi bằng chiếc xe mới của anh ấy! Bố mình sẽ mua vé trực tuyến vào ngày mai, vì vậy hãy viết lại sớm hoặc gọi cho mình qua điện thoại di động nhé. William"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nmost\nB.\nthe most\nC.\nmore\nD.\nthe more",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc so sánh hơn:"
+  },
+  {
+   "t": "More + adj dài + than"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "They're more expensive than tickets for the disco, but it will be a really great night!"
+  },
+  {
+   "t": "(Chúng đắt hơn vé của buổi khiêu vũ, nhưng đó sẽ là một đêm thực sự tuyệt vời!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nDoes\nB.\nAre\nC.\nCan\nD.\nWould",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "Would you like + to V? Bạn có muốn làm gì đó không?"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Would you like to come with us?"
+  },
+  {
+   "t": "(Bạn có muốn đi cùng chúng tôi không?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nbeen bought\nB.\nbuying\nC.\nbuy\nD.\nbought",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "be + Ving: hiện tại tiếp diễn, diễn tả hành động sẽ xảy ra trong tương lai gần (dự định sẽ mua)"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Dad's buying the tickets online tomorrow."
+  },
+  {
+   "t": "(Ngày mai, bố sẽ mua vé trực tuyến.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nquick\nB.\nquicker\nC.\nquickly\nD.\nquickest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. quick /kwɪk/ (adj): nhanh"
+  },
+  {
+   "t": "B. quicker /ˈkwɪkər/ (adj): nhanh hơn (so sánh hơn)"
+  },
+  {
+   "t": "C. quickly /ˈkwɪkli/ (adv): nhanh chóng"
+  },
+  {
+   "t": "D. quickest /ˈkwɪkɪst/ (adj): nhanh nhất (so sánh nhất)"
+  },
+  {
+   "t": "=> Vị trí cần điền là một trạng từ, bổ sung ý nghĩa cho động từ \"write\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "So write back quickly or call me on my mobile."
+  },
+  {
+   "t": "(Vì vậy, hãy viết lại sớm hoặc gọi cho mình qua điện thoại di động nhé.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 9"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,613 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113523,
+ "lesson_name": "[TOPIC 1-LC] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094989,
+ "group_name": "TOPIC 1: LOCAL COMMUNITY",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113523",
+ "captured_at": "2026-12-08T10:58:14.891Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Báo lỗi nội dung"
+  },
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 5. Rearrange the words to make complete sentences."
+  },
+  {
+   "t": "1. should / steps / take / reduce / crime. / The community / to"
+  },
+  {
+   "t": "The community should take steps to reduce crime."
+  },
+  {
+   "t": "Đáp án The community should take steps to reduce crime."
+  },
+  {
+   "t": "ID [1183843]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc câu đưa ra lời khuyên với động từ khuyết thiếu."
+  },
+  {
+   "t": "Cấu trúc: S + should + V (bare) + O + to-V"
+  },
+  {
+   "t": "Ta thấy: + Chủ ngữ chính của câu là cụm danh từ \"The community\" (Cộng đồng)."
+  },
+  {
+   "t": "+ Động từ khuyết thiếu \"should\" kết hợp với động từ nguyên mẫu \"take steps\" (nên thực hiện các biện pháp)."
+  },
+  {
+   "t": "+ Bổ ngữ chỉ mục đích \"to reduce crime\" (để giảm thiểu tội phạm) đứng ở cuối câu."
+  },
+  {
+   "t": "-> The community should take steps to reduce crime."
+  },
+  {
+   "t": "Tạm dịch: Cộng đồng nên thực hiện các biện pháp để giảm thiểu tội phạm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. gets / Lan / well / all / on / with / her classmates."
+  },
+  {
+   "t": "Lan gets on well with all her classmates."
+  },
+  {
+   "t": "Đáp án Lan gets on well with all her classmates."
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "ID [1183844]"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cụm từ cố định chỉ mối quan hệ hòa thuận."
+  },
+  {
+   "t": "Cấu trúc: S + get on well with + somebody"
+  },
+  {
+   "t": "Ta thấy: + Chủ ngữ của câu là tên riêng \"Lan\" (ngôi thứ ba số ít)."
+  },
+  {
+   "t": "+ Động từ chính \"gets\" chia số ít đi kèm cụm từ cố định tạo thành \"gets on well with\" (hòa thuận với)."
+  },
+  {
+   "t": "+ Tân ngữ chỉ đối tượng nhận tác động đứng cuối câu là \"all her classmates\" (tất cả bạn cùng lớp của cô ấy)."
+  },
+  {
+   "t": "-> Lan gets on well with all her classmates."
+  },
+  {
+   "t": "Tạm dịch: Lan hòa thuận với tất cả các bạn cùng lớp của cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. wrapped / shopkeeper / the cake / banana leaves. / in / The"
+  },
+  {
+   "t": "The shopkeeper wrapped the cake in banana leaves."
+  },
+  {
+   "t": "Đáp án The shopkeeper wrapped the cake in banana leaves."
+  },
+  {
+   "t": "ID [1183845]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Thì quá khứ đơn với cấu trúc bao bọc vật thể bằng chất liệu gì."
+  },
+  {
+   "t": "Cấu trúc: S + wrapped something in something"
+  },
+  {
+   "t": "Ta thấy: + Chủ ngữ thực hiện hành động là \"The shopkeeper\" (Chủ cửa hàng)."
+  },
+  {
+   "t": "+ Động từ chính ở thì quá khứ đơn là \"wrapped\" (đã gói), theo sau là tân ngữ trực tiếp \"the cake\" (chiếc bánh)."
+  },
+  {
+   "t": "+ Cụm giới từ chỉ chất liệu bao bọc \"in banana leaves\" (trong lá chuối) đặt ở cuối câu."
+  },
+  {
+   "t": "-> The shopkeeper wrapped the cake in banana leaves."
+  },
+  {
+   "t": "Tạm dịch: Chủ cửa hàng đã gói chiếc bánh trong lá chuối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. local / Tourists / often / buy / specialities / as gifts."
+  },
+  {
+   "t": "Tourists often buy local specialities as gifts."
+  },
+  {
+   "t": "Đáp án Tourists often buy local specialities as gifts."
+  },
+  {
+   "t": "ID [1183846]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Trạng từ chỉ tần suất và danh từ làm tân ngữ làm quà tặng."
+  },
+  {
+   "t": "Cấu trúc: S + trạng từ chỉ tần suất + V + O + as + danh từ"
+  },
+  {
+   "t": "Ta thấy:"
+  },
+  {
+   "t": "+ Chủ ngữ số nhiều của câu là \"Tourists\" (Khách du lịch)."
+  },
+  {
+   "t": "+ Trạng từ chỉ tần suất \"often\" đứng trước động từ chính \"buy\" (mua)."
+  },
+  {
+   "t": "+ Tân ngữ của hành động là cụm danh từ \"local specialities\" (các đặc sản địa phương)."
+  },
+  {
+   "t": "+ Thành phần trạng ngữ chỉ mục đích \"as gifts\" (làm quà tặng) bổ ngữ ở cuối câu."
+  },
+  {
+   "t": "-> Tourists often buy local specialities as gifts."
+  },
+  {
+   "t": "Tạm dịch: Khách du lịch thường mua các đặc sản địa phương làm quà tặng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. irresponsible / public property. / damage / It / to / is"
+  },
+  {
+   "t": "It is irresponsible to damage public property."
+  },
+  {
+   "t": "Đáp án It is irresponsible to damage public property."
+  },
+  {
+   "t": "ID [1183847]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc chủ ngữ giả định với tính từ."
+  },
+  {
+   "t": "Cấu trúc: It + is + adj + to-V + O"
+  },
+  {
+   "t": "Ta thấy:"
+  },
+  {
+   "t": "+ Cấu trúc chủ ngữ giả định bắt đầu bằng \"It is\" theo sau là tính từ \"irresponsible\" (vô trách nhiệm)."
+  },
+  {
+   "t": "+ Động từ dạng to-V theo sau cấu trúc là \"to damage\" (làm tổn hại/ phá hoại)."
+  },
+  {
+   "t": "+ Tân ngữ chịu tác động của hành động phá hoại đặt ở cuối câu là \"public property\" (tài sản công cộng)."
+  },
+  {
+   "t": "-> It is irresponsible to damage public property."
+  },
+  {
+   "t": "Tạm dịch: Thật là vô trách nhiệm khi phá hoại tài sản công cộng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. Would / mind / giving / me / with / these boxes / you / a hand / ?"
+  },
+  {
+   "t": "Would you mind giving me a hand with these boxes?"
+  },
+  {
+   "t": "Đáp án Would you mind giving me a hand with these boxes?"
+  },
+  {
+   "t": "ID [1183848]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Câu hỏi yêu cầu lịch sự với \"mind\""
+  },
+  {
+   "t": "Cấu trúc: Would you mind + V-ing + somebody a hand + with + something?"
+  },
+  {
+   "t": "give somebody a hand: giúp đỡ ai đó"
+  },
+  {
+   "t": "Ta thấy:"
+  },
+  {
+   "t": "+ Bắt đầu bằng cụm \"Would you mind\" (Bạn có phiền)."
+  },
+  {
+   "t": "+ \"give\" chia dạng V-ing -> \"giving me a hand\" (giúp tôi một tay)."
+  },
+  {
+   "t": "+ Nội dung công việc cần giúp đỡ \"with these boxes\" (với những chiếc hộp này) đặt cuối cùng."
+  },
+  {
+   "t": "-> Would you mind giving me a hand with these boxes?"
+  },
+  {
+   "t": "Tạm dịch: Bạn có phiền giúp tôi một tay với những chiếc hộp này không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. how to / encourage / local people / less plastic bags ? / Can / you / show / me / to use"
+  },
+  {
+   "t": "Can you show me how to encourage local people to u"
+  },
+  {
+   "t": "Đáp án Can you show me how to encourage local people to u"
+  },
+  {
+   "t": "ID [1183849]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Câu hỏi đề nghị gián tiếp có từ để hỏi đứng sau động từ nguyên mẫu."
+  },
+  {
+   "t": "Cấu trúc: Can you show me + how to-V + somebody + to-V + O?"
+  },
+  {
+   "t": "Ta thấy:"
+  },
+  {
+   "t": "+ \"Can you show me\" đứng đầu câu"
+  },
+  {
+   "t": "+ Từ để hỏi kết hợp động từ nguyên mẫu \"how to encourage\" (làm thế nào để khuyến khích) đứng sau."
+  },
+  {
+   "t": "+ Tân ngữ của encourage là \"local people\" (người dân địa phương), sử dụng cấu trúc \"encourage somebody to do something\" với \"to use less plastic bags\" (sử dụng ít túi nilon hơn)."
+  },
+  {
+   "t": "-> Can you show me how to encourage local people to use less plastic bags?"
+  },
+  {
+   "t": "Tạm dịch: Bạn có thể chỉ cho tôi làm thế nào để khuyến khích người dân địa phương sử dụng ít túi nilon hơn không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Hội An / a / town with / old buildings and / remarkable / rich culture. / is / many."
+  },
+  {
+   "t": "Hội An is a town with many old buildings and remar"
+  },
+  {
+   "t": "Đáp án Hội An is a town with many old buildings and remar"
+  },
+  {
+   "t": "ID [1183850]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Câu miêu tả đặc điểm nơi chốn sở hữu nhiều tính chất song song."
+  },
+  {
+   "t": "Cấu trúc: S + is + a/an + adj + N + with + ..."
+  },
+  {
+   "t": "Ta thấy:"
+  },
+  {
+   "t": "+ Chủ ngữ chính là địa danh \"Hội An\", đi với động từ tobe \"is\"."
+  },
+  {
+   "t": "+ Cụm danh từ trung tâm \"a town\" (một thị trấn)."
+  },
+  {
+   "t": "+ Dùng giới từ \"with\" để liệt kê các đặc điểm sở hữu \"many old buildings and remarkable rich culture\" (nhiều tòa nhà cổ kính và nền văn hóa phong phú đáng kinh ngạc)."
+  },
+  {
+   "t": "-> Hội An is a town with many old buildings and remarkable rich culture."
+  },
+  {
+   "t": "Tạm dịch: Hội An là một thị trấn với nhiều tòa nhà cổ kính và nền văn hóa phong phú đáng kinh ngạc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. The factory / energy / worried / production. / using up / too / is / much / during / about /"
+  },
+  {
+   "t": "The factory is worried about using up too much ene"
+  },
+  {
+   "t": "Đáp án The factory is worried about using up too much ene"
+  },
+  {
+   "t": "ID [1183851]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc thể hiện sự lo lắng về một vấn đề đang diễn ra."
+  },
+  {
+   "t": "Cấu trúc: S + is worried about + V-ing + too much + O + adv"
+  },
+  {
+   "t": "Ta thấy:"
+  },
+  {
+   "t": "+ Chủ ngữ của câu là \"The factory\" (Nhà máy) đi với cấu trúc tính từ \"is worried about\" (lo lắng về)."
+  },
+  {
+   "t": "+ Động từ chia dạng V-ing: \"using up\" (tiêu thụ/ làm cạn kiệt)."
+  },
+  {
+   "t": "+ Cụm lượng từ đứng trước danh từ bổ nghĩa \"too much energy\" (quá nhiều năng lượng)."
+  },
+  {
+   "t": "+ Trạng từ chỉ thời gian \"during production\" (trong quá trình sản xuất) đặt ở cuối câu."
+  },
+  {
+   "t": "-> The factory is worried about using up too much energy during production."
+  },
+  {
+   "t": "Tạm dịch: Nhà máy đang lo lắng về việc tiêu thụ quá nhiều năng lượng trong quá trình sản xuất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. We / were / to / that / the Earth/ is / find out / warmer / surprised / every year. / getting"
+  },
+  {
+   "t": "We were surprised to find out that the Earth is ge"
+  },
+  {
+   "t": "Đáp án We were surprised to find out that the Earth is ge"
+  },
+  {
+   "t": "ID [1183852]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc tính từ chỉ cảm xúc đi kèm mệnh đề danh từ."
+  },
+  {
+   "t": "Cấu trúc: S + were surprised + to find out + that + mệnh đề"
+  },
+  {
+   "t": "Ta thấy:"
+  },
+  {
+   "t": "+ Chủ ngữ và tính từ chỉ cảm xúc ở thì quá khứ \"We were surprised\" (Chúng tôi đã rất ngạc nhiên)."
+  },
+  {
+   "t": "+ Động từ chia dạng to-V chỉ nguyên nhân \"to find out\" (khi biết rằng)."
+  },
+  {
+   "t": "+ Kết nối với một mệnh đề sự thật bằng từ \"that\", trong đó chủ ngữ mệnh đề sau là \"the Earth\" và động từ diễn tả xu hướng biến đổi \"is getting warmer every year\" (đang trở nên nóng hơn mỗi năm)."
+  },
+  {
+   "t": "-> We were surprised to find out that the Earth is getting warmer every year."
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã rất ngạc nhiên khi biết rằng Trái Đất đang trở nên nóng hơn mỗi năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 1-LC] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 The commun...",
+   "r": "button"
+  },
+  {
+   "t": "2 Lan gets o...",
+   "r": "button"
+  },
+  {
+   "t": "3 The shopke...",
+   "r": "button"
+  },
+  {
+   "t": "4 Tourists o...",
+   "r": "button"
+  },
+  {
+   "t": "5 It is irre...",
+   "r": "button"
+  },
+  {
+   "t": "6 Would you ...",
+   "r": "button"
+  },
+  {
+   "t": "7 Can you sh...",
+   "r": "button"
+  },
+  {
+   "t": "8 Hội An is ...",
+   "r": "button"
+  },
+  {
+   "t": "9 The factor...",
+   "r": "button"
+  },
+  {
+   "t": "10 We were su...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

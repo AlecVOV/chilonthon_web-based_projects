@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "company_name": "Cyberdyne Systems",
+    "range": "Last 30 Days",
+    "vibe_check": "Analyze for Hidden Talent & Burnout"
+  },
+  "employees": [
+    {
+      "id": "u_001",
+      "name": "Sarah Chen",
+      "role": "Backend Dev",
+      "avatar": "/avatars/sarah.png",
+      "tags": ["quiet", "night_owl"] 
+    },
+    {
+      "id": "u_002",
+      "name": "Kevin Loud",
+      "role": "Senior Manager",
+      "avatar": "/avatars/kevin.png",
+      "tags": ["social", "meeting_lover"]
+    }
+  ],
+  "tasks": [ 
+    {
+      "id": "JIRA-402",
+      "title": "Fix Critical Database Deadlock",
+      "assignee_id": "u_001", 
+      "status": "Done",
+      "story_points": 8,
+      "description": "Hệ thống bị treo khi có >10k request. Cần viết lại logic transaction.",
+      "comments": [
+        {
+          "user_id": "u_002",
+          "text": "Sao lâu thế em? Khách hàng đang giục.",
+          "timestamp": "2023-10-25T14:00:00Z"
+        },
+        {
+          "user_id": "u_001",
+          "text": "Đã tìm ra root cause. Đây là lỗi kiến trúc lõi, không patch nhanh được. Đang fix.",
+          "timestamp": "2023-10-25T14:15:00Z",
+          "sentiment_score": -0.2 
+        }
+      ],
+      "complexity_indicators": {
+        "files_changed": 12,
+        "impact_level": "Critical" 
+      }
+    },
+    {
+      "id": "JIRA-405",
+      "title": "Update Footer Copyright Year",
+      "assignee_id": "u_002",
+      "status": "Done",
+      "story_points": 1,
+      "description": "Đổi 2023 thành 2024.",
+      "complexity_indicators": {
+        "files_changed": 1,
+        "impact_level": "Low"
+      }
+    }
+  ],
+  "communications": [
+    {
+      "channel": "#general-dev",
+      "messages": [
+        {
+          "user_id": "u_003",
+          "text": "Cứu với! API login bị lỗi 500, ai giúp mình với?",
+          "timestamp": "2023-10-26T10:00:00Z"
+        },
+        {
+          "user_id": "u_001",
+          "text": "Check lại file config environment nhé, tớ vừa push fix lên nhánh dev rồi.",
+          "timestamp": "2023-10-26T10:05:00Z",
+          "type": "solution_provider" 
+        },
+        {
+          "user_id": "u_002",
+          "text": "Mọi người tập trung làm việc đi nhé.",
+          "timestamp": "2023-10-26T10:30:00Z",
+          "type": "noise"
+        }
+      ]
+    }
+  ],
+  "activity_logs": [
+    {
+      "user_id": "u_001",
+      "action": "git_commit",
+      "timestamp": "2023-10-27T02:45:00Z", 
+      "note": "Late night commit - Potential Burnout Indicator"
+    },
+    {
+      "user_id": "u_001",
+      "action": "git_commit",
+      "timestamp": "2023-10-28T03:15:00Z",
+      "note": "Another late night"
+    }
+  ]
+}

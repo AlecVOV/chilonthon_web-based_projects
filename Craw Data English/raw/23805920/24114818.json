@@ -1,0 +1,1399 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24114818,
+ "lesson_name": "[TOPIC 3-HLFT] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114278,
+ "group_name": "TOPIC 3: HEALTHY LIVING FOR TEENS",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24114818",
+ "captured_at": "2026-12-08T11:11:27.998Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 25,
+ "keyCount": 25,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Circle the best correct answer (A, B, C or D) for each of following questions."
+  },
+  {
+   "t": "1. When is the _______ for the submission of the research paper?"
+  },
+  {
+   "t": "A.\ndue date\nB.\nrequirement\nC.\nmonitor\nD.\nprocess",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183924]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. due date /ˌdʒuː ˈdeɪt/ (n): hạn chót, ngày đáo hạn"
+  },
+  {
+   "t": "B. requirement /rɪˈkwaɪə.mənt/ (n): yêu cầu"
+  },
+  {
+   "t": "C. monitor /ˈmɒn.ɪ.tər/ (n): màn hình"
+  },
+  {
+   "t": "D. process /ˈprəʊ.ses/ (n): quá trình, quy trình"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi nào là hạn chót nộp bài báo cáo nghiên cứu?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. After 3 hours of studying, Sarah decided to take a quick _______ to recharge her energy."
+  },
+  {
+   "t": "A.\nsleep\nB.\ncall\nC.\nbreak\nD.\nrun",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183925]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. sleep /sliːp/ (n): giấc ngủ"
+  },
+  {
+   "t": "B. call /kɔːl/ (n): cuộc gọi"
+  },
+  {
+   "t": "C. break /breɪk/ (n): giờ nghỉ giải lao"
+  },
+  {
+   "t": "D. run /rʌn/ (n): chuyến đi chạy"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sau 3 tiếng học tập, Sarah đã quyết định nghỉ giải lao nhanh để nạp lại năng lượng của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Regular exercise helps to strengthen and tone your ________."
+  },
+  {
+   "t": "A.\nbones\nB.\nmuscles\nC.\norgans\nD.\nbrain",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574206]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. bones /boʊnz/ (n): xương"
+  },
+  {
+   "t": "B. muscles /ˈmʌs.əlz/ (n): cơ bắp"
+  },
+  {
+   "t": "C. organs /ˈɔr.ɡənz/ (n): cơ quan"
+  },
+  {
+   "t": "D. brain /breɪn/ (n): não"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tập thể dục thường xuyên giúp tăng cường và làm săn chắc cơ bắp của bạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. A(n) ________ approach to life involves managing time, relationships, and responsibilities effectively."
+  },
+  {
+   "t": "A.\nwell-balanced\nB.\noptimistic\nC.\nharmful\nD.\nurgent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574208]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. well-balanced /ˌwɛlˈbælənst/ (adj) cân bằng"
+  },
+  {
+   "t": "B. optimistic /ˌɑːptɪˈmɪstɪk/ (adj) lạc quan"
+  },
+  {
+   "t": "C. harmful /ˈhɑːrmfəl/ (adj) có hại"
+  },
+  {
+   "t": "D. urgent /ˈɜːrdʒənt/ (adj) khẩn cấp"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cách tiếp cận cân bằng đối với cuộc sống bao gồm việc quản lý thời gian, mối quan hệ và trách nhiệm một cách hiệu quả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Eating a variety of fruits and vegetables helps to _______ your body with essential vitamins and minerals."
+  },
+  {
+   "t": "A.\nstrengthen\nB.\ncontrol\nC.\nweaken\nD.\nmaintain",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183926]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. strengthen /ˈstreŋ.θən/ (v): làm cho mạnh thêm, tăng cường"
+  },
+  {
+   "t": "B. control /kənˈtrəʊl/ (v): kiểm soát, điều khiển"
+  },
+  {
+   "t": "C. weaken /ˈwiː.kən/ (v): làm cho yếu đi"
+  },
+  {
+   "t": "D. maintain /meɪnˈteɪn/ (v): duy trì, bảo dưỡng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Ăn nhiều loại trái cây và rau củ giúp tăng cường cho cơ thể của bạn vitamin và khoáng chất thiết yếu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. If you're feeling stressed out, it may be helpful to speak with a professional ________."
+  },
+  {
+   "t": "A.\nteacher\nB.\nadvisor\nC.\nscientist\nD.\ncounsellor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574210]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. teacher /ˈtiːtʃər/ (n) giáo viên"
+  },
+  {
+   "t": "B. advisor /ədˈvaɪzər/ (n) người tư vấn"
+  },
+  {
+   "t": "C. scientist /ˈsaɪəntɪst/ (n) nhà khoa học"
+  },
+  {
+   "t": "D. counsellor /ˈkaʊnslər/ (n) cố vấn, người tư vấn tâm lý"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nếu bạn cảm thấy căng thẳng, nói chuyện với một chuyên gia cố vấn có thể hữu ích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. Sarah felt ________ about the upcoming exam, so she decided to practice relaxation techniques."
+  },
+  {
+   "t": "A.\nexcited\nB.\nanxious\nC.\nconfident\nD.\nafraid",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574211]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. excited /ɪkˈsaɪtɪd/ (adj) phấn khích, hào hứng"
+  },
+  {
+   "t": "B. anxious /ˈæŋkʃəs/ (adj) lo lắng"
+  },
+  {
+   "t": "C. confident /ˈkɒnfɪdənt/ (adj) tự tin"
+  },
+  {
+   "t": "D. afraid /əˈfreɪd/ (adj) sợ hãi"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sarah cảm thấy lo lắng về kỳ thi sắp tới, vì vậy cô quyết định thực hành các kỹ thuật thư giãn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. It's important to surround yourself with supportive people and avoid those who often emit ________ energy."
+  },
+  {
+   "t": "A.\npositive\nB.\noptimistic\nC.\nnegative\nD.\nsupportive",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574212]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. positive /ˈpɒzɪtɪv/ (adj) tích cực"
+  },
+  {
+   "t": "B. optimistic /ˌɑːptɪˈmɪstɪk/ (adj) lạc quan"
+  },
+  {
+   "t": "C. negative /ˈnɛɡətɪv/ (adj) tiêu cực"
+  },
+  {
+   "t": "D. supportive /səˈpɔːrtɪv/ (adj) ủng hộ, hỗ trợ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Thật quan trọng để bao quanh bản thân với những người luôn ủng hộ và tránh xa những người thường phát ra năng lượng tiêu cực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. She tried not to let her thoughts ________ her from completing the task at hand."
+  },
+  {
+   "t": "A.\ndistraction\nB.\ndistract\nC.\ndistracting\nD.\ndistracted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574213]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. distraction /dɪsˈtrækʃən/ (n) sự phân tâm"
+  },
+  {
+   "t": "B. distract /dɪsˈtrækt/ (v) làm phân tâm"
+  },
+  {
+   "t": "C. distracting /dɪsˈtræktɪŋ/ (adj) gây phân tâm"
+  },
+  {
+   "t": "D. distracted /dɪsˈtræktɪd/ (adj) bị phân tâm"
+  },
+  {
+   "t": "=> Ta có cấu trúc:"
+  },
+  {
+   "t": "let sb/sth + Vo: để,cho phép ai/cái gì làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cô cố gắng không để cho những suy nghĩ của mình làm phân tâm cô khỏi việc hoàn thành nhiệm vụ hiện tại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. She enjoys starting her day with a morning ________ to boost her energy and mood."
+  },
+  {
+   "t": "A.\nhomework\nB.\nworkout\nC.\nhousework\nD.\nexercises",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574215]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. homework /ˈhoʊmˌwɜrk/ (n) bài tập về nhà"
+  },
+  {
+   "t": "B. workout /ˈwɜrkˌaʊt/ (n) bài tập thể dục, thể chất"
+  },
+  {
+   "t": "C. housework /ˈhaʊsˌwɜrk/ (n) việc nhà"
+  },
+  {
+   "t": "D. exercises /ˈɛksərˌsaɪzɪz/ (n) bài tập (thể dục)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cô thích bắt đầu ngày mới bằng một buổi tập thể dục buổi sáng để tăng cường năng lượng và tâm trạng của mình."
+  },
+  {
+   "t": "*Note: Đáp án D là danh từ số nhiều nên không chọn vì \"a\" + N(số ít)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. It's important to choose ________ clothing for your workout to ensure comfort and freedom of movement."
+  },
+  {
+   "t": "A.\ncolorful\nB.\nfashionable\nC.\ntight\nD.\nappropriate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574216]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. colorful /ˈkʌlərfəl/ (adj) đầy màu sắc"
+  },
+  {
+   "t": "B. fashionable /ˈfæʃənəbl/ (adj) hợp thời trang"
+  },
+  {
+   "t": "C. tight /taɪt/ (adj) chật"
+  },
+  {
+   "t": "D. appropriate /əˈproʊpriət/ (adj) phù hợp"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Chọn thời trang phù hợp cho buổi tập của bạn để đảm bảo sự thoải mái và tự do di chuyển rất quan trọng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. Eating fruits and vegetables ensures that you get a wide range of essential ________ for your body."
+  },
+  {
+   "t": "A.\nfat\nB.\nminerals\nC.\nnutrients\nD.\nproteins",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574218]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. fat /fæt/ (n) chất béo"
+  },
+  {
+   "t": "B. minerals /ˈmɪnərəlz/ (n) khoáng chất"
+  },
+  {
+   "t": "C. nutrients /ˈnjuːtriənts/ (n) chất dinh dưỡng"
+  },
+  {
+   "t": "D. proteins /ˈproʊtiːnz/ (n) protein, chất đạm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Việc ăn trái cây và rau củ đảm bảo rằng bạn có được đa dạng các chất dinh dưỡng thiết yếu cho cơ thể của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. What is a natural ________ for a sore throat?"
+  },
+  {
+   "t": "A.\nremedy\nB.\nroutine\nC.\nchemical\nD.\nremind",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574220]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. remedy /ˈrɛmɪdi/ (n) liệu pháp, biện pháp"
+  },
+  {
+   "t": "B. routine /ruːˈtiːn/ (n) thói quen, việc hay làm"
+  },
+  {
+   "t": "C. chemical /ˈkɛmɪkəl/ (n) hóa chất; (adj) thuộc về hóa học"
+  },
+  {
+   "t": "D. remind /rɪˈmaɪnd/ (v) nhắc nhở"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Phương thuốc tự nhiên cho đau họng là gì?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. When studying for exams, it's important to ___________ on one subject at a time to improve focus."
+  },
+  {
+   "t": "A.\ndistract\nB.\nconcentrate\nC.\nrest\nD.\nreview",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574223]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. distract /dɪsˈtrækt/ (v) làm phân tâm"
+  },
+  {
+   "t": "B. concentrate /ˈkɒnsənˌtreɪt/ (v) tập trung"
+  },
+  {
+   "t": "C. rest /rɛst/ (v) nghỉ ngơi; (n) sự nghỉ ngơi"
+  },
+  {
+   "t": "D. review /rɪˈvjuː/ (v) xem lại, ôn tập; (n) sự xem lại"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi ôn thi, điều quan trọng là tập trung vào một môn học tại một thời điểm để cải thiện sự tập trung."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. To achieve success in time management, it's crucial to develop ___________ strategies for prioritizing important tasks and maximizing productivity."
+  },
+  {
+   "t": "A.\ninefficient\nB.\navailable\nC.\neffective\nD.\nshort-term",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574224]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. inefficient /ˌɪnɪˈfɪʃənt/ (adj) không hiệu quả"
+  },
+  {
+   "t": "B. available /əˈveɪləbl/ (adj) có sẵn"
+  },
+  {
+   "t": "C. effective /ɪˈfɛktɪv/ (adj) hiệu quả"
+  },
+  {
+   "t": "D. short-term /ˌʃɔrtˈtɜrm/ (adj) ngắn hạn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Để đạt được thành công trong quản lý thời gian, điều quan trọng là phát triển những chiến lược hiệu quả để ưu tiên các nhiệm vụ quan trọng và tối đa hóa năng suất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. It's advisable to create a detailed ___________ to organize your daily activities and manage time efficiently."
+  },
+  {
+   "t": "A.\nsubject\nB.\nschedule\nC.\nhabit\nD.\ntime",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574225]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. subject /ˈsʌbdʒekt/ (n) môn học, chủ đề"
+  },
+  {
+   "t": "B. schedule /ˈskɛdʒuːl/ (n) lịch trình; (v) lên lịch"
+  },
+  {
+   "t": "C. habit /ˈhæbɪt/ (n) thói quen"
+  },
+  {
+   "t": "D. time /taɪm/ (n) thời gian"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bạn nên tạo một lịch trình chi tiết để sắp xếp các hoạt động hàng ngày và quản lý thời gian một cách hiệu quả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. Spending too much time on ______ can easily distract teenagers from their studies and daily responsibilities."
+  },
+  {
+   "t": "A.\nroutine\nB.\nsocial media\nC.\nsession\nD.\nfunction",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183927]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. routine /ruːˈtiːn/ (n): thói quen hằng ngày"
+  },
+  {
+   "t": "B. social media /ˌsəʊ.ʃəl ˈmiː.di.ə/ (n): mạng xã hội"
+  },
+  {
+   "t": "C. session /ˈseʃ.ən/ (n): buổi học"
+  },
+  {
+   "t": "D. function /ˈfʌŋk.ʃən/ (n): chức năng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Dành quá nhiều thời gian vào mạng xã hội có thể dễ dàng làm cho thanh thiếu niên xao nhãng khỏi việc học và các trách nhiệm hằng ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. Regular exercise plays an important role in improving both ______ health and mental well-being in teenagers."
+  },
+  {
+   "t": "A.\ntypical\nB.\nurgent\nC.\nphysical\nD.\nadditional",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183928]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. typical /ˈtɪp.ɪ.kəl/ (adj): điển hình, tiêu biểu"
+  },
+  {
+   "t": "B. urgent /ˈɜː.dʒənt/ (adj): khẩn cấp, cấp bách"
+  },
+  {
+   "t": "C. physical /ˈfɪz.ɪ.kəl/ (adj): thuộc về thể chất"
+  },
+  {
+   "t": "D. additional /əˈdɪʃ.ən.əl/ (adj): thêm vào, bổ sung"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tập thể dục thường xuyên đóng một vai trò quan trọng trong việc cải thiện cả sức khỏe thể chất lẫn sức khỏe tinh thần ở thanh thiếu niên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. Taking part in ______ activities like sports or music clubs helps teenagers relax and develop new skills."
+  },
+  {
+   "t": "A.\nemotional\nB.\nextracurricular\nC.\nurgent\nD.\ntypical",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183929]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. emotional /ɪˈməʊ.ʃən.əl/ (adj): thuộc về cảm xúc"
+  },
+  {
+   "t": "B. extracurricular /ˌek.strə.kəˈrɪk.jə.lər/ (adj): ngoại khóa"
+  },
+  {
+   "t": "C. urgent /ˈɜː.dʒənt/ (adj): khẩn cấp, cấp bách"
+  },
+  {
+   "t": "D. typical /ˈtɪp.ɪ.kəl/ (adj): điển hình, tiêu biểu"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tham gia vào các hoạt động ngoại khóa như thể thao hoặc câu lạc bộ âm nhạc giúp thanh thiếu niên thư giãn và phát triển các kỹ năng mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. She made an ______ with the doctor to check her health after feeling tired for several weeks."
+  },
+  {
+   "t": "A.\nsession\nB.\ntask\nC.\nomission\nD.\nappointment",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183930]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. session /ˈseʃ.ən/ (n): buổi, phiên"
+  },
+  {
+   "t": "B. task /tɑːsk/ (n): nhiệm vụ, bài tập"
+  },
+  {
+   "t": "C. omission /əˈmɪʃ.ən/ (n): sự bỏ sót, bỏ qua"
+  },
+  {
+   "t": "D. appointment /əˈpɔɪnt.mənt/ (n): cuộc hẹn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cô ấy đã đặt một cuộc hẹn với bác sĩ để kiểm tra sức khỏe sau khi cảm thấy mệt mỏi trong vài tuần."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. Too many responsibilities and high expectations from school can easily ______ teenagers."
+  },
+  {
+   "t": "A.\noffer\nB.\nconsider\nC.\noverwhelm\nD.\nfunction",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183931]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. offer /ˈɒf.ər/ (v): cung cấp, đề nghị"
+  },
+  {
+   "t": "B. consider /kənˈsɪd.ər/ (v): cân nhắc, xem xét"
+  },
+  {
+   "t": "C. overwhelm /ˌəʊ.vəˈwelm/ (v): làm cho quá tải"
+  },
+  {
+   "t": "D. function /ˈfʌŋk.ʃən/ (v): thực hiện chức năng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Quá nhiều trách nhiệm và kỳ vọng cao từ trường học có thể dễ dàng làm cho thanh thiếu niên trở nên quá tải."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. Lack of sleep and poor eating habits can negatively affect a teenager’s ______ and daily performance."
+  },
+  {
+   "t": "A.\nmood\nB.\ncelebrity\nC.\ndiet\nD.\nsession",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183932]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. mood /muːd/ (n): tâm trạng"
+  },
+  {
+   "t": "B. celebrity /səˈleb.rə.ti/ (n): người nổi tiếng"
+  },
+  {
+   "t": "C. diet /ˈdaɪ.ət/ (n): chế độ ăn kiêng"
+  },
+  {
+   "t": "D. session /ˈseʃ.ən/ (n): buổi, phiên"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Thiếu ngủ và thói quen ăn uống xấu có thể ảnh hưởng tiêu cực đến tâm trạng và hiệu suất làm việc hằng ngày của một thanh thiếu niên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. Trying to complete too many tasks at the same time may lead to ______ and a lack of motivation."
+  },
+  {
+   "t": "A.\nattitude\nB.\nburnout\nC.\nrealistic\nD.\ncrucial",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183933]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. attitude /ˈæt.ɪ.tʃuːd/ (n): thái độ"
+  },
+  {
+   "t": "B. burnout /ˈbɜːn.aʊt/ (n): sự kiệt sức"
+  },
+  {
+   "t": "C. realistic /ˌrɪəˈlɪs.tɪk/ (adj): thực tế"
+  },
+  {
+   "t": "D. crucial /ˈkruː.ʃəl/ (adj): cốt lõi, quyết định"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cố gắng hoàn thành quá nhiều nhiệm vụ cùng một lúc có thể dẫn đến sự kiệt sức và thiếu động lực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. Teenagers should learn to ______ their time wisely so they can balance studying, exercising, and relaxing."
+  },
+  {
+   "t": "A.\nallocate\nB.\nreduce\nC.\nrecover\nD.\nmonitor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183934]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. allocate /ˈæl.ə.keɪt/ (v): phân bổ"
+  },
+  {
+   "t": "B. reduce /rɪˈdʒuːs/ (v): giảm bớt"
+  },
+  {
+   "t": "C. recover /rɪˈkʌv.ər/ (v): hồi phục"
+  },
+  {
+   "t": "D. monitor /ˈmɒn.ɪ.tər/ (v): giám sát, theo dõi"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Thanh thiếu niên nên học cách phân bổ thời gian của mình một cách khôn ngoan để họ có thể cân bằng giữa việc học, tập thể dục và thư giãn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. Being ______ and not giving up easily is the key to long-term success."
+  },
+  {
+   "t": "A.\nappropriate\nB.\npersistent\nC.\nnutritious\nD.\nsupportive",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183935]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. appropriate /əˈprəʊ.pri.ət/ (adj): phù hợp, thích hợp"
+  },
+  {
+   "t": "B. persistent /pəˈsɪs.tənt/ (adj): kiên trì, bền bỉ"
+  },
+  {
+   "t": "C. nutritious /njuːˈtrɪʃ.əs/ (adj): bổ dưỡng"
+  },
+  {
+   "t": "D. supportive /səˈpɔː.tɪv/ (adj): giúp đỡ, ủng hộ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trở nên kiên trì và không từ bỏ một cách dễ dàng chính là chìa khóa dẫn đến thành công lâu dài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 3-HLFT] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "11. D",
+   "r": "button"
+  },
+  {
+   "t": "12. C",
+   "r": "button"
+  },
+  {
+   "t": "13. A",
+   "r": "button"
+  },
+  {
+   "t": "14. B",
+   "r": "button"
+  },
+  {
+   "t": "15. C",
+   "r": "button"
+  },
+  {
+   "t": "16. B",
+   "r": "button"
+  },
+  {
+   "t": "17. B",
+   "r": "button"
+  },
+  {
+   "t": "18. C",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. D",
+   "r": "button"
+  },
+  {
+   "t": "21. C",
+   "r": "button"
+  },
+  {
+   "t": "22. A",
+   "r": "button"
+  },
+  {
+   "t": "23. B",
+   "r": "button"
+  },
+  {
+   "t": "24. A",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

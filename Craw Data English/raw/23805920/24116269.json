@@ -1,0 +1,507 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116269,
+ "lesson_name": "[CD6-Mục IV. Cấu trúc câu ước] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114408,
+ "group_name": "CHUYÊN ĐỀ 6: CÂU ĐIỀU KIỆN & CÂU ƯỚC (CONDITIONAL SENTENCES & WISHES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116269",
+ "captured_at": "2026-12-08T11:29:18.501Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Rewrite the following sentences using “wish”."
+  },
+  {
+   "t": "1. I am sorry that I can’t go out with you tonight. → _________________________________________________________________."
+  },
+  {
+   "t": "I wish I could go out with you tonight"
+  },
+  {
+   "t": "Đáp án I wish I could go out with you tonight"
+  },
+  {
+   "t": "ID [1035463]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại (thực tế là không thể ra ngoài vào tối nay)"
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn)"
+  },
+  {
+   "t": "=> I wish I could go out with you tonight."
+  },
+  {
+   "t": "Tạm dịch: Tôi ước tôi có thể đi ra ngoài với bạn tối nay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. I don’t live near the beach. It’s so regretful! → __________________________________________________________________."
+  },
+  {
+   "t": "I wish I lived near the beach"
+  },
+  {
+   "t": "Đáp án I wish I lived near the beach"
+  },
+  {
+   "t": "ID [1035464]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Tôi không sống gần bãi biển. Nó thật đáng tiếc."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại."
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn)"
+  },
+  {
+   "t": "=> I wish I lived near the beach."
+  },
+  {
+   "t": "Tạm dịch: Tôi ước tôi sống gần bãi biển."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. I can’t go to the cinema with you although I really want to. → __________________________________________________________________."
+  },
+  {
+   "t": "I wish I could go to the cinema with you"
+  },
+  {
+   "t": "Đáp án I wish I could go to the cinema with you"
+  },
+  {
+   "t": "ID [1035465]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Tôi không thể đi xem phim với bạn mặc dù tôi rất muốn."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại (thực tế là không thể đi xe phim với bạn)"
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn)"
+  },
+  {
+   "t": "=> I wish I could go to the cinema with you."
+  },
+  {
+   "t": "Tạm dịch: Tôi ước tôi có thể đi xem phim với bạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. We don’t have enough money to buy a new car. → __________________________________________________________________."
+  },
+  {
+   "t": "We wish we had enough money to buy a new car"
+  },
+  {
+   "t": "Đáp án We wish we had enough money to buy a new car"
+  },
+  {
+   "t": "ID [1035466]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Chúng tôi không có đủ tiền để mua xe mới."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại."
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn)"
+  },
+  {
+   "t": "=> We wish we had enough money to buy a new car."
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi ước chúng tôi có đủ tiền để mua một chiếc xe mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. She doesn’t have free time to join the picnic. → __________________________________________________________________."
+  },
+  {
+   "t": "She wishes she had free time to join the picnic"
+  },
+  {
+   "t": "Đáp án She wishes she had free time to join the picnic"
+  },
+  {
+   "t": "ID [1035467]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Cô ấy không có thời gian rảnh để tham gia buổi dã ngoại."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại."
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn)"
+  },
+  {
+   "t": "=> She wishes she had free time to join the picnic."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy ước mình có thời gian rảnh để tham gia buổi dã ngoại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Lan doesn’t often visit her grandparents. → __________________________________________________________________."
+  },
+  {
+   "t": "Lan wishes she often visited her grandparents"
+  },
+  {
+   "t": "Đáp án Lan wishes she often visited her grandparents"
+  },
+  {
+   "t": "ID [1035468]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Lan không thường xuyên thăm ông bà."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại."
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn)"
+  },
+  {
+   "t": "=> Lan wishes she often visited her grandparents."
+  },
+  {
+   "t": "Tạm dịch: Lan ước cô ấy thường xuyên thăm ông bà của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The weather is not nice today. → __________________________________________________________________."
+  },
+  {
+   "t": "I wish the weather were nice today"
+  },
+  {
+   "t": "Đáp án I wish the weather were nice today"
+  },
+  {
+   "t": "ID [1035469]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Thời tiết hôm nay không đẹp."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại."
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn) (luôn dùng \"were\" với mọi chủ ngữ)"
+  },
+  {
+   "t": "=> I wish the weather were nice today."
+  },
+  {
+   "t": "Tạm dịch: Tôi ước thời tiết hôm nay đẹp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. They are workers, but they want to be millionaires. → __________________________________________________________________."
+  },
+  {
+   "t": "They wish they were millionaires"
+  },
+  {
+   "t": "Đáp án They wish they were millionaires"
+  },
+  {
+   "t": "ID [1035470]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Họ là công nhân, nhưng họ muốn trở thành triệu phú."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại. (Thực tế họ là công nhân.)"
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn)"
+  },
+  {
+   "t": "=> They wish they were millionaires."
+  },
+  {
+   "t": "Tạm dịch: Họ ước họ là triệu phú."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Yuuki is not good at English. → __________________________________________________________________."
+  },
+  {
+   "t": "Yuuki wishes she were good at English"
+  },
+  {
+   "t": "Đáp án Yuuki wishes she were good at English"
+  },
+  {
+   "t": "ID [1035471]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Yuuki không giỏi tiếng Anh."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại."
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn) (dùng \"were\" với mọi chủ ngữ)"
+  },
+  {
+   "t": "=> Yuuki wishes she were good at English."
+  },
+  {
+   "t": "Tạm dịch: Yuuki ước cô ấy giỏi tiếng Anh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. I’m not very good at drawing. → __________________________________________________________________."
+  },
+  {
+   "t": "I wish I were good at drawing"
+  },
+  {
+   "t": "Đáp án I wish I were good at drawing"
+  },
+  {
+   "t": "ID [1035472]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu điều ước"
+  },
+  {
+   "t": "Dịch câu gốc: Tôi không giỏi vẽ."
+  },
+  {
+   "t": "=> Ta cần viết lại câu điều ước ở hiện tại, dùng để diễn tả mong muốn trái ngược với thực tế ở hiện tại."
+  },
+  {
+   "t": "Cấu trúc: S + wish(es) + S + V(quá khứ đơn)"
+  },
+  {
+   "t": "=> I wish I were good at drawing."
+  },
+  {
+   "t": "Tạm dịch: Tôi ước tôi giỏi vẽ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD6-Mục IV. Cấu trúc câu ước] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 I wish I c...",
+   "r": "button"
+  },
+  {
+   "t": "2 I wish I l...",
+   "r": "button"
+  },
+  {
+   "t": "3 I wish I c...",
+   "r": "button"
+  },
+  {
+   "t": "4 We wish we...",
+   "r": "button"
+  },
+  {
+   "t": "5 She wishes...",
+   "r": "button"
+  },
+  {
+   "t": "6 Lan wishes...",
+   "r": "button"
+  },
+  {
+   "t": "7 I wish the...",
+   "r": "button"
+  },
+  {
+   "t": "8 They wish ...",
+   "r": "button"
+  },
+  {
+   "t": "9 Yuuki wish...",
+   "r": "button"
+  },
+  {
+   "t": "10 I wish I w...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

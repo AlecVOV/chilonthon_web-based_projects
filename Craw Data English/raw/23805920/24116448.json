@@ -1,0 +1,1310 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116448,
+ "lesson_name": "[CD7-CTT] Exercise 7 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114414,
+ "group_name": "CHUYÊN ĐỀ 7: CÂU TƯỜNG THUẬT (REPORTED SPEECH)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116448",
+ "captured_at": "2026-12-08T11:35:47.965Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 25,
+ "keyCount": 25,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 7. Circle the letter A, B, C or D to indicate the sentence that is closest in meaning to the original sentence in each of the following questions."
+  },
+  {
+   "t": "1. “You’d better tidy your room.” said my mother."
+  },
+  {
+   "t": "A.\nMy mother advised me to tidy my room.\nB.\nMy mother suggested me to tidy my room.\nC.\nMy mother suggested tidying my room.\nD.\nMy mother warned me to tidy my room.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573165]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  Câu gốc: \"Bạn nên dọn dẹp phòng của bạn.\" Mẹ tôi nói => Đây là lời khuyên nên ta dùng cấu trúc sau: advise sb to V-inf: khuyên ai làm gì   Xét các đáp án: A. Mẹ tôi khuyên tôi dọn dẹp phòng của tôi -> Đúng cấu trúc và nghĩa B. Mẹ tôi gợi ý tôi dọn dẹp phòng -> Sai cấu trúc, \"suggest\" phải đi voiwsn\"Ving\", chứ không dùng \"to V\" C. Mẹ tôi gợi ý tôi dọn dẹp phòng. -> Sai vì câu này mang ý khuyên bảo, không phải gợi ý D. Mẹ tôi cảnh báo dọn dẹp phòng của tôi -> Sai vì không mang ý cảnh báo"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. “I’ll give the book back tomorrow.” he said"
+  },
+  {
+   "t": "A.\nHe invited to give the book back tomorrow.\nB.\nHe suggested giving the book back the following day.\nC.\nHe promised to give the book back the following day.\nD.\nHe said he would given the book back the following day.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573166]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật: Câu gốc: \"Tôi sẽ trả lại sách vào ngày mai.\" Anh ấy nói. => Đây là lời hứa: dùng cấu trúc: promise to V-inf: hứa làm gì  Xét các đáp án: A. Anh ấy mời tôi trả lại sách  vào ngày mai. -> Sai vì không có ý mời B. Anh ấy gợi ý trả lại sách vào ngày hôm sau. -> Sai vì không mang nghĩa gợi ý C. Anh ấy hứa trả lại sách vào ngày hôm sau. -> Đúng cấu trúc D. Anh ấy nói anh ấy sẽ trả lại sách vào ngày hôm sau -> Sai ngữ pháp. Sau \"would\" cần \"Vo\" nên không dùng \"given\""
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. “You took the money from my purse.” Mrs. Stark said"
+  },
+  {
+   "t": "A.\nMrs. Stark blamed for me taking the money from her purse.\nB.\nMrs. Stark accused me of taking the money from her purse.\nC.\nMrs. Stark suggested me taking the money from her purse.\nD.\nMrs. Stark said that I took the money from her purse.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573167]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  Câu gốc: \"Bạn đã lấy tiền từ ví của tôi.\" Bà Stark nói => Đây là lời buộc tội nên dùng cấu trúc: accuse sb of + V-ing: buộc tội ai làm gì  Tạm dịch: Bà Stark đã buộc tội tôi lấy tiền từ ví của bà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. “Let’s go on a walking holiday.” said Ben"
+  },
+  {
+   "t": "A.\nBen allowed us to go on a walking holiday.\nB.\nBen invited us to go on a walking holiday.\nC.\nBen suggested going on a walking holiday.\nD.\nBen encouraged us to go on a walking holiday.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573168]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  Cấu gốc: \"Chúng ta hãy đi nghỉ dưỡng bằng cách đi bộ nhé.\" Ben nói => Đây là câu đề xuất, gợi ý - Cấu trúc: suggest + V-ing: gợi ý làm gì  Xét các đáp án: A. Ben cho phép chúng tôi đi nghỉ dưỡng bằng cách đi bộ. -> Sai nghĩa B. Ben mời chúng tôi đi nghỉ dưỡng bằng cách đi bộ. -> Sai nghĩa C. Ben gợi ý chúng tôi đi nghỉ dưỡng bằng cách đi bộ. -> Phù hợp D. Ben khuyến khích chúng tôi đi nghỉ dưỡng bằng cách đi bộ. -> Sai nghĩa"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. “You should take a break!” said Matthew"
+  },
+  {
+   "t": "A.\nMatthew said that you should take a break.\nB.\nMatthew wants me to take a break.\nC.\nMatthew advised me to take a break.\nD.\nMatthew told me that he should take a break.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573169]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  Câu gốc: \"Bạn nên nghỉ ngơi\" Matthew nói. => Đây là câu lời khuyên - Cấu trúc: advise sb + to V-inf: khuyên ai làm gì  Tạm dịch: Matthew khuyên tôi nên nghỉ ngơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. “How long will the journey take?” Jean asked"
+  },
+  {
+   "t": "A.\nJean wanted to know how long would the journey take.\nB.\nJean asked if how long the journey would take.\nC.\nJean asked how long the journey would take.\nD.\nJean wanted to know how long will the journey take.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573171]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O) + Wh- + S + V(lùi thì) Xét các đáp án: A. Jean wanted to know how long would the journey take. -> Sai vì không được đảo trợ động từ \"would\" B. Jean asked if how long the journey would take. -> Sai vì phải bỏ \"if\" C. Jean asked how long the journey would take. -> Đúng cấu trúc D. Jean wanted to know how long will the journey take. -> Sai vì đảo trợ động từ \"will\" Tạm dịch: Jean hỏi chuyến đi sẽ mất bao lâu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. “You finished the task! Well-done!” said his family."
+  },
+  {
+   "t": "A.\nHis family encourage him to finish the task.\nB.\nHis family congratulated him on finishing the task.\nC.\nHis family said that they had finished the task.\nD.\nHis family blamed him for finishing the task.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573173]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật Câu gốc: \"Bạn đã hoàn thành nhiệm vụ! Tốt lắm!\" Gia đình anh ấy nói - Cấu trúc viết lại: congratulate sb on V-ing /kənˈɡrætʃuleɪt/ (v): chúc mừng ai đó vì đã làm gì Tạm dịch: Gia đình anh ấy chúc mừng anh vì đã hoàn thành nhiệm vụ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. My sister asked me: “When will you be back from your trip?”"
+  },
+  {
+   "t": "A.\nMy sister asked me when I would be back from your trip.\nB.\nMy sister asked me when will I be back from your trip.\nC.\nMy sister asked me when I would be back from my trip.\nD.\nMy sister asked me when would I be back from your trip.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035473]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Ta có cấu trúc câu tường thuật với từ để hỏi: S + V-tường thuật + (O) + that Wh- + S + V(lùi thì)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. My sister asked me when I would be back from your trip. -> Sai vì tính từ sở hữu \"your\" chia theo người nghe (sửa thành \"your\")"
+  },
+  {
+   "t": "B. My sister asked me when will I be back from your trip.  -> Sai vì không được đảo trợ động từ lên trước chủ ngữ, và \"will\" sửa thành \"would\""
+  },
+  {
+   "t": "C. My sister asked me when I would be back from my trip. (Chị gái hỏi tôi khi nào tôi sẽ quay trở về sau chuyến đi) -> Đúng với cấu trúc"
+  },
+  {
+   "t": "D. My sister asked me when would I be back from your trip. -> Sai vì không được đảo \"would\" lên trước chủ ngữ, \"your\" -> \"my\""
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. “Are you willing to travel?” she asked."
+  },
+  {
+   "t": "A.\nShe asked me am I willing to travel?\nB.\nShe asked me if I am willing to travel\nC.\nShe asked me was I willing to travel?\nD.\nShe asked me if I was willing to travel",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035474]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Cấu trúc với câu hỏi Yes/No: S + V-tường thuật + (O) + if / whether + S + V (lùi thì)"
+  },
+  {
+   "t": "=> Trong câu này cần lùi thì từ hiện tại đơn thành quá khứ đơn"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. She asked me am I willing to travel? -> Sai vì đảo trợ động từ lên trước chủ ngữ"
+  },
+  {
+   "t": "B. She asked me if I am willing to travel -> Sai vì phải lùi thì (am -> was)"
+  },
+  {
+   "t": "C. She asked me was I willing to travel? -> Sai vì đảo trợ động từ và chưa lùi thì"
+  },
+  {
+   "t": "D. She asked me if I was willing to travel => Đúng cấu trúc"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy hỏi tôi liệu tôi có sẵn sàng đi du lịch không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Huy said, \"I haven't seen Bill for a while\"."
+  },
+  {
+   "t": "A.\nHuy said that he hadn't seen Bill for a while.\nB.\nHuy said that I haven't seen Bill for a while.\nC.\nHuy said that he hasn't seen Bill for a while.\nD.\nHuy said that I hadn't seen Bill for a while.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035475]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Câu trực tiếp: Huy said, \"I haven't seen Bill for a while\"."
+  },
+  {
+   "t": "→ Đây là câu trần thuật, thì hiện tại hoàn thành (haven’t seen) → khi đổi sang gián tiếp cần lùi thì về quá khứ hoàn thành (hadn’t seen)."
+  },
+  {
+   "t": "Chủ ngữ “I” trong lời của Huy → khi tường thuật phải đổi thành \"he\" (chỉ Huy)."
+  },
+  {
+   "t": "=> Cấu trúc tường thuật dạng câu kể: S + V- tường thuật + (O) + (that) + S + V(lùi thì)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Huy said that he hadn't seen Bill for a while. → Đúng: thì được lùi (haven’t → hadn’t) và đổi đại từ “I” → “he”."
+  },
+  {
+   "t": "B. Huy said that I haven't seen Bill for a while. → Sai vì cần lùi thì và đổi đại từ \"I\" -> \"he\""
+  },
+  {
+   "t": "C. Huy said that he hasn't seen Bill for a while. → Sai: chưa lùi thì (hasn't → hadn’t)."
+  },
+  {
+   "t": "D. Huy said that I hadn't seen Bill for a while. → Sai, \"I\" đổi thành \"he\""
+  },
+  {
+   "t": "Tạm dịch: Huy nói rằng anh ấy đã không gặp Bill trong một thời gian."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. \"Can you lend me some money?\" he asked me"
+  },
+  {
+   "t": "A.\nHe asked me can you lend him some money?\nB.\nHe asked me could you lend him some money.\nC.\nHe asked me if I can lend him some money.\nD.\nHe asked me if I could lend him some money.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035477]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Cấu trúc tường thuật dạng câu hỏi có từ để hỏi: S + V- tường thuật + (O) + if/whether + S + V(lùi thì)"
+  },
+  {
+   "t": "=> Trong câu này, cần lùi thì \"can\" -> \"could\", chủ ngữ \"you\" chia theo người nghe (me) -> \"I\", tân ngữ \"me\" chia theo người nói (he) -> \"him\"."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. He asked me can you lend him some money? -> Sai vì không được đảo trợ động từ \"can\""
+  },
+  {
+   "t": "B. He asked me could you lend him some money. -> Sai vì không được đảo trợ động từ \"could\""
+  },
+  {
+   "t": "C. He asked me if I can lend him some money. -> Sai vì chưa lùi thì (can -> could)"
+  },
+  {
+   "t": "D. He asked me if I could lend him some money. (Anh ấy hỏi tôi liệu tôi có thể cho anh ấy mượn chút tiền) -> Đúng cấu trúc"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. \"You'd better apologize for being late,” said my mother."
+  },
+  {
+   "t": "A.\nMy mother advised me to apologize for being late.\nB.\nMy mother suggested me to apologize for being late.\nC.\nMy mother suggested to apologize for being late.\nD.\nMy mother warned me to apologize for being late.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035478]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Câu gốc: \"You'd better apologize for being late,” said my mother. (Con nên xin lỗi vì đã đến muộn,\" mẹ tôi nói.)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. My mother advised me to apologize for being late. (Mẹ tôi khuyên tôi xin lỗi vì đã đến muộn.)"
+  },
+  {
+   "t": "=> Đúng, vì \"You’d better\" = \"advised sb to…\")"
+  },
+  {
+   "t": "B. My mother suggested me to apologize for being late. (Mẹ tôi gợi ý tôi xin lỗi vì đã đến muộn.)"
+  },
+  {
+   "t": "=> Sai ngữ pháp, \"suggest\" không đi với \"me to V\""
+  },
+  {
+   "t": "C. My mother suggested to apologize for being late. (Mẹ tôi gợi ý xin lỗi vì đã đến muộn.)"
+  },
+  {
+   "t": "=> Sai ngữ pháp, \"suggest\" đi với Ving, không phải \"to V\""
+  },
+  {
+   "t": "D. My mother warned me to apologize for being late. (Mẹ tôi cảnh báo tôi xin lỗi vì đã đến muộn.)"
+  },
+  {
+   "t": "=> Không hợp nghĩa"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. Charlie said, \"My mother works in hospital\"."
+  },
+  {
+   "t": "A.\nCharlie said that my mother works in hospital.\nB.\nCharlie said that his mother worked in hospital.\nC.\nCharlie said that his mother works in hospital.\nD.\nCharlie said that my mother worked in hospital.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035481]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Cấu trúc tường thuật dạng câu kể: S + V- tường thuật + (O) + (that) + S + V(lùi thì)"
+  },
+  {
+   "t": "=> Khi chuyển về dạng tường thuật cần lùi thì, từ hiện tại đơn \"works\" thành quá khứ đơn \"worked\". \"My\" chia theo người nói (Charlie) chuyển thành \"his\""
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Charlie said that my mother works in hospital. -> Sai ở \"my\" và \"works\""
+  },
+  {
+   "t": "B. Charlie said that his mother worked in hospital. -> Đúng cấu trúc"
+  },
+  {
+   "t": "C. Charlie said that his mother works in hospital. -> Sai ở thì \"works\""
+  },
+  {
+   "t": "D. Charlie said that my mother worked in hospital. -> Sai ở \"my\""
+  },
+  {
+   "t": "Tạm dịch: Charlie nói rằng mẹ anh ấy làm việc ở bệnh viện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. \"Would you like to have lunch with me on Sunday?\" he said to me."
+  },
+  {
+   "t": "A.\nHe offered me to have lunch with him on Sunday.\nB.\nHe suggested me to have lunch with him on Sunday.\nC.\nHe invited me to have lunch with him on Sunday.\nD.\nHe reminded me to have lunch with him on Sunday.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035482]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Dịch câu gốc: \"Bạn có muốn ăn trưa với tôi vào Chủ Nhật không?\" Anh ấy nói với tôi."
+  },
+  {
+   "t": "=> Câu này mang ý mời đi ăn trưa"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Anh ấy đề nghị tôi ăn trưa với anh ấy vào Chủ nhật. -> Không phù hợp nghĩa vì không mang ý đề nghị"
+  },
+  {
+   "t": "B. Anh ấy gợi ý tôi ăn trưa với anh ấy vào Chủ nhật. -> Sai cấu trúc. \"suggest\" không đi với \"to V\" (suggest + Ving)"
+  },
+  {
+   "t": "C. Anh ấy mời tôi ăn trưa với anh ấy vào Chủ nhật. -> Đúng cấu trúc và nghĩa. (invite sb + to V: mời ai đó làm gì)"
+  },
+  {
+   "t": "D. Anh ấy nhắc tôi ăn trưa với anh ấy vào Chủ nhật. -> Sai nghĩa vì không mang ý nhắc nhở"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. “Are you interested in joining our English club?” the teacher asked me."
+  },
+  {
+   "t": "A.\nThe teacher asked me if I was interested in joining their English club.\nB.\nThe teacher asked me if was I interested in joining their English club.\nC.\nThe teacher asked me whether I am interested in joining their English club.\nD.\nThe teacher asked me if I were interested in joining our English club.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187142]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu hỏi Yes/No ở thì hiện tại đơn: \"Em có hứng thú tham gia câu lạc bộ tiếng Anh của chúng tôi không?\" giáo viên hỏi tôi."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Giáo viên hỏi tôi liệu tôi có hứng thú tham gia câu lạc bộ tiếng Anh của họ không. → Đáp án đúng vì đã lùi từ hiện tại đơn sang quá khứ đơn (was), đổi đại từ (you → I), đổi tính từ sở hữu (our → their) và trật tự câu hỏi đảo về dạng khẳng định."
+  },
+  {
+   "t": "B. Giáo viên hỏi tôi liệu có phải tôi hứng thú tham gia câu lạc bộ tiếng Anh của họ không. → Sai cấu trúc vì chưa đảo trợ động từ tobe (was) về đứng sau chủ ngữ (I) trong câu tường thuật."
+  },
+  {
+   "t": "C. Giáo viên hỏi tôi liệu tôi có hứng thú tham gia câu lạc bộ tiếng Anh của họ không. → Sai vì động từ tobe (am) chưa lùi thì về quá khứ."
+  },
+  {
+   "t": "D. Giáo viên hỏi tôi liệu tôi có hứng thú tham gia câu lạc bộ tiếng Anh của chúng tôi không. → Sai vì tính từ sở hữu (our) chưa đổi thành (their)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. “Do you want to go to the cinema with me tonight?” Nam said to Mai."
+  },
+  {
+   "t": "A.\nNam asked Mai if she wants to go to the cinema with him that night.\nB.\nNam asked Mai whether she wanted to go to the cinema with him tonight.\nC.\nNam invited Mai to go to the cinema with him that night.\nD.\nNam suggested Mai to go to the cinema with him that night.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187182]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu hỏi Yes/No ở thì hiện tại đơn, mang tính chất là một lời mời: \"Tối nay cậu có muốn đi xem phim với tớ không?\" Nam nói với Mai."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Nam hỏi Mai liệu cô ấy có muốn đi xem phim với cậu ấy vào tối hôm đó không. → Sai vì động từ (wants) chưa lùi thì về quá khứ đơn."
+  },
+  {
+   "t": "B. Nam hỏi Mai liệu cô ấy có muốn đi xem phim với cậu ấy tối nay không. → Sai vì trạng từ (tonight) chưa chuyển thành (that night)."
+  },
+  {
+   "t": "C. Nam đã mời Mai đi xem phim với cậu ấy vào tối hôm đó. → Đáp án đúng vì sử dụng đúng cấu trúc chỉ lời mời S + invited + O + to-V, đồng thời các yếu tố đại từ (me → him) và trạng ngữ (tonight → that night) đều được đổi chính xác."
+  },
+  {
+   "t": "D. Nam đã gợi ý Mai đi xem phim với cậu ấy vào tối hôm đó. → Sai cấu trúc vì động từ suggest không đi với O + to-V (phải là suggest + V-ing hoặc suggest + that + S + should + V)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. “Will you be home for dinner tomorrow?” my mother asked."
+  },
+  {
+   "t": "A.\nMy mother asked if I will be home for dinner the following day.\nB.\nMy mother asked whether I would be home for dinner the following day.\nC.\nMy mother asked whether would I be home for dinner the following day.\nD.\nMy mother asked if I would be home for dinner tomorrow.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187183]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu hỏi Yes/No ở thì tương lai đơn: \"Ngày mai con có ở nhà ăn tối không?\" mẹ tôi hỏi."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Mẹ tôi hỏi liệu tôi có ở nhà ăn tối vào ngày hôm sau không. → Sai vì động từ khuyết thiếu (will) chưa lùi thì thành (would)."
+  },
+  {
+   "t": "B. Mẹ tôi hỏi liệu tôi có ở nhà ăn tối vào ngày hôm sau không. → Đáp án đúng vì dùng đúng cấu trúc whether, lùi thì (will → would), đổi đại từ (you → I) và đổi trạng ngữ (tomorrow → the following day)."
+  },
+  {
+   "t": "C. Mẹ tôi hỏi liệu tôi có ở nhà ăn tối vào ngày hôm sau không. → Sai cấu trúc vì chưa đảo động từ khuyết thiếu (would) về đứng sau chủ ngữ (I)."
+  },
+  {
+   "t": "D. Mẹ tôi hỏi liệu tôi có ở nhà ăn tối ngày mai không. → Sai vì trạng từ (tomorrow) chưa được biến đổi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. “Can you help me with these heavy bags, Peter?” asked Mary."
+  },
+  {
+   "t": "A.\nMary asked Peter if he can help her with those heavy bags.\nB.\nMary asked Peter to help her with those heavy bags.\nC.\nMary asked Peter whether he could help her with these heavy bags.\nD.\nMary asked Peter if could he help her with those heavy bags.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187184]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu hỏi Yes/No với từ khuyết thiếu, bản chất là một lời nhờ vả: \"Cậu có thể giúp tớ với mấy chiếc túi nặng này không, Peter?\" Mary hỏi."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Mary hỏi Peter liệu cậu ấy có thể giúp cô ấy với những chiếc túi nặng đó không. → Sai vì từ khuyết thiếu (can) chưa lùi thì về quá khứ (could)."
+  },
+  {
+   "t": "B. Mary đã nhờ Peter giúp cô ấy với những chiếc túi nặng đó. → Đáp án đúng vì câu gốc là lời nhờ vả, chuyển sang câu gián tiếp dùng cấu trúc ngắn gọn, chính xác: S + asked + O + to-V (nhờ ai làm gì), từ chỉ định cũng đã đổi (these → those)."
+  },
+  {
+   "t": "C. Mary hỏi Peter liệu cậu ấy có thể giúp cô ấy với những chiếc túi nặng này không. → Sai vì từ chỉ định (these) giữ nguyên, chưa đổi thành (those)."
+  },
+  {
+   "t": "D. Mary hỏi Peter liệu có thể cậu ấy giúp cô ấy với những chiếc túi nặng này không. → Sai cấu trúc do chưa đảo trợ động từ (could) ra sau chủ ngữ (he)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. “Did you see my blue folder on this table yesterday?” Minh asked his sister."
+  },
+  {
+   "t": "A.\nMinh asked his sister if she saw his blue folder on that table the day before.\nB.\nMinh asked his sister whether she had seen his blue folder on that table the day before.\nC.\nMinh asked his sister if had she seen his blue folder on that table the day before.\nD.\nMinh asked his sister if she had seen my blue folder on that table the day before.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187185]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu hỏi Yes/No ở thì quá khứ đơn: \"Hôm qua em có thấy tập tài liệu màu xanh của anh trên cái bàn này không?\" Minh hỏi em gái mình."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Minh hỏi em gái mình liệu cô ấy có thấy tập tài liệu màu xanh của anh ấy trên cái bàn đó vào ngày hôm trước không. → Sai vì động từ (see) mới lùi về quá khứ đơn (saw), trong khi câu gốc đã ở quá khứ đơn thì phải lùi hẳn về quá khứ hoàn thành (had seen)."
+  },
+  {
+   "t": "B. Minh hỏi em gái mình liệu cô ấy có nhìn thấy tập tài liệu màu xanh của anh ấy trên cái bàn đó vào ngày hôm trước không. → Đáp án đúng vì lùi thì hợp lệ (did see → had seen), đổi đúng đại từ và tính từ sở hữu (you → she; my → his), đổi đúng trạng ngữ (this → that; yesterday → the day before)."
+  },
+  {
+   "t": "C. Minh hỏi em gái mình liệu có phải cô ấy đã thấy trên cái bàn đó vào ngày hôm trước không. → Sai cấu trúc vì đảo trợ động từ (had) lên trước chủ ngữ (she)."
+  },
+  {
+   "t": "D. Minh hỏi em gái mình liệu cô ấy có nhìn thấy tập tài liệu màu xanh của tôi trên cái bàn đó vào ngày hôm trước không. → Sai vì tính từ sở hữu (my) giữ nguyên, chưa đổi thành (his)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. “Will robots replace human workers in the future?” the student asked."
+  },
+  {
+   "t": "A.\nThe student asked if robots will replace human workers in the future.\nB.\nThe student asked whether robots would replace human workers in the future.\nC.\nThe student asked if would robots replace human workers in the future.\nD.\nThe student asked whether robots replaced human workers in the future.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187186]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu hỏi Yes/No ở thì tương lai đơn: \"Liệu robot có thay thế công nhân con người trong tương lai không?\" học sinh hỏi."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Học sinh hỏi liệu robot có thay thế công nhân con người trong tương lai hay không. → Sai vì động từ khuyết thiếu (will) chưa lùi thì về (would)."
+  },
+  {
+   "t": "B. Học sinh hỏi liệu robot có thay thế công nhân con người trong tương lai hay không. → Đáp án đúng vì dùng từ nối whether, đổi trật tự từ như câu khẳng định và lùi thì chính xác (will → would)."
+  },
+  {
+   "t": "C. Học sinh hỏi liệu có phải robot sẽ thay thế công nhân con người trong tương lai hay không. → Sai cấu trúc vì đảo trợ động từ (would) lên trước chủ ngữ (robots)."
+  },
+  {
+   "t": "D. Học sinh hỏi liệu robot có đã thay thế công nhân con người trong tương lai hay không. → Sai vì biến đổi từ (will + V) thành quá khứ đơn (replaced) là sai quy tắc lùi thì."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. The boy asked his mother if he could have some more cake then."
+  },
+  {
+   "t": "A.\n“Can I have some more cake then?” the boy said to his mother.\nB.\n“Could I have some more cake now?” the boy said to his mother.\nC.\n“Can I have some more cake now?” the boy said to his mother.\nD.\n“May he have some more cake now?” the boy said to his mother.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187187]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu gián tiếp ở quá khứ: Cậu bé hỏi mẹ liệu lúc đó cậu có thể ăn thêm chút bánh không."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. \"Con có thể ăn thêm chút bánh lúc đó không?\" cậu bé nói với mẹ. → Sai vì trạng từ trong câu trực tiếp phải là (now), không dùng (then)."
+  },
+  {
+   "t": "B. \"Con có thể ăn thêm chút bánh bây giờ không?\" cậu bé nói với mẹ. → Sai vì động từ khuyết thiếu (could) chưa được đưa về dạng trực tiếp ban đầu là (can)."
+  },
+  {
+   "t": "C. \"Con có thể ăn thêm chút bánh bây giờ không?\" cậu bé nói với mẹ. → Đáp án đúng vì đã chuyển thì (could → can) và trạng từ chỉ thời gian (then → now) phù hợp với câu trực tiếp."
+  },
+  {
+   "t": "D. \"Anh ấy có thể ăn thêm chút bánh bây giờ không?\" cậu bé nói với mẹ. → Sai vì đại từ xưng hô trực tiếp với mẹ phải là (I), không dùng ngôi thứ ba (he)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. She asked me whether I would be able to attend her wedding the following month."
+  },
+  {
+   "t": "A.\n“Will you be able to attend my wedding next month?” she asked me.\nB.\n“Would you be able to attend my wedding the following month?” she asked me.\nC.\n“Will I be able to attend your wedding next month?” she asked me.\nD.\n“Are you going to attend my wedding next month?” she asked me.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187188]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu gián tiếp: Cô ấy hỏi tôi liệu tôi có thể tham dự đám cưới của cô ấy vào tháng tới không."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. \"Bạn có thể tham dự đám cưới của tôi vào tháng tới không?\" cô ấy hỏi tôi. → Đáp án đúng vì biến đổi các thành phần đúng (would → Will), đại từ (I → you; her → my) và thời gian (the following month → next month)."
+  },
+  {
+   "t": "B. \"Bạn có thể tham dự đám cưới của tôi vào tháng sau không?\" cô ấy hỏi tôi. → Sai vì trong câu trực tiếp không dùng cụm thời gian gián tiếp (the following month)."
+  },
+  {
+   "t": "C. \"Tôi có thể tham dự đám cưới của bạn vào tháng tới không?\" cô ấy hỏi tôi. → Sai vì bị ngược đại từ xưng hô (Will I và your wedding)."
+  },
+  {
+   "t": "D. \"Bạn có dự định tham dự đám cưới của tôi vào tháng tới không?\" cô ấy hỏi tôi. → Sai vì làm thay đổi cấu trúc gốc từ (would be able to) thành cấu trúc tương lai gần (Are you going to)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. My friend asked me why I hadn't replied to his message the night before."
+  },
+  {
+   "t": "A.\n“Why didn't you reply to my message last night?” my friend asked me.\nB.\n“Why haven't you replied to my message last night?” my friend asked me.\nC.\n“Why hadn't you replied to my message the night before?” my friend asked me.\nD.\n“Why you didn't reply to my message last night?” my friend asked me.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187189]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu gián tiếp: Bạn tôi hỏi tôi tại sao tôi đã không trả lời tin nhắn của cậu ấy vào tối hôm trước."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. \"Tại sao cậu không trả lời tin nhắn của tớ tối qua?\" bạn tôi hỏi tôi. → Đáp án đúng vì câu trực tiếp dùng quá khứ đơn phủ định đảo trợ động từ (Why didn't you reply) thì khi chuyển sang gián tiếp mới lùi thành quá khứ hoàn thành (hadn't replied), trạng từ (the night before → last night) cũng rất chính xác."
+  },
+  {
+   "t": "B. \"Tại sao cậu chưa trả lời tin nhắn của tớ tối qua?\" bạn tôi hỏi tôi. → Sai vì thì hiện tại hoàn thành phủ định (Why haven't you replied) không đi kèm với mốc thời gian cụ thể trong quá khứ như (last night)."
+  },
+  {
+   "t": "C. \"Tại sao cậu đã không trả lời tin nhắn của tớ tối hôm trước?\" bạn tôi hỏi tôi. → Sai vì câu trực tiếp không dùng thì quá khứ hoàn thành (hadn't you replied) kết hợp với cụm từ của câu gián tiếp (the night before)."
+  },
+  {
+   "t": "D. \"Tại sao cậu không trả lời tin nhắn của tớ tối qua?\" bạn tôi hỏi tôi. → Sai cấu trúc ngữ pháp câu hỏi trực tiếp vì chưa đảo trợ động từ didn't lên trước chủ ngữ you."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. I asked the librarian if those books had to be returned to the library that day."
+  },
+  {
+   "t": "A.\n“Do these books have to be returned to the library today?” I asked the librarian.\nB.\n“Did these books have to be returned to the library today?” I asked the librarian.\nC.\n“Must those books be returned to the library that day?” I asked the librarian.\nD.\n“Do those books have to be returned to the library today?” I asked the librarian.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187190]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu gián tiếp: Tôi hỏi thủ thư liệu những cuốn sách đó có phải trả lại thư viện vào ngày hôm đó không."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. \"Những cuốn sách này có phải trả lại thư viện hôm nay không?\" tôi hỏi thủ thư. → Đáp án đúng vì chuyển đúng dạng thì quá khứ hoàn thành/quá khứ đơn (had to) về hiện tại đơn dạng câu hỏi (Do... have to), đổi trạng từ và từ chỉ định về gốc (those → these; that day → today)."
+  },
+  {
+   "t": "B. \"Những cuốn sách này đã phải trả lại thư viện hôm nay không?\" tôi hỏi thư viện. → Sai vì nếu trực tiếp là quá khứ đơn (Did... have to) thì gián tiếp phải lùi thành quá khứ hoàn thành (had had to)."
+  },
+  {
+   "t": "C. \"Những cuốn sách đó phải được trả lại thư viện ngày hôm đó không?\" tôi hỏi thủ thư. → Sai vì câu trực tiếp vẫn giữ các từ của câu gián tiếp (those, that day)."
+  },
+  {
+   "t": "D. \"Những cuốn sách đó có phải trả lại thư viện hôm nay không?\" tôi hỏi thủ thư. → Sai vì từ chỉ định (those) chưa được đưa về dạng gốc của câu trực tiếp là (these)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. Lan asked Nam if his father was working in the garden at that moment."
+  },
+  {
+   "t": "A.\n“Is your father working in the garden at that moment?” Lan asked Nam.\nB.\n“Was your father working in the garden now?” Lan asked Nam.\nC.\n“Is your father working in the garden now?” Lan asked Nam.\nD.\n“Does your father work in the garden now?” Lan asked Nam.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187191]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu tường thuật"
+  },
+  {
+   "t": "Xét câu gốc: Câu gián tiếp: Lan hỏi Nam liệu bố của cậu ấy có đang làm việc trong vườn vào lúc đó không."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. \"Bố của cậu có đang làm việc trong vườn vào lúc đó không?\" Lan hỏi Nam. → Sai vì câu trực tiếp lại giữ nguyên cụm từ thời gian gián tiếp (at that moment)."
+  },
+  {
+   "t": "B. \"Bố của cậu đã đang làm việc trong vườn bây giờ à?\" Lan hỏi Nam. → Sai ngữ pháp vì động từ tobe ở quá khứ tiếp diễn (Was... working) không đi với trạng từ hiện tại (now)."
+  },
+  {
+   "t": "C. \"Bố của cậu có đang làm việc trong vườn bây giờ không?\" Lan hỏi Nam. → Đáp án đúng vì chuyển từ quá khứ tiếp diễn về hiện tại tiếp diễn dạng câu hỏi (Is your father working), đổi đúng cụm thời gian (at that moment → now)."
+  },
+  {
+   "t": "D. \"Bố của cậu có làm việc trong vườn bây giờ không?\" Lan hỏi Nam. → Sai vì câu gốc gián tiếp chia ở thì tiếp diễn, đáp án này lại đưa về hiện tại đơn (Does... work)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD7-CTT] Exercise 7 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. D",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  },
+  {
+   "t": "11. D",
+   "r": "button"
+  },
+  {
+   "t": "12. A",
+   "r": "button"
+  },
+  {
+   "t": "13. B",
+   "r": "button"
+  },
+  {
+   "t": "14. C",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "16. C",
+   "r": "button"
+  },
+  {
+   "t": "17. B",
+   "r": "button"
+  },
+  {
+   "t": "18. B",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. B",
+   "r": "button"
+  },
+  {
+   "t": "21. C",
+   "r": "button"
+  },
+  {
+   "t": "22. A",
+   "r": "button"
+  },
+  {
+   "t": "23. A",
+   "r": "button"
+  },
+  {
+   "t": "24. A",
+   "r": "button"
+  },
+  {
+   "t": "25. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,460 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24121389,
+ "lesson_name": "[TOPIC 4-RTP] Exercise 6 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24121283,
+ "group_name": "TOPIC 4: REMEMBERING THE PAST",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24121389",
+ "captured_at": "2026-12-08T11:19:10.120Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 6. Rewrite the following sentence with NO MORE THAN THREE WORDS."
+  },
+  {
+   "t": "1. People are proud of their cultural traditions. → People _____________________ their cultural traditions."
+  },
+  {
+   "t": "People take pride in their cultural traditions"
+  },
+  {
+   "t": "Đáp án People take pride in their cultural traditions"
+  },
+  {
+   "t": "ID [1184052]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: be proud of sth/sb = take pride in sth/sb (tự hào về)"
+  },
+  {
+   "t": "=> People take pride in their cultural traditions."
+  },
+  {
+   "t": "Tạm dịch: Mọi người tự hào về truyền thống văn hóa của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Because the government has made many efforts, many relics have been preserved. → Thanks __________________ efforts, many relics have been preserved."
+  },
+  {
+   "t": "Thanks to the government's efforts, many relics have been preserved"
+  },
+  {
+   "t": "Đáp án Thanks to the government's efforts, many relics have been preserved"
+  },
+  {
+   "t": "ID [1184053]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: thanks to + N (nhờ)"
+  },
+  {
+   "t": "=> Thanks to the government's efforts, many relics have been preserved."
+  },
+  {
+   "t": "Tạm dịch: Nhờ có những nỗ lực của chính phủ, nhiều di tích đã được bảo tồn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Public no longer believes in this old custom. → Public __________________ believe in this old custom."
+  },
+  {
+   "t": "Public used to believe in this old custom"
+  },
+  {
+   "t": "Đáp án Public used to believe in this old custom"
+  },
+  {
+   "t": "ID [1184054]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: used to + V-inf = no longer + V_hiện tại đơn (không còn làm gì nữa)"
+  },
+  {
+   "t": "=> Public used to believe in this old custom."
+  },
+  {
+   "t": "Tạm dịch: Công chúng không còn tin vào phong tục cũ này nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The traditional song is still performed to preserve cultural identity. → The traditional song is still performed to keep __________________."
+  },
+  {
+   "t": "The traditional song is still performed to keep cultural identity alive"
+  },
+  {
+   "t": "Đáp án The traditional song is still performed to keep cultural identity alive"
+  },
+  {
+   "t": "ID [1184055]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: keep sth alive (giữ gìn cái gì còn sống/ duy trì cái gì)"
+  },
+  {
+   "t": "=> The traditional song is still performed to keep cultural identity alive."
+  },
+  {
+   "t": "Tạm dịch: Bài hát truyền thống vẫn được biểu diễn để giữ cho bản sắc văn hóa còn sống mãi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. She can speak English fluently. → She is __________________ speak English fluently."
+  },
+  {
+   "t": "She is able to speak English fluently"
+  },
+  {
+   "t": "Đáp án She is able to speak English fluently"
+  },
+  {
+   "t": "ID [1184056]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: be able to V-inf (có khả năng làm gì)"
+  },
+  {
+   "t": "=> She is able to speak English fluently."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy có khả năng nói tiếng Anh một cách trôi chảy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. People in the past used to travel by bicycle. → People nowadays ___________________ by bicycle."
+  },
+  {
+   "t": "People nowadays no longer travel by bicycle"
+  },
+  {
+   "t": "Đáp án People nowadays no longer travel by bicycle"
+  },
+  {
+   "t": "ID [1184057]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: used to + V-inf = no longer + V_hiện tại đơn (không còn làm gì nữa)"
+  },
+  {
+   "t": "=> People nowadays no longer travel by bicycle."
+  },
+  {
+   "t": "Tạm dịch: Người ta ngày nay không còn di chuyển bằng xe đạp nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. Bat Trang pottery is connected with Vietnamese culture. → Bat Trang pottery __________________ with Vietnamese culture."
+  },
+  {
+   "t": "Bat Trang pottery is associated with Vietnamese culture"
+  },
+  {
+   "t": "Đáp án Bat Trang pottery is associated with Vietnamese culture"
+  },
+  {
+   "t": "ID [1184058]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: be associated with (liên quan đến/ gắn liền với)"
+  },
+  {
+   "t": "=> Bat Trang pottery is associated with Vietnamese culture."
+  },
+  {
+   "t": "Tạm dịch: Gốm Bát Tràng gắn liền với văn hóa Việt Nam."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Young people can learn more about folk culture because of modern technology. → ______________ modern technology, young people can learn more about folk culture."
+  },
+  {
+   "t": "Thanks to modern technology, young people can learn more about folk culture"
+  },
+  {
+   "t": "Đáp án Thanks to modern technology, young people can learn more about folk culture"
+  },
+  {
+   "t": "ID [1184059]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: thanks to + N (nhờ)"
+  },
+  {
+   "t": "=> Thanks to modern technology, young people can learn more about folk culture."
+  },
+  {
+   "t": "Tạm dịch: Nhờ có công nghệ hiện đại, người trẻ có thể tìm hiểu nhiều hơn về văn hóa dân gian."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. After months of practice, she could perform the traditional dance confidently. → After months of practice, she _____________ perform the traditional dance confidently."
+  },
+  {
+   "t": "After months of practice, she was able to perform the traditional dance confidently"
+  },
+  {
+   "t": "Đáp án After months of practice, she was able to perform the traditional dance confidently"
+  },
+  {
+   "t": "ID [1184060]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: be able to V-inf (có khả năng làm gì)"
+  },
+  {
+   "t": "=> After months of practice, she was able to perform the traditional dance confidently."
+  },
+  {
+   "t": "Tạm dịch: Sau nhiều tháng luyện tập, cô ấy đã có khả năng biểu diễn điệu múa truyền thống một cách tự tin."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. My grandmother does not make bamboo baskets by hand any longer. →My grandmother __________________ bamboo baskets by hand."
+  },
+  {
+   "t": "My grandmother no longer makes bamboo baskets by hand"
+  },
+  {
+   "t": "Đáp án My grandmother no longer makes bamboo baskets by hand"
+  },
+  {
+   "t": "ID [1184061]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: not ... any longer = no longer + V_hiện tại đơn (không còn làm gì nữa)"
+  },
+  {
+   "t": "=> My grandmother no longer makes bamboo baskets by hand."
+  },
+  {
+   "t": "Tạm dịch: Bà tôi không còn làm giỏ tre bằng tay nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 4-RTP] Exercise 6 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 People tak...",
+   "r": "button"
+  },
+  {
+   "t": "2 Thanks to ...",
+   "r": "button"
+  },
+  {
+   "t": "3 Public use...",
+   "r": "button"
+  },
+  {
+   "t": "4 The tradit...",
+   "r": "button"
+  },
+  {
+   "t": "5 She is abl...",
+   "r": "button"
+  },
+  {
+   "t": "6 People now...",
+   "r": "button"
+  },
+  {
+   "t": "7 Bat Trang ...",
+   "r": "button"
+  },
+  {
+   "t": "8 Thanks to ...",
+   "r": "button"
+  },
+  {
+   "t": "9 After mont...",
+   "r": "button"
+  },
+  {
+   "t": "10 My grandmo...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

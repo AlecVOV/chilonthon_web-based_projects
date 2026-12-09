@@ -1,0 +1,332 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116489,
+ "lesson_name": "[TOPIC 7-NWOTW] Exercise 6 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114415,
+ "group_name": "TOPIC 7: NATURAl WONDERS OF THE WORLD",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116489",
+ "captured_at": "2026-12-08T11:40:08.753Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 6. Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful paragraph/letter for the following questions."
+  },
+  {
+   "t": "1. a. Mountain climbing involves a few key steps."
+  },
+  {
+   "t": "b. Finally, also remember to be prepared for emergencies with a first aid kit."
+  },
+  {
+   "t": "c. Thirdly, wear the right gear, like climbing shoes and a harness before climbing."
+  },
+  {
+   "t": "d. First, plan your climb and check the weather."
+  },
+  {
+   "t": "e. Climb slowly, stay hydrated, and use proper techniques."
+  },
+  {
+   "t": "f. Next, train your body to handle the climb."
+  },
+  {
+   "t": "A.\na – d – f – c – e – b\nB.\na – d – f – c – b – e\nC.\na – d – c – e – b – f\nD.\na – e – d – f – c – b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [581939]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ liên kết:"
+  },
+  {
+   "t": "- Firstly /ˈfɜːst.li/ (adv) đầu tiên"
+  },
+  {
+   "t": "- Next /nekst/ (adv): tiếp theo"
+  },
+  {
+   "t": "- Thirdly /ˈθɜːrd.li/ (adv) thứ ba là"
+  },
+  {
+   "t": "- Finally /ˈfaɪ.nəl.i/ (adv) cuối cùng là"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "Mountain climbing involves a few key steps. First, plan your climb and check the weather. Next, train your body to handle the climb. Thirdly, wear the right gear, like climbing shoes and a harness before climbing. Climb slowly, stay hydrated, and use proper techniques. Finally, also remember to be prepared for emergencies with a first aid kit."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Leo núi bao gồm một vài bước quan trọng. Đầu tiên, hãy lập kế hoạch cho chuyến leo núi và kiểm tra thời tiết. Tiếp theo, tập luyện cơ thể của bạn để chuẩn bị cho việc leo núi. Thứ ba, mặc trang bị phù hợp, như giày leo núi và dây đai an toàn trước khi leo. Leo từ từ, giữ nước cho cơ thể và sử dụng kỹ thuật đúng cách. Cuối cùng, cũng hãy nhớ chuẩn bị sẵn sàng cho các tình huống khẩn cấp với một bộ dụng cụ sơ cứu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. a. The site has impressive walls, grand palaces, and beautiful temples of Vietnamese emperor."
+  },
+  {
+   "t": "b. However, some parts of the site cannot avoid the ravage of time and be ruined."
+  },
+  {
+   "t": "c. Visiting the Imperial City of Hue is like stepping into history."
+  },
+  {
+   "t": "d. These places attract a lot of visitors each year."
+  },
+  {
+   "t": "e. Moreover, the system of tombs also very majestic."
+  },
+  {
+   "t": "A.\nd – e – c – a – b\nB.\nc – d – a – e – b\nC.\nd – c – e – b – a\nD.\nc – a – e – d – b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [581940]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ liên kết:"
+  },
+  {
+   "t": "- However /haʊˈev.ər/ (adv) tuy nhiên"
+  },
+  {
+   "t": "- Moreover /mɔːrˈoʊ.vər/ (adv) hơn nữa"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "Visiting the Imperial City of Hue is like stepping into history. The site has impressive walls, grand palaces, and beautiful temples of Vietnamese emperor. Moreover, the system of tombs also very majestic. These places attract a lot of visitors each year. However, some parts of the site cannot avoid the ravage of time and be ruined."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tham quan Cố đô Huế giống như bước vào lịch sử. Khu vực này có những bức tường ấn tượng, các cung điện hoành tráng và những ngôi đền đẹp của các vị hoàng đế Việt Nam. Hơn nữa, hệ thống lăng tẩm cũng rất uy nghi. Những địa điểm này thu hút nhiều du khách mỗi năm. Tuy nhiên, một số phần của khu vực không thể tránh khỏi sự tàn phá của thời gian và đang bị hư hỏng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Dear Linda, a. Phong Nha – Ke Bang is a UNESCO World Heritage Site in Vietnam. b. However, some tourists still litter or break cave formations. c. We need to protect this wonder for future generations. d. Such actions can seriously damage the environment and natural beauty. What do you think? Write to me soon! Your friend, Hannah Motana."
+  },
+  {
+   "t": "A.\na – b – d – c\nB.\na – c – b – d\nC.\na – b – c – d\nD.\nb – d – a – c",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035522]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các câu đề bài"
+  },
+  {
+   "t": "a. Phong Nha – Kẻ Bàng là Di sản Thế giới của UNESCO ở Việt Nam => Câu này mở đầu cuộc trò chuyện bằng cách giới thiệu thông tin về Phong Nha - Kẻ Bàng"
+  },
+  {
+   "t": "c. Chúng ta cần bảo vệ kỳ quan này cho các thế hệ tương lai. => Câu này có \"this wonder\" -> nhắc trực tiếp tới Phong Nha - Kẻ Bàng ở câu a"
+  },
+  {
+   "t": "b. Tuy nhiên, một số du khách vẫn xả rác hoặc làm hỏng các hình thù trong hang động => Câu này đề cập đến vấn đề hiện tại liên quan đến hành vi xấu của một số du khách"
+  },
+  {
+   "t": "d. Những hành động như vậy có thể gây tổn hại nghiêm trọng đến môi trường và vẻ đẹp tự nhiên => Câu này giải thích rõ hơn hậu quả nghiêm trọng của hành vi xả rác và phá hủy hình thù trong hang động"
+  },
+  {
+   "t": "=> B có trật tự phù hợp"
+  },
+  {
+   "t": "Đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Phong Nha - Kẻ Bàng is a UNESCO World Heritage Site in Vietnam. We need to protect this wonder for future generations. However, some tourists still litter or break cave formations. Such actions can seriously damage the environment and natural beauty. What do you think? Write to me soon! Your friend, Hannah Motana"
+  },
+  {
+   "t": "Tạm dịch đoạn hoàn chỉnh"
+  },
+  {
+   "t": "Phong Nha – Kẻ Bàng là Di sản Thế giới của UNESCO ở Việt Nam. Chúng ta cần bảo vệ kỳ quan này cho các thế hệ tương lai. Tuy nhiên, một số du khách vẫn xả rác hoặc làm hỏng các hình thù trong hang động. Những hành động như vậy có thể gây tổn hại nghiêm trọng đến môi trường và vẻ đẹp tự nhiên. Bạn nghĩ sao? Viết thư cho mình sớm nhé! Bạn của bạn, Hannah Motana."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. a. Mai: I recently visited Ha Long Bay – it was so breathtaking! b. Mai: Yes! The limestone islands and the clear water made it feel like a dream. c. Nam: Really? I’ve always wanted to go there. Is it as beautiful as people say? d. Nam: I think it totally deserves to be a World Heritage Site. e. Mai: Absolutely. If you have a chance, you should definitely see it."
+  },
+  {
+   "t": "A.\nc – a – b – d – e\nB.\na – c – d – b – e\nC.\na – b – c – e – d\nD.\na – c – b – d – e",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035523]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Quan sát các đáp án, ta thấy: + A có a - b đều là lượt lời của Mai + B có c - d đều là lượt lời của Nam + C có a - b đều là lượt lời của Mai => Đáp án D Xét trật tự đáp án D a. Mai: Gần đây mình đã tham quan Vịnh Hạ Long - thật tuyệt vời! => Mai bắt đầu cuộc trò chuyện bằng cách chia sẻ trải nghiệm của mình về Vịnh Hạ Long c. Nam: Thật à? Mình luôn muốn đến đó. Nó có đẹp như người ta nói không? => Nam thể hiện sự tò mò và mong muốn được khám phá Vịnh Hạ Long b. Mai: Đúng rồi! Những hòn đảo đá vôi và làn nước trong suốt làm nó giống như một giấc mơ => Mai trả lời câu hỏi của Nam và mô tả chi tiết hơn về vẻ đẹp của Vịnh Hạ Long e. Mai: Chắc chắn rồi. Nếu có cơ hội, bạn nhất định phải đến xem => Mai khuyến khích Nam đến thăm Vịnh Hạ Long nếu có cơ hội d. Nam: Mình nghĩ nó hoàn toàn xứng đáng là một Di sản Thế giới => Nam kết luận cuộc trò chuyện bằng cách khẳng định rằng Vịnh Hạ Long xứng đáng được công nhận là Di sản Thế giới => Đáp án D Đoạn hoàn chỉnh a. Mai: I recently visited Ha Long Bay – it was so breathtaking! c. Nam: Really? I’ve always wanted to go there. Is it as beautiful as people say? b. Mai: Yes! The limestone islands and the clear water made it feel like a dream. d. Nam: I think it totally deserves to be a World Heritage Site."
+  },
+  {
+   "t": "e. Mai: Absolutely. If you have a chance, you should definitely see it. Tạm dịch đoạn hoàn chỉnh: a. Mai: Gần đây mình đã tham quan Vịnh Hạ Long - thật tuyệt vời! c. Nam: Thật à? Mình luôn muốn đến đó. Nó có đẹp như người ta nói không? b. Mai: Đúng rồi! Những hòn đảo đá vôi và làn nước trong suốt làm nó giống như một giấc mơ. d. Nam: Mình nghĩ nó hoàn toàn xứng đáng là một Di sản Thế giới."
+  },
+  {
+   "t": "e. Mai: Chắc chắn rồi. Nếu có cơ hội, bạn nhất định phải đến xem."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. a. Some ancient sites are now equipped with virtual tours, allowing people to explore them without visiting in person. b. With the help of technology and conservation efforts, the future of wonders looks promising. c. As tourism increases, many wonders are facing damage from overcrowding and pollution. d. However, experts believe that with proper planning, these sites can be both protected and shared with future generations. e. In recent years, advanced technology has been used to preserve and promote these wonders."
+  },
+  {
+   "t": "A.\nb – e – c – a – d\nB.\nc – e – a – d – b\nC.\ne – a – c – d – b\nD.\nc – d – e – a – b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035524]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các câu: a. Một số địa điểm cổ đại hiện nay được trang bị các tour ảo, cho phép mọi người khám phá chúng mà không cần phải đến trực tiếp => Câu này giải thích một hình thức ứng dụng công nghệ để bảo vệ các di tích cổ b. Với sự trợ giúp của công nghệ và các nỗ lực bảo tồn, tương lai của các kỳ quan trông rất hứa hẹn => Câu này kết luận, khẳng định rằng nhờ vào công nghệ và các nỗ lực bảo tồn, tương lai của các kỳ quan sẽ tươi sáng và bền vững c. Khi du lịch ngày càng phát triển, nhiều kỳ quan đang đối mặt với sự hư hại do quá tải và ô nhiễm => Câu này nêu lên vấn đề chính, đó là sự gia tăng du lịch đang gây ra những thiệt hại đối với các kỳ quan thiên nhiên d. Tuy nhiên, các chuyên gia tin rằng với sự lập kế hoạch hợp lý, những địa điểm này có thể vừa được bảo vệ, vừa được chia sẻ cho các thế hệ tương lai => Cung cấp giải pháp từ các chuyên gia, cho rằng nếu có kế hoạch hợp lý, các di sản có thể được bảo vệ và duy trì cho các thế hệ sau e. Trong những năm gần đây, công nghệ tiên tiến đã được sử dụng để bảo tồn và quảng bá những kỳ quan này =>  Câu này giải thích về một trong những giải pháp bảo vệ các kỳ quan khác => Trật tự hợp lý là đáp án D Đoạn hoàn chỉnh As tourism increases, many wonders are facing damage from overcrowding and pollution. However, experts believe that with proper planning, these sites can be both protected and shared with future generations. In recent years, advanced technology has been used to preserve and promote these wonders. Some ancient sites are now equipped with virtual tours, allowing people to explore them without visiting in person. With the help of technology and conservation efforts, the future of wonders looks promising. Tạm dịch đoạn hoàn chỉnh Khi du lịch ngày càng phát triển, nhiều kỳ quan đang đối mặt với sự hư hại do quá tải và ô nhiễm. Tuy nhiên, các chuyên gia tin rằng với sự lập kế hoạch hợp lý, những địa điểm này có thể vừa được bảo vệ, vừa được chia sẻ cho các thế hệ tương lai. Trong những năm gần đây, công nghệ tiên tiến đã được sử dụng để bảo tồn và quảng bá những kỳ quan này. Một số di tích cổ hiện nay đã được trang bị các tour ảo, cho phép mọi người khám phá chúng mà không cần phải đến trực tiếp. Với sự trợ giúp của công nghệ và các nỗ lực bảo tồn, tương lai của các kỳ quan trông rất hứa hẹn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 7-NWOTW] Exercise 6 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

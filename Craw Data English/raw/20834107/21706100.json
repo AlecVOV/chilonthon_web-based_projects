@@ -1,0 +1,274 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706100,
+ "lesson_name": "Exercise 34",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706092,
+ "panel_name": "Exercise 31-35",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706100",
+ "captured_at": "2026-12-08T09:12:44.859Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Dear Students,"
+  },
+  {
+   "t": "We are (1) _____ to announce that the annual science fair will take place on April 25th. Students are encouraged to submit their projects by April 15th. This year, we will have a special guest judge, and the winning team (2) _____ a prize! All (3) _____ must make a presentation about their projects on the day of the fair. Don’t miss this chance to showcase your hard work and (4) _____ your knowledge! Best, Mr. Johnson"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: We are excited to announce that the annual science fair will take place on April 25th. Students are encouraged to submit their projects by April 15th. This year, we will have a special guest judge, and the winning team will receive a prize! All participants must make a presentation about their projects on the day of the fair. Don’t miss this chance to showcase your hard work and share your knowledge! => Tạm dịch: Chúng tôi rất vui mừng thông báo rằng hội chợ khoa học thường niên sẽ diễn ra vào ngày 25 tháng 4. Học sinh được khuyến khích nộp dự án của mình trước ngày 15 tháng 4. Năm nay, chúng ta sẽ có một giám khảo khách mời đặc biệt, và đội chiến thắng sẽ nhận được giải thưởng! Tất cả người tham gia phải thuyết trình về dự án của mình vào ngày diễn ra hội chợ. Đừng bỏ lỡ cơ hội này để trưng bày công sức lao động của bạn và chia sẻ kiến thức!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nexcite\nB.\nexcitement\nC.\nexciting\nD.\nexcited",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. excite /ɪkˈsaɪt/ (v): kích thích, gây hứng thú"
+  },
+  {
+   "t": "B. excitement /ɪkˈsaɪtmənt/ (n): sự phấn khích, sự hứng thú"
+  },
+  {
+   "t": "C. exciting /ɪkˈsaɪtɪŋ/ (adj): thú vị, gây hứng thú"
+  },
+  {
+   "t": "D. excited /ɪkˈsaɪtɪd/ (adj): hào hứng, phấn khích (dành cho người)"
+  },
+  {
+   "t": "=> Chọn D vì vị trí cần điền là một tính từ (dành cho người) do đứng sau động từ \"to be\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We are excited to announce that the annual science fair will take place on April 25th."
+  },
+  {
+   "t": "(Chúng tôi hào hứng thông báo rằng hội chợ khoa học thường niên sẽ được tổ chức vào ngày 25 tháng 4.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nhas received\nB.\nreceived\nC.\nwill receive\nD.\nreceives",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. has received /hæz rɪˈsiːvd/ (v): đã nhận (hiện tại hoàn thành)"
+  },
+  {
+   "t": "B. received /rɪˈsiːvd/ (v): đã nhận (quá khứ đơn)"
+  },
+  {
+   "t": "C. will receive /wɪl rɪˈsiːv/ (v): sẽ nhận (tương lai)"
+  },
+  {
+   "t": "D. receives /rɪˈsiːvz/ (v): nhận (hiện tại đơn)"
+  },
+  {
+   "t": "=> Chọn C vì phù hợp với ngữ cảnh miêu tả hành động xảy ra trong tương lai"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "This year, we will have a special guest judge, and the winning team will receive a prize!"
+  },
+  {
+   "t": "(Năm nay, chúng tôi sẽ có một giám khảo khách mời đặc biệt, và đội chiến thắng sẽ nhận một phần thưởng!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nparticipants\nB.\nsupporters\nC.\nplayers\nD.\napplicants",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. participants /pɑːrˈtɪsɪpənts/ (n): người tham gia"
+  },
+  {
+   "t": "B. supporters /səˈpɔːrtəz/ (n): người ủng hộ"
+  },
+  {
+   "t": "C. players /ˈpleɪərz/ (n): người chơi (dùng cho các cuộc thi thể thao)"
+  },
+  {
+   "t": "D. applicants /ˈæplɪkənts/ (n): người nộp đơn, ứng viên"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "All participants must make a presentation about their projects on the day of the fair."
+  },
+  {
+   "t": "(Tất cả những người tham gia phải thuyết trình về dự án của họ vào ngày hội chợ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nshare\nB.\nsharing\nC.\nshared\nD.\nshares",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "Chia là \"share\" vì sau \"to\" luôn dùng động từ nguyên mẫu."
+  },
+  {
+   "t": "=> Cấu trúc: to + Vo"
+  },
+  {
+   "t": "(\"Showcase\" và \"share\" đều là động từ theo sau \"to\" trong cấu trúc: \"to showcase\" và \"to share\")"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Don’t miss this chance to showcase your hard work and share your knowledge!"
+  },
+  {
+   "t": "(Đừng bỏ lỡ cơ hội này để thể hiện công sức lao động của bạn và chia sẻ kiến thức của mình!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 34"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

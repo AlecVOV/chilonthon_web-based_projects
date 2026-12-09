@@ -1,0 +1,277 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706132,
+ "lesson_name": "Exercise 39: Important annoucement",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706108,
+ "panel_name": "Exercise 36-40",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706132",
+ "captured_at": "2026-12-08T09:13:50.697Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "IMPORTANT ANNOUCEMENT"
+  },
+  {
+   "t": "Close for renovation improvements in a week. Starting (1) _____ August 2nd, Borcelle will be (2) _____ closed for extensive renovation with some cooking appliances and cookware. Our restaurant expects to provide customers with a whole new look in (3) _____ dishes and decorations. Thank you for your (4) _____."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Close for renovation improvements in a week. Starting on August 2nd, Borcelle will be temporarily closed for extensive renovation with some cooking appliances and cookware. Our restaurant expects to provide customers with a whole new look in both dishes and decorations. Thank you for your patience. => Tạm dịch: Đóng cửa để cải tạo trong một tuần. Bắt đầu từ ngày 2 tháng 8, Borcelle sẽ tạm thời đóng cửa để cải tạo toàn diện với một số thiết bị nấu ăn và dụng cụ nấu ăn. Nhà hàng của chúng tôi mong muốn mang đến cho khách hàng một cái nhìn hoàn toàn mới trong cả  món ăn và trang trí. Cảm ơn sự kiên nhẫn của quý khách."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nin\nB.\non\nC.\nat\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. in /ɪn/: dùng cho tháng, năm, buổi, mùa hoặc các khoảng thời gian dài hơn"
+  },
+  {
+   "t": "B. on /ɒn/: dùng cho thứ trong tuần, ngày cụ thể (on + ngày tháng)"
+  },
+  {
+   "t": "C. at /æt/: dùng cho giờ cụ thể, nhưng không cho ngày"
+  },
+  {
+   "t": "D. for /fɔːr/: không phù hợp với ngữ cảnh chỉ ngày tháng"
+  },
+  {
+   "t": "=> Chọn B vì \"August 2nd\" là ngày tháng cụ thể"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Starting on August 2nd"
+  },
+  {
+   "t": "(Bắt đầu vào ngày 2 tháng 8)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\npermanently\nB.\ntemporarily\nC.\nendlessly\nD.\nhopefully",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. permanently /ˈpɜːmənəntli/ (adv): vĩnh viễn"
+  },
+  {
+   "t": "B. temporarily /ˈtɛmpərərɪli/ (adv): tạm thời"
+  },
+  {
+   "t": "C. endlessly /ˈɛndlɪsli/ (adv): vô tận"
+  },
+  {
+   "t": "D. hopefully /ˈhəʊpfʊli/ (adv): hy vọng"
+  },
+  {
+   "t": "=> Chọn B vì chỉ đóng cửa tạm thời rỗi lại mở lại"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Starting on August 2nd, Borcelle will be temporarily closed for extensive renovation with some cooking appliances and cookware."
+  },
+  {
+   "t": "(Bắt đầu từ ngày 2 tháng 8, Borcelle sẽ tạm thời đóng cửa để cải tạo toàn diện với một số thiết bị nấu ăn và dụng cụ nấu ăn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nboth\nB.\nneither\nC.\nevery\nD.\nother",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. both: cả hai"
+  },
+  {
+   "t": "B. neither: cả hai đều không (chỉ dùng trong câu khẳng định)"
+  },
+  {
+   "t": "C. every: mỗi (đi với danh từ số ít)"
+  },
+  {
+   "t": "D. other: khác (đi với danh từ số nhiều)"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Our restaurant expects to provide customers with a whole new look in both dishes and decorations."
+  },
+  {
+   "t": "(Nhà hàng của chúng tôi mong muốn mang đến cho khách hàng một cái nhìn hoàn toàn mới trong cả  món ăn và trang trí.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\npatient\nB.\npatiently\nC.\npatients\nD.\npatience",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. patient /ˈpeɪʃənt/ (adj): kiên nhẫn"
+  },
+  {
+   "t": "B. patiently /ˈpeɪʃəntli/ (adv): một cách kiên nhẫn"
+  },
+  {
+   "t": "C. patients /ˈpeɪʃənts/ (n): bệnh nhân"
+  },
+  {
+   "t": "D. patience /ˈpeɪʃəns/ (n): sự kiên nhẫn"
+  },
+  {
+   "t": "=> Chọn D vì ta cần một danh từ đứng sau tính từ sở hữu \"your\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Thank you for your patience."
+  },
+  {
+   "t": "(Cảm ơn vì sự kiên nhẫn của bạn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 39: Important annoucement"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

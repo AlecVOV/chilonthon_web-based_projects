@@ -1,0 +1,215 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706227,
+ "lesson_name": "Exercise 57: Animal adventure park",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706218,
+ "panel_name": "Exercise 56-60",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706227",
+ "captured_at": "2026-12-08T09:17:36.258Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "ANIMAL ADVENTURE PARK"
+  },
+  {
+   "t": "Discover wildlife up close! A thrilling experience for families and friends. Learn about different animals and (1) _____ to protect them in their natural habitat. Visitors (2) _____ purchase tickets online (3) _____ to avoid waiting in line at the entrance. 123 Wildlife Avenue Open daily from 9 a.m. to 5 p.m."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Discover wildlife up close! A thrilling experience for families and friends. Learn about different animals and how to protect them in their natural habitat. Visitors should purchase tickets online in order to avoid waiting in line at the entrance. 123 Wildlife Avenue Open daily from 9 a.m. to 5 p.m. => Tạm dịch: Khám phá thế giới động vật thật gần gũi! Một trải nghiệm thú vị dành cho gia đình và bạn bè. Tìm hiểu về các loài động vật khác nhau và cách bảo vệ chúng trong môi trường sống tự nhiên. Khách tham quan nên mua vé trực tuyến để tránh phải xếp hàng chờ đợi ở cổng vào. 123 Wildlife Avenue Mở cửa hàng ngày từ 9 giờ sáng đến 5 giờ chiều."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwhy\nB.\nwhere\nC.\nwhen\nD.\nhow",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. why: tại sao (đi theo sau cụm \"reason why\")"
+  },
+  {
+   "t": "B. where: nơi mà (thay cho trạng ngữ chỉ nơi chốn)"
+  },
+  {
+   "t": "C. when: khi mà (thay cho trạng ngữ chỉ thời gian)"
+  },
+  {
+   "t": "D. how: như thế nào"
+  },
+  {
+   "t": "=> Chọn D vì có cụm từ:"
+  },
+  {
+   "t": "how to + Vo: cách làm gì đó"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Learn about different animals and how to protect them in their natural habitat."
+  },
+  {
+   "t": "(Tìm hiểu về các loài động vật khác nhau và cách bảo vệ chúng trong môi trường sống tự nhiên của chúng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nhave to\nB.\ncould\nC.\nshould\nD.\nmight",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. have to: phải"
+  },
+  {
+   "t": "B. could: có thể"
+  },
+  {
+   "t": "C. should: nên"
+  },
+  {
+   "t": "D. might: có thể (nghĩa nhẹ hơn \"could, can\")"
+  },
+  {
+   "t": "=> Chọn C vì câu này mang ý khuyên"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Visitors should purchase tickets online in order to avoid waiting in line at the entrance."
+  },
+  {
+   "t": "(Du khách nên mua vé trực tuyến để tránh phải chờ đợi trong hàng tại cổng vào.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nso\nB.\nin order\nC.\nfor\nD.\nfront",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- so as to + Vo = in order to + Vo: để làm gì"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Visitors should purchase tickets online in order to avoid waiting in line at the entrance."
+  },
+  {
+   "t": "(Du khách nên mua vé trực tuyến để tránh phải xếp hàng chờ đợi tại cổng vào.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 57: Animal adventure park"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,291 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24121365,
+ "lesson_name": "[TOPIC 4-RTP] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24121283,
+ "group_name": "TOPIC 4: REMEMBERING THE PAST",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24121365",
+ "captured_at": "2026-12-08T11:17:47.803Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Circle the correct word under the picture."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\npagoda\nB.\npalace",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> pagoda /pəˈɡəʊ.də/ (n) chùa"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ncastle\nB.\nmausoleum",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> mausoleum /ˌmɔːzəˈliːəm/ (n) lăng mộ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nmonument\nB.\nrelic",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> monument /ˈmɑːnjumənt/ (n) tượng đài, đài tưởng niệm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nreligion\nB.\nregion",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> region /ˈriːdʒən/ (n) vùng"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nemperor\nB.\nhistorian",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> emperor /ˈempərər/ (n) vua, đế vương, hoàng đế"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nworship\nB.\nmaintain",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> worship /ˈwɜːrʃɪp/ (v) thờ cúng"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 4-RTP] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/6/7823d607-478c-424e-94c9-f3f2715f9264.jpg",
+   "visibleQ": [
+    1,
+    2
+   ],
+   "afterNode": 63
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/6/72208e14-e6e5-4ec0-aaaf-38c2054c8923.jpg",
+   "visibleQ": [
+    1,
+    2
+   ],
+   "afterNode": 63
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/6/1db250cd-0c8f-45b2-b3fc-2bd997f012d9.jpg",
+   "visibleQ": [
+    1,
+    2
+   ],
+   "afterNode": 63
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/6/841bf302-24b6-4e55-a80a-13fde3859f5c.jpg",
+   "visibleQ": [
+    1,
+    2
+   ],
+   "afterNode": 63
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/6/0857e177-11a6-4010-9483-8f0a9b1d0dec.jpg",
+   "visibleQ": [
+    1,
+    2
+   ],
+   "afterNode": 63
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/6/961bb84b-b838-4790-b765-ba4f0e66b74e.jpg",
+   "visibleQ": [
+    1,
+    2
+   ],
+   "afterNode": 63
+  }
+ ]
+}

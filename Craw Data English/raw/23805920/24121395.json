@@ -1,0 +1,395 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24121395,
+ "lesson_name": "[TOPIC 4-RTP] Exercise 8 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24121283,
+ "group_name": "TOPIC 4: REMEMBERING THE PAST",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24121395",
+ "captured_at": "2026-12-08T11:19:38.577Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 8. Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful paragraph/letter for the following questions."
+  },
+  {
+   "t": "1. a. It is now a popular tourist destination. b. The ancient citadel was built during the Ly dynasty. c. Many visitors come to learn about its history. d. In the past, it played an important role in protecting the capital from foreign enemies."
+  },
+  {
+   "t": "A.\nb – d – a – c\nB.\nb – a – d – c\nC.\nd – b – a – c\nD.\nb – d – c – a",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184072]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Trình tự đúng của đoạn văn:"
+  },
+  {
+   "t": "Câu (b): The ancient citadel was built during the Ly dynasty. (Tòa thành cổ được xây dựng dưới triều đại nhà Lý)."
+  },
+  {
+   "t": "-> Đây là câu chủ đề, đóng vai trò giới thiệu đối tượng chính của cả đoạn văn."
+  },
+  {
+   "t": "Câu (d): In the past, it played an important role in protecting the capital from foreign enemies. (Trong quá khứ, nó đóng một vai trò quan trọng trong việc bảo vệ kinh thành khỏi ngoại xâm)."
+  },
+  {
+   "t": "-> Câu bổ sung thông tin về lịch sử quá khứ của tòa thành ngay sau khi nó được xây dựng. (ta thấy có đại từ \"it\" thay thế cho \"The ancient citadel\")"
+  },
+  {
+   "t": "Câu (a): It is now a popular tourist destination. (Giờ đây, nó là một địa điểm du lịch nổi tiếng)."
+  },
+  {
+   "t": "-> Câu này sử dụng trạng từ \"now\" để tạo thế đối lập và chuyển giao mốc thời gian từ \"quá khứ\" (ở câu d trước đó) sang \"hiện tại\"."
+  },
+  {
+   "t": "Câu c: Many visitors come to learn about its history. (Nhiều du khách đến đây để tìm hiểu về lịch sử của nó)."
+  },
+  {
+   "t": "-> Câu này đưa ra kết quả hoặc hành động cụ thể để làm rõ hơn cho ý \"địa điểm du lịch nổi tiếng\" ở câu a (giải thích tại sao nơi này thu hút khách)."
+  },
+  {
+   "t": "=> b – d – a – c"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. a. Minh: Yes, I visited the temple last weekend. b. Hoa: Really? What did you think about it? c. Hoa: Have you ever visited that ancient temple? d. Minh: It was magnificent and very peaceful."
+  },
+  {
+   "t": "A.\na – b – c – d\nB.\na – c – b – d\nC.\nc – b – a – d\nD.\nc – a – b – d",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184073]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Trình tự đúng của đoạn văn:"
+  },
+  {
+   "t": "Câu (c): Hoa: Have you ever visited that ancient temple? (Bạn đã từng ghé thăm ngôi đền cổ đó chưa?)."
+  },
+  {
+   "t": "-> Câu bắt đầu cuộc hội thoại, sử dụng câu hỏi đuôi/câu hỏi mở dạng \"Have you ever...?\" để mở ra chủ đề."
+  },
+  {
+   "t": "Câu (a): Minh: Yes, I visited the temple last weekend. (Rồi, mình đã đến ngôi đền đó vào cuối tuần trước)."
+  },
+  {
+   "t": "-> Câu trả lời cho câu c."
+  },
+  {
+   "t": "Câu (b): Hoa: Really? What did you think about it? (Thật sao? Bạn nghĩ thế nào về nó?)."
+  },
+  {
+   "t": "-> Câu hỏi tiếp theo của Hoa nhằm hỏi về cảm nhận của Minh (ta thấy đại từ \"it\" thay thế cho \"the temple\")"
+  },
+  {
+   "t": "Câu (d): Minh: It was magnificent and very peaceful. (Nó rất tráng lệ và yên bình)."
+  },
+  {
+   "t": "-> Câu trả lời của Minh cho câu b."
+  },
+  {
+   "t": "=> c – a – b – d"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Dear Kevin a. Last weekend, I had a chance to visit an ancient temple in my hometown. b. Overall, I learned a lot about its history and cultural significance. c. The temple, which was built several centuries ago, is considered a national relic. d. It was a wonderful experience, and I was really impressed by its magnificent architecture. e. Moreover, local people still come there regularly to pray and maintain traditional practices. Can you tell me about a cultural heritage at your place? Best, Linda"
+  },
+  {
+   "t": "A.\na – c – d – e – b\nB.\na – b – c – e – d\nC.\nc – a – d – e – b\nD.\na – c – e – b – d",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184074]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Trình tự đúng của đoạn văn:"
+  },
+  {
+   "t": "Câu (a): Last weekend, I had a chance to visit an ancient temple in my hometown. (Cuối tuần trước, tớ có cơ hội đi thăm một ngôi đền cổ ở quê nhà của tớ)."
+  },
+  {
+   "t": "-> Dẫn dắt và giới thiệu sự kiện chính mà người viết muốn kể trong bức thư."
+  },
+  {
+   "t": "Câu (c): The temple, which was built several centuries ago, is considered a national relic. (Ngôi đền này, cái mà được xây dựng cách đây vài thế kỷ, được coi là một di tích quốc gia)."
+  },
+  {
+   "t": "-> Câu này sử dụng danh từ xác định \"The temple\" để tiếp nối và cung cấp thông tin chi tiết hơn về mặt lịch sử cho ngôi đền vừa xuất hiện ở câu a."
+  },
+  {
+   "t": "Câu (d): It was a wonderful experience, and I was really impressed by its magnificent architecture. (Đó là một trải nghiệm tuyệt vời, và tớ thực sự ấn tượng bởi kiến trúc tráng lệ của nó)."
+  },
+  {
+   "t": "-> Đưa ra cảm xúc, đánh giá của bản thân về kiến trúc của ngôi đền."
+  },
+  {
+   "t": "Câu (e): Moreover, local people still come there regularly to pray and maintain traditional practices. (Hơn thế nữa, người dân địa phương vẫn đến đây thường xuyên để cầu nguyện và duy trì các phong tục truyền thống)."
+  },
+  {
+   "t": "-> Câu này bổ sung thêm một giá trị thực tế khác của ngôi đền ở thời điểm hiện tại (có liên từ Moreover)"
+  },
+  {
+   "t": "Câu (b): Overall, I learned a lot about its history and cultural significance. (Nhìn chung, tớ đã học được rất nhiều về lịch sử và ý nghĩa văn hóa của nó)."
+  },
+  {
+   "t": "-> Câu này có liên từ \"Overall\" (Nhìn chung) để tóm lại nội dung bức thư."
+  },
+  {
+   "t": "=> a – c – d – e – b"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. a. It can be banh xeo, banh mi, banh cuon, which reflect this diversity. b. For example, each region has its own traditional dishes. c. Vietnamese culture is rich and diverse. d. These dishes often use simple ingredients, so they are easy to prepare. e. They are passed down through generations. f. Therefore, food plays an important role in cultural identity."
+  },
+  {
+   "t": "A.\nc – e  – f – a – d – b\nB.\nc – f – b – a – d – e\nC.\nc – f – a – b – d – e\nD.\nc – e – a – f – d – b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184075]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Trình tự đúng của đoạn văn:"
+  },
+  {
+   "t": "Câu (c): Vietnamese culture is rich and diverse. (Văn hóa Việt Nam rất phong phú và đa dạng)."
+  },
+  {
+   "t": "-> Câu chủ đề giới thiệu về tính \"phong phú và đa dạng\" của cả nền văn hóa."
+  },
+  {
+   "t": "Câu (f): Therefore, food plays an important role in cultural identity. (Do đó, ẩm thực đóng một vai trò quan trọng trong bản sắc văn hóa)."
+  },
+  {
+   "t": "-> Sử dụng từ nối chỉ kết quả \"Therefore\" để thu hẹp phạm vi sang khía cạnh \"ẩm thực\"."
+  },
+  {
+   "t": "Câu (b): For example, each region has its own traditional dishes. (Ví dụ, mỗi vùng miền đều có những món ăn truyền thống riêng)."
+  },
+  {
+   "t": "-> Sử dụng từ nối \"For example\" để làm rõ cho luận điểm ẩm thực phản ánh sự đa dạng vùng miền."
+  },
+  {
+   "t": "Câu (a): It can be banh xeo, banh mi, banh cuon, which reflect this diversity. (Đó có thể là bánh xèo, bánh mì, bánh cuốn, những món phản ánh sự đa dạng này)."
+  },
+  {
+   "t": "-> Câu này đưa ra các món ăn cụ thể (bánh xèo, bánh mì...) làm minh chứng trực tiếp cho \"traditional dishes\" ở câu b."
+  },
+  {
+   "t": "Câu (d): These dishes often use simple ingredients, so they are easy to prepare. (Những món ăn này thường sử dụng các nguyên liệu đơn giản, vì vậy chúng rất dễ chế biến)."
+  },
+  {
+   "t": "-> Cụm từ \"These dishes\" dùng để thay thế và miêu tả đặc điểm đặc trưng cho nhóm các món ăn vừa được liệt kê ở câu a."
+  },
+  {
+   "t": "Câu (e): They are passed down through generations. (Chúng được truyền lại qua nhiều thế hệ)."
+  },
+  {
+   "t": "-> Đại từ \"They\" bổ nghĩa cho các món ăn, hoàn thiện đoạn văn bằng cách nhấn mạnh tính truyền thống lâu đời của chúng."
+  },
+  {
+   "t": "=> c – f – b – a – d – e"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. a. As a result, some traditions have disappeared. b. However, efforts are being made to preserve them. c. In modern society, many traditional customs are no longer practiced. d. These efforts include festivals and educational programs. e. Cultural heritage plays an important role in national identity. f. We hope they will help keep traditions alive for future generations."
+  },
+  {
+   "t": "A.\ne – c – b – a – d – f\nB.\nc – e – a – f – d – b\nC.\ne – c – a – b – d – f\nD.\nc – a – e – f – d – b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184076]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Trình tự đúng của đoạn văn:"
+  },
+  {
+   "t": "Câu (e): Cultural heritage plays an important role in national identity. (Di sản văn hóa đóng một vai trò quan trọng trong bản sắc dân tộc)."
+  },
+  {
+   "t": "-> Câu chủ đề khẳng định tầm quan trọng và giá trị to lớn của di sản văn hóa."
+  },
+  {
+   "t": "Câu (c): In modern society, many traditional customs are no longer practiced. (Trong xã hội hiện đại, nhiều phong tục truyền thống không còn được thực hành nữa)."
+  },
+  {
+   "t": "-> Đưa ra thực trạng ở hiện tại."
+  },
+  {
+   "t": "Câu (a): As a result, some traditions have disappeared. (Kết quả là, một số truyền thống đã biến mất)."
+  },
+  {
+   "t": "-> Cụm từ nối \"As a result\" chỉ ra hệ quả tiêu cực trực tiếp từ thực trạng được đề cập trước đó ở câu c."
+  },
+  {
+   "t": "Câu (b): However, efforts are being made to preserve them. (Tuy nhiên, các nỗ lực đang được thực hiện để bảo tồn chúng)."
+  },
+  {
+   "t": "-> Từ nối tương phản \"However\" chuyển hướng đoạn văn từ thực trạng tiêu cực sang các giải pháp tích cực. (ta thấy đại từ \"them\" thay thế cho \"traditions\")"
+  },
+  {
+   "t": "Câu (d): These efforts include festivals and educational programs. (Những nỗ lực này bao gồm các lễ hội và chương trình giáo dục)."
+  },
+  {
+   "t": "-> Cụm từ \"These efforts\" lặp lại và làm rõ nghĩa cho từ \"efforts\" ở câu b bằng cách liệt kê các hành động cụ thể."
+  },
+  {
+   "t": "Câu (f): We hope they will help keep traditions alive for future generations. (Chúng tôi hy vọng chúng sẽ giúp giữ cho các truyền thống sống mãi cho các thế hệ tương lai)."
+  },
+  {
+   "t": "-> Câu kết đoạn bày tỏ kỳ vọng, mục đích trong tương lai của các giải pháp."
+  },
+  {
+   "t": "=> e – c – a – b – d – f"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 4-RTP] Exercise 8 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

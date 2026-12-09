@@ -1,0 +1,770 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24115895,
+ "lesson_name": "[CD5-Mục III. Các trường hợp phối thì cơ bản] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114391,
+ "group_name": "CHUYÊN ĐỀ 5: THÌ VÀ SỰ PHỐI THÌ (TENSES AND SEQUENCE OF TENSES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24115895",
+ "captured_at": "2026-12-08T11:23:08.690Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 15,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Circle the letter A, B, C or D to indicate the sentence that is closest in meaning to the original sentence in each of the following questions."
+  },
+  {
+   "t": "1. I last saw my uncle two years ago."
+  },
+  {
+   "t": "A.\nI haven't seen my uncle for two years.\nB.\nI didn't see my uncle for two years.\nC.\nI have seen my uncle for two years.\nD.\nThe last time I have seen my uncle was two years ago.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1186923]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + last + Quá khứ đơn + thời gian + ago"
+  },
+  {
+   "t": "↔ S + Hiện tại hoàn thành (phủ định) + for + thời gian"
+  },
+  {
+   "t": "-> I haven't seen my uncle for two years."
+  },
+  {
+   "t": "Tạm dịch: Tôi đã không gặp chú mình được 2 năm rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. She started working as a secretary in 2020."
+  },
+  {
+   "t": "A.\nShe has worked as a secretary since 2020.\nB.\nShe is working as a secretary since 2020.\nC.\nShe worked as a secretary for 2020.\nD.\nShe has started working as a secretary since 2020.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1186924]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + began/started + V-ing + thời gian + ago"
+  },
+  {
+   "t": "↔ S + have/has + P2 + for + thời gian"
+  },
+  {
+   "t": "-> She has worked as a secretary since 2020."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã làm thư ký từ năm 2020."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. It’s three years since he last played football."
+  },
+  {
+   "t": "A.\nHe didn't play football since three years.\nB.\nHe has played football for three years.\nC.\nThe last time he plays football was three years ago.\nD.\nHe hasn't played football for three years.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1186925]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "It’s / It has been + thời gian + since + S + last + Quá khứ đơn"
+  },
+  {
+   "t": "↔ S + Hiện tại hoàn thành (phủ định) + for + thời gian"
+  },
+  {
+   "t": "-> He hasn't played football for three years."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy đã không chơi bóng đá được 3 năm rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. When did you start learning English?"
+  },
+  {
+   "t": "A.\nHow long did you start learning English?\nB.\nHow long have you learned English?\nC.\nHow long since you learned English?\nD.\nHow long have you started learning English?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1186926]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "When did + S + V-inf?"
+  },
+  {
+   "t": "↔ How long have/has + S + P2?"
+  },
+  {
+   "t": "-> How long have you learned English?"
+  },
+  {
+   "t": "Tạm dịch: Bạn đã học tiếng Anh được bao lâu rồi?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. I haven't been to a concert for over a year."
+  },
+  {
+   "t": "A.\nIt is over a year when I last went to a concert.\nB.\nI last went to a concert was over a year ago.\nC.\nThe last time I went to a concert was over a year ago.\nD.\nI have been to a concert a year ago.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1186927]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + Hiện tại hoàn thành (phủ định) + for + thời gian"
+  },
+  {
+   "t": "↔ The last time + S + Quá khứ đơn + was + thời gian + ago"
+  },
+  {
+   "t": "-> The last time I went to a concert was over a year ago."
+  },
+  {
+   "t": "Tạm dịch: Lần cuối cùng tôi đi xem ca nhạc là cách đây hơn một năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. This is the first time I have ever eaten such delicious food."
+  },
+  {
+   "t": "A.\nI have never eaten such delicious food before.\nB.\nI ate such delicious food for the first time.\nC.\nI have ever eaten such delicious food before.\nD.\nI never eat such delicious food before.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1186928]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "This is the first time + S + Hiện tại hoàn thành (khẳng định)"
+  },
+  {
+   "t": "↔ S + have/has + never + P2 + before"
+  },
+  {
+   "t": "-> I have never eaten such delicious food before."
+  },
+  {
+   "t": "Tạm dịch: Trước đây tôi chưa bao giờ ăn món ăn nào ngon như thế này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. We haven't met each other since we left school."
+  },
+  {
+   "t": "A.\nWe didn't meet each other since we left school.\nB.\nWe last met each other since we left school.\nC.\nWe have met each other when we left school.\nD.\nThe last time we met was when we left school.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1186929]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "Hiện tại hoàn thành + since + Quá khứ đơn"
+  },
+  {
+   "t": "↔ The last time + S + Quá khứ đơn + was when + S + Quá khứ đơn"
+  },
+  {
+   "t": "-> The last time we met was when we left school."
+  },
+  {
+   "t": "Tạm dịch: Lần cuối cùng chúng tôi gặp nhau là khi chúng tôi rời trường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. She began to live in this city five years ago."
+  },
+  {
+   "t": "A.\nShe lives in this city since five years.\nB.\nShe has lived in this city for five years.\nC.\nShe has begun living in this city for five years.\nD.\nIt is five years since she has lived in this city.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1186930]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + began/started + V-ing + thời gian + ago"
+  },
+  {
+   "t": "↔ S + have/has + P2 + for + thời gian"
+  },
+  {
+   "t": "-> She has lived in this city for five years."
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã sống ở thành phố này được 5 năm rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. The last time it rained was a month ago."
+  },
+  {
+   "t": "A.\nIt hasn't rained for a month.\nB.\nIt has rained for a month.\nC.\nIt didn't rain since a month.\nD.\nIt is a month since it rained.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1186931]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "The last time + S + Quá khứ đơn + was + thời gian + ago"
+  },
+  {
+   "t": "↔ S + Hiện tại hoàn thành (phủ định) + for + thời gian"
+  },
+  {
+   "t": "-> It hasn't rained for a month."
+  },
+  {
+   "t": "Tạm dịch: Trời đã không mưa được một tháng rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. I haven't heard from him for ages."
+  },
+  {
+   "t": "A.\nIt's ages since I last heard from him.\nB.\nThe last time I heard from him is ages ago.\nC.\nI didn't hear from him for ages.\nD.\nI have heard from him ages ago.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1186932]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + Hiện tại hoàn thành (phủ định) + for + thời gian"
+  },
+  {
+   "t": "↔ It’s / It has been + thời gian + since + S + last + Quá khứ đơn"
+  },
+  {
+   "t": "-> It's ages since I last heard from him."
+  },
+  {
+   "t": "Tạm dịch: Đã lâu lắm rồi kể từ lần cuối tôi nghe tin từ anh ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. My father stopped smoking two years ago."
+  },
+  {
+   "t": "A.\nMy father didn't smoke since two years.\nB.\nMy father has stopped smoking for two years.\nC.\nMy father hasn't smoked for two years.\nD.\nIt is two years since my father smokes.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1186933]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + stopped + V-ing + khoảng thời gian + ago"
+  },
+  {
+   "t": "↔ S + Hiện tại hoàn thành (phủ định) + for + thời gian"
+  },
+  {
+   "t": "-> My father hasn't smoked for two years."
+  },
+  {
+   "t": "Tạm dịch: Bố tôi đã không hút thuốc được 2 năm rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. We last had a family reunion at Christmas."
+  },
+  {
+   "t": "A.\nThe last time we have a family reunion was Christmas.\nB.\nWe didn't have a family reunion for Christmas.\nC.\nWe have had a family reunion since Christmas.\nD.\nWe haven't had a family reunion since Christmas.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1186934]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + last + V2/V-ed + at + mốc thời gian"
+  },
+  {
+   "t": "↔ S + has/have + not + V3/V-ed + since + mốc thời gian"
+  },
+  {
+   "t": "-> We haven't had a family reunion since Christmas."
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã không họp mặt gia đình kể từ dịp Giáng sinh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. How long is it since you last visited your grandparents?"
+  },
+  {
+   "t": "A.\nWhen did you last visit your grandparents?\nB.\nHow long have you visited your grandparents?\nC.\nWhen have you last visited your grandparents?\nD.\nHow long did you visit your grandparents?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1186935]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "How long is it + since + S + last + V2/V-ed?"
+  },
+  {
+   "t": "↔ When + did + S + last + V-inf?"
+  },
+  {
+   "t": "-> When did you last visit your grandparents?"
+  },
+  {
+   "t": "Tạm dịch: Lần cuối cùng bạn đến thăm ông bà là khi nào?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. I haven't seen this movie before."
+  },
+  {
+   "t": "A.\nThis is the first time I saw this movie.\nB.\nI ever saw this movie before.\nC.\nThis is the first time I have seen this movie.\nD.\nIt is the first time I have never seen this movie.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1186936]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + has/have + not + V3/V-ed + S + before"
+  },
+  {
+   "t": "↔ This is the first time + S + have/has + V3/V-ed"
+  },
+  {
+   "t": "-> This is the first time I have seen this movie."
+  },
+  {
+   "t": "Tạm dịch: Đây là lần đầu tiên tôi xem bộ phim này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. He has been a member of the club for six months."
+  },
+  {
+   "t": "A.\nHe joined the club six months ago.\nB.\nHe has joined the club for six months.\nC.\nHe became a member of the club since six months.\nD.\nIt is six months since he has been a member.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1186937]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc áp dụng: Kết hợp và chuyển đổi giữa thì quá khứ đơn và thì hiện tại hoàn thành."
+  },
+  {
+   "t": "S + Hiện tại hoàn thành + for + thời gian"
+  },
+  {
+   "t": "↔ S + Quá khứ đơn + thời gian + ago"
+  },
+  {
+   "t": "-> He joined the club six months ago."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy đã tham gia câu lạc bộ từ 6 tháng trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD5-Mục III. Các trường hợp phối thì cơ bản] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. D",
+   "r": "button"
+  },
+  {
+   "t": "8. B",
+   "r": "button"
+  },
+  {
+   "t": "9. A",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. D",
+   "r": "button"
+  },
+  {
+   "t": "13. A",
+   "r": "button"
+  },
+  {
+   "t": "14. C",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

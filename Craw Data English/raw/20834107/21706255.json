@@ -1,0 +1,280 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706255,
+ "lesson_name": "Exercise 64: The nutrition basics",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706245,
+ "panel_name": "Exercise 61-65",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706255",
+ "captured_at": "2026-12-08T09:19:07.590Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "THE NUTRITION BASICS"
+  },
+  {
+   "t": "1. Eating a balanced diet includes a variety of (1) __________, including vitamins and minerals, which are essential for good health. 2. It’s important to choose (2) __________ sources of protein, such as fish, nuts, and beans. 3. Make sure to limit your intake of (3) __________ foods, as they can lead to health problems over time. 4. Staying (4) __________ by drinking enough water throughout the day is crucial for overall wellness."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: THE NUTRITION BASICS 1. Eating a balanced diet includes a variety of nutrients, including vitamins and minerals, which are essential for good health. 2. It’s important to choose lean sources of protein, such as fish, nuts, and beans. 3. Make sure to limit your intake of junk foods, as they can lead to health problems over time. 4. Staying hydrated by drinking enough water throughout the day is crucial for overall wellness. => Tạm dịch: CÁC KIẾN THỨC CƠ BẢN VỀ DƯỠNG CHẤT 1. Ăn một chế độ ăn cân bằng bao gồm nhiều loại dưỡng chất, trong đó có vitamin và khoáng chất, rất quan trọng cho sức khỏe tốt. 2. Điều quan trọng là chọn những nguồn protein ít béo, như cá, các loại hạt và đậu. 3. Hãy hạn chế việc tiêu thụ đồ ăn vặt, vì chúng có thể dẫn đến các vấn đề sức khỏe theo thời gian. 4. Việc duy trì đủ nước bằng cách uống đủ nước suốt cả ngày là rất quan trọng đối với sức khỏe tổng thể."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nfats\nB.\nnutrients\nC.\nsnacks\nD.\ndesserts",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. fats /fæts/ (n): chất béo"
+  },
+  {
+   "t": "B. nutrients /ˈnjuːtrɪənts/ (n) dưỡng chất"
+  },
+  {
+   "t": "C. snacks /snæks/ (n) đồ ăn nhẹ"
+  },
+  {
+   "t": "D. desserts /dɪˈzɜːts/ (n) món tráng miệng"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Eating a balanced diet includes a variety of nutrients, including vitamins and minerals, which are essential for good health."
+  },
+  {
+   "t": "(Ăn một chế độ ăn cân bằng bao gồm nhiều loại dưỡng chất, trong đó có vitamin và khoáng chất, rất quan trọng cho sức khỏe tốt.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nprocessed\nB.\nsugary\nC.\nlean\nD.\nfatty",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. processed /ˈprəʊsɛst/ (adj): chế biến sẵn"
+  },
+  {
+   "t": "B. sugary /ˈʃʊɡəri/ (adj): ngọt, có đường"
+  },
+  {
+   "t": "C. lean /liːn/ (adj): ít béo, gầy"
+  },
+  {
+   "t": "D. fatty /ˈfæti/ (adj): mỡ, béo"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "It’s important to choose lean sources of protein, such as fish, nuts, and beans."
+  },
+  {
+   "t": "(Điều quan trọng là chọn những nguồn protein ít béo, như cá, các loại hạt và đậu.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nwhole\nB.\nfast\nC.\nlow-calorie\nD.\njunk",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. whole /həʊl/ (adj): nguyên chất, nguyên vẹn"
+  },
+  {
+   "t": "B. fast /fæst/ (adj): nhanh, đồ ăn nhanh"
+  },
+  {
+   "t": "C. low-calorie /loʊ ˈkæləri/ (adj): Ít calo"
+  },
+  {
+   "t": "D. junk /dʒʌŋk/ (n): đồ ăn vặt, không lành mạnh"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Make sure to limit your intake of junk foods, as they can lead to health problems over time."
+  },
+  {
+   "t": "(Hãy hạn chế việc tiêu thụ đồ ăn vặt, vì chúng có thể dẫn đến các vấn đề sức khỏe theo thời gian.)"
+  },
+  {
+   "t": "Note: không chọn \"fast food\" vì là danh từ không đếm được  nên không có dạng số nhiều."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nhydrated\nB.\ntired\nC.\nsleepy\nD.\nfull",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. hydrated /ˈhaɪˌdreɪtɪd/ (adj): đủ nước"
+  },
+  {
+   "t": "B. tired /ˈtaɪərd/ (adj): mệt mỏi"
+  },
+  {
+   "t": "C. sleepy /ˈsliːpi/ (adj): buồn ngủ"
+  },
+  {
+   "t": "D. full /fʊl/ (adj): no, đầy"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Staying hydrated by drinking enough water throughout the day is crucial for overall wellness."
+  },
+  {
+   "t": "(Việc duy trì đủ nước bằng cách uống đủ nước suốt cả ngày là rất quan trọng đối với sức khỏe tổng thể.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 64: The nutrition basics"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

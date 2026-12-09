@@ -1,0 +1,518 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113580,
+ "lesson_name": "[CD2-Mục II. Các loại câu trong Tiếng Anh] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094992,
+ "group_name": "CHUYÊN ĐỀ 2: MỆNH ĐỀ, CÂU & ĐẠI TỪ (CLAUSES, SENTENCES & PRONOUNS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113580",
+ "captured_at": "2026-12-08T10:59:43.564Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Underline parts of the following sentences and identify whether they are simple, compound or complex sentences."
+  },
+  {
+   "t": "1. Katie helped his brother with his chores so he paid her $5."
+  },
+  {
+   "t": "Câu ghép"
+  },
+  {
+   "t": "Đáp án Câu ghép"
+  },
+  {
+   "t": "ID [571913]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu Katie (S) helped (V) his brother (O) with his chores (A) so he (S) paid (V) her (O) $5 (O).  => Câu ghép (Compound sentence): gồm 2 mệnh đề độc lập nối với nhau bới liên từ kết hợp \"so\".  Tạm dịch: Katie đã giúp anh trai mình làm việc nhà nên anh đã trả cho cô 5 đô la."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. We play video games on the couch after school."
+  },
+  {
+   "t": "Simple sentence"
+  },
+  {
+   "t": "Đáp án Simple sentence"
+  },
+  {
+   "t": "ID [571914]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu We (S) play (V) video games (O) on the couch (A) after school (A). => Câu đơn (Simple sentence) Tạm dịch: Chúng tôi chơi video game trên ghế sofa sau giờ học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. If people plant more trees, the Earth will be greener."
+  },
+  {
+   "t": "Complex sentence"
+  },
+  {
+   "t": "Đáp án Complex sentence"
+  },
+  {
+   "t": "ID [571915]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu If people (S) plant (V) more trees (O), the Earth (S) will be (V) greener (C). => Câu phức (Complex sentence): gồm 1 mệnh đề chính \"the Earth will be greener\" và 1 mệnh đề phụ thuộc \"If people plant more trees\" Tạm dịch: Nếu mọi người trồng nhiều cây hơn, Trái đất sẽ xanh hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. I went to the store but at that time, the line was very long."
+  },
+  {
+   "t": "Câu ghép"
+  },
+  {
+   "t": "Đáp án Câu ghép"
+  },
+  {
+   "t": "ID [571916]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu I (S) went (V) to the store (A) but at that time (A), the line (S) was (V) very long (C). => Câu ghép (Compound sentence): gồm 2 mệnh đề độc lập nối với nhau bởi liên từ kết hợp \"but\". Tạm dịch: Tôi đã đi đến cửa hàng nhưng lúc đó, hàng người rất dài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The water is cold but he decides to take a shower."
+  },
+  {
+   "t": "Câu ghép"
+  },
+  {
+   "t": "Đáp án Câu ghép"
+  },
+  {
+   "t": "ID [571917]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu The water (S) is (V) cold (C) but he (S) decides (V) to take a shower (O). => Câu ghép (Compound sentence): gồm 2 mệnh đề độc lập nối với nhau bởi liên từ kết hợp \"but\". Tạm dịch: Nước thì lạnh nhưng anh ấy quyết định tắm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. I couldn’t call you because my phone ran out of battery."
+  },
+  {
+   "t": "Câu phức"
+  },
+  {
+   "t": "Đáp án Câu phức"
+  },
+  {
+   "t": "ID [571918]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu I (S) couldn’t call (V) you (O) because my phone (S) ran out of (V) battery (O). => Câu phức (Complex sentence): gồm mệnh đề chính là \"I couldn’t call you\" và mệnh đề phụ là \"because my phone ran out of battery\". Tạm dịch: Tôi đã không thể gọi cho bạn vì điện thoại tôi đã hết pin."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. She takes off the shoes and turns on the fan."
+  },
+  {
+   "t": "Simple sentence"
+  },
+  {
+   "t": "Đáp án Simple sentence"
+  },
+  {
+   "t": "ID [571919]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu She (S) takes off (V) the shoes (O) and turns on (V) the fan (O).  => Câu đơn (Simple sentence): chỉ có 1 chủ ngữ \"she\" và 2 động từ nối với nhau bởi \"and\".  Tạm dịch: Cô ấy cởi giày và bật quạt lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. I spilled the water on the table."
+  },
+  {
+   "t": "Simple sentence"
+  },
+  {
+   "t": "Đáp án Simple sentence"
+  },
+  {
+   "t": "ID [571920]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu I (S) spilled (V) the water (O) on the table (A). => Câu đơn (Simple sentence) Tạm dịch: Tôi đã làm đổ nước lên bàn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Many people cut down forests, while the government tries to protect trees."
+  },
+  {
+   "t": "Complex sentence"
+  },
+  {
+   "t": "Đáp án Complex sentence"
+  },
+  {
+   "t": "ID [571921]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu Many people (S) cut down (V) forests (O), while the government (S) tries (V) to protect trees (O). => Câu phức (Complex sentence): gồm một mệnh đề chính \"Many people cut down forests\" và mệnh đề phụ \"while the government tries to protect trees\". Tạm dịch: Nhiều người chặt phá rừng, trong khi chính phủ cố gắng bảo vệ cây cối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Children are creative and curious."
+  },
+  {
+   "t": "Câu đơn"
+  },
+  {
+   "t": "Đáp án Câu đơn"
+  },
+  {
+   "t": "ID [571922]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu Children (S) are (V) creative and curious (C). => Câu đơn (Simple sentence) Tạm dịch: Trẻ em thì sáng tạo và tò mò."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. Sarah enjoys swimming, but she prefers hiking in the mountains."
+  },
+  {
+   "t": "Câu ghép"
+  },
+  {
+   "t": "Đáp án Câu ghép"
+  },
+  {
+   "t": "ID [571923]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu Sarah (S) enjoys (V) swimming (O), but she (S) prefers (V) hiking (O) in the mountains (A). => Câu ghép (Compound sentence): gồm 2 mệnh đề nối với nhau bởi liên từ \"but\".  Tạm dịch: Sarah thích bơi lội, nhưng cô ấy thích đi bộ đường dài trên núi hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. The cat slept peacefully on the windowsill."
+  },
+  {
+   "t": "Câu đơn"
+  },
+  {
+   "t": "Đáp án Câu đơn"
+  },
+  {
+   "t": "ID [571924]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu The cat (S) slept (V) peacefully (A)  on the windowsill (A). => Câu đơn (Simple sentence) Tạm dịch: Con mèo ngủ yên bình trên bậu cửa sổ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. Although it was raining, John decided to go for a run."
+  },
+  {
+   "t": "Câu phức"
+  },
+  {
+   "t": "Đáp án Câu phức"
+  },
+  {
+   "t": "ID [571925]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu Although it (S)  was raining (V), John (S) decided (V) to go for a run (O). => Câu phức (Complex sentence): gồm một mệnh đề chính \"John decided to go for a run\" và một mệnh đề phụ \"Although it was raining\". Tạm dịch: Mặc dù trời đang mưa, John quyết định đi chạy bộ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. Maria went to the store to buy groceries."
+  },
+  {
+   "t": "Câu đơn"
+  },
+  {
+   "t": "Đáp án Câu đơn"
+  },
+  {
+   "t": "ID [571926]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu Maria (S) went (V) to the store (A) to buy groceries (A). => Câu đơn (Simple sentence) Tạm dịch: Maria đã đi đến cửa hàng để mua thực phẩm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. The dog barked loudly, and the neighbors complained."
+  },
+  {
+   "t": "Compound sentence"
+  },
+  {
+   "t": "Đáp án Compound sentence"
+  },
+  {
+   "t": "ID [571927]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề và câu The dog (S) barked (V) loudly (A), and the neighbors (S) complained (V). => Câu ghép (Compound sentence): gồm 2 mệnh đề độc lập nối với nhau bởi \"and\".  Tạm dịch: Con chó sủa lớn, và hàng xóm đã phàn nàn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD2-Mục II. Các loại câu trong Tiếng Anh] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 Câu ghép",
+   "r": "button"
+  },
+  {
+   "t": "2 Simple sen...",
+   "r": "button"
+  },
+  {
+   "t": "3 Complex se...",
+   "r": "button"
+  },
+  {
+   "t": "4 Câu ghép",
+   "r": "button"
+  },
+  {
+   "t": "5 Câu ghép",
+   "r": "button"
+  },
+  {
+   "t": "6 Câu phức",
+   "r": "button"
+  },
+  {
+   "t": "7 Simple sen...",
+   "r": "button"
+  },
+  {
+   "t": "8 Simple sen...",
+   "r": "button"
+  },
+  {
+   "t": "9 Complex se...",
+   "r": "button"
+  },
+  {
+   "t": "10 Câu đơn",
+   "r": "button"
+  },
+  {
+   "t": "11 Câu ghép",
+   "r": "button"
+  },
+  {
+   "t": "12 Câu đơn",
+   "r": "button"
+  },
+  {
+   "t": "13 Câu phức",
+   "r": "button"
+  },
+  {
+   "t": "14 Câu đơn",
+   "r": "button"
+  },
+  {
+   "t": "15 Compound s...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

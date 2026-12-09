@@ -1,0 +1,851 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116987,
+ "lesson_name": "[CD15-CCTK] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114544,
+ "group_name": "CHUYÊN ĐỀ 15: CÁC CẤU TRÚC KHÁC (OTHER COMMON STRUCTURES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116987",
+ "captured_at": "2026-12-08T12:21:39.524Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 25,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Rewrite the sentences using the word in the bracket so that it has a similar meaning to the given ones."
+  },
+  {
+   "t": "1. Why don’t you play football after school this afternoon? → I suggest that ____________________________________________________."
+  },
+  {
+   "t": "I suggest that you play football after school this afternoon"
+  },
+  {
+   "t": "Đáp án I suggest that you play football after school this afternoon"
+  },
+  {
+   "t": "ID [572441]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ I suggest that you play football after school this afternoon. Giải thích: - Cấu trúc: suggest that + S + (should) + V-inf: gợi ý ai đó làm gì Tạm dịch: Tôi gợi ý rằng bạn nên chơi bóng đá sau giờ học chiều nay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. This house is convenient for Kevin to live in. → Kevin finds _____________________________________________________."
+  },
+  {
+   "t": "Kevin finds this house convenient to live in"
+  },
+  {
+   "t": "Đáp án Kevin finds this house convenient to live in"
+  },
+  {
+   "t": "ID [572442]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ Kevin finds this house convenient to live in. Giải thích: - Cấu trúc: Sb find sth + adj (+ to V): thấy cái gì như thế nào  Tạm dịch: Kevin thấy ngôi nhà này thuận tiện để sống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. My wife usually prepared the meal for me when I worked at the office. → My wife used ____________________________________________________."
+  },
+  {
+   "t": "My wife used to prepare the meal for me when I worked at the office"
+  },
+  {
+   "t": "Đáp án My wife used to prepare the meal for me when I worked at the office"
+  },
+  {
+   "t": "ID [572443]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ My wife used to prepare the meal for me when I worked at the office. Giải thích: - Cấu trúc: used to + V-inf: đã từng làm gì (thói quen trong quá khứ) Tạm dịch: Vợ tôi đã từng chuẩn bị bữa ăn cho tôi khi tôi làm việc tại văn phòng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. There’s no point giving her all your money. → It’s no good _____________________________________________________."
+  },
+  {
+   "t": "It’s no good giving her all your money"
+  },
+  {
+   "t": "Đáp án It’s no good giving her all your money"
+  },
+  {
+   "t": "ID [572444]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ It’s no good giving her all your money. Giải thích: - It + to be + no use/good + V-ing: Vô ích làm gì Tạm dịch: Việc cho cô ấy tất cả tiền của bạn là vô ích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. It took me five days to complete the ten chapters of the book. → I spent _________________________________________________________."
+  },
+  {
+   "t": "I spent five days completing the ten chapters of the book"
+  },
+  {
+   "t": "Đáp án I spent five days completing the ten chapters of the book"
+  },
+  {
+   "t": "ID [572445]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ I spent five days completing the ten chapters of the book. Giải thích: - Cấu trúc: It takes sb + time + to V-inf = spend + time + (on) + V-ing: tốn bao nhiêu thời gian của ai để làm gì/dành thời gian để làm gì Tạm dịch: Tôi đã dành năm ngày để hoàn thành mười chương của cuốn sách."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Let’s go to Nha Trang for our holiday this year. → Why ___________________________________________________________."
+  },
+  {
+   "t": "Why don’t we go to Nha Trang for our holiday this year?"
+  },
+  {
+   "t": "Đáp án Why don’t we go to Nha Trang for our holiday this year?"
+  },
+  {
+   "t": "ID [572446]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ Why don’t we go to Nha Trang for our holiday this year?-  Giải thích: - Cấu trúc: Let’s + V-inf = Why don’t we + V-inf? = What about/How about + V-ing: gợi ý làm gì  Tạm dịch: Tại sao chúng ta không đi Nha Trang cho kỳ nghỉ của mình năm nay?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. It took him five years to get accustomed to living in the country. (using USED) → He spent ________________________________________________________."
+  },
+  {
+   "t": "He spent five years getting used to living in the country"
+  },
+  {
+   "t": "Đáp án He spent five years getting used to living in the country"
+  },
+  {
+   "t": "ID [572447]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ He spent five years getting used to living in the country. Giải thích: - Cấu trúc: It takes sb + time + to V = spend + time + (on) + V-ing: tốn bao nhiêu thời gian của ai để làm gì/dành thời gian để làm gì Tạm dịch: Anh ấy đã mất năm năm để quen với việc sống ở nông thôn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. This house was very gorgeous! → How ___________________________________________________________!"
+  },
+  {
+   "t": "How gorgeous this house was!"
+  },
+  {
+   "t": "Đáp án How gorgeous this house was!"
+  },
+  {
+   "t": "ID [572448]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ How gorgeous this house was! Giải thích: - Cấu trúc câu cảm thán với \"How\": How + adj + S + V! Tạm dịch: Ngôi nhà này thật đẹp biết bao!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Rita would rather take some pills than have an injection. → Rita prefers _____________________________________________________."
+  },
+  {
+   "t": "Rita prefers taking some pills to having an injection"
+  },
+  {
+   "t": "Đáp án Rita prefers taking some pills to having an injection"
+  },
+  {
+   "t": "ID [572449]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ Rita prefers taking some pills to having an injection. Giải thích: - prefer doing sth to doing sth = would rather do sth than do sth: thích làm gì hơn làm gì Tạm dịch: Rita thích uống thuốc hơn là tiêm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Liam can’t afford to buy the TV. → The TV is so _____________________________________________________."
+  },
+  {
+   "t": "The TV is so expensive that Liam can’t afford to buy it"
+  },
+  {
+   "t": "Đáp án The TV is so expensive that Liam can’t afford to buy it"
+  },
+  {
+   "t": "ID [572450]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The TV is so expensive that Liam can’t afford to buy it. Giải thích: - so + adj + that + S + V: quá ... đến nỗi mà  Tạm dịch: Chiếc TV quá đắt đến nỗi Liam không có khả năng mua nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. “Why don’t we change the color of the dress?” Phuong said to me → Phuong suggested ________________________________________________."
+  },
+  {
+   "t": "Phương suggested changing the color of the dress"
+  },
+  {
+   "t": "Đáp án Phương suggested changing the color of the dress"
+  },
+  {
+   "t": "ID [572451]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ Phương suggested changing the color of the dress. Giải thích: - Cấu trúc: suggest + V-ing: gợi ý làm gì Tạm dịch: Phương đã đề nghị thay đổi màu sắc của chiếc váy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. His handwriting was difficult to read. → It was __________________________________________________________."
+  },
+  {
+   "t": "It was difficult to read his handwriting"
+  },
+  {
+   "t": "Đáp án It was difficult to read his handwriting"
+  },
+  {
+   "t": "ID [572452]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ It was difficult to read his handwriting. Giải thích: - It + to be + adj (+ for sb) + to V: như thế nào để ai làm gì Tạm dịch: Rất khó để đọc chữ viết tay của anh ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. Nana spends 2 hours every day learning English. → It takes _________________________________________________________."
+  },
+  {
+   "t": "It takes Nana two hours every day to learn English"
+  },
+  {
+   "t": "Đáp án It takes Nana two hours every day to learn English"
+  },
+  {
+   "t": "ID [572453]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ It takes Nana two hours every day to learn English. Giải thích: - Cấu trúc: spend + time + (on) + V-ing = It takes sb + time + to V: tốn bao nhiêu thời gian của ai để làm gì/dành thời gian để làm gì Tạm dịch: Nana mất hai giờ mỗi ngày để học tiếng Anh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. Michael read a load of comic books when he was a kid. → Michael used ____________________________________________________."
+  },
+  {
+   "t": "Michael used to read a load of comic books when he was a kid"
+  },
+  {
+   "t": "Đáp án Michael used to read a load of comic books when he was a kid"
+  },
+  {
+   "t": "ID [572454]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ Michael used to read a load of comic books when he was a kid. Giải thích: - used to + V-inf: đã từng làm gì (thói quen trong quá khứ) Tạm dịch: Michael đã từng đọc rất nhiều truyện tranh khi anh ấy còn bé"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. It was not worth walking in the rain for 2 hours. → There __________________________________________________________."
+  },
+  {
+   "t": "was no point in walking in the rain for two hours"
+  },
+  {
+   "t": "Đáp án was no point in walking in the rain for two hours"
+  },
+  {
+   "t": "ID [572455]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ There was no point in walking in the rain for two hours. Giải thích: - It + to be + no use/good + V-ing = There + to be + no point in + V-ing: vô ích khi làm gì  Tạm dịch: Việc đi bộ trong mưa suốt hai giờ là vô ích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. Let’s meet up with each other at the park. → What __________________________________________________________?"
+  },
+  {
+   "t": "What about meeting up at the park"
+  },
+  {
+   "t": "Đáp án What about meeting up at the park"
+  },
+  {
+   "t": "ID [572456]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ What about meeting up at the park? Giải thích: - Cấu trúc gợi ý làm gì: Let’s + V-inf = What about/How about + V-ing = Why don’t we + V-inf? Tạm dịch: Còn việc gặp nhau ở công viên thì sao?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. Reading novels is such a boring hobby. → He found _______________________________________________________."
+  },
+  {
+   "t": "He found reading novels boring"
+  },
+  {
+   "t": "Đáp án He found reading novels boring"
+  },
+  {
+   "t": "ID [572457]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ He found reading novels boring. Giải thích: - Cấu trúc: Sb find sth + adj (+ to V): thấy cái gì như thế nào Tạm dịch: Anh ấy thấy việc đọc tiểu thuyết nhàm chán."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. Why don’t we sing a song? → How about _____________________________________________________?"
+  },
+  {
+   "t": "How about singing a song?"
+  },
+  {
+   "t": "Đáp án How about singing a song?"
+  },
+  {
+   "t": "ID [572458]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ How about singing a song? Giải thích:  - Cấu trúc gợi ý làm gì: Let’s + V-inf = What about/How about + V-ing = Why don’t we + V-inf? Tạm dịch: Chúng ta hát một bài hát nhé?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. She is an independent woman. → What __________________________________________________________!"
+  },
+  {
+   "t": "What an independent she is!"
+  },
+  {
+   "t": "Đáp án What an independent she is!"
+  },
+  {
+   "t": "ID [572459]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ What an independent she is! Giải thích: - Cấu trúc câu cảm thán với \"What\": What + a/an + adjective + noun (+ S + V)! Tạm dịch: Thật là một người phụ nữ độc lập!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. We aren’t fond of reading books as much as watching films. → We prefer _______________________________________________________."
+  },
+  {
+   "t": "We prefer watching films to reading books"
+  },
+  {
+   "t": "Đáp án We prefer watching films to reading books"
+  },
+  {
+   "t": "ID [572460]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ We prefer watching films to reading books. Giải thích: - Cấu trúc: prefer doing sth to doing sth: thích làm gì hơn làm gì Tạm dịch: Chúng tôi thích xem phim hơn là đọc sách."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. It took me three months to complete the whole course. → I spent _________________________________________________________."
+  },
+  {
+   "t": "I spent three months completing the whole course"
+  },
+  {
+   "t": "Đáp án I spent three months completing the whole course"
+  },
+  {
+   "t": "ID [572461]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ I spent three months completing the whole course. Giải thích: - It takes sb + time + to V = spend + time + (on) + V-ing: tốn bao nhiêu thời gian của ai để làm gì/dành thời gian để làm gì Tạm dịch: Tôi đã dành ba tháng để hoàn thành toàn bộ khóa học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. Layla is getting used to living under the same roof with her grandparents. → Layla is ________________________________________________________."
+  },
+  {
+   "t": "Layla is accustomed to living with her grandparents"
+  },
+  {
+   "t": "Đáp án Layla is accustomed to living with her grandparents"
+  },
+  {
+   "t": "ID [572462]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ Layla is accustomed to living with her grandparents. Giải thích: - Cấu trúc: be/get/become used to + V-ing = be accustomed to + V-ing: trở nên quen với việc làm gì Tạm dịch: Layla đang dần quen với việc sống cùng ông bà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. The castle was so big. → How __________________________________________________________!"
+  },
+  {
+   "t": "How big the castle was!"
+  },
+  {
+   "t": "Đáp án How big the castle was!"
+  },
+  {
+   "t": "ID [572463]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ How big the castle was! Giải thích: - Cấu trúc câu cảm thán với \"How\": How + adj + S + V! Tạm dịch: Lâu đài thật là lớn!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. I am not sure what I should buy for her birthday. → I am _______________________________________________________________."
+  },
+  {
+   "t": "I am not sure what to buy for her birthday"
+  },
+  {
+   "t": "Đáp án I am not sure what to buy for her birthday"
+  },
+  {
+   "t": "ID [1187415]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ I am not sure what to buy for her birthday"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc với dạng: Wh - + to V"
+  },
+  {
+   "t": "Tạm dịch: Tôi không chắc nên mua gì cho sinh nhật của cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. She is not accustomed to dealing with difficult customers. → Shet doesn't get_______________________________________________________."
+  },
+  {
+   "t": "She doesn't get used to dealing with difficult customers"
+  },
+  {
+   "t": "Đáp án She doesn't get used to dealing with difficult customers"
+  },
+  {
+   "t": "ID [1187416]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ She doesn't get used to dealing with difficult customers."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc trở nên quen với việc làm gì: be/get/become used to + V-ing"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy không quen với việc đối phó với những khách hàng khó tính."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD15-CCTK] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 I suggest ...",
+   "r": "button"
+  },
+  {
+   "t": "2 Kevin find...",
+   "r": "button"
+  },
+  {
+   "t": "3 My wife us...",
+   "r": "button"
+  },
+  {
+   "t": "4 It’s no go...",
+   "r": "button"
+  },
+  {
+   "t": "5 I spent fi...",
+   "r": "button"
+  },
+  {
+   "t": "6 Why don’t ...",
+   "r": "button"
+  },
+  {
+   "t": "7 He spent f...",
+   "r": "button"
+  },
+  {
+   "t": "8 How gorgeo...",
+   "r": "button"
+  },
+  {
+   "t": "9 Rita prefe...",
+   "r": "button"
+  },
+  {
+   "t": "10 The TV is ...",
+   "r": "button"
+  },
+  {
+   "t": "11 Phương sug...",
+   "r": "button"
+  },
+  {
+   "t": "12 It was dif...",
+   "r": "button"
+  },
+  {
+   "t": "13 It takes N...",
+   "r": "button"
+  },
+  {
+   "t": "14 Michael us...",
+   "r": "button"
+  },
+  {
+   "t": "15 was no poi...",
+   "r": "button"
+  },
+  {
+   "t": "16 What about...",
+   "r": "button"
+  },
+  {
+   "t": "17 He found r...",
+   "r": "button"
+  },
+  {
+   "t": "18 How about ...",
+   "r": "button"
+  },
+  {
+   "t": "19 What an in...",
+   "r": "button"
+  },
+  {
+   "t": "20 We prefer ...",
+   "r": "button"
+  },
+  {
+   "t": "21 I spent th...",
+   "r": "button"
+  },
+  {
+   "t": "22 Layla is a...",
+   "r": "button"
+  },
+  {
+   "t": "23 How big th...",
+   "r": "button"
+  },
+  {
+   "t": "24 I am not s...",
+   "r": "button"
+  },
+  {
+   "t": "25 She doesn'...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

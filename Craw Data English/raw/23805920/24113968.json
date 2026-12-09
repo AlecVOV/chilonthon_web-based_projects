@@ -1,0 +1,400 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113968,
+ "lesson_name": "[CD3-DT&LT] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24113876,
+ "group_name": "CHUYÊN ĐỀ 3: DANH TỪ & LƯỢNG TỪ (NOUNS AND QUANTIFIERS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113968",
+ "captured_at": "2026-12-08T11:07:22.620Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Fill in the blanks with some / any"
+  },
+  {
+   "t": "1. I’m going to the pharmacy to buy __________ medicine."
+  },
+  {
+   "t": "some"
+  },
+  {
+   "t": "Đáp án some"
+  },
+  {
+   "t": "ID [1189273]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ medicine (n): thuốc, là danh từ không đếm được. Câu này là một câu khẳng định diễn tả một hành động sắp thực hiện, do đó ta sử dụng some. → I’m going to the pharmacy to buy some medicine. Tạm dịch: Tôi đang đi ra hiệu thuốc để mua một ít thuốc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. We don't have __________ bread left. Could you go to the bakery?"
+  },
+  {
+   "t": "any"
+  },
+  {
+   "t": "Đáp án any"
+  },
+  {
+   "t": "ID [1189274]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ bread (n): bánh mì, là danh từ không đếm được. Câu này là câu phủ định, do đó ta sử dụng any. → We don't have any bread left. Could you go to the bakery? Tạm dịch: Chúng ta không còn một chút bánh mì nào cả. Bạn có thể đến tiệm bánh mì được không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Is there __________ milk in the fridge, or should I buy more?"
+  },
+  {
+   "t": "any"
+  },
+  {
+   "t": "Đáp án any"
+  },
+  {
+   "t": "ID [1189275]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ milk (n): sữa, là danh từ không đếm được. Câu này là câu hỏi nghi vấn, do đó ta sử dụng any. → Is there any milk in the fridge, or should I buy more? Tạm dịch: Có còn chút sữa nào trong tủ lạnh không, hay là tôi nên mua thêm nhỉ?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. Would you like __________ chocolate? I’ve just bought it."
+  },
+  {
+   "t": "some"
+  },
+  {
+   "t": "Đáp án some"
+  },
+  {
+   "t": "ID [1189276]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ chocolate (n): sô-cô-la, đây là danh từ không đếm được. Câu này tuy là câu hỏi nhưng mang tính chất một lời mời/ đề nghị lịch sự, do đó ta sử dụng some. → Would you like some chocolate? I’ve just bought it. Tạm dịch: Bạn có muốn ăn một ít sô-cô-la không? Tôi vừa mới mua đấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. I have hardly __________ money in my wallet today."
+  },
+  {
+   "t": "any"
+  },
+  {
+   "t": "Đáp án any"
+  },
+  {
+   "t": "ID [1189277]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ money (n): tiền, là danh từ không đếm được. Câu này chứa trạng từ bán phủ định “hardly” (hầu như không), do đó ta sử dụng any. → I have hardly any money in my wallet today. Tạm dịch: Hôm nay tôi hầu như chẳng còn đồng nào trong ví cả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. If you have __________ questions, please feel free to ask me."
+  },
+  {
+   "t": "any"
+  },
+  {
+   "t": "Đáp án any"
+  },
+  {
+   "t": "ID [1189278]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ questions (n): câu hỏi, là danh từ đếm được số nhiều. Câu này bắt đầu bằng mệnh đề điều kiện “If” (Nếu...), theo quy tắc trong mệnh đề điều kiện ta sử dụng any. → If you have any questions, please feel free to ask me. Tạm dịch: Nếu bạn có bất kỳ câu hỏi nào, xin vui lòng cứ tự nhiên hỏi tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. I’m sorry, but I didn't find __________ useful information in this book."
+  },
+  {
+   "t": "any"
+  },
+  {
+   "t": "Đáp án any"
+  },
+  {
+   "t": "ID [1189279]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ information (n): thông tin, là danh từ không đếm được. Câu này là câu phủ định, do đó ta sử dụng any. → I’m sorry, but I didn't find any useful information in this book. Tạm dịch: Tôi xin lỗi, nhưng tôi đã không tìm thấy bất kỳ thông tin hữu ích nào trong cuốn sách này cả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Can you lend me __________ pens? I forgot mine at home."
+  },
+  {
+   "t": "some"
+  },
+  {
+   "t": "Đáp án some"
+  },
+  {
+   "t": "ID [1189280]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ pens (n): chiếc bút, là danh từ đếm được số nhiều. Câu này là một câu hỏi đưa ra lời yêu cầu, nhờ vả lịch sự, do đó ta sử dụng some. → Can you lend me some pens? I forgot mine at home. Tạm dịch: Bạn có thể cho tôi mượn vài chiếc bút được không? Tôi quên bút của mình ở nhà rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. There are __________ beautiful flowers in the garden."
+  },
+  {
+   "t": "some"
+  },
+  {
+   "t": "Đáp án some"
+  },
+  {
+   "t": "ID [1189281]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ flowers (n): bông hoa, là danh từ đếm được số nhiều. Câu này là một câu khẳng định thông thường, do đó ta sử dụng some. → There are some beautiful flowers in the garden. Tạm dịch: Có một vài bông hoa đẹp ở trong vườn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. You can take __________ bus you want; they all go to the city center."
+  },
+  {
+   "t": "any"
+  },
+  {
+   "t": "Đáp án any"
+  },
+  {
+   "t": "ID [1189282]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Từ bus (n): xe buýt, là danh từ đếm được số ít. Khi “any” đi với danh từ số ít trong câu khẳng định, nó mang ý nghĩa nhấn mạnh \"bất cứ cái gì/ ai cũng được\" (không giới hạn lựa chọn), do đó ta sử dụng any. → You can take any bus you want; they all go to the city center. Tạm dịch: Bạn có thể đi bất kỳ chuyến xe buýt nào bạn muốn; tất cả đều đến trung tâm thành phố."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD3-DT&LT] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 some",
+   "r": "button"
+  },
+  {
+   "t": "2 any",
+   "r": "button"
+  },
+  {
+   "t": "3 any",
+   "r": "button"
+  },
+  {
+   "t": "4 some",
+   "r": "button"
+  },
+  {
+   "t": "5 any",
+   "r": "button"
+  },
+  {
+   "t": "6 any",
+   "r": "button"
+  },
+  {
+   "t": "7 any",
+   "r": "button"
+  },
+  {
+   "t": "8 some",
+   "r": "button"
+  },
+  {
+   "t": "9 some",
+   "r": "button"
+  },
+  {
+   "t": "10 any",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

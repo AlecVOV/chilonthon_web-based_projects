@@ -1,0 +1,372 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705899,
+ "lesson_name": "Passage 3",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340101,
+ "panel_name": "[Dạng 2] - Passage 1-5. Đọc điền nhiều vế câu/ câu (mỗi câu hỏi gồm 4 lựa chọn)",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705899",
+ "captured_at": "2026-12-08T09:31:48.235Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "Heritage sites are places that hold cultural, historical, or natural significance. They are important because (1) ______. Many countries have special laws to protect these sites for future generations. One famous heritage site is the Great Wall of China. It was built over 2,000 years ago and (2) ______. People from all over the world visit this site to learn about history and admire its beauty. However, (3) _____. To preserve heritage sites, we must take action. We, for example, (4) ______. This way, we can enjoy these sites without damaging them. Additionally, local communities should be involved in the preservation process. They know the history and significance of the sites best. Finally, education plays a vital role in preserving heritage. (5) ______. By teaching people about the importance of these sites, we can inspire them to protect and care for them. In conclusion, preserving our heritage sites is essential for maintaining our culture and history. Everyone can help in this effort!"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Heritage sites are places that hold cultural, historical, or natural significance. They are important because they tell about our past. Many countries have special laws to protect these sites for future generations. One famous heritage site is the Great Wall of China. It was built over 2,000 years ago and is one of the longest structures in the world. People from all over the world visit this site to learn about history and admire its beauty. However, the increasing number of tourists can sometimes harm the wall. To preserve heritage sites, we must take action. We, for example, can use technology to protect them. This way, we can enjoy these sites without damaging them. Additionally, local communities should be involved in the preservation process. They know the history and significance of the sites best. Finally, education plays a vital role in preserving heritage. Teaching about heritage helps raise awareness. By teaching people about the importance of these sites, we can inspire them to protect and care for them. In conclusion, preserving our heritage sites is essential for maintaining our culture and history. Everyone can help in this effort! => Tạm dịch: Các di tích di sản là những nơi mang giá trị văn hóa, lịch sử hoặc tự nhiên. Chúng quan trọng vì chúng kể lại quá khứ của chúng ta. Nhiều quốc gia có những luật lệ đặc biệt để bảo vệ những di tích này cho các thế hệ tương lai. Một di tích di sản nổi tiếng là Vạn Lý Trường Thành của Trung Quốc. Nó được xây dựng hơn 2.000 năm trước và là một trong những công trình dài nhất trên thế giới. Người dân từ khắp nơi trên thế giới đến thăm di tích này để tìm hiểu về lịch sử và chiêm ngưỡng vẻ đẹp của nó. Tuy nhiên, số lượng du khách ngày càng tăng có thể gây hại cho bức tường. Để bảo vệ các di tích di sản, chúng ta phải hành động. Chúng ta, ví dụ, có thể sử dụng công nghệ để bảo vệ chúng. Bằng cách này, chúng ta có thể thưởng thức những di tích này mà không làm hỏng chúng. Hơn nữa, các cộng đồng địa phương nên tham gia vào quá trình bảo tồn. Họ là những người hiểu rõ nhất về lịch sử và giá trị của các di tích. Cuối cùng, giáo dục đóng một vai trò quan trọng trong việc bảo tồn di sản. Dạy về di sản giúp nâng cao nhận thức. Bằng cách dạy cho mọi người về tầm quan trọng của các di tích này, chúng ta có thể truyền cảm hứng cho họ để bảo vệ và chăm sóc chúng. Tóm lại, việc bảo tồn các di tích di sản của chúng ta là rất quan trọng để duy trì văn hóa và lịch sử của chúng ta. Mọi người đều có thể giúp đỡ trong nỗ lực này!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nthey tell about our past\nB.\nthey should be visited often\nC.\nthey are mostly very old\nD.\nthey need to rebuild",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. they tell about our past: chúng kể về quá khứ của chúng ta"
+  },
+  {
+   "t": "-> chọn vì hợp nghĩa"
+  },
+  {
+   "t": "B. they should be visited often: chúng nên được thăm viếng thường xuyên"
+  },
+  {
+   "t": "-> loại vì không hợp nghĩa"
+  },
+  {
+   "t": "C. they are mostly very old: chúng hầu hết đều rất cổ"
+  },
+  {
+   "t": "-> loại vì không hợp nghĩa"
+  },
+  {
+   "t": "D. they need to rebuild: chúng cần xây dựng lại"
+  },
+  {
+   "t": "-> loại vì cần phải sử dụng dạng bị động"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Heritage sites are places that hold cultural, historical, or natural significance. They are important because they tell about our past. Many countries have special laws to protect these sites for future generations."
+  },
+  {
+   "t": "(Các di tích di sản là những nơi mang giá trị văn hóa, lịch sử hoặc tự nhiên. Chúng quan trọng vì chúng kể lại quá khứ của chúng ta. Nhiều quốc gia có những luật lệ đặc biệt để bảo vệ những di tích này cho các thế hệ tương lai.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nbeen used to prevent invaders\nB.\nis one of the longest structures in the world\nC.\nis not visiting by many people\nD.\nhaving been destroyed partly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền là một động từ"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. been used to prevent invaders: đã được sử dụng để ngăn chặn kẻ xâm lược"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp (\"been\" sửa thành \"is\")"
+  },
+  {
+   "t": "B. is one of the longest structures in the world:  là một trong những công trình dài nhất trên thế giới -> chọn vì phù hợp nghĩa"
+  },
+  {
+   "t": "C. is not visiting by many people:"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp (phải dùng thể bị động)"
+  },
+  {
+   "t": "D. having been destroyed partly: đã bị phá hủy một phần"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp (\"having\" phải chia thành \"has\")"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "One famous heritage site is the Great Wall of China. It was built over 2,000 years ago and is one of the longest structures in the world."
+  },
+  {
+   "t": "(Một di tích di sản nổi tiếng là Vạn Lý Trường Thành của Trung Quốc. Nó được xây dựng hơn 2.000 năm trước và là một trong những công trình dài nhất trên thế giới.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nthe increasing number of tourists can sometimes harm the wall\nB.\nthe wall is harmed by people constructing it\nC.\npeople sometimes harm the wall without any protection\nD.\nharming the wall is an increasing trend among tourists",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. the increasing number of tourists can sometimes harm the wall: số lượng du khách ngày càng tăng đôi khi có thể gây hại cho bức tường"
+  },
+  {
+   "t": "B. the wall is harmed by people constructing it: bức tường bị tổn hại bởi những người xây dựng nó"
+  },
+  {
+   "t": "C. people sometimes harm the wall without any protection: đôi khi con người gây hại cho bức tường khi không có biện pháp bảo vệ"
+  },
+  {
+   "t": "D. harming the wall is an increasing trend among tourists: gây hại cho bức tường đang trở thành một xu hướng gia tăng trong số du khách"
+  },
+  {
+   "t": "=> Chọn A vì phù hợp về nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "People from all over the world visit this site to learn about history and admire its beauty. However, the increasing number of tourists can sometimes harm the wall."
+  },
+  {
+   "t": "(Người dân từ khắp nơi trên thế giới đến thăm di tích này để tìm hiểu về lịch sử và chiêm ngưỡng vẻ đẹp của nó. Tuy nhiên, số lượng du khách ngày càng tăng có thể gây hại cho bức tường.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nallowing limited number of visitors\nB.\ncan use technology to protect them\nC.\nthat we must set the rules\nD.\nhaving been protected them every day",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền là một động từ vì chủ ngữ là we"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. allowing limited number of visitors: cho phép một số lượng khách tham quan giới hạn"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, \"allowing\" không phù hợp với chủ ngữ \"we\""
+  },
+  {
+   "t": "B. can use technology to protect them: có thể sử dụng công nghệ để bảo vệ chúng"
+  },
+  {
+   "t": "-> chọn vì phù hợp về nghĩa"
+  },
+  {
+   "t": "C. that we must set the rules: rằng chúng ta phải đặt ra các quy tắc"
+  },
+  {
+   "t": "-> sai vì không cần một mệnh đề ở đây"
+  },
+  {
+   "t": "D. having been protected them every day: đã được bảo vệ mỗi ngày"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, không dùng bị động trong câu này"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "To preserve heritage sites, we must take action. We, for example, can use technology to protect them. This way, we can enjoy these sites without damaging them. Additionally, local communities should be involved in the preservation process. They know the history and significance of the sites best."
+  },
+  {
+   "t": "(Để bảo vệ các di tích di sản, chúng ta phải hành động. Chúng ta, ví dụ, có thể sử dụng công nghệ để bảo vệ chúng. Bằng cách này, chúng ta có thể thưởng thức những di tích này mà không làm hỏng chúng. Hơn nữa, các cộng đồng địa phương nên tham gia vào quá trình bảo tồn. Họ là những người hiểu rõ nhất về lịch sử và giá trị của các di tích.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nSchools need focusing on this topic\nB.\nPeople should only learn about heritage\nC.\nTeaching about heritage helps raise awareness\nD.\nOnly adults can understand the importance",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Schools need focusing on this topic: các trường học cần tập trung vào chủ đề này"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp (need + to V: cần làm gì)"
+  },
+  {
+   "t": "B. People should only learn about heritage: mọi người chỉ nên học về di sản"
+  },
+  {
+   "t": "-> loại vì không hợp nghĩa"
+  },
+  {
+   "t": "C. Teaching about heritage helps raise awareness: dạy về di sản giúp nâng cao nhận thức"
+  },
+  {
+   "t": "-> chọn vì phù hợp về nghĩa"
+  },
+  {
+   "t": "D. Only adults can understand the importance: chỉ người lớn mới có thể hiểu được tầm quan trọng"
+  },
+  {
+   "t": "-> loại vì không hợp nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Finally, education plays a vital role in preserving heritage. Teaching about heritage helps raise awareness. By teaching people about the importance of these sites, we can inspire them to protect and care for them."
+  },
+  {
+   "t": "(Cuối cùng, giáo dục đóng một vai trò quan trọng trong việc bảo tồn di sản. Dạy về di sản giúp nâng cao nhận thức. Bằng cách dạy cho mọi người về tầm quan trọng của các di tích này, chúng ta có thể truyền cảm hứng cho họ để bảo vệ và chăm sóc chúng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 3"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

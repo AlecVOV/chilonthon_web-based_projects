@@ -1,0 +1,210 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709629,
+ "lesson_name": "Passage 7",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709578,
+ "panel_name": "Passage 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709629",
+ "captured_at": "2026-12-08T10:27:48.578Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "When you look in the mirror, do you see your father's smile? Maybe you take after your mother or look like a grandparent? That's because of DNA. Our DNA contains genes that make each person in the world different - no two people look, think or act the same. We pass down our genes through generations. Scientists can test your DNA to find out which part of the world your ancestors were from. Your family's history may be a mystery to you, but there's a way to find out about it. It's called genealogy, and it's the study of the people you are related to. Genealogy helps you put together your family history. It starts with the relatives you know, such as parents and grandparents, and then you can learn about ancestors who lived and died before you were born. It isn't difficult to learn about your past. You can begin by asking your relatives questions about your ancestors. While you are talking with family members, take notes. This helps you organize any information you get. Make sure you write down any names, dates or places people mention. Then you can draw a family tree with your relatives’ name first and then put your name under all of them in a suitable way. Then you would add all the relatives from you to your great grandparents so you can see how everyone is related."
+  },
+  {
+   "t": "Adapted from Close-up B1 by Angela Healan & Katrina Gormley"
+  },
+  {
+   "t": "1. What is the main idea of the passage?"
+  },
+  {
+   "t": "A.\nGenealogy development in the future\nB.\nWays to identify your biological parents\nC.\nA closer look to your family via genealogy\nD.\nHow to draw the family tree",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý chính của đoạn văn là gì? A. Sự phát triển của ngành gia phả học trong tương lai => không đề cập đến sự phát triển trong tương lai  B. Các cách xác định cha mẹ ruột của bạn => không tập trung xác định cha mẹ ruột C. Cái nhìn gần gũi hơn về gia đình bạn thông qua gia phả học D. Cách vẽ cây gia đình => Có đề cập đến việc vẽ cây gia đình nhưng không phải trọng tâm  Nội dung chính của đoạn văn: Đoạn văn nói về \"genealogy\" (gia phả học), cách nó giúp bạn hiểu thêm về gia đình mình và tổ tiên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. What is DNA responsible for according to the text?"
+  },
+  {
+   "t": "A.\nDetermining only how people look\nB.\nMaking people act the same\nC.\nPassing down genes that make each person unique\nD.\nMaking people think alike",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo đoạn văn, DNA chịu trách nhiệm về điều gì? A. Chỉ xác định cách con người trông như thế nào B. Làm cho mọi người hành động giống nhau C. Truyền lại các gen làm cho mỗi người trở nên độc nhất D. Làm cho mọi người suy nghĩ giống nhau Thông tin trong bài: \"Our DNA contains genes that make each person in the world different – no two people look, think or act the same.\" (DNA của chúng ta chứa các gen làm cho mỗi người trên thế giới trở nên khác biệt – không có hai người nào trông giống, suy nghĩ hoặc hành động giống nhau.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Which word is the opposite of mystery in the sentence: \"Your family's history may be a mystery to you\"?"
+  },
+  {
+   "t": "A.\npuzzle\nB.\nsecret\nC.\nknowledge\nD.\nconfusion",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ nào trái nghĩa với \"mystery\" trong câu: \"Your family's history may be a mystery to you, but there's a way to find out about it.\" A. câu đố, bí ẩn B. bí mật C. kiến thức D. sự bối rối, nhầm lẫn Tạm dịch: Lịch sử gia đình của bạn có thể là một bí ẩn với bạn, nhưng có một cách để khám phá về nó. => Do đó: mystery: bí ẩn, điều chưa được biết >< knowledge"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. According to the passage, where should you place your name when drawing a family tree?"
+  },
+  {
+   "t": "A.\nat the top\nB.\nin the middle\nC.\nat the bottom\nD.\non the side",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo đoạn văn, bạn nên đặt tên mình ở đâu khi vẽ cây gia đình? A. ở trên cùng  B. ở giữa  C. ở dưới cùng  D. ở bên cạnh  Thông tin trong bài: \"Then you can draw a family tree with your relatives’ name first and then put yourname under all of them in a suitable way.\" Tạm dịch: (Sau đó, bạn có thể vẽ một cây gia đình, bắt đầu bằng tên của họ hàng bạn, và đặt tên của bạn dưới tất cả họ theo cách phù hợp.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. According to the passage, what can scientists learn by testing your DNA?"
+  },
+  {
+   "t": "A.\nHow you will look in the future\nB.\nWhere your ancestors were from\nC.\nYour favorite food\nD.\nYour family’s profession",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo đoạn văn, các nhà khoa học có thể tìm ra điều gì bằng cách kiểm tra DNA của bạn? A. Bạn sẽ trông như thế nào trong tương lai B. Tổ tiên của bạn đến từ đâu C. Món ăn yêu thích của bạn D. Nghề nghiệp của gia đình bạn Thông tin trong bài: Scientists can test your DNA to find out which part of the worldyour ancestors were from. (Các nhà khoa học có thể kiểm tra DNA của bạn để tìm ra tổ tiên của bạn đến từ khu vực nào trên thế giới.) Dịch đoạn văn:  Khi bạn nhìn vào gương, bạn có thấy nụ cười của cha mình không? Có lẽ bạn giống mẹ hoặc trông giống một người ông hoặc bà? Đó là vì DNA. DNA của chúng ta chứa các gen làm cho mỗi người trên thế giới trở nên khác biệt – không có hai người nào trông giống, suy nghĩ hoặc hành động giống nhau. Chúng ta truyền lại các gen của mình qua nhiều thế hệ. Các nhà khoa học có thể kiểm tra DNA của bạn để tìm ra tổ tiên của bạn đến từ khu vực nào trên thế giới. Lịch sử gia đình của bạn có thể là một bí ẩn với bạn, nhưng có một cách để khám phá về nó. Nó được gọi là genealogy (gia phả học), tức là nghiên cứu về những người mà bạn có quan hệ họ hàng. Genealogy giúp bạn ghép lại lịch sử gia đình của mình. Nó bắt đầu với những người thân mà bạn biết, chẳng hạn như cha mẹ và ông bà, sau đó bạn có thể tìm hiểu về tổ tiên đã sống và qua đời trước khi bạn được sinh ra.  Việc tìm hiểu về quá khứ của bạn không khó. Bạn có thể bắt đầu bằng cách hỏi người thân các câu hỏi về tổ tiên của mình. Trong khi trò chuyện với các thành viên trong gia đình, hãy ghi chép lại. Điều này giúp bạn sắp xếp thông tin mà bạn có được. Hãy chắc chắn rằng bạn ghi lại bất kỳ cái tên, ngày tháng hoặc địa điểm nào mà mọi người nhắc đến. Sau đó, bạn có thể vẽ một cây gia đình, bắt đầu bằng tên của họ hàng bạn, và đặt tên của bạn dưới tất cả họ theo cách phù hợp. Sau đó, bạn thêm các họ hàng từ bạn đến ông bà cố của mình để có thể thấy tất cả mọi người có quan hệ như thế nào."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 7"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

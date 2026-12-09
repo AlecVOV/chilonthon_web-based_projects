@@ -1,0 +1,593 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113061,
+ "lesson_name": "[TOPIC 1-LC] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094989,
+ "group_name": "TOPIC 1: LOCAL COMMUNITY",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113061",
+ "captured_at": "2026-12-08T10:57:06.012Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Circle the odd one out."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nweave\nB.\nwrap\nC.\nlocal\nD.\nshorten",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183806]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt động từ và tính từ."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. weave /wiːv/: dệt, đan (v)"
+  },
+  {
+   "t": "B. wrap /ræp/: gói, bọc (v)"
+  },
+  {
+   "t": "C. local /ˈləʊ.kəl/: thuộc về địa phương (adj)"
+  },
+  {
+   "t": "D. shorten /ˈʃɔː.tən/: làm ngắn lại (v)"
+  },
+  {
+   "t": "→ Đáp án A, B, D là động từ, C là tính từ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nartisan\nB.\nartist\nC.\nconsumer\nD.\nproduct",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183807]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt danh từ chỉ người và danh từ chỉ vật."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. artisan /ˌɑː.tɪˈzæn/: nghệ nhân, thợ thủ công (n)"
+  },
+  {
+   "t": "B. artist /ˈɑː.tɪst/: nghệ sĩ, họa sĩ (n)"
+  },
+  {
+   "t": "C. consumer /kənˈsjuː.mər/: người tiêu dùng (n)"
+  },
+  {
+   "t": "D. product /ˈprɒd.ʌkt/: sản phẩm (n)"
+  },
+  {
+   "t": "→ Đáp án A, B, C là danh từ chỉ người, D là danh từ chỉ vật"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nsuburb\nB.\nregion\nC.\nneighborhood\nD.\noccasion",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183808]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt danh từ chỉ địa điểm và danh từ chỉ thời điểm."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. suburb /ˈsʌb.ɜːb/: vùng ngoại ô (n)"
+  },
+  {
+   "t": "B. region /ˈriː.dʒən/: vùng, miền (n)"
+  },
+  {
+   "t": "C. neighborhood /ˈneɪ.bə.hʊd/: khu dân cư lân cận (n)"
+  },
+  {
+   "t": "D. occasion /əˈkeɪ.ʒən/: dịp, cơ hội, ngày đặc biệt (n)"
+  },
+  {
+   "t": "→ Đáp án A, B, C là danh từ chỉ địa điểm, D là danh từ chỉ thời điểm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nvase\nB.\nencourage\nC.\nbasket\nD.\npottery",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183809]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt danh từ và động từ."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. vase /vɑːz/: bình hoa, lọ hoa (n)"
+  },
+  {
+   "t": "B. encourage /ɪnˈkʌr.ɪdʒ/: khuyến khích, động viên (v)"
+  },
+  {
+   "t": "C. basket /ˈbɑː.skɪt/: cái giỏ, cái rổ (n)"
+  },
+  {
+   "t": "D. pottery /ˈpɒt.ər.i/: đồ gốm (n)"
+  },
+  {
+   "t": "→ Đáp án A, C, D là danh từ, B là động từ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\ndecorate\nB.\ncombine\nC.\nappreciate\nD.\ntechnique",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183810]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt động từ và danh từ."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. decorate /ˈdek.ə.reɪt/: trang trí (v)"
+  },
+  {
+   "t": "B. combine /kəmˈbaɪn/: kết hợp, phối hợp (v)"
+  },
+  {
+   "t": "C. appreciate /əˈpriː.ʃi.eɪt/: trân trọng, đánh giá cao (v)"
+  },
+  {
+   "t": "D. technique /tekˈniːk/: kỹ thuật, phương pháp kỹ thuật (n)"
+  },
+  {
+   "t": "→ Đáp án A, B, C là động từ, D là danh từ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nobey\nB.\nguess\nC.\nstuff\nD.\nsolve",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183811]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt động từ và danh từ."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. obey /əˈbeɪ/: vâng lời, tuân theo (v)"
+  },
+  {
+   "t": "B. guess /ɡes/: đoán, suy đoán (v)"
+  },
+  {
+   "t": "C. stuff /stʌf/: đồ đạc, chất liệu, thứ (n)"
+  },
+  {
+   "t": "D. solve /sɒlv/: giải quyết (v)"
+  },
+  {
+   "t": "→ Đáp án A, B, D là động từ, C là danh từ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7."
+  },
+  {
+   "t": "A.\nlantern\nB.\nworkshop\nC.\nbasket\nD.\npottery",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183812]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt danh từ chỉ sản phẩm thủ công và danh từ chỉ địa điểm sản xuất."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. lantern /ˈlæn.tən/: đèn lồng (n)"
+  },
+  {
+   "t": "B. workshop /ˈwɜːk.ʃɒp/: xưởng, phân xưởng (n)"
+  },
+  {
+   "t": "C. basket /ˈbɑː.skɪt/: cái giỏ, cái rổ (n)"
+  },
+  {
+   "t": "D. pottery /ˈpɒt.ər.i/: đồ gốm (n)"
+  },
+  {
+   "t": "→ Đáp án A, C, D là danh từ chỉ sản phẩm thủ công, B là danh từ chỉ địa điểm sản xuất"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8."
+  },
+  {
+   "t": "A.\nsuburb\nB.\noutskirts\nC.\nneighborhood\nD.\nproperty",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183813]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt danh từ chỉ khu vực địa lý và danh từ chỉ tài sản."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. suburb /ˈsʌb.ɜːb/: vùng ngoại ô (n)"
+  },
+  {
+   "t": "B. outskirts /ˈaʊt.skɜːts/: rìa thành phố, vùng ngoại vi (n)"
+  },
+  {
+   "t": "C. neighborhood /ˈneɪ.bə.hʊd/: khu hàng xóm lân cận (n)"
+  },
+  {
+   "t": "D. property /ˈprɒp.ə.ti/: tài sản, quyền sở hữu đất đai (n)"
+  },
+  {
+   "t": "→ Đáp án A, B, C là danh từ chỉ khu vực, D là danh từ chỉ tài sản"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9."
+  },
+  {
+   "t": "A.\nshorten\nB.\npurpose\nC.\npreserve\nD.\nweave",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183814]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt động từ và danh từ."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. shorten /ˈʃɔː.tən/: làm ngắn lại (v)"
+  },
+  {
+   "t": "B. purpose /ˈpɜː.pəs/: mục đích (n)"
+  },
+  {
+   "t": "C. preserve /prɪˈzɜːv/: bảo tồn, giữ gìn (v)"
+  },
+  {
+   "t": "D. weave /wiːv/: dệt, đan (v)"
+  },
+  {
+   "t": "→ Đáp án A, C, D là động từ, B là danh từ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10."
+  },
+  {
+   "t": "A.\ndecorative\nB.\ndelivery\nC.\nfacility\nD.\ncommunity",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183815]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt tính từ và danh từ."
+  },
+  {
+   "t": "Phân tích từng đáp án:"
+  },
+  {
+   "t": "A. decorative /ˈdek.ər.ə.tɪv/: dùng để trang trí, mang tính thẩm mỹ (adj)"
+  },
+  {
+   "t": "B. delivery /dɪˈlɪv.ər.i/: sự giao hàng, sự phân phát (n)"
+  },
+  {
+   "t": "C. facility /fəˈsɪl.ə.ti/: cơ sở vật chất, trang thiết bị (n)"
+  },
+  {
+   "t": "D. community /kəˈmjuː.nə.ti/: cộng đồng (n)"
+  },
+  {
+   "t": "→ Đáp án B, C, D là danh từ, A là tính từ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 1-LC] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. D",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

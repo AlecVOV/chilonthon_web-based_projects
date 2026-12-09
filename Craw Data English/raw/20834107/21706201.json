@@ -1,0 +1,206 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706201,
+ "lesson_name": "Exercise 51: What outdoor activity do you enjoy most?",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706199,
+ "panel_name": "Exercise 51-55",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706201",
+ "captured_at": "2026-12-08T09:16:20.319Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "WHAT OUTDOOR ACTIVITY DO YOU ENJOY MOST?"
+  },
+  {
+   "t": "Write an article (1) _____ us about your favourite outdoor activity and why you are into (2) _____ it. Do you think it's good (3) _____ people to get outdoors? Why? The best articles will be published next month."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Write an article telling us about your favourite outdoor activity and why you are into doing it. Do you think it's good for people to get outdoors? Why? The best articles will be published next month. => Tạm dịch: Hãy viết một bài báo kể cho chúng tôi về hoạt động ngoài trời yêu thích của bạn và lý do bạn thích làm điều đó. Bạn nghĩ việc ra ngoài trời có tốt cho mọi người không? Những bài báo hay nhất sẽ được xuất bản vào tháng tới."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nsaying\nB.\ntalking\nC.\ntelling\nD.\nspeaking",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. saying /ˈseɪɪŋ/ (v): nói (thường không đi cùng với tân ngữ là người)"
+  },
+  {
+   "t": "B. talking /ˈtɔːkɪŋ/ (v): nói chuyện (cấu trúc: talk to sb: nói chuyện với ai)"
+  },
+  {
+   "t": "C. telling /ˈtɛlɪŋ/ (v): kể, nói (dùng với tân ngữ)"
+  },
+  {
+   "t": "D. speaking /ˈspiːkɪŋ/ (v): nói (tập trung vào hành động nói, ít dùng để nói ai đó kể chuyện)"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Cấu trúc: tell sb sbout sth: kể cho ai đó về cái gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Write an article telling us about your favourite outdoor activity."
+  },
+  {
+   "t": "(Hãy viết một bài báo kể cho chúng tôi về hoạt động ngoài trời yêu thích của bạn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ndoing\nB.\ndid\nC.\nto do\nD.\ndo",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "- be into + Ving/sth: thích  làm gì/cái gì"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Write an article telling us about your favourite outdoor activity and why you are into doing it."
+  },
+  {
+   "t": "(Hãy viết một bài báo kể cho chúng tôi về hoạt động ngoài trời yêu thích của bạn và lý do bạn thích làm điều đó.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nto\nB.\nfor\nC.\nin\nD.\nat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "- It's + adj + for sb + to V: như thế nào cho ai đó để làm gì"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Do you think it's good for people to get outdoors?\""
+  },
+  {
+   "t": "(Bạn nghĩ việc ra ngoài trời có tốt cho mọi người không?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 51: What outdoor activity do you enjoy most?"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

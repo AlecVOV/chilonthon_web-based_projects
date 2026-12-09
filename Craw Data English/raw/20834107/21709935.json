@@ -1,0 +1,407 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709935,
+ "lesson_name": "Passage 15",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709579,
+ "panel_name": "Passage 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709935",
+ "captured_at": "2026-12-08T10:29:40.020Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "In the past, traveling was nothing less than a dangerous adventure. People had no means of transport as they have now. They faced all sorts of danger such as bad weather, wild beasts and robbers. Therefore, most people did not like to go away from their villages. Only those who were adventurous set out on a long journey. When man succeeded in training the four-foot animals like the horse and the camel, traveling became comfortable. A trip across the country was still a dangerous undertaking. In those days, it was also very difficult to transport goods from one place to another. Man carried his load on his head or back. Later, horses and other animals were used for this purpose. But man, and animals could not carry very heavy loads from one place to another. Now people living in any part of a country can travel to any other part in comfort. Every country sets up a railway network. A small sum of money is required to go from one corner of the country to another. If your business is more urgent, you can travel by airplane. A plane will need only a couple of days to fly around the whole world. Traveling by sea has also become swifter, more comfortable and secure than before."
+  },
+  {
+   "t": "Adapted from “Đề thi vào 10 sở Hải Phòng 2022”"
+  },
+  {
+   "t": "Bài dịch tham khảo: Ngày xưa, việc đi lại chẳng khác gì một cuộc phiêu lưu đầy nguy hiểm. Con người không có các phương tiện giao thông như ngày nay. Họ phải đối mặt với mọi loại nguy hiểm như thời tiết xấu, thú dữ và kẻ cướp. Vì vậy, hầu hết mọi người không thích rời xa ngôi làng của mình. Chỉ những ai ưa mạo hiểm mới dám thực hiện những chuyến đi dài. Khi con người thuần hóa được các loài động vật bốn chân như ngựa và lạc đà, việc đi lại trở nên thuận tiện hơn. Tuy nhiên, những chuyến đi xuyên quốc gia vẫn là một nhiệm vụ đầy nguy hiểm. Thời đó, việc vận chuyển hàng hóa từ nơi này đến nơi khác cũng rất khó khăn. Con người phải đội hoặc mang vác hàng hóa trên đầu hoặc lưng. Sau đó, họ sử dụng ngựa và các loài động vật khác để vận chuyển hàng hóa. Tuy nhiên, cả con người và động vật đều không thể mang theo những khối hàng quá nặng từ nơi này đến nơi khác. Ngày nay, người dân ở bất kỳ đâu trong một quốc gia đều có thể di chuyển đến nơi khác một cách thoải mái. Mỗi quốc gia đều thiết lập mạng lưới đường sắt. Chỉ cần một số tiền nhỏ, bạn có thể đi từ đầu này đến đầu kia của đất nước. Nếu công việc của bạn gấp rút hơn, bạn có thể đi bằng máy bay. Một chiếc máy bay chỉ mất vài ngày để bay vòng quanh thế giới. Việc đi lại bằng đường biển cũng đã trở nên nhanh hơn, thoải mái hơn và an toàn hơn trước đây."
+  },
+  {
+   "t": "1. What is the best title of the passage?"
+  },
+  {
+   "t": "A.\nTraveling in the Past and Now\nB.\nTraveling Now\nC.\nTraveling in the Past\nD.\nTraveling by Airplane",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Tiêu đề nào phù hợp nhất cho đoạn văn?"
+  },
+  {
+   "t": "A. Việc đi lại trong quá khứ và hiện tại"
+  },
+  {
+   "t": "B. Việc đi lại hiện nay"
+  },
+  {
+   "t": "C. Việc đi lại trong quá khứ"
+  },
+  {
+   "t": "D. Đi lại bằng máy bay"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "In the past, traveling was nothing less than a dangerous adventure. (Ngày xưa, việc đi lại chẳng khác gì một cuộc phiêu lưu đầy nguy hiểm.)"
+  },
+  {
+   "t": "Now people living in any part of a country can travel to any other part in comfort. (Ngày nay, người dân ở bất kỳ đâu trong một quốc gia đều có thể di chuyển đến nơi khác một cách thoải mái.)"
+  },
+  {
+   "t": "-> Đoạn văn so sánh cách con người đi lại trong quá khứ và hiện tại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. In the past, who set out on a long journey?"
+  },
+  {
+   "t": "A.\nRobbers on the roads\nB.\nThose who were adventurous\nC.\nMost people in the village\nD.\nThose who traveled on foot",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Trong quá khứ, ai đã lên đường cho một chuyến hành trình dài?"
+  },
+  {
+   "t": "A. Những tên cướp trên đường"
+  },
+  {
+   "t": "B. Những người ưa mạo hiểm"
+  },
+  {
+   "t": "C. Hầu hết người trong làng"
+  },
+  {
+   "t": "D. Những người đi du lịch bằng chân"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "\"Chỉ những người ưa mạo hiểm mới lên đường cho những chuyến hành trình dài.\""
+  },
+  {
+   "t": "(Chỉ những người ưa mạo hiểm mới lên đường cho những chuyến hành trình dài.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. With the help of horses and camels as means of transport, _________."
+  },
+  {
+   "t": "A.\nman and animals were still not able to carry very heavy loads from one place to another\nB.\nanimals carried everything for man\nC.\nman carried his heavy loads on his head or back\nD.\nanimals were able to carry very heavy loads from one place to another",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Với sự giúp đỡ của ngựa và lạc đà làm phương tiện di chuyển, _________."
+  },
+  {
+   "t": "A. Con người và động vật vẫn không thể mang những hàng hóa quá nặng từ nơi này đến nơi khác."
+  },
+  {
+   "t": "B. Động vật đã mang mọi thứ cho con người."
+  },
+  {
+   "t": "C. Con người mang những hàng hóa nặng trên đầu hoặc lưng."
+  },
+  {
+   "t": "D. Động vật có thể mang những hàng hóa rất nặng từ nơi này đến nơi khác."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "Later, horses and other animals were used for this purpose. But man, and animals could not carry very heavy loads from one place to another."
+  },
+  {
+   "t": "(Nhưng cả con người lẫn động vật đều không thể mang những hàng hóa quá nặng từ nơi này đến nơi khác.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The word \"urgent\" in the passage is opposite in meaning to __________."
+  },
+  {
+   "t": "A.\nunnecessary\nB.\nvery heavy\nC.\nvery important\nD.\nvery quick",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"urgent\" trong đoạn văn trái nghĩa với _______"
+  },
+  {
+   "t": "A. unnecessary /ʌnˈnes.ə.ser.i/ (adj) không cần thiết"
+  },
+  {
+   "t": "B. very heavy /ˈver.i ˈhev.i/ (adj) rất nặng"
+  },
+  {
+   "t": "C. very important /ˈver.i ɪmˈpɔːr.tənt/ (adj) rất quan trọng"
+  },
+  {
+   "t": "D. very quick /ˈver.i kwɪk/ (adj) rất nhanh"
+  },
+  {
+   "t": "=> Chọn A ta có:"
+  },
+  {
+   "t": "urgent /ˈɜː.dʒənt/ (adj) gấp rút, khẩn cấp >< unnecessary"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "If your business is more urgent, you can travel by airplane."
+  },
+  {
+   "t": "(Nếu công việc của bạn gấp rút hơn, bạn có thể đi bằng máy bay.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. According to the passage, what is TRUE about traveling now?"
+  },
+  {
+   "t": "A.\nTraveling by sea is more comfortable but still unsafe.\nB.\nTraveling by train is possible only in certain countries.\nC.\nPeople must pay a large sum of money to go by train from one part of the country to another.\nD.\nPeople can fly around the world in a couple of days.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo đoạn văn, điều gì ĐÚNG về việc đi lại ngày nay?"
+  },
+  {
+   "t": "A. Đi lại bằng đường biển thoải mái hơn nhưng vẫn không an toàn."
+  },
+  {
+   "t": "-> Sai, vì trong đoạn văn có nói rằng \"Traveling by sea has also become swifter, more comfortable and secure than before.\" (Việc đi lại bằng đường biển cũng đã trở nên nhanh chóng, thoải mái và an toàn hơn so với trước đây.)"
+  },
+  {
+   "t": "B. Đi lại bằng tàu hỏa chỉ có thể thực hiện ở một số quốc gia nhất định."
+  },
+  {
+   "t": "-> Sai, vì trong đoạn văn có nói rằng \"Every country sets up a railway network.\" (Mỗi quốc gia đều xây dựng hệ thống đường sắt.)"
+  },
+  {
+   "t": "C. Mọi người phải trả một số tiền lớn để đi tàu từ nơi này đến nơi khác trong một quốc gia."
+  },
+  {
+   "t": "-> Sai, vì trong đoạn văn có nói rằng \"A small sum of money is required to go from one corner of the country to another.\" (Chỉ cần một số tiền nhỏ, bạn có thể đi từ góc này đến góc khác của đất nước.)"
+  },
+  {
+   "t": "D. Mọi người có thể bay vòng quanh thế giới trong vài ngày."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Căn cứ thông tin đoạn 3:"
+  },
+  {
+   "t": "A plane will need only a couple of days to fly around the whole world."
+  },
+  {
+   "t": "(Một chiếc máy bay chỉ mất vài ngày để bay vòng quanh thế giới.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The word \"swifter\" in the passage is closest in meaning to __________."
+  },
+  {
+   "t": "A.\nquicker\nB.\ncheaper\nC.\nlonger\nD.\nsafer",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"swifter\" trong đoạn văn đồng nghĩa với _____"
+  },
+  {
+   "t": "A. quicker /ˈkwɪk.ər/ (adj) nhanh hơn"
+  },
+  {
+   "t": "B. cheaper /ˈtʃiː.pər/ (adj) rẻ hơn"
+  },
+  {
+   "t": "C. longer /ˈlɒŋ.ɡər/ (adj) dài hơn"
+  },
+  {
+   "t": "D. safer /ˈseɪ.fər/ (adj) an toàn hơn"
+  },
+  {
+   "t": "=> Chọn A ta có:"
+  },
+  {
+   "t": "swifter /swɪftər/ (adj) nhanh hơn = quicker"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "Traveling by sea has also become swifter, more comfortable and secure than before."
+  },
+  {
+   "t": "(Việc đi lại bằng đường biển cũng đã trở nên nhanh hơn, thoải mái hơn và an toàn hơn trước đây.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 15"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

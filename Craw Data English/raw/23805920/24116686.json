@@ -1,0 +1,1007 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116686,
+ "lesson_name": "[CD10-Mục IV. Các cụm từ cố định với giới từ] Exercise 2 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114478,
+ "group_name": "CHUYÊN ĐỀ 10: GIỚI TỪ & CỤM ĐỘNG TỪ (PREPOSITIONS AND PHRASAL VERBS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116686",
+ "captured_at": "2026-12-08T11:52:53.282Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 30,
+ "keyCount": 30,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. The children ran _______ the field to catch the ball."
+  },
+  {
+   "t": "A.\nin\nB.\nacross\nC.\nup\nD.\nout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573305]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - across: băng qua bên phía còn lại, mặt phẳng (across the field) Tạm dịch: Những đứa trẻ chạy ngang qua cánh đồng để bắt bóng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. She walked ___ the park to get ___ her daily exercise routine."
+  },
+  {
+   "t": "A.\nthrough/with\nB.\nacross/from\nC.\naround/to\nD.\nalong/at",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573306]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - Chỗ trống (1): around: chỉ sự chuyển động xung quanh (around the park) - Chỗ trống (2): get to: bắt đầu làm gì  Tạm dịch: Cô ấy đi bộ quanh công viên để bắt đầu tập thể dục hàng ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Take your time! The meeting has been postponed ___ next Tuesday."
+  },
+  {
+   "t": "A.\non\nB.\nuntil\nC.\nfrom\nD.\nby",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573307]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - until: cho đến một thời điểm nhất định (until next Tuesday) Tạm dịch: Đừng vội! Cuộc họp đã được hoãn đến thứ Ba tới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Jimmy received a birthday gift ____ his friend."
+  },
+  {
+   "t": "A.\nto\nB.\nfrom\nC.\nwith\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573308]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - from: từ (trong trường hợp này chỉ món quà sinh nhật được gửi từ bạn của Jimmy) Tạm dịch: Jimmy nhận được một món quà sinh nhật từ bạn của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Elon Musk was born ______ June 28th, 1971 ____ the United States"
+  },
+  {
+   "t": "A.\nin/in\nB.\non/in\nC.\non/at\nD.\nin/at",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573309]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - Chỗ trống (1): giới từ \"on\" dùng trước ngày (on June 28th, 1971) - Chỗ trống (2): giới từ \"in\" dùng trước quốc gia (in the United States) Tạm dịch: Elon Musk sinh ngày 28 tháng 6 năm 1971 tại Hoa Kỳ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Some people were talking in the cinema ____ the film."
+  },
+  {
+   "t": "A.\nduring\nB.\nin\nC.\nwith\nD.\nover",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573310]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  -  during: trong suốt, chỉ khoảng thời gian mà trong đó một sự việc xảy ra Tạm dịch: Một số người đang nói chuyện trong rạp chiếu phim trong khi phim đang chiếu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The store is open __________ 9 PM on weekdays."
+  },
+  {
+   "t": "A.\nuntil\nB.\nunder\nC.\nat\nD.\nthrough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573311]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - until: cho đến một thời điểm nhất định (until 9 PM) Tạm dịch: Cửa hàng mở cửa đến 9 giờ tối vào các ngày trong tuần."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. His car had broken down and he had to come ____ taxi."
+  },
+  {
+   "t": "A.\nin\nB.\nwith\nC.\nby\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573312]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - Giới từ \"by\" dùng trước phương tiện di chuyển (by taxi) Tạm dịch: Xe của anh ấy đã bị hỏng và anh ấy phải đến bằng taxi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Don't walk in the street! Walk here ______ the sidewalk."
+  },
+  {
+   "t": "A.\nin\nB.\nat\nC.\nacross\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573313]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - Giới từ \"on\" dùng để chỉ vị trí bên trên một bề mặt (on the sidewalk) Tạm dịch: Đừng đi bộ trên đường! Đi bộ ở đây trên vỉa hè."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. I hung the picture _______ the fireplace."
+  },
+  {
+   "t": "A.\non\nB.\nover\nC.\nin\nD.\nabove",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573314]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - Giới từ \"above\" chỉ vị trí bên trên, cao hơn (không tiếp xúc bề mặt) Tạm dịch: Tôi treo bức tranh trên lò sưởi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. The door was locked, so Jack put the letter _______ the door."
+  },
+  {
+   "t": "A.\ninto\nB.\nout of\nC.\nbehind\nD.\nunder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573315]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - Giới từ \"under\" chỉ vị trí phía bên dưới (under the door) Tạm dịch: Cửa bị khóa, vì vậy Jack đặt lá thư dưới cửa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. I haven’t met Mr. Green ______ the summer break. He must be ____ his hometown in California."
+  },
+  {
+   "t": "A.\nin/on\nB.\nduring/on\nC.\nin/at\nD.\nduring/in",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573316]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - Chỗ trống (1): during: trong suốt, chỉ khoảng thời gian mà trong đó một sự việc xảy ra (during the summer break) - Chỗ trống (2): giới từ \"in\" dùng trước thành phố, khu vực rộng lớn (in his hometown) Tạm dịch: Tôi đã không gặp ông Green trong kỳ nghỉ hè. Có lẽ ông ấy đang ở quê nhà tại California."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. They stayed __________ late last night to finish their project."
+  },
+  {
+   "t": "A.\ndown\nB.\nunder\nC.\nup\nD.\naround",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573317]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - stay up late: thức khuya Tạm dịch: Họ đã thức khuya tối qua để hoàn thành dự án của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. Would you please tell me how to get _________ the baseball park?"
+  },
+  {
+   "t": "A.\nto\nB.\non\nC.\nfrom\nD.\nby",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573318]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - to: chỉ hướng đi đến một địa điểm cụ thể (to the baseball park) Tạm dịch: Bạn có thể vui lòng chỉ cho tôi cách đến sân bóng chày không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. When the play opened ______ Philadelphia a week ago, the critics gave it positive reviews."
+  },
+  {
+   "t": "A.\nduring\nB.\nin\nC.\non\nD.\nnext",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573319]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - in: dùng trước thành phố, khu vực rộng lớn (in Philadelphia) Tạm dịch: Khi vở kịch khai mạc tại Philadelphia một tuần trước, các nhà phê bình đã đưa ra những đánh giá tích cực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. A dictionary has the pronunciation and meanings __________ lots of words."
+  },
+  {
+   "t": "A.\nto\nB.\nabout\nC.\nin\nD.\nof",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573320]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - of: của, chỉ sự sở hữu  Tạm dịch: Từ điển có cách phát âm và ý nghĩa của nhiều từ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. When my mom was a teenager, she used to get up ____ 5:30 to get ready."
+  },
+  {
+   "t": "A.\nat\nB.\non\nC.\nfor\nD.\nin",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573321]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - at: dùng trước danh từ chỉ giờ (at 5:30) Tạm dịch: Khi mẹ tôi còn là thiếu niên, bà thường dậy lúc 5:30 để chuẩn bị."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. The hikers walked _______ the dense forest, following a narrow pathway."
+  },
+  {
+   "t": "A.\nthrough\nB.\nunder\nC.\nbehind\nD.\nover",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573322]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - through: dùng để sự di chuyển xuyên qua phần được bao quanh hoặc kín (through the dense forest) Tạm dịch: Những người đi bộ đường dài đã đi xuyên qua rừng rậm, theo một con đường nhỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. When hearing the sound, the cat jumped ______ the sofa and went to the kitchen."
+  },
+  {
+   "t": "A.\non\nB.\noff\nC.\nin\nD.\nout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573323]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - off: xuống khỏi, chỉ sự di chuyển khỏi một bề mặt (off the sofa) Tạm dịch: Khi nghe âm thanh, con mèo nhảy khỏi ghế sofa và đi vào bếp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. She couldn't find her keys and searched __________ the house."
+  },
+  {
+   "t": "A.\naround\nB.\nover\nC.\nbetween\nD.\nunder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573324]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - around: chỉ sự di chuyển xung quanh một khu vực (around the house) Tạm dịch: Cô ấy không thể tìm thấy chìa khóa và đã tìm kiếm quanh nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. He likes to relax __________ listening to classical music."
+  },
+  {
+   "t": "A.\nwith\nB.\nduring\nC.\nthrough\nD.\nby",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573325]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - by: bằng cách, chỉ phương thức hoặc cách thức thực hiện hành động  Tạm dịch: Anh ấy thích thư giãn bằng cách nghe nhạc cổ điển."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. She kept practicing __________ midnight. Finally, she could play the song perfectly."
+  },
+  {
+   "t": "A.\nuntil\nB.\nupon\nC.\nduring\nD.\nat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573326]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - until: chỉ khoảng thời gian kéo dài đến một thời điểm nhất định (until midnight) Tạm dịch: Cô ấy tiếp tục luyện tập cho đến nửa đêm. Cuối cùng, cô ấy đã có thể chơi bài hát một cách hoàn hảo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. People in my country usually gather round ___ New Year’s Eve."
+  },
+  {
+   "t": "A.\nat\nB.\nin\nC.\non\nD.\nto",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573327]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ - on New Year's Eve: vào đêm giao thừa  Tạm dịch: Mọi người ở đất nước tôi thường tụ tập vào đêm giao thừa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. They don’t live ____ the city center but in a suburb of Ha Noi."
+  },
+  {
+   "t": "A.\non\nB.\nat\nC.\nin\nD.\nwith",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573328]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - in: dùng trước thành phố, khu vực rộng lớn (in the city center) Tạm dịch: Họ không sống ở trung tâm thành phố mà ở một vùng ngoại ô của Hà Nội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. The children ran __________ from the storm when it started to rain heavily."
+  },
+  {
+   "t": "A.\naway\nB.\nover\nC.\nuntil\nD.\nacross",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573329]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - away: chỉ sự rời khỏi một nơi nào đó (away from the storm) Tạm dịch: Những đứa trẻ chạy trốn khỏi cơn bão khi trời bắt đầu mưa to."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. The power went out __________ the thunderstorm, so we lit candles."
+  },
+  {
+   "t": "A.\nduring\nB.\nuntil\nC.\nby\nD.\nunder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573330]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  -  during: trong suốt, chỉ khoảng thời gian mà trong đó một sự việc xảy ra (during the thunderstorm) Tạm dịch: Điện bị cắt trong cơn bão, vì vậy chúng tôi thắp nến."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. We need to finish the project __________ the deadline next Friday."
+  },
+  {
+   "t": "A.\nbefore\nB.\nbeside\nC.\nabove\nD.\nafter",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573331]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - before: chỉ thời điểm xảy ra trước một mốc thời gian nhất định (before the deadline) Tạm dịch: Chúng tôi cần hoàn thành dự án trước hạn chót vào thứ Sáu tới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. She managed to solve the quiz __________ carefully studying the clues."
+  },
+  {
+   "t": "A.\nby\nB.\nbeside\nC.\naround\nD.\nwith",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573332]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - by: bằng cách, chỉ phương thức hoặc cách thức thực hiện hành động  Tạm dịch: Cô ấy đã giải được câu đố bằng cách cẩn thận nghiên cứu các gợi ý."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. He sat __________ at the piano and began to play a beautiful melody."
+  },
+  {
+   "t": "A.\ndown\nB.\nover\nC.\nthrough\nD.\nup",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573333]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - sit down: ngồi xuống Tạm dịch: Anh ấy ngồi xuống bên đàn piano và bắt đầu chơi một giai điệu đẹp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. The presentation is scheduled __________ Monday afternoon."
+  },
+  {
+   "t": "A.\nin\nB.\non\nC.\nof\nD.\nat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573334]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về giới từ  - on: dùng trước thứ trong tuần (on Monday afternoon) Tạm dịch: Bài thuyết trình được lên lịch vào chiều thứ Hai."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD10-Mục IV. Các cụm từ cố định với giới từ] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. A",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. D",
+   "r": "button"
+  },
+  {
+   "t": "10. D",
+   "r": "button"
+  },
+  {
+   "t": "11. D",
+   "r": "button"
+  },
+  {
+   "t": "12. D",
+   "r": "button"
+  },
+  {
+   "t": "13. C",
+   "r": "button"
+  },
+  {
+   "t": "14. A",
+   "r": "button"
+  },
+  {
+   "t": "15. B",
+   "r": "button"
+  },
+  {
+   "t": "16. D",
+   "r": "button"
+  },
+  {
+   "t": "17. A",
+   "r": "button"
+  },
+  {
+   "t": "18. A",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. A",
+   "r": "button"
+  },
+  {
+   "t": "21. D",
+   "r": "button"
+  },
+  {
+   "t": "22. A",
+   "r": "button"
+  },
+  {
+   "t": "23. C",
+   "r": "button"
+  },
+  {
+   "t": "24. C",
+   "r": "button"
+  },
+  {
+   "t": "25. A",
+   "r": "button"
+  },
+  {
+   "t": "26. A",
+   "r": "button"
+  },
+  {
+   "t": "27. A",
+   "r": "button"
+  },
+  {
+   "t": "28. A",
+   "r": "button"
+  },
+  {
+   "t": "29. A",
+   "r": "button"
+  },
+  {
+   "t": "30. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

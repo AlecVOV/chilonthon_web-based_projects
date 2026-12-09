@@ -1,0 +1,207 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709546,
+ "lesson_name": "Passage 54",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706586,
+ "panel_name": "Passage 51-55",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709546",
+ "captured_at": "2026-12-08T10:24:29.285Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Hi Michael, Great to hear you're going to get an iPod, I'll give you some tunes for it. I listen to (1) _____ all the time. What are you doing at the weekend? What's your room (2) _____? Tell me what cool gadgets you've got. I spend a lot of time (3) _____ in my room because it's so comfortable. With all the gadgets I've got, my room is really interesting and I like to be on my own. On Saturday I'm going to chat to friends on the internet. I'll find out what new games they've got. My grandparents are giving me some money, and I want to show my (4) _____ towards them by buying them a board game. New games cost a lot, but second-hand ones are a (5) _____ price. Adam"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nmine\nB.\nme\nC.\nmy\nD.\nI",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. Great to hear you're going to get an iPod, I'll give you some tunes for it. I listen to (1) mine all the time. Giải thích:  A. mine: của tôi (đại từ sở hữu) B. me: tôi (tân ngữ) C. my: của tôi (tính từ sở hữu) D. I: tôi (đại từ nhân xưng) => Vị trí cần điền là một đại từ sở hữu, dùng để thay thế cho cụm tính từ sở hữu và danh từ: mine = my tunes Tạm dịch: Thật tuyệt khi nghe rằng bạn sắp mua một chiếc iPod. Tôi sẽ gửi cho bạn một số bản nhạc của mình. Tôi nghe nhạc của mình suốt mọi lúc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nsimilar\nB.\nlook like\nC.\nlike\nD.\nlook",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. What are you doing at the weekend? What's your room (2) like? Xét các đáp án: A. similar: tương tự B. look like: trông giống như  C. like: như thế nào D. look: nhìn => Cấu trúc \"What is/are...like?: ai/cái gì như thế nào?\" dùng để hỏi về đặc điểm hoặc tính chất nên đáp án C là đáp án phù hợp. Các đáp án khác hoặc không phù hợp ngữ pháp hoặc cần thêm trợ từ để diễn đạt đúng ý nghĩa. Tạm dịch: Bạn định làm gì vào cuối tuần? Phòng của bạn như thế nào?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nstaying\nB.\nto stay\nC.\nstay\nD.\nstayed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3.  I spend a lot of time (3) staying in my room because it's so comfortable. Giải thích:  - Cấu trúc: spend + time + (on) V-ing: dành thời gian để làm gì  Tạm dịch: Tôi dành rất nhiều thời gian ở trong phòng của mình vì nó rất thoải mái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nattitude\nB.\ngratitude\nC.\npoliteness\nD.\nbehaviors",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. My grandparents are giving me some money, and I want to show my (4) gratitude towards them by buying them a board game. Xét các đáp án: A. attitude /ˈæt.ɪ.tʃuːd/ (n): thái độ B. gratitude /ˈɡræt.ɪ.tjuːd/ (n): lòng biết ơn C. politeness /pəˈlaɪt.nəs/ (n): sự lịch sự D. behaviors /bɪˈheɪ.vjəz/ (n.plural): các hành vi => Câu này đề cập đến việc người nói muốn bày tỏ sự trân trọng và biết ơn với ông bà, vì vậy từ \"gratitude\" (lòng biết ơn) là phù hợp nhất. Các đáp án còn lại không phù hợp ngữ cảnh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\naccessible\nB.\nreasonable\nC.\navailable\nD.\nnoticeble",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. New games cost a lot, but second-hand ones are a (5) reasonable price. Xét các đáp án: A. accessible /əkˈses.ə.bəl/ (adj): dễ tiếp cận B. reasonable /ˈriː.zən.ə.bəl/ (adj): hợp lý C. available /əˈveɪ.lə.bəl/ (adj): có sẵn D. noticeable /ˈnəʊ.tɪ.sə.bəl/ (adj): đáng chú ý => Câu nhấn mạnh rằng các trò chơi cũ có giá cả phải chăng nên đáp án B là đáp án phù hợp: \"reasonable price\" có nghĩa là mức giá hợp lý, phải chăng Tạm dịch: Trò chơi mới thì đắt, nhưng trò chơi cũ lại có giá hợp lý. Dịch đoạn văn: Hi Michael, Great to hear you're going to get an iPod, I'll give you some tunes for it. I listen to (1) mine all the time. What are you doing at the weekend? What's your room (2) like? Tell me what cool gadgets you've got. I spend a lot of time (3) staying in my room because it's so comfortable. With all the gadgets I've got, my room is really interesting and I like to be on my own. On Saturday I'm going to chat to friends on the internet. I'll find out what new games they've got. My grandparents are giving me some money, and I want to show my (4) gratitude towards them by buying them a board game. New games cost a lot, but second-hand ones are a (5) reasonable price. Adam Chào Michael, Thật tuyệt khi nghe rằng bạn sắp mua một chiếc iPod. Tôi sẽ gửi cho bạn một số bản nhạc của mình. Tôi nghe nhạc của mình suốt mọi lúc. Bạn định làm gì vào cuối tuần? Phòng của bạn trông như thế nào? Kể tôi nghe bạn có những thiết bị công nghệ thú vị nào nhé. Tôi dành rất nhiều thời gian ở trong phòng của mình vì nó rất thoải mái. Với tất cả các thiết bị công nghệ trong phòng, nó thực sự thú vị và tôi thích ở một mình. Thứ Bảy này, tôi sẽ trò chuyện với bạn bè qua mạng. Tôi sẽ tìm hiểu xem họ có những trò chơi mới nào. Ông bà tôi sẽ cho tôi một ít tiền, và tôi muốn thể hiện lòng biết ơn của mình đối với họ bằng cách mua một bộ trò chơi cờ bàn. Trò chơi mới thì đắt, nhưng trò chơi cũ lại có giá hợp lý.  Adam"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 54"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

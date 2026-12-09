@@ -1,0 +1,3801 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709257,
+ "lesson_name": "Dạng 1. Đề có câu hỏi kết luận (theo cặp 2 câu) - Đề 2",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21417801,
+ "group_name": "Chương III: SẮP XẾP ĐOẠN VĂN, HỘI THOẠI, THƯ",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709257",
+ "captured_at": "2026-12-08T09:21:29.540Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 50,
+ "keyCount": 50,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Put the sentences (a-c) in the correct order, then fill in the blank to make a logical text."
+  },
+  {
+   "t": "1. Cultural heritage is expected to be passed down for future generations. __________. a. Because it includes buildings, traditions, art, and even languages that tell the story of a community, preserving cultural heritage is very important. b. It is also our responsibility to learn about and respect different cultures to keep them alive. c. Governments and organizations work hard to protect these treasures by creating laws and educational programs."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\na - c - b\nD.\nb - c - a",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686332]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Tradition /trəˈdɪʃən/ (n) truyền thống"
+  },
+  {
+   "t": "- Community /kəˈmjuːnɪti/ (n) cộng đồng"
+  },
+  {
+   "t": "- Responsibility /rɪˌspɒnsɪˈbɪləti/ (n) trách nhiệm"
+  },
+  {
+   "t": "- Cultural heritage /ˈkʌltʃərəl ˈhɛrɪtɪdʒ/ (n) di sản văn hóa"
+  },
+  {
+   "t": "- Pass down /pæs daʊn/ (phr) truyền lại"
+  },
+  {
+   "t": "- Language /ˈlæŋɡwɪdʒ/ (n) ngôn ngữ"
+  },
+  {
+   "t": "- Preserve /prɪˈzɜːvɪŋ/ (v) bảo tồn"
+  },
+  {
+   "t": "- Treasure /ˈtrɛʒər/ (n) Báu vật"
+  },
+  {
+   "t": "- Educational programs /ˌɛdjuˈkeɪʃənl ˈprəʊɡræmz/ (n) chương trình giáo dục"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Because it includes buildings, traditions, art, and even languages that tell the story of a community, preserving cultural heritage is very important."
+  },
+  {
+   "t": "(Vì nó bao gồm các công trình, truyền thống, nghệ thuật và thậm chí là ngôn ngữ, những thứ kể lại câu chuyện của một cộng đồng, việc bảo tồn di sản văn hóa là rất quan trọng.)"
+  },
+  {
+   "t": "b. It is also our responsibility to learn about and respect different cultures to keep them alive."
+  },
+  {
+   "t": "(Chúng ta cũng có trách nhiệm học hỏi và tôn trọng các nền văn hóa khác để giữ gìn chúng sống mãi.)"
+  },
+  {
+   "t": "c. Governments and organizations work hard to protect these treasures by creating laws and educational programs."
+  },
+  {
+   "t": "(Chính phủ và các tổ chức làm việc chăm chỉ để bảo vệ những báu vật này bằng cách tạo ra các luật lệ và chương trình giáo dục.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Cultural heritage is expected to be passed down for future generations. Because it includes buildings, traditions, art, and even languages that tell the story of a community, preserving cultural heritage is very important. Governments and organizations work hard to protect these treasures by creating laws and educational programs. It is also our responsibility to learn about and respect different cultures to keep them alive."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Di sản văn hóa được kỳ vọng sẽ được truyền lại cho các thế hệ tương lai. Vì nó bao gồm các công trình, truyền thống, nghệ thuật và thậm chí là ngôn ngữ, những thứ kể lại câu chuyện của một cộng đồng, việc bảo tồn di sản văn hóa là rất quan trọng. Chính phủ và các tổ chức làm việc chăm chỉ để bảo vệ những báu vật này bằng cách tạo ra các luật lệ và chương trình giáo dục. Chúng ta cũng có trách nhiệm học hỏi và tôn trọng các nền văn hóa khác để giữ gìn chúng sống mãi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Choose the sentence that can end the text (in Question 1) most appropriately."
+  },
+  {
+   "t": "A.\nI think preserving cultural heritage is important for adults.\nB.\nHowever, preserving cultural heritage can sometimes be very expensive.\nC.\nProtecting cultural heritage truly helps us understand our history better.\nD.\nI hope every country will protect only its own cultural heritage.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686333]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I think preserving cultural heritage is important for adults."
+  },
+  {
+   "t": "( Tôi nghĩ việc bảo tồn di sản văn hóa là quan trọng đối với người lớn.)"
+  },
+  {
+   "t": "B. However, preserving cultural heritage can sometimes be very expensive."
+  },
+  {
+   "t": "(Tuy nhiên, việc bảo tồn di sản văn hóa đôi khi có thể rất tốn kém.)"
+  },
+  {
+   "t": "C. Protecting cultural heritage truly helps us understand our history better."
+  },
+  {
+   "t": "(Việc bảo vệ di sản văn hóa thực sự giúp chúng ta hiểu rõ hơn về lịch sử của mình.)"
+  },
+  {
+   "t": "D. I hope every country will protect only its own cultural heritage."
+  },
+  {
+   "t": "(Tôi hy vọng mỗi quốc gia chỉ bảo vệ di sản văn hóa của riêng mình.)"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "(Đoạn văn nói về tầm quan trọng của việc bảo tồn di sản văn hóa và trách nhiệm của mọi người trong việc duy trì và bảo vệ các di sản này. Đáp án C hợp lý vì nó nhấn mạnh rằng bảo vệ di sản văn hóa giúp chúng ta hiểu rõ hơn về lịch sử.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Mark had just moved to London and was surprised by how people ate. In his home country, most people eat together as a family. __________. a. Many people eat quickly, often grabbing food on the go or ordering takeout here. b. Mark also noticed that meals are usually larger in the evening, with dinner being the main meal of the day. c. However, one thing was the same: people still value sharing food with others during holidays and special occasions."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686334]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Surprised /səˈpraɪzd/ (adj) ngạc nhiên"
+  },
+  {
+   "t": "- Grab /ɡræb/ (v) chộp, lấy nhanh"
+  },
+  {
+   "t": "- Takeout /ˈteɪkaʊt/ (n) đồ ăn mang đi"
+  },
+  {
+   "t": "- Main /meɪn/ (adj) chính"
+  },
+  {
+   "t": "- Value /ˈvæljuː/ (v) coi trọng"
+  },
+  {
+   "t": "- Occasion /əˈkeɪʒən/ (n) dịp, cơ hội"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Many people eat quickly, often grabbing food on the go or ordering takeout here."
+  },
+  {
+   "t": "(Tuy nhiên, ở đây, nhiều người ăn nhanh, thường xuyên mua đồ ăn mang đi hoặc gọi đồ ăn ngoài.)"
+  },
+  {
+   "t": "b. Mark also noticed that meals are usually larger in the evening, with dinner being the main meal of the day."
+  },
+  {
+   "t": "(Mark cũng nhận thấy rằng các bữa ăn thường lớn hơn vào buổi tối, với bữa tối là bữa ăn chính trong ngày.)"
+  },
+  {
+   "t": "c. However, one thing was the same: people still value sharing food with others during holidays and special occasions."
+  },
+  {
+   "t": "(Tuy nhiên, có một điểm chung: mọi người vẫn coi trọng việc chia sẻ đồ ăn với nhau trong những ngày lễ và dịp đặc biệt.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Mark had just moved to London and was surprised by how people ate. In his home country, most people eat together as a family. Many people eat quickly, often grabbing food on the go or ordering takeout here. Mark also noticed that meals are usually larger in the evening, with dinner being the main meal of the day.  However, one thing was the same: people still value sharing food with others during holidays and special occasions."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mark vừa mới chuyển đến London và ngạc nhiên về cách mọi người ăn uống. Ở đất nước của anh, hầu hết mọi người ăn cùng nhau như một gia đình. Ở đây, nhiều người ăn nhanh, thường xuyên mua đồ ăn mang đi hoặc gọi đồ ăn ngoài. Mark cũng nhận thấy rằng các bữa ăn thường lớn hơn vào buổi tối, với bữa tối là bữa ăn chính trong ngày. Tuy nhiên, có một điểm chung: mọi người vẫn coi trọng việc chia sẻ đồ ăn với nhau trong những ngày lễ và dịp đặc biệt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Choose the sentence that can best complete the story (in Question 3)"
+  },
+  {
+   "t": "A.\nI think it is interesting to see how eating habits change depending on where you live.\nB.\nI wish everyone ate the same way, no matter the country.\nC.\nEating fast food is bad for your health and should be avoided.\nD.\nI hope that all cultures keep their traditional eating habits forever.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686335]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I think it is interesting to see how eating habits change depending on where you live."
+  },
+  {
+   "t": "(Tôi nghĩ rằng thật thú vị khi thấy thói quen ăn uống thay đổi tùy thuộc vào nơi bạn sống.)"
+  },
+  {
+   "t": "B. I wish everyone ate the same way, no matter the country."
+  },
+  {
+   "t": "(Tôi ước gì mọi người đều ăn giống nhau, bất kể quốc gia nào.)"
+  },
+  {
+   "t": "C. Eating fast food is bad for your health and should be avoided."
+  },
+  {
+   "t": "(Ăn thức ăn nhanh có hại cho sức khỏe và nên tránh.)"
+  },
+  {
+   "t": "D. I hope that all cultures keep their traditional eating habits forever."
+  },
+  {
+   "t": "(Tôi hy vọng rằng tất cả các nền văn hóa sẽ giữ thói quen ăn uống truyền thống của họ mãi mãi.)"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "(Câu này phù hợp vì nó phản ánh sự nhận thức của Mark về sự khác biệt trong thói quen ăn uống giữa các quốc gia và những quan sát mà anh ấy đã có khi sống ở London.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. I had always planned her trips by myself, but this time, I wanted something different. I chose a package holiday.__________. a. I also liked that the travel agency offered help in case there were any problems during the trip. b. Everything was included: flights, hotels, and even some meals and tours. c. Although it was a bit more expensive than booking everything separately, I felt more relaxed knowing everything was taken care of."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686336]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Package holiday /ˈpækɪdʒ ˈhɒlɪdeɪ/ (n) kỳ nghỉ trọn gói"
+  },
+  {
+   "t": "- Included /ɪnˈkluːdɪd/ (v) bao gồm"
+  },
+  {
+   "t": "- Flight /flaɪt/ (n) chuyến bay"
+  },
+  {
+   "t": "- Tour /tʊər/ (n) chuyến tham quan"
+  },
+  {
+   "t": "- Travel agency /ˈtrævəl ˈeɪdʒənsi/ (n) công ty du lịch"
+  },
+  {
+   "t": "- Expensive /ɪkˈspɛnsɪv/ (adj) đắt đỏ"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. I also liked that the travel agency offered help in case there were any problems during the trip."
+  },
+  {
+   "t": "(Tôi cũng thích việc công ty du lịch cung cấp sự trợ giúp trong trường hợp có vấn đề xảy ra trong chuyến đi.)"
+  },
+  {
+   "t": "b. Everything was included: flights, hotels, and even some meals and tours."
+  },
+  {
+   "t": "(Mọi thứ đều đã được bao gồm: chuyến bay, khách sạn, và thậm chí một số bữa ăn và tour du lịch.)"
+  },
+  {
+   "t": "c. Although it was a bit more expensive than booking everything separately, I felt more relaxed knowing everything was taken care of."
+  },
+  {
+   "t": "(Mặc dù nó đắt hơn một chút so với việc đặt mọi thứ riêng biệt, tôi cảm thấy thoải mái hơn vì biết rằng mọi thứ đã được chăm sóc chu đáo.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "I had always planned her trips by myself, but this time, I wanted something different. I chose a package holiday. Everything was included: flights, hotels, and even some meals and tours. I also liked that the travel agency offered help in case there were any problems during the trip. Although it was a bit more expensive than booking everything separately, I felt more relaxed knowing everything was taken care of."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi luôn tự mình lên kế hoạch cho những chuyến đi, nhưng lần này, tôi muốn điều gì đó khác biệt. Tôi chọn một kỳ nghỉ trọn gói. Mọi thứ đều đã được bao gồm: chuyến bay, khách sạn, và thậm chí một số bữa ăn và tour du lịch. Tôi cũng thích việc công ty du lịch cung cấp sự trợ giúp trong trường hợp có vấn đề xảy ra trong chuyến đi. Mặc dù nó đắt hơn một chút so với việc đặt mọi thứ riêng biệt, tôi cảm thấy thoải mái hơn vì biết rằng mọi thứ đã được chăm sóc chu đáo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Choose the sentence that can best complete the story (in Question 5)"
+  },
+  {
+   "t": "A.\nI decided never to book a package holiday again.\nB.\nI think booking everything by yourself is always better.\nC.\nI was glad she chose the package holiday because it made everything easier.\nD.\nI hope that travel agencies stop offering package holidays in the future.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686337]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I decided never to book a package holiday again."
+  },
+  {
+   "t": "(Tôi quyết định sẽ không bao giờ đặt kỳ nghỉ trọn gói nữa.)"
+  },
+  {
+   "t": "B. I think booking everything by yourself is always better."
+  },
+  {
+   "t": "(Tôi nghĩ rằng tự mình đặt tất cả mọi thứ luôn tốt hơn.)"
+  },
+  {
+   "t": "C. I was glad she chose the package holiday because it made everything easier."
+  },
+  {
+   "t": "(Tôi rất vui vì cô ấy chọn kỳ nghỉ trọn gói vì nó làm mọi thứ trở nên dễ dàng hơn.)"
+  },
+  {
+   "t": "D. I hope that travel agencies stop offering package holidays in the future."
+  },
+  {
+   "t": "(Tôi hy vọng các công ty du lịch sẽ ngừng cung cấp kỳ nghỉ trọn gói trong tương lai.)"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "(Câu này là một sự kết thúc hợp lý, thể hiện sự hài lòng của tác giả với quyết định chọn kỳ nghỉ trọn gói.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. I loved playing video games and chatting with my friends online. __________. a. At first, I didn’t think it would help, but after following their advice, I realized my eyes felt less tired. b. To help protect my vision, they suggested I take breaks every 20 minutes and spend more time outside in natural light. c. However, lately, my parents noticed that I was sitting too close to the screen, which could harm my eyes over time."
+  },
+  {
+   "t": "A.\nc - b - a\nB.\nb - a - c\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686338]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Screen /skriːn/ (n) màn hình"
+  },
+  {
+   "t": "- Harm /hɑːrm/ (v) gây hại"
+  },
+  {
+   "t": "- Vision /ˈvɪʒən/ (n) tầm nhìn"
+  },
+  {
+   "t": "- Break /breɪk/ (n) nghỉ giải lao"
+  },
+  {
+   "t": "- Natural light /ˈnætʃərəl laɪt/ (n) ánh sáng tự nhiên"
+  },
+  {
+   "t": "- Advice /ədˈvaɪs/ (n) lời khuyên"
+  },
+  {
+   "t": "- Tired /ˈtaɪərd/ (adj) mệt mỏi"
+  },
+  {
+   "t": "- Realize /ˈrɪə.laɪz/ (v) nhận ra"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. At first, I didn’t think it would help, but after following their advice, I realized my eyes felt less tired."
+  },
+  {
+   "t": "(Ban đầu, tôi không nghĩ điều đó sẽ giúp ích, nhưng sau khi làm theo lời khuyên của họ, tôi nhận thấy mắt mình cảm thấy đỡ mệt hơn.)"
+  },
+  {
+   "t": "b. To help protect my vision, they suggested I take breaks every 20 minutes and spend more time outside in natural light."
+  },
+  {
+   "t": "(Để bảo vệ mắt, họ đã gợi ý tôi nghỉ giải lao mỗi 20 phút và dành nhiều thời gian hơn ở ngoài trời với ánh sáng tự nhiên.)"
+  },
+  {
+   "t": "c. However, lately, my parents noticed that I was sitting too close to the screen, which could harm my eyes over time."
+  },
+  {
+   "t": "(Tuy nhiên, gần đây, bố mẹ tôi nhận thấy tôi ngồi quá gần màn hình, điều này có thể gây hại cho mắt tôi theo thời gian.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "I loved playing video games and chatting with my friends online. However, lately, my parents noticed that I was sitting too close to the screen, which could harm my eyes over time. To help protect my vision, they suggested I take breaks every 20 minutes and spend more time outside in natural light. At first, I didn’t think it would help, but after following their advice, I realized my eyes felt less tired."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi thích chơi trò chơi điện tử và trò chuyện với bạn bè trực tuyến. Tuy nhiên, gần đây, bố mẹ tôi nhận thấy tôi ngồi quá gần màn hình, điều này có thể gây hại cho mắt tôi theo thời gian. Để bảo vệ mắt, họ đã gợi ý tôi nghỉ giải lao mỗi 20 phút và dành nhiều thời gian hơn ở ngoài trời với ánh sáng tự nhiên. Ban đầu, tôi không nghĩ điều đó sẽ giúp ích, nhưng sau khi làm theo lời khuyên của họ, tôi nhận thấy mắt mình cảm thấy đỡ mệt hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. Choose the sentence that can best complete the story (in Question 7)"
+  },
+  {
+   "t": "A.\nMy parents finally took away all my screens to stop my eyesight from getting worse.\nB.\nI believe that avoiding screens completely is the best way to prevent short-sightedness.\nC.\nI hope I stop playing video games forever to protect my vision.\nD.\nI finally learned that small changes could make a big difference in protecting my eyes.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686339]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. My parents finally took away all my screens to stop my eyesight from getting worse."
+  },
+  {
+   "t": "(Cuối cùng, bố mẹ tôi đã lấy hết tất cả các màn hình của tôi để ngừng việc làm mắt tôi yếu đi.)"
+  },
+  {
+   "t": "B. I believe that avoiding screens completely is the best way to prevent short-sightedness."
+  },
+  {
+   "t": "(Tôi tin rằng việc tránh hoàn toàn các màn hình là cách tốt nhất để ngăn ngừa cận thị.)"
+  },
+  {
+   "t": "C. I hope I stop playing video games forever to protect my vision."
+  },
+  {
+   "t": "(Tôi hy vọng mình sẽ ngừng chơi trò chơi điện tử mãi mãi để bảo vệ tầm nhìn.)"
+  },
+  {
+   "t": "D. I finally learned that small changes could make a big difference in protecting my eyes."
+  },
+  {
+   "t": "(Cuối cùng, tôi đã học được rằng những thay đổi nhỏ có thể tạo ra sự khác biệt lớn trong việc bảo vệ đôi mắt của tôi.)"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "(Đoạn văn mô tả quá trình nhận thức của người viết và kết luận rằng những thay đổi nhỏ có thể mang lại sự khác biệt lớn, điều này phù hợp với thông điệp của đoạn văn về bảo vệ thị lực.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. I always dreamed of becoming an astronaut, so I was curious about how astronauts train.__________. a. Astronauts also train their bodies by exercising regularly and practicing how to move in zero gravity. b. But the most important thing is to work well in teams since space missions require cooperation and trust. c. I discovered that they need to spend years preparing, including learning how to operate spacecraft and studying science."
+  },
+  {
+   "t": "A.\nc - b - a\nB.\nb - a - c\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686340]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Astronaut /ˈæs.trə.nɔːt/ (n) phi hành gia"
+  },
+  {
+   "t": "- Train /treɪn/ (v) rèn luyện"
+  },
+  {
+   "t": "- Spacecraft /ˈspeɪs.kræft/ (n) tàu vũ trụ"
+  },
+  {
+   "t": "- Gravity /ˈɡræv.ɪ.ti/ (n) trọng lực"
+  },
+  {
+   "t": "- Zero gravity /ˌzɪə.rəʊ ˈɡræv.ɪ.ti/ (n) không trọng lực"
+  },
+  {
+   "t": "- Cooperation /kəʊˌɒp.əˈreɪ.ʃən/ (n) hợp tác"
+  },
+  {
+   "t": "- Trust /trʌst/ (n, v) tin tưởng"
+  },
+  {
+   "t": "- Mission /ˈmɪʃ.ən/ (n) nhiệm vụ"
+  },
+  {
+   "t": "- Operate /ˈɒp.ər.eɪt/ (v) vận hành"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Astronauts also train their bodies by exercising regularly and practicing how to move in zero gravity. (Các phi hành gia cũng rèn luyện cơ thể bằng cách tập thể dục thường xuyên và thực hành cách di chuyển trong môi trường không trọng lực.)"
+  },
+  {
+   "t": "b. But the most important thing is to work well in teams since space missions require cooperation and trust. (Nhưng điều quan trọng nhất là làm việc tốt trong nhóm, vì các nhiệm vụ trong không gian đòi hỏi sự hợp tác và tin tưởng lẫn nhau.)"
+  },
+  {
+   "t": "c. I discovered that they need to spend years preparing, including learning how to operate spacecraft and studying science. (Tôi phát hiện ra rằng họ cần nhiều năm để chuẩn bị, bao gồm học cách điều khiển tàu vũ trụ và nghiên cứu khoa học.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "I always dreamed of becoming an astronaut, so I was curious about how astronauts train. I discovered that they need to spend years preparing, including learning how to operate spacecraft and studying science. Astronauts also train their bodies by exercising regularly and practicing how to move in zero gravity. But the most important thing is to work well in teams since space missions require cooperation and trust."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi luôn mơ ước trở thành một phi hành gia, vì vậy tôi rất tò mò về cách họ rèn luyện. Tôi phát hiện ra rằng họ cần nhiều năm để chuẩn bị, bao gồm học cách điều khiển tàu vũ trụ và nghiên cứu khoa học. Các phi hành gia cũng rèn luyện cơ thể bằng cách tập thể dục thường xuyên và thực hành cách di chuyển trong môi trường không trọng lực. Nhưng điều quan trọng nhất là làm việc tốt trong nhóm, vì các nhiệm vụ trong không gian đòi hỏi sự hợp tác và tin tưởng lẫn nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Choose the sentence that can best complete the story (in Question 9)"
+  },
+  {
+   "t": "A.\nI hope astronaut training becomes easier in the future.\nB.\nI think astronaut training sounds very challenging but exciting at the same time.\nC.\nI believe that only the smartest people should train to become astronauts.\nD.\nI think astronaut training takes too long and is unnecessary.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686341]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I hope astronaut training becomes easier in the future."
+  },
+  {
+   "t": "(Tôi hy vọng việc đào tạo phi hành gia sẽ trở nên dễ dàng hơn trong tương lai.)"
+  },
+  {
+   "t": "B. I think astronaut training sounds very challenging but exciting at the same time."
+  },
+  {
+   "t": "(Tôi nghĩ việc đào tạo phi hành gia nghe có vẻ rất thử thách nhưng cũng đầy thú vị.)"
+  },
+  {
+   "t": "C. I believe that only the smartest people should train to become astronauts."
+  },
+  {
+   "t": "(Tôi tin rằng chỉ những người thông minh nhất mới nên được đào tạo để trở thành phi hành gia.)"
+  },
+  {
+   "t": "D. I think astronaut training takes too long and is unnecessary."
+  },
+  {
+   "t": "(Tôi nghĩ việc đào tạo phi hành gia kéo dài quá lâu và không cần thiết.)"
+  },
+  {
+   "t": "=> Chọn B phù hợp để kết thúc đoạn văn"
+  },
+  {
+   "t": "(Vì đoạn văn mô tả việc đào tạo phi hành gia đầy khó khăn  nhưng vẫn hấp dẫn)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. Self-study is becoming more popular among students. How can students make the most of their self-study time? __________. a. They can start with creating a quiet and comfortable study space which helps them to focus better on their work. b. Additionally, setting clear goals for each study session can keep students motivated and organized. c. Remember to take short breaks during study time can help refresh the mind and improve concentration."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - a - b\nD.\nb - c - a",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686342]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Self-study /ˌselfˈstʌd.i/ (n) tự học"
+  },
+  {
+   "t": "- Popular /ˈpɒp.jʊ.lər/ (adj) phổ biến"
+  },
+  {
+   "t": "- Comfortable /ˈkʌm.fə.tə.bəl/ (adj) thoải mái"
+  },
+  {
+   "t": "- Focus /ˈfəʊ.kəs/ (v) tập trung"
+  },
+  {
+   "t": "- Goal /ɡəʊl/ (n) mục tiêu"
+  },
+  {
+   "t": "- Motivated /ˈməʊ.tɪ.veɪ.tɪd/ (adj) có động lực"
+  },
+  {
+   "t": "- Organized /ˈɔː.ɡən.aɪzd/ (adj) có tổ chức"
+  },
+  {
+   "t": "- Session /ˈseʃ.ən/ (n) buổi học"
+  },
+  {
+   "t": "- Refresh /rɪˈfreʃ/ (v) làm mới"
+  },
+  {
+   "t": "- Concentration /ˌkɒn.sənˈtreɪ.ʃən/ (n) sự tập trung"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. They can start with creating a quiet and comfortable study space which helps them to focus better on their work."
+  },
+  {
+   "t": "(Họ có thể bắt đầu bằng cách tạo ra một không gian học tập yên tĩnh và thoải mái, giúp họ tập trung tốt hơn vào công việc.)"
+  },
+  {
+   "t": "b. Additionally, setting clear goals for each study session can keep students motivated and organized."
+  },
+  {
+   "t": "(Ngoài ra, việc đặt ra các mục tiêu rõ ràng cho mỗi buổi học có thể giúp học sinh có động lực và tổ chức tốt hơn.)"
+  },
+  {
+   "t": "c. Remember to take short breaks during study time can help refresh the mind and improve concentration."
+  },
+  {
+   "t": "(Hãy nhớ rằng việc nghỉ giải lao ngắn trong thời gian học có thể giúp làm mới tinh thần và cải thiện sự tập trung.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Self-study is becoming more popular among students. How can students make the most of their self-study time? They can start with creating a quiet and comfortable study space which helps them to focus better on their work. Additionally, setting clear goals for each study session can keep students motivated and organized. Remember to take short breaks during study time can help refresh the mind and improve concentration."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tự học đang trở nên ngày càng phổ biến đối với học sinh. Làm thế nào để học sinh tận dụng tối đa thời gian tự học của mình? Họ có thể bắt đầu bằng cách tạo ra một không gian học tập yên tĩnh và thoải mái, giúp họ tập trung tốt hơn vào công việc. Ngoài ra, việc đặt ra các mục tiêu rõ ràng cho mỗi buổi học có thể giúp học sinh có động lực và tổ chức tốt hơn. Hãy nhớ rằng việc nghỉ giải lao ngắn trong thời gian học có thể giúp làm mới tinh thần và cải thiện sự tập trung."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. Choose the sentence that can best complete the text (in Question 11)"
+  },
+  {
+   "t": "A.\nI hope every student enjoys studying alone and never needs help.\nB.\nI believe self-study is not necessary for students who attend classes regularly.\nC.\nOverall, self-study can be very effective if students follow these tips.\nD.\nSome students should not study alone because it can be too difficult.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686343]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I hope every student enjoys studying alone and never needs help."
+  },
+  {
+   "t": "(Tôi hy vọng mỗi học sinh đều thích học một mình và không bao giờ cần sự giúp đỡ.)"
+  },
+  {
+   "t": "B. I believe self-study is not necessary for students who attend classes regularly."
+  },
+  {
+   "t": "(Tôi tin rằng tự học không cần thiết đối với những học sinh học đều đặn trên lớp.)"
+  },
+  {
+   "t": "C. Overall, self-study can be very effective if students follow these tips."
+  },
+  {
+   "t": "(Nhìn chung, tự học có thể rất hiệu quả nếu học sinh làm theo những mẹo này.)"
+  },
+  {
+   "t": "D. Some students should not study alone because it can be too difficult."
+  },
+  {
+   "t": "(Một số học sinh không nên học một mình vì điều đó có thể quá khó khăn.)"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "(Đoạn văn đã nêu các mẹo giúp học sinh tận dụng tối đa thời gian tự học, như tạo không gian học tập yên tĩnh, đặt mục tiêu rõ ràng, và nghỉ giải lao. Đáp án C tổng kết lại nội dung đoạn văn, khẳng định rằng tự học có thể rất hiệu quả nếu học sinh làm theo những lời khuyên này.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. Landslides can be very dangerous natural disasters. What causes landslides, and how can we stay safe? __________. a. Landslides often occur when heavy rain makes the soil weak and causes it to slide down a hill. b. People living in areas prone to landslides should be aware of warning signs, like cracks in the ground or increased water flow. c. It is also important to have a safety plan in place, such as knowing where to go if a landslide happens and they may lose their house."
+  },
+  {
+   "t": "A.\na - c - b\nB.\nb - a - c\nC.\nc - a - b\nD.\na - b - c",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686344]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Landslide /ˈlænd.slaɪd/ (n) lở đất"
+  },
+  {
+   "t": "- Natural disaster /ˈnætʃ.ər.əl dɪˈzɑː.stər/ (n) thảm họa thiên nhiên"
+  },
+  {
+   "t": "- Cause /kɔːz/ (v) gây ra"
+  },
+  {
+   "t": "- Prone /prəʊn/ (adj) dễ bị"
+  },
+  {
+   "t": "- Warning sign /ˈwɔː.nɪŋ saɪn/ (n) dấu hiệu cảnh báo"
+  },
+  {
+   "t": "- Crack /kræk/ (n) vết nứt"
+  },
+  {
+   "t": "- Increased /ɪnˈkriːst/ (adj) tăng lên"
+  },
+  {
+   "t": "- Safety plan /ˈseɪf.ti plæn/ (n) kế hoạch an toàn"
+  },
+  {
+   "t": "- Weak /wiːk/ (adj) yếu"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Landslides often occur when heavy rain makes the soil weak and causes it to slide down a hill."
+  },
+  {
+   "t": "(Lở đất thường xảy ra khi mưa lớn làm đất yếu đi và khiến nó trượt xuống dốc.)"
+  },
+  {
+   "t": "b. People living in areas prone to landslides should be aware of warning signs, like cracks in the ground or increased water flow."
+  },
+  {
+   "t": "(Những người sống ở khu vực dễ xảy ra lở đất cần chú ý đến các dấu hiệu cảnh báo, như các vết nứt trên mặt đất hoặc dòng chảy nước tăng lên.)"
+  },
+  {
+   "t": "c. It is also important to have a safety plan in place, such as knowing where to go if a landslide happens and they may lose their house."
+  },
+  {
+   "t": "(Ngoài ra, điều quan trọng là phải có một kế hoạch an toàn, chẳng hạn như biết nơi nào cần đến nếu xảy ra lở đất và họ có thể mất nhà.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Landslides can be very dangerous natural disasters. What causes landslides, and how can we stay safe? Landslides often occur when heavy rain makes the soil weak and causes it to slide down a hill. People living in areas prone to landslides should be aware of warning signs, like cracks in the ground or increased water flow. It is also important to have a safety plan in place, such as knowing where to go if a landslide happens and they may lose their house."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Lở đất có thể là một thảm họa thiên nhiên rất nguy hiểm. Nguyên nhân nào gây ra lở đất, và chúng ta có thể làm gì để giữ an toàn? Lở đất thường xảy ra khi mưa lớn làm đất yếu đi và khiến nó trượt xuống dốc. Những người sống ở khu vực dễ xảy ra lở đất cần chú ý đến các dấu hiệu cảnh báo, như các vết nứt trên mặt đất hoặc dòng chảy nước tăng lên. Ngoài ra, điều quan trọng là phải có một kế hoạch an toàn, chẳng hạn như biết nơi nào cần đến nếu xảy ra lở đất và họ có thể mất nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. Choose the sentence that can best complete the text (in Question 13)"
+  },
+  {
+   "t": "A.\nUnderstanding landslides can help keep people safe in affected areas.\nB.\nI believe that landslides are not a big problem for most people.\nC.\nI hope scientists find a way to stop landslides from happening in the future.\nD.\nSome people should not worry about landslides because they live far away from it.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686345]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Understanding landslides can help keep people safe in affected areas."
+  },
+  {
+   "t": "(Hiểu biết về lở đất có thể giúp bảo vệ mọi người trong các khu vực bị ảnh hưởng.)"
+  },
+  {
+   "t": "B. I believe that landslides are not a big problem for most people."
+  },
+  {
+   "t": "(Tôi tin rằng lở đất không phải là vấn đề lớn đối với hầu hết mọi người.)"
+  },
+  {
+   "t": "C. I hope scientists find a way to stop landslides from happening in the future."
+  },
+  {
+   "t": "(Tôi hy vọng các nhà khoa học sẽ tìm ra cách ngăn chặn lở đất xảy ra trong tương lai.)"
+  },
+  {
+   "t": "D. Some people should not worry about landslides because they live far away from it."
+  },
+  {
+   "t": "(Một số người không nên lo lắng về lở đất vì họ sống cách xa khu vực đó.)"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "(Phù hợp vì nó tổng kết lại nội dung, nhấn mạnh tầm quan trọng của việc hiểu biết về lở đất để bảo vệ bản thân và cộng đồng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. I was excited to start a new school year, but soon I faced a problem. At first, I made new friends and enjoyed my classes. __________. a. I felt sad and didn’t want to go to school anymore. b. However, after a few weeks, some students started making fun of me because of my old backpack. c. I decided to talk to my teacher and ask for help, and she was very supportive and helped me to report that to school council."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686346]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Excited /ɪkˈsaɪ.tɪd/ (adj) hào hứng"
+  },
+  {
+   "t": "- Problem /ˈprɒb.ləm/ (n) vấn đề"
+  },
+  {
+   "t": "- Enjoy /ɪnˈdʒɔɪ/ (v) thích thú"
+  },
+  {
+   "t": "- Make fun of /ˈmeɪk fʌn ɒv/ (v) chế nhạo"
+  },
+  {
+   "t": "- Supportive /səˈpɔː.tɪv/ (adj) ủng hộ"
+  },
+  {
+   "t": "- Backpack /ˈbæk.pæk/ (n) ba lô"
+  },
+  {
+   "t": "- Decide /dɪˈsaɪd/ (v) quyết định"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. I felt sad and didn’t want to go to school anymore."
+  },
+  {
+   "t": "(Tôi cảm thấy buồn và không muốn đến trường nữa.)"
+  },
+  {
+   "t": "b. However, after a few weeks, some students started making fun of me because of my old backpack."
+  },
+  {
+   "t": "(Tuy nhiên, sau vài tuần, một số học sinh bắt đầu chế nhạo tôi vì chiếc ba lô cũ của mình.)"
+  },
+  {
+   "t": "c. I decided to talk to my teacher and ask for help, and she was very supportive and helped me to report that to school council."
+  },
+  {
+   "t": "(Tôi quyết định nói chuyện với giáo viên của mình và nhờ cô giúp đỡ, và cô ấy rất ủng hộ và đã giúp tôi báo cáo sự việc lên hội đồng nhà trường.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "I was excited to start a new school year, but soon I faced a problem. At first, I made new friends and enjoyed my classes. However, after a few weeks, some students started making fun of me because of my old backpack. I felt sad and didn’t want to go to school anymore. I decided to talk to my teacher and ask for help, and she was very supportive and helped me to report that to school council."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi rất háo hức khi bắt đầu một năm học mới, nhưng không lâu sau tôi đã gặp một vấn đề. Ban đầu, tôi kết bạn mới và rất thích các tiết học của mình. Tuy nhiên, sau vài tuần, một số học sinh bắt đầu chế nhạo tôi vì chiếc ba lô cũ của mình. Tôi cảm thấy buồn và không muốn đến trường nữa. Tôi quyết định nói chuyện với giáo viên của mình và nhờ cô giúp đỡ. Cô ấy rất ủng hộ và đã giúp tôi báo cáo sự việc lên hội đồng nhà trường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. Choose the sentence that can best complete the story (in Question 15)"
+  },
+  {
+   "t": "A.\nI think bullying is a normal part of school life.\nB.\nI learnt that it’s important to stand up for myself and ask for help when needed.\nC.\nI hope that everyone learns to ignore bullies and just focus on their studies.\nD.\nI believe that talking to friends is always enough to solve problems at school.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686347]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I think bullying is a normal part of school life."
+  },
+  {
+   "t": "(Tôi nghĩ rằng bắt nạt là một phần bình thường của cuộc sống học đường.)"
+  },
+  {
+   "t": "B. I learnt that it’s important to stand up for myself and ask for help when needed."
+  },
+  {
+   "t": "(Tôi đã học được rằng điều quan trọng là phải bảo vệ bản thân và nhờ giúp đỡ khi cần thiết.)"
+  },
+  {
+   "t": "C. I hope that everyone learns to ignore bullies and just focus on their studies."
+  },
+  {
+   "t": "(Tôi hy vọng mọi người học cách phớt lờ những kẻ bắt nạt và chỉ tập trung vào việc học.)"
+  },
+  {
+   "t": "D. I believe that talking to friends is always enough to solve problems at school."
+  },
+  {
+   "t": "(Tôi tin rằng nói chuyện với bạn bè luôn đủ để giải quyết các vấn đề ở trường.)"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Đoạn văn kể lại câu chuyện về việc người viết bị bắt nạt và cách họ vượt qua bằng cách nhờ giáo viên giúp đỡ. Nội dung nhấn mạnh bài học quan trọng: biết đứng lên bảo vệ bản thân và tìm kiếm sự hỗ trợ khi gặp vấn đề. Đáp án B phù hợp nhất vì nó tổng kết bài học kinh nghiệm từ câu chuyện này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. Cultural diversity enriches our society. __________. a. Therefore, learning about different festivals and cuisines from around the world is also a way to explore the cultures of many countries. b. First, celebrating various festivals brings people together and promotes understanding. c. Many countries have unique cuisines that reflect their history and culture."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - c - a\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686348]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Cultural diversity /ˈkʌl.tʃər.əl daɪˈvɜː.sɪ.ti/ (n) sự đa dạng văn hóa"
+  },
+  {
+   "t": "- Enrich /ɪnˈrɪtʃ/ (v) làm phong phú"
+  },
+  {
+   "t": "- Promote /prəˈməʊt/ (v) thúc đẩy"
+  },
+  {
+   "t": "- Cuisine /kwɪˈziːn/ (n) ẩm thực"
+  },
+  {
+   "t": "- Unique /juːˈniːk/ (adj) độc đáo"
+  },
+  {
+   "t": "- Reflect /rɪˈflekt/ (v) phản ánh"
+  },
+  {
+   "t": "- Explore /ɪkˈsplɔːr/ (v) khám phá"
+  },
+  {
+   "t": "- Society /səˈsaɪ.ə.ti/ (n) xã hội"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Therefore, learning about different festivals and cuisines from around the world is also a way to explore the cultures of many countries."
+  },
+  {
+   "t": "(Do đó, tìm hiểu về các lễ hội và ẩm thực khác nhau trên thế giới cũng là một cách để khám phá các nền văn hóa của nhiều quốc gia.)"
+  },
+  {
+   "t": "b. First, celebrating various festivals brings people together and promotes understanding."
+  },
+  {
+   "t": "(Trước tiên, việc kỷ niệm các lễ hội khác nhau giúp gắn kết mọi người và thúc đẩy sự thấu hiểu.)"
+  },
+  {
+   "t": "c. Many countries have unique cuisines that reflect their history and culture."
+  },
+  {
+   "t": "(Nhiều quốc gia có những nền ẩm thực độc đáo phản ánh lịch sử và văn hóa của họ.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Cultural diversity enriches our society. First, celebrating various festivals brings people together and promotes understanding. Many countries have unique cuisines that reflect their history and culture. Therefore, learning about different festivals and cuisines from around the world is also a way to explore the cultures of many countries."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự đa dạng văn hóa làm phong phú xã hội của chúng ta. Trước tiên, việc kỷ niệm các lễ hội khác nhau giúp gắn kết mọi người và thúc đẩy sự thấu hiểu. Nhiều quốc gia có những nền ẩm thực độc đáo phản ánh lịch sử và văn hóa của họ. Do đó, tìm hiểu về các lễ hội và ẩm thực khác nhau trên thế giới cũng là một cách để khám phá các nền văn hóa của nhiều quốc gia."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. Choose the sentence that can end the text (in Question 17) most appropriately."
+  },
+  {
+   "t": "A.\nIn summary, I hope that people will always respect different cultures.\nB.\nIn short, I think that some cultures are more interesting than others.\nC.\nOverall, I believe that embracing diversity makes our world a better place.\nD.\nIn conclusion, I believe that learning about other cultures can be boring.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686349]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. In summary, I hope that people will always respect different cultures."
+  },
+  {
+   "t": "(Tóm lại, tôi hy vọng mọi người sẽ luôn tôn trọng các nền văn hóa khác nhau.)"
+  },
+  {
+   "t": "B. In short, I think that some cultures are more interesting than others."
+  },
+  {
+   "t": "(Nói ngắn gọn, tôi nghĩ rằng một số nền văn hóa thú vị hơn những nền văn hóa khác.)"
+  },
+  {
+   "t": "C. Overall, I believe that embracing diversity makes our world a better place."
+  },
+  {
+   "t": "(Nhìn chung, tôi tin rằng việc chấp nhận sự đa dạng làm cho thế giới của chúng ta trở nên tốt đẹp hơn.)"
+  },
+  {
+   "t": "D. In conclusion, I believe that learning about other cultures can be boring."
+  },
+  {
+   "t": "(Kết luận, tôi tin rằng việc học về các nền văn hóa khác có thể là nhàm chán.)"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Đoạn văn nói về sự đa dạng văn hóa, việc kỷ niệm các lễ hội và tìm hiểu ẩm thực từ các quốc gia khác nhau giúp gắn kết mọi người và tôn trọng sự khác biệt văn hóa. Đáp án C là kết luận hợp lý vì nó tóm tắt lại thông điệp chính của đoạn văn: sự tôn trọng các nền văn hóa khác nhau sẽ giúp xã hội phát triển và trở nên phong phú hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. My grandmother often shares her recipes with me, and I love cooking with her. __________. a. While we baked together, she told me stories about her childhood and how she learned to cook. b. I realized that cooking was not just about the food; it was also about the memories we created together. c. One day, she decided to teach me how to make her famous apple pie."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - c - a\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686350]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Recipe /ˈresɪpi/ (n) công thức nấu ăn"
+  },
+  {
+   "t": "- Cook /kʊk/ (v) nấu ăn"
+  },
+  {
+   "t": "- Famous /ˈfeɪməs/ (adj) nổi tiếng"
+  },
+  {
+   "t": "- Apple pie /ˈæpl paɪ/ (n) bánh táo"
+  },
+  {
+   "t": "- Bake /beɪk/ (v) nướng (bánh)"
+  },
+  {
+   "t": "- Childhood /ˈtʃaɪldhʊd/ (n) thời thơ ấu"
+  },
+  {
+   "t": "- Memory /ˈmeməri/ (n) kỷ niệm"
+  },
+  {
+   "t": "- Create /kriˈeɪt/ (v) tạo ra"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. While we baked together, she told me stories about her childhood and how she learned to cook."
+  },
+  {
+   "t": "(Trong khi chúng tôi cùng nướng bánh, bà kể cho tôi nghe những câu chuyện về thời thơ ấu của bà và cách bà học nấu ăn.)"
+  },
+  {
+   "t": "b. I realized that cooking was not just about the food; it was also about the memories we created together."
+  },
+  {
+   "t": "(Tôi nhận ra rằng nấu ăn không chỉ là về thức ăn; đó còn là về những kỷ niệm mà chúng tôi tạo ra cùng nhau.)"
+  },
+  {
+   "t": "c. One day, she decided to teach me how to make her famous apple pie."
+  },
+  {
+   "t": "(Một ngày, bà quyết định dạy tôi cách làm chiếc bánh táo nổi tiếng của bà.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "My grandmother often shares her recipes with me, and I love cooking with her. One day, she decided to teach me how to make her famous apple pie. While we baked together, she told me stories about her childhood and how she learned to cook. I realized that cooking was not just about the food; it was also about the memories we created together."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bà tôi thường chia sẻ những công thức nấu ăn với tôi, và tôi rất thích nấu ăn cùng bà. Một ngày, bà quyết định dạy tôi cách làm chiếc bánh táo nổi tiếng của bà. Trong khi chúng tôi cùng nướng bánh, bà kể cho tôi nghe những câu chuyện về thời thơ ấu của bà và cách bà học nấu ăn. Tôi nhận ra rằng nấu ăn không chỉ là về thức ăn; đó còn là về những kỷ niệm mà chúng tôi tạo ra cùng nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. Choose the sentence that can end the text (in Question 19) most appropriately."
+  },
+  {
+   "t": "A.\nI believe that these moments strengthen our family bonds and keep our traditions alive.\nB.\nI think recipes should only be shared with close friends because they are secret.\nC.\nI hope to learn more recipes, so I can preserve my family’s cooking tradition.\nD.\nI believe that my grandmother is too old to teach me anything new.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686351]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I believe that these moments strengthen our family bonds and keep our traditions alive."
+  },
+  {
+   "t": "(Tôi tin rằng những khoảnh khắc này làm mạnh mẽ thêm mối liên kết gia đình và giữ gìn các truyền thống của chúng ta.)"
+  },
+  {
+   "t": "B. I think recipes should only be shared with close friends because they are secret."
+  },
+  {
+   "t": "(Tôi nghĩ rằng công thức nấu ăn chỉ nên được chia sẻ với bạn bè thân thiết vì chúng là bí mật.)"
+  },
+  {
+   "t": "C. I hope to learn more recipes, so I can preserve my family’s cooking tradition."
+  },
+  {
+   "t": "(Tôi hy vọng sẽ học thêm nhiều công thức nấu ăn để có thể bảo tồn truyền thống nấu ăn của gia đình tôi.)"
+  },
+  {
+   "t": "D. I believe that my grandmother is too old to teach me anything new."
+  },
+  {
+   "t": "(Tôi tin rằng bà tôi quá già để dạy tôi điều gì mới.)"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "(Đoạn văn kể về việc người viết học nấu ăn với bà mình và tạo ra những kỷ niệm đẹp. Điều này cho thấy rằng nấu ăn không chỉ là việc chuẩn bị thức ăn mà còn là cơ hội để kết nối gia đình và duy trì các truyền thống. Đáp án A kết luận đúng, vì nó phản ánh ý nghĩa sâu sắc của những khoảnh khắc này: giúp củng cố mối quan hệ gia đình và bảo tồn truyền thống nấu ăn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. Last summer, I spent a month with my aunt in the countryside. __________. a. At first, I thought it would be boring without the city’s excitement, but I was pleasantly surprised. b. I enjoyed the fresh air, beautiful landscapes, and the peacefulness of nature. c. I also learned about gardening, which was a skill I had never thought about before."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - b - a\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686352]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Countryside /ˈkʌn.tri.saɪd/ (n) nông thôn"
+  },
+  {
+   "t": "- Boring /ˈbɔː.rɪŋ/ (adj) buồn tẻ"
+  },
+  {
+   "t": "- Excitement /ɪkˈsaɪtmənt/ (n) sự phấn khích, sôi động"
+  },
+  {
+   "t": "- Surprised /səˈpraɪzd/ (adj) ngạc nhiên"
+  },
+  {
+   "t": "- Fresh air /frɛʃ ɛr/ (n) không khí trong lành"
+  },
+  {
+   "t": "- Landscape /ˈlænd.skeɪp/ (n) cảnh quan"
+  },
+  {
+   "t": "- Peacefulness /ˈpiːs.fəl.nəs/ (n) sự yên tĩnh"
+  },
+  {
+   "t": "- Nature /ˈneɪ.tʃər/ (n) thiên nhiên"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. At first, I thought it would be boring without the city’s excitement, but I was pleasantly surprised."
+  },
+  {
+   "t": "(Ban đầu, tôi nghĩ rằng sẽ rất buồn tẻ khi không có sự náo nhiệt của thành phố, nhưng tôi đã rất ngạc nhiên.)"
+  },
+  {
+   "t": "b. I enjoyed the fresh air, beautiful landscapes, and the peacefulness of nature."
+  },
+  {
+   "t": "(Tôi thích không khí trong lành, cảnh quan đẹp và sự yên tĩnh của thiên nhiên.)"
+  },
+  {
+   "t": "c. I also learned about gardening, which was a skill I had never thought about before."
+  },
+  {
+   "t": "(Tôi cũng học được về làm vườn, một kỹ năng mà tôi chưa bao giờ nghĩ đến trước đó.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Last summer, I spent a month with my aunt in the countryside. At first, I thought it would be boring without the city’s excitement, but I was pleasantly surprised. I enjoyed the fresh air, beautiful landscapes, and the peacefulness of nature. I also learned about gardening, which was a skill I had never thought about before."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mùa hè năm ngoái, tôi đã dành một tháng ở cùng cô tôi tại nông thôn. Ban đầu, tôi nghĩ rằng sẽ rất buồn tẻ khi không có sự náo nhiệt của thành phố, nhưng tôi đã rất ngạc nhiên. Tôi thích không khí trong lành, cảnh quan đẹp và sự yên tĩnh của thiên nhiên. Tôi cũng học được về làm vườn, một kỹ năng mà tôi chưa bao giờ nghĩ đến trước đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. Choose the sentence that can end the text (in Question 21) most appropriately."
+  },
+  {
+   "t": "A.\nI believe that the countryside is too quiet for anyone to enjoy\nB.\nI think city life is still the best choice for young people although I also like countryside\nC.\nI hope to return to the countryside, but only for short visits\nD.\nI found out that living in the countryside offers many benefits for a healthier lifestyle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686353]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I believe that the countryside is too quiet for anyone to enjoy."
+  },
+  {
+   "t": "(Tôi tin rằng nông thôn quá yên tĩnh để ai cũng có thể tận hưởng.)"
+  },
+  {
+   "t": "B. I think city life is still the best choice for young people although I also like countryside."
+  },
+  {
+   "t": "(Tôi nghĩ cuộc sống thành phố vẫn là sự lựa chọn tốt nhất cho giới trẻ, mặc dù tôi cũng thích nông thôn.)"
+  },
+  {
+   "t": "C. I hope to return to the countryside, but only for short visits."
+  },
+  {
+   "t": "(Tôi hy vọng sẽ trở lại nông thôn, nhưng chỉ trong những chuyến thăm ngắn.)"
+  },
+  {
+   "t": "D. I found out that living in the countryside offers many benefits for a healthier lifestyle."
+  },
+  {
+   "t": "(Tôi phát hiện ra rằng sống ở nông thôn mang lại nhiều lợi ích cho một lối sống khỏe mạnh hơn.)"
+  },
+  {
+   "t": "=> Đáp án D phù hợp vì nó kết luận về những lợi ích của việc sống ở nông thôn, bao gồm một lối sống lành mạnh hơn, điều này được ngầm hiểu qua việc tận hưởng không khí trong lành và học làm vườn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. The invention of the newspaper changed how people receive information. __________. a. This new form of communication allowed people to stay informed about local and global events systematically. b. Then, a brilliant idea emerged in the 17th century: to print news on paper. c. In the early days, news was shared through word of mouth or public announcements."
+  },
+  {
+   "t": "A.\nb - c - a\nB.\na - b - c\nC.\nc - b - a\nD.\nc - a - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686354]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Invention /ɪnˈvenʃən/ (n) sự phát minh"
+  },
+  {
+   "t": "- Receive /rɪˈsiːv/ (v) nhận"
+  },
+  {
+   "t": "- Information /ˌɪn.fəˈmeɪ.ʃən/ (n) thông tin"
+  },
+  {
+   "t": "- Word of mouth /wɜːd əv maʊθ/ (idiom) truyền miệng"
+  },
+  {
+   "t": "- Announcement /əˈnaʊnsmənt/ (n) thông báo"
+  },
+  {
+   "t": "- Brilliant /ˈbrɪljənt/ (adj) xuất sắc, thông minh"
+  },
+  {
+   "t": "- Emerge /ɪˈmɜːdʒ/ (v) xuất hiện, hình thành"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. This new form of communication allowed people to stay informed about local and global events systematically."
+  },
+  {
+   "t": "(Hình thức giao tiếp mới này đã giúp mọi người theo dõi các sự kiện địa phương và toàn cầu một cách có hệ thống.)"
+  },
+  {
+   "t": "b. Then, a brilliant idea emerged in the 17th century: to print news on paper."
+  },
+  {
+   "t": "(Sau đó, một ý tưởng tuyệt vời đã xuất hiện vào thế kỷ 17: in tin tức lên giấy.)"
+  },
+  {
+   "t": "c. In the early days, news was shared through word of mouth or public announcements."
+  },
+  {
+   "t": "(Vào những ngày đầu, tin tức được chia sẻ qua truyền miệng hoặc thông báo công khai.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "The invention of the newspaper changed how people receive information. In the early days, news was shared through word of mouth or public announcements. Then, a brilliant idea emerged in the 17th century: to print news on paper. This new form of communication allowed people to stay informed about local and global events systematically."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự phát minh của báo chí đã thay đổi cách thức mọi người nhận thông tin. Vào những ngày đầu, tin tức được chia sẻ qua truyền miệng hoặc thông báo công khai. Sau đó, một ý tưởng tuyệt vời đã xuất hiện vào thế kỷ 17: in tin tức lên giấy. Hình thức giao tiếp mới này đã giúp mọi người theo dõi các sự kiện địa phương và toàn cầu một cách có hệ thống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. Choose the sentence that can end the text (in Question 23) most appropriately."
+  },
+  {
+   "t": "A.\nI think newspapers are outdated in today’s digital age.\nB.\nNewspapers have played a vital role in shaping information.\nC.\nI hope everyone realizes how important newspapers were in the past.\nD.\nI believe newspapers should only focus on local news.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686355]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I think newspapers are outdated in today’s digital age."
+  },
+  {
+   "t": "(Tôi nghĩ báo chí đã lỗi thời trong thời đại kỹ thuật số ngày nay.)"
+  },
+  {
+   "t": "B. Newspapers have played a vital role in shaping information."
+  },
+  {
+   "t": "(Báo chí đã đóng một vai trò quan trọng trong việc hình thành thông tin.)"
+  },
+  {
+   "t": "C. I hope everyone realizes how important newspapers were in the past."
+  },
+  {
+   "t": "(Tôi hy vọng mọi người nhận ra báo chí quan trọng như thế nào trong quá khứ.)"
+  },
+  {
+   "t": "D. I believe newspapers should only focus on local news."
+  },
+  {
+   "t": "(Tôi tin rằng báo chí chỉ nên tập trung vào tin tức địa phương.)"
+  },
+  {
+   "t": "=> Chọn B (vì phản ánh đúng vai trò quan trọng của báo chí trong việc hình thành và truyền tải thông tin, điều mà đoạn văn đang đề cập)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. In today’s world, the consumption of fossil energy is considered to have exceeded the predicted rate, hence, saving energy is more urgent than ever. __________. a. Many households are adopting energy-efficient appliances to reduce their consumption or using renewable energy instead of fossil fuel. b. I learned that starting with simple actions, like turning off lights when leaving a room, can make a significant difference. c. By making these small changes, we can help protect the environment and save money on our utility bills."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - c - a\nC.\nc - a - b\nD.\nb - a - c",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686356]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Consumption /kənˈsʌmpʃən/ (n) sự tiêu thụ"
+  },
+  {
+   "t": "- Fossil /ˈfɒsəl/ (n) hóa thạch"
+  },
+  {
+   "t": "- Energy /ˈɛnədʒi/ (n) năng lượng"
+  },
+  {
+   "t": "- Urgent /ˈɜːdʒənt/ (adj) cấp bách"
+  },
+  {
+   "t": "- Efficient /ɪˈfɪʃənt/ (adj) hiệu quả"
+  },
+  {
+   "t": "- Appliance /əˈplaɪəns/ (n) thiết bị, dụng cụ"
+  },
+  {
+   "t": "- Renewable /rɪˈnjuːəbəl/ (adj) tái tạo"
+  },
+  {
+   "t": "- Utility bills /juːˈtɪləti bɪlz/ (n) hóa đơn tiện ích"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Many households are adopting energy-efficient appliances to reduce their consumption or using renewable energy instead of fossil fuel."
+  },
+  {
+   "t": "(Nhiều hộ gia đình đang áp dụng các thiết bị tiết kiệm năng lượng để giảm tiêu thụ hoặc sử dụng năng lượng tái tạo thay vì năng lượng hóa thạch.)"
+  },
+  {
+   "t": "b. I learned that starting with simple actions, like turning off lights when leaving a room, can make a significant difference."
+  },
+  {
+   "t": "(Tôi học được rằng bắt đầu từ những hành động đơn giản, như tắt đèn khi rời khỏi phòng, có thể tạo ra sự khác biệt lớn.)"
+  },
+  {
+   "t": "c. By making these small changes, we can help protect the environment and save money on our utility bills."
+  },
+  {
+   "t": "(Bằng cách thực hiện những thay đổi nhỏ này, chúng ta có thể giúp bảo vệ môi trường và tiết kiệm tiền cho hóa đơn tiện ích.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "In today’s world, the consumption of fossil energy is considered to have exceeded the predicted rate, hence, saving energy is more urgent than ever. I learned that starting with simple actions, like turning off lights when leaving a room, can make a significant difference. Many households are adopting energy-efficient appliances to reduce their consumption or using renewable energy instead of fossil fuel. By making these small changes, we can help protect the environment and save money on our utility bills."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trong thế giới ngày nay, việc tiêu thụ năng lượng hóa thạch được cho là đã vượt quá tốc độ dự đoán, vì vậy, tiết kiệm năng lượng trở nên cấp bách hơn bao giờ hết. Tôi học được rằng bắt đầu từ những hành động đơn giản, như tắt đèn khi rời khỏi phòng, có thể tạo ra sự khác biệt lớn. Nhiều hộ gia đình đang áp dụng các thiết bị tiết kiệm năng lượng để giảm tiêu thụ hoặc sử dụng năng lượng tái tạo thay vì năng lượng hóa thạch. Bằng cách thực hiện những thay đổi nhỏ này, chúng ta có thể giúp bảo vệ môi trường và tiết kiệm tiền cho hóa đơn tiện ích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. Choose the sentence that can end the text (in Question 25) most appropriately."
+  },
+  {
+   "t": "A.\nI believe that we should contribute to energy conservation for a sustainable future.\nB.\nI think energy conservation is only a concern for environmentalists.\nC.\nI hope people realize that saving energy is not worth the effort.\nD.\nI believe that energy-saving measures are too complicated for most people to follow.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686357]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I believe that we should contribute to energy conservation for a sustainable future."
+  },
+  {
+   "t": "(Tôi tin rằng chúng ta nên đóng góp vào việc bảo tồn năng lượng để có một tương lai bền vững.)"
+  },
+  {
+   "t": "B. I think energy conservation is only a concern for environmentalists."
+  },
+  {
+   "t": "(Tôi nghĩ việc bảo tồn năng lượng chỉ là mối quan tâm của những người làm công tác môi trường.)"
+  },
+  {
+   "t": "C. I hope people realize that saving energy is not worth the effort."
+  },
+  {
+   "t": "(Tôi hy vọng mọi người nhận ra rằng việc tiết kiệm năng lượng không đáng công sức bỏ ra.)"
+  },
+  {
+   "t": "D. I believe that energy-saving measures are too complicated for most people to follow."
+  },
+  {
+   "t": "(Tôi tin rằng các biện pháp tiết kiệm năng lượng quá phức tạp đối với hầu hết mọi người.)"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "(Phù hợp vì nó đề xuất việc đóng góp vào bảo tồn năng lượng cho một tương lai bền vững, điều này hoàn toàn đồng nhất với nội dung của đoạn văn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. Celebrating a wedding in Vietnam is a vibrant and joyful occasion which expresses meaningful traditions of Vietnamese people. __________. a. After the ceremony, the reception features delicious food, lively music, and often traditional dances. b. During the tea ceremony, the couple serves tea to their elders, showing respect and gratitude. c. Traditionally, the ceremony includes both a tea ceremony and a formal reception with family and friends."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - b - a\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686358]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Celebrate /ˈsɛlɪˌbreɪt/ (v) ăn mừng"
+  },
+  {
+   "t": "- Vibrant /ˈvaɪbrənt/ (adj) sôi động"
+  },
+  {
+   "t": "- Joyful /ˈdʒɔɪfʊl/ (adj) vui tươi"
+  },
+  {
+   "t": "- Occasion /əˈkeɪʒən/ (n) dịp, sự kiện"
+  },
+  {
+   "t": "- Tradition /trəˈdɪʃən/ (n) truyền thống"
+  },
+  {
+   "t": "- Ceremony /ˈsɛrɪˌmoʊni/ (n) nghi lễ"
+  },
+  {
+   "t": "- Gratitude /ˈɡrætɪˌtjud/ (n) lòng biết ơn"
+  },
+  {
+   "t": "- Reception /rɪˈsɛpʃən/ (n) tiệc tiếp đón"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. After the ceremony, the reception features delicious food, lively music, and often traditional dances."
+  },
+  {
+   "t": "(Sau lễ, tiệc cưới có các món ăn ngon, âm nhạc vui tươi và thường có những điệu múa truyền thống.)"
+  },
+  {
+   "t": "b. During the tea ceremony, the couple serves tea to their elders, showing respect and gratitude."
+  },
+  {
+   "t": "(Trong lễ rước dâu, cặp đôi mời trà các bậc trưởng bối, thể hiện lòng kính trọng và biết ơn.)"
+  },
+  {
+   "t": "c. Traditionally, the ceremony includes both a tea ceremony and a formal reception with family and friends."
+  },
+  {
+   "t": "(Theo truyền thống, lễ cưới bao gồm cả lễ rước dâu và tiệc cưới trang trọng với gia đình và bạn bè.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Celebrating a wedding in Vietnam is a vibrant and joyful occasion which expresses meaningful traditions of Vietnamese people. Traditionally, the ceremony includes both a tea ceremony and a formal reception with family and friends. During the tea ceremony, the couple serves tea to their elders, showing respect and gratitude. After the ceremony, the reception features delicious food, lively music, and often traditional dances."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Lễ cưới tại Việt Nam là một dịp sôi động và vui tươi, thể hiện những truyền thống ý nghĩa của người Việt. Theo truyền thống, lễ cưới bao gồm cả lễ rước dâu và tiệc cưới trang trọng với gia đình và bạn bè. Trong lễ rước dâu, cặp đôi mời trà các bậc trưởng bối, thể hiện lòng kính trọng và biết ơn. Sau lễ, tiệc cưới có các món ăn ngon, âm nhạc vui tươi và thường có những điệu múa truyền thống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. Choose the sentence that can end the text (in Question 27) most appropriately."
+  },
+  {
+   "t": "A.\nWeddings in Vietnam should only focus on the couple’s happiness.\nB.\nVietnamese weddings are a beautiful blend of tradition and celebration that strengthen family bonds.\nC.\nI hope to see more modern influences in Vietnamese future weddings.\nD.\nWeddings are becoming too extravagant in today’s society and Vietnamese wedding is not an exception.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686359]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Weddings in Vietnam should only focus on the couple’s happiness."
+  },
+  {
+   "t": "(Các đám cưới ở Việt Nam chỉ nên tập trung vào hạnh phúc của cô dâu chú rể.)"
+  },
+  {
+   "t": "B. Vietnamese weddings are a beautiful blend of tradition and celebration that strengthen family bonds."
+  },
+  {
+   "t": "(Đám cưới ở Việt Nam là sự kết hợp đẹp giữa truyền thống và lễ hội, giúp củng cố mối quan hệ gia đình.)"
+  },
+  {
+   "t": "C. I hope to see more modern influences in Vietnamese future weddings."
+  },
+  {
+   "t": "(Tôi hy vọng sẽ thấy nhiều ảnh hưởng hiện đại hơn trong các đám cưới Việt Nam trong tương lai.)"
+  },
+  {
+   "t": "D. Weddings are becoming too extravagant in today’s society and Vietnamese wedding is not an exception."
+  },
+  {
+   "t": "(Đám cưới ngày nay đang trở nên quá xa hoa và đám cưới Việt Nam không phải là ngoại lệ.)"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "(phù hợp vì nó tóm tắt ý nghĩa của đám cưới ở Việt Nam, nói rằng đám cưới là sự kết hợp giữa truyền thống và lễ hội, giúp củng cố mối quan hệ gia đình)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. The fascination with UFOs has existed for decades. __________. a. Many people claim to have seen strange lights in the sky, sparking curiosity and theories about extraterrestrial life. b. Researchers and enthusiasts also gather to discuss sightings and share their experiences. c. Despite numerous observations, the true nature of these unidentified flying objects remains a mystery."
+  },
+  {
+   "t": "A.\nb - a - c\nB.\na - b - c\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686360]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Fascination /ˌfæs.ɪˈneɪ.ʃən/ (n) sự cuốn hút"
+  },
+  {
+   "t": "- Unidentified /ˌʌn.aɪˈden.tɪ.faɪd/ (adj) không xác định"
+  },
+  {
+   "t": "- Extraterrestrial /ˌek.strə.təˈres.tri.əl/ (adj) ngoài hành tinh"
+  },
+  {
+   "t": "- Theory /ˈθɪə.ri/ (n) giả thuyết"
+  },
+  {
+   "t": "- Observation /ˌɒb.zəˈveɪ.ʃən/ (n) sự quan sát"
+  },
+  {
+   "t": "- Mystery /ˈmɪs.tər.i/ (n) điều bí ẩn"
+  },
+  {
+   "t": "- Researcher /rɪˈsɜː.tʃər/ (n) nhà nghiên cứu"
+  },
+  {
+   "t": "- Enthusiast /ɪnˈθjuː.zi.æst/ (n) người đam mê"
+  },
+  {
+   "t": "- Sighting /ˈsaɪ.tɪŋ/ (n) lần nhìn thấy"
+  },
+  {
+   "t": "- Curiosity /ˌkjʊə.riˈɒs.ɪ.ti/ (n) sự tò mò"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Many people claim to have seen strange lights in the sky, sparking curiosity and theories about extraterrestrial life."
+  },
+  {
+   "t": "(Nhiều người khẳng định đã nhìn thấy những ánh sáng kỳ lạ trên bầu trời, khơi dậy sự tò mò và các giả thuyết về sự sống ngoài hành tinh.)"
+  },
+  {
+   "t": "b. Researchers and enthusiasts also gather to discuss sightings and share their experiences."
+  },
+  {
+   "t": "(Các nhà nghiên cứu và những người đam mê cũng thường tụ họp để thảo luận về các lần nhìn thấy và chia sẻ trải nghiệm của mình.)"
+  },
+  {
+   "t": "c. Despite numerous observations, the true nature of these unidentified flying objects remains a mystery."
+  },
+  {
+   "t": "(Dù có rất nhiều quan sát, bản chất thực sự của những vật thể bay không xác định này vẫn là một bí ẩn.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "The fascination with UFOs has existed for decades. Many people claim to have seen strange lights in the sky, sparking curiosity and theories about extraterrestrial life. Researchers and enthusiasts also gather to discuss sightings and share their experiences. Despite numerous observations, the true nature of these unidentified flying objects remains a mystery."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự cuốn hút đối với UFO đã tồn tại trong nhiều thập kỷ. Nhiều người khẳng định đã nhìn thấy những ánh sáng kỳ lạ trên bầu trời, khơi dậy sự tò mò và các giả thuyết về sự sống ngoài hành tinh. Các nhà nghiên cứu và những người đam mê cũng thường tụ họp để thảo luận về các lần nhìn thấy và chia sẻ trải nghiệm của mình. Dù có rất nhiều quan sát, bản chất thực sự của những vật thể bay không xác định này vẫn là một bí ẩn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. Choose the sentence that can end the text (in Question 29) most appropriately."
+  },
+  {
+   "t": "A.\nI believe that UFOs are merely a myth created by popular culture.\nB.\nI think most UFO sightings are just a result of imagination.\nC.\nI hope that scientists will find definitive proof of alien life soon.\nD.\nI think UFOs mystery will still fascinate people for years.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686361]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I believe that UFOs are merely a myth created by popular culture."
+  },
+  {
+   "t": "(Tôi tin rằng UFO chỉ là một huyền thoại do văn hóa đại chúng tạo ra.)"
+  },
+  {
+   "t": "B. I think most UFO sightings are just a result of imagination."
+  },
+  {
+   "t": "(Tôi nghĩ rằng hầu hết các lần nhìn thấy UFO chỉ là kết quả của trí tưởng tượng.)"
+  },
+  {
+   "t": "C. I hope that scientists will find definitive proof of alien life soon."
+  },
+  {
+   "t": "(Tôi hy vọng rằng các nhà khoa học sẽ sớm tìm ra bằng chứng rõ ràng về sự sống ngoài hành tinh.)"
+  },
+  {
+   "t": "D. I think UFOs mystery will still fascinate people for years."
+  },
+  {
+   "t": "(Tôi ng)hĩ bí ẩn về UFO sẽ vẫn tiếp tục cuốn hút mọi người trong nhiều năm tới.)"
+  },
+  {
+   "t": "=> Câu D là lựa chọn phù hợp để kết thúc đoạn văn vì nó tóm lược lại ý chính: sự hấp dẫn và bí ẩn của UFO. Đoạn văn nhấn mạnh rằng dù đã có nhiều quan sát và nghiên cứu, bản chất thực sự của UFO vẫn chưa được làm sáng tỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "31. I used to enjoy spending time with my friends, but lately, I’ve noticed something troubling. __________. a. This made me realize that our smartphones are taking away valuable moments we could share together. b. We rarely have real conversations anymore; instead, we just scroll through social media and let time fly. c. Whenever we hang out, everyone seems more focused on their smartphones than on each other."
+  },
+  {
+   "t": "A.\nb - a - c\nB.\na - b - c\nC.\nc - b - a\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686362]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Troubling /ˈtrʌb.lɪŋ/ (adj) đáng lo ngại"
+  },
+  {
+   "t": "- Focus /ˈfəʊ.kəs/ (v) tập trung"
+  },
+  {
+   "t": "- Conversation /ˌkɒn.vəˈseɪ.ʃən/ (n) cuộc trò chuyện"
+  },
+  {
+   "t": "- Scroll /skrəʊl/ (v) lướt (mạng, điện thoại)"
+  },
+  {
+   "t": "- Social media /ˌsəʊ.ʃəl ˈmiː.di.ə/ (n) mạng xã hội"
+  },
+  {
+   "t": "- Realize /ˈrɪə.laɪz/ (v) nhận ra"
+  },
+  {
+   "t": "- Valuable /ˈvæl.jə.bəl/ (adj) quý giá"
+  },
+  {
+   "t": "- Moment /ˈməʊ.mənt/ (n) khoảnh khắc"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. This made me realize that our smartphones are taking away valuable moments we could share together."
+  },
+  {
+   "t": "(Điều này khiến tôi nhận ra rằng điện thoại thông minh đang lấy đi những khoảnh khắc quý giá mà chúng tôi có thể chia sẻ cùng nhau.)"
+  },
+  {
+   "t": "b. We rarely have real conversations anymore; instead, we just scroll through social media and let time fly."
+  },
+  {
+   "t": "(Chúng tôi hiếm khi có những cuộc trò chuyện thực sự; thay vào đó, chỉ lướt mạng xã hội và để thời gian trôi qua.) c. Whenever we hang out, everyone seems more focused on their smartphones than on each other."
+  },
+  {
+   "t": "(Chúng tôi hiếm khi có những cuộc trò chuyện thực sự; thay vào đó, chỉ lướt mạng xã hội và để thời gian trôi qua.)"
+  },
+  {
+   "t": "c. Whenever we hang out, everyone seems more focused on their smartphones than on each other."
+  },
+  {
+   "t": "(Mỗi khi tụ tập, mọi người dường như tập trung vào điện thoại nhiều hơn là quan tâm đến nhau.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "I used to enjoy spending time with my friends, but lately, I’ve noticed something troubling. Whenever we hang out, everyone seems more focused on their smartphones than on each other. We rarely have real conversations anymore; instead, we just scroll through social media and let time fly. This made me realize that our smartphones are taking away valuable moments we could share together."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi từng rất thích dành thời gian bên bạn bè, nhưng gần đây, tôi nhận ra một điều đáng lo ngại. Mỗi khi tụ tập, mọi người dường như tập trung vào điện thoại nhiều hơn là quan tâm đến nhau. Chúng tôi hiếm khi có những cuộc trò chuyện thực sự; thay vào đó, chỉ lướt mạng xã hội và để thời gian trôi qua. Điều này khiến tôi nhận ra rằng điện thoại thông minh đang lấy đi những khoảnh khắc quý giá mà chúng tôi có thể chia sẻ cùng nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "32. Choose the sentence that can end the text (in Question 31) most appropriately."
+  },
+  {
+   "t": "A.\nI believe there should be some time to put our phones away and reconnect with others.\nB.\nIn conclusion, I think smartphones are essential for staying connected in today’s world.\nC.\nI hope that one day, we can all agree to use our phones less.\nD.\nI believe that technology is making us more isolated than ever.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686363]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I believe there should be some time to put our phones away and reconnect with others."
+  },
+  {
+   "t": "(Tôi tin rằng nên có khoảng thời gian để cất điện thoại và kết nối lại với mọi người.)"
+  },
+  {
+   "t": "B. In conclusion, I think smartphones are essential for staying connected in today’s world."
+  },
+  {
+   "t": "(Kết luận, tôi nghĩ rằng điện thoại thông minh là cần thiết để giữ liên lạc trong thế giới ngày nay.)"
+  },
+  {
+   "t": "C. I hope that one day, we can all agree to use our phones less."
+  },
+  {
+   "t": "(Tôi hy vọng rằng một ngày nào đó, tất cả chúng ta có thể đồng ý sử dụng điện thoại ít hơn.)"
+  },
+  {
+   "t": "D. I believe that technology is making us more isolated than ever."
+  },
+  {
+   "t": "(Tôi tin rằng công nghệ đang khiến chúng ta trở nên cô lập hơn bao giờ hết.)"
+  },
+  {
+   "t": "=> Câu A là lựa chọn phù hợp để kết thúc đoạn văn, vì nó đưa ra một giải pháp hợp lý cho vấn đề được nêu trong đoạn. Đoạn văn mô tả việc mọi người bị phụ thuộc vào điện thoại và không còn tận hưởng thời gian bên nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "33. Growing up in a small village, my family was part of a minor ethnic group. Although we spoke the same language as most people in my country, our traditions were different. __________. a. Sometimes, people from the majority group didn’t understand our ritual in those days. b. We had our own unique festivals and ways of celebrating them. c. Even so, I learned to appreciate the diversity around me and felt proud of my heritage."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - b - a\nD.\nb - c - a",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686364]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Ethnic /ˈeθ.nɪk/ (adj) thuộc về dân tộc"
+  },
+  {
+   "t": "- Minor /ˈmaɪ.nər/ (adj) thiểu số, nhỏ"
+  },
+  {
+   "t": "- Tradition /trəˈdɪʃ.ən/ (n) truyền thống"
+  },
+  {
+   "t": "- Unique /juːˈniːk/ (adj) độc đáo, đặc biệt"
+  },
+  {
+   "t": "- Festival /ˈfes.tɪ.vəl/ (n) lễ hội"
+  },
+  {
+   "t": "- Ritual /ˈrɪtʃ.u.əl/ (n) nghi lễ"
+  },
+  {
+   "t": "- Diversity /daɪˈvɜː.sə.ti/ (n) sự đa dạng"
+  },
+  {
+   "t": "- Heritage /ˈher.ɪ.tɪdʒ/ (n) di sản"
+  },
+  {
+   "t": "- Appreciate /əˈpriː.ʃi.eɪt/ (v) trân trọng"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Sometimes, people from the majority group didn’t understand our ritual in those days."
+  },
+  {
+   "t": "(Đôi khi, những người từ nhóm đa số không hiểu các nghi lễ của chúng tôi vào thời đó.)"
+  },
+  {
+   "t": "b. We had our own unique festivals and ways of celebrating them."
+  },
+  {
+   "t": "(Chúng tôi có những lễ hội độc đáo riêng và cách tổ chức chúng cũng đặc biệt.)"
+  },
+  {
+   "t": "c. Even so, I learned to appreciate the diversity around me and felt proud of my heritage."
+  },
+  {
+   "t": "(Tuy vậy, tôi đã học cách trân trọng sự đa dạng xung quanh mình và cảm thấy tự hào về di sản của mình.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Growing up in a small village, my family was part of a minor ethnic group. Although we spoke the same language as most people in my country, our traditions were different. We had our own unique festivals and ways of celebrating them. Sometimes, people from the majority group didn’t understand our ritual in those days. Even so, I learned to appreciate the diversity around me and felt proud of my heritage."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi lớn lên trong một ngôi làng nhỏ, gia đình tôi thuộc một nhóm dân tộc thiểu số. Mặc dù chúng tôi nói cùng ngôn ngữ với hầu hết mọi người trong đất nước, nhưng các truyền thống của chúng tôi lại khác biệt. Chúng tôi có những lễ hội độc đáo riêng và cách tổ chức chúng cũng đặc biệt. Đôi khi, những người từ nhóm đa số không hiểu các nghi lễ của chúng tôi vào thời đó. Tuy vậy, tôi đã học cách trân trọng sự đa dạng xung quanh mình và cảm thấy tự hào về di sản của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "34. Choose the sentence that can end the text (in Question 33) most appropriately."
+  },
+  {
+   "t": "A.\nI decided to move to a bigger city where no one cared about ethnic differences.\nB.\nDespite the differences, we kept passing down our traditions to the next generations.\nC.\nEventually, I stopped practicing my cultural customs because it was easier to fit in.\nD.\nUnfortunately, our culture began to disappear as more young people left the village.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686365]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I decided to move to a bigger city where no one cared about ethnic differences."
+  },
+  {
+   "t": "(Tôi đã quyết định chuyển đến một thành phố lớn hơn, nơi không ai quan tâm đến sự khác biệt về dân tộc.)"
+  },
+  {
+   "t": "B. Despite the differences, we kept passing down our traditions to the next generations."
+  },
+  {
+   "t": "(Mặc dù có những khác biệt, chúng tôi vẫn tiếp tục truyền lại các truyền thống của mình cho các thế hệ sau.)"
+  },
+  {
+   "t": "C. Eventually, I stopped practicing my cultural customs because it was easier to fit in."
+  },
+  {
+   "t": "(Cuối cùng, tôi ngừng thực hành các phong tục văn hóa của mình vì như vậy dễ hòa nhập hơn.)"
+  },
+  {
+   "t": "D. Unfortunately, our culture began to disappear as more young people left the village."
+  },
+  {
+   "t": "(Thật không may, văn hóa của chúng tôi bắt đầu biến mất khi ngày càng nhiều người trẻ rời khỏi làng.)"
+  },
+  {
+   "t": "=> Câu B là lựa chọn phù hợp để kết thúc đoạn văn, vì nó phù hợp với tinh thần tích cực của đoạn văn – nhấn mạnh niềm tự hào về di sản văn hóa và sự đa dạng. Đoạn văn kể về trải nghiệm sống trong một cộng đồng dân tộc thiểu số, sự khác biệt về truyền thống, và niềm tự hào về văn hóa của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "35. Living in a large city has its benefits, but public transportation can be a challenge. At first, I was overwhelmed by the number of buses and trains, and the crowds were stressful. __________. a. It took me 2 weeks to figure out the best routes to take and the quietest times to travel. b. Some days, the trains were delayed, and its system was quite complicated, so I had to take a taxi to avoid being late. c. After a few months, I got used to the system, and now I can navigate the city without any problems."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nb - c - a\nD.\nc - a - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686366]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Benefit /ˈbenɪfɪt/ (n) lợi ích"
+  },
+  {
+   "t": "- Challenge /ˈtʃælɪndʒ/ (n) thách thức"
+  },
+  {
+   "t": "- Overwhelmed /ˌoʊ.vərˈwelmd/ (adj) choáng ngợp"
+  },
+  {
+   "t": "- Crowd /kraʊd/ (n) đám đông"
+  },
+  {
+   "t": "- Delay /dɪˈleɪ/ (v) trì hoãn"
+  },
+  {
+   "t": "- Complicated /ˈkɒmplɪkeɪtɪd/ (adj) phức tạp"
+  },
+  {
+   "t": "- Route /ruːt/ (n) tuyến đường"
+  },
+  {
+   "t": "- Navigate /ˈnævɪɡeɪt/ (v) điều hướng"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. It took me 2 weeks to figure out the best routes to take and the quietest times to travel."
+  },
+  {
+   "t": "(Mất hai tuần để tôi tìm ra các tuyến đường tốt nhất và những khung giờ yên tĩnh nhất để di chuyển.)"
+  },
+  {
+   "t": "b. Some days, the trains were delayed, and its system was quite complicated, so I had to take a taxi to avoid being late."
+  },
+  {
+   "t": "(Có những ngày, tàu bị trễ, hệ thống khá phức tạp, nên tôi phải bắt taxi để tránh bị trễ giờ.)"
+  },
+  {
+   "t": "c. After a few months, I got used to the system, and now I can navigate the city without any problems."
+  },
+  {
+   "t": "(Sau vài tháng, tôi đã quen với hệ thống, và bây giờ tôi có thể đi lại trong thành phố mà không gặp bất kỳ vấn đề gì.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Living in a large city has its benefits, but public transportation can be a challenge. At first, I was overwhelmed by the number of buses and trains, and the crowds were stressful. Some days, the trains were delayed, and its system was quite complicated, so I had to take a taxi to avoid being late. It took me 2 weeks to figure out the best routes to take and the quietest times to travel. After a few months, I got used to the system, and now I can navigate the city without any problems."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sống ở một thành phố lớn có nhiều lợi ích, nhưng giao thông công cộng có thể là một thách thức. Ban đầu, tôi bị choáng ngợp bởi số lượng xe buýt và tàu, và đám đông khiến tôi cảm thấy căng thẳng. Có những ngày, tàu bị trễ, hệ thống khá phức tạp, nên tôi phải bắt taxi để tránh bị trễ giờ. Mất hai tuần để tôi tìm ra các tuyến đường tốt nhất và những khung giờ yên tĩnh nhất để di chuyển. Sau vài tháng, tôi đã quen với hệ thống, và bây giờ tôi có thể đi lại trong thành phố mà không gặp bất kỳ vấn đề gì."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "36. Choose the sentence that can end the text (in Question 35) most appropriately."
+  },
+  {
+   "t": "A.\nI still get confused by the bus routes, but I always find my way in the end.\nB.\nThe transportation system has its flaws, and it's inconvenient most of the time.\nC.\nEven though I prefer driving, using public transportation has saved me a lot of money.\nD.\nNow, I enjoy riding the bus and watching the city pass by from the window.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686367]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I still get confused by the bus routes, but I always find my way in the end."
+  },
+  {
+   "t": "(Tôi vẫn bị bối rối với các tuyến xe buýt, nhưng cuối cùng tôi luôn tìm được đường đi.)"
+  },
+  {
+   "t": "B. The transportation system has its flaws, and it's inconvenient most of the time."
+  },
+  {
+   "t": "(Hệ thống giao thông có những điểm yếu, và nó khá bất tiện hầu hết thời gian.)"
+  },
+  {
+   "t": "C. Even though I prefer driving, using public transportation has saved me a lot of money."
+  },
+  {
+   "t": "(Mặc dù tôi thích lái xe, nhưng việc sử dụng giao thông công cộng đã giúp tôi tiết kiệm được rất nhiều tiền.)"
+  },
+  {
+   "t": "D. Now, I enjoy riding the bus and watching the city pass by from the window."
+  },
+  {
+   "t": "(Bây giờ, tôi thích đi xe buýt và ngắm nhìn thành phố qua cửa sổ.)"
+  },
+  {
+   "t": "=> Câu D là lựa chọn phù hợp để kết thúc đoạn văn vì nó phản ánh sự thay đổi tích cực của người viết sau khi đã làm quen với hệ thống giao thông công cộng. Đoạn văn mô tả sự khó khăn ban đầu trong việc di chuyển và làm quen với giao thông công cộng, nhưng sau vài tháng, người viết đã quen với hệ thống và cảm thấy thoải mái khi sử dụng phương tiện công cộng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "37. When I first started secondary school, I wasn’t sure how to manage my time or keep up with all my assignments. At times, I felt stressed and thought about giving up. __________. a. Slowly, my grades began to improve, and I became one of the top students in my class. b. Over time, I developed a routine that helped me stay on top of my work. c. I started asking my teachers for help, and they gave me great advice."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - b - a\nD.\nc - a - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686368]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Manage /ˈmæn.ɪdʒ/ (v) quản lý"
+  },
+  {
+   "t": "- Assignment /əˈsaɪn.mənt/ (n) bài tập"
+  },
+  {
+   "t": "- Advice /ədˈvaɪs/ (n) lời khuyên"
+  },
+  {
+   "t": "- Routine /ruːˈtiːn/ (n) thói quen"
+  },
+  {
+   "t": "- Improve /ɪmˈpruːv/ (v) cải thiện"
+  },
+  {
+   "t": "- Grade /ɡreɪd/ (n) điểm số"
+  },
+  {
+   "t": "- Develop /dɪˈveləp/ (v) phát triển"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Slowly, my grades began to improve, and I became one of the top students in my class."
+  },
+  {
+   "t": "(Dần dần, điểm số của tôi bắt đầu cải thiện, và tôi trở thành một trong những học sinh xuất sắc nhất lớp.)"
+  },
+  {
+   "t": "b. Over time, I developed a routine that helped me stay on top of my work."
+  },
+  {
+   "t": "(Theo thời gian, tôi đã phát triển một thói quen giúp tôi theo kịp công việc.)"
+  },
+  {
+   "t": "c. I started asking my teachers for help, and they gave me great advice."
+  },
+  {
+   "t": "(Tôi bắt đầu nhờ các thầy cô giúp đỡ, và họ đã cho tôi những lời khuyên tuyệt vời.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "When I first started secondary school, I wasn’t sure how to manage my time or keep up with all my assignments. At times, I felt stressed and thought about giving up. I started asking my teachers for help, and they gave me great advice. Over time, I developed a routine that helped me stay on top of my work. Slowly, my grades began to improve, and I became one of the top students in my class."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi tôi bắt đầu học cấp hai, tôi không chắc làm thế nào để quản lý thời gian hoặc hoàn thành tất cả các bài tập. Có lúc, tôi cảm thấy căng thẳng và đã nghĩ đến việc bỏ cuộc. Tôi bắt đầu nhờ các thầy cô giúp đỡ, và họ đã cho tôi những lời khuyên tuyệt vời. Theo thời gian, tôi đã phát triển một thói quen giúp tôi theo kịp công việc. Dần dần, điểm số của tôi bắt đầu cải thiện, và tôi trở thành một trong những học sinh xuất sắc nhất lớp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "38. Choose the sentence that can end the text (in Question 37) most appropriately."
+  },
+  {
+   "t": "A.\nI realized that hard work and asking for help were the keys to my success.\nB.\nI ended up feeling more stressed, even though my grades improved.\nC.\nMy teachers started to give me more work because I was performing well.\nD.\nUnfortunately, I became focused on studying and missed out on social activities.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686369]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I realized that hard work and asking for help were the keys to my success."
+  },
+  {
+   "t": "(Tôi nhận ra rằng làm việc chăm chỉ và nhờ giúp đỡ là chìa khóa thành công của tôi.)"
+  },
+  {
+   "t": "B. I ended up feeling more stressed, even though my grades improved."
+  },
+  {
+   "t": "(Cuối cùng, tôi cảm thấy căng thẳng hơn, mặc dù điểm số của tôi đã cải thiện.)"
+  },
+  {
+   "t": "C. My teachers started to give me more work because I was performing well."
+  },
+  {
+   "t": "(Các thầy cô bắt đầu giao cho tôi nhiều bài tập hơn vì tôi đang học tốt.)"
+  },
+  {
+   "t": "D. Unfortunately, I became focused on studying and missed out on social activities."
+  },
+  {
+   "t": "(Thật không may, tôi đã tập trung vào việc học và bỏ lỡ các hoạt động xã hội.)"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Đoạn văn mô tả quá trình từ cảm giác căng thẳng và thất bại ban đầu đến việc tìm kiếm sự giúp đỡ và cải thiện kết quả học tập. Câu A là lựa chọn phù hợp để kết thúc đoạn văn vì nó thể hiện kết luận và bài học mà người viết đã rút ra từ quá trình học tập - sự chăm chỉ và nhờ đến sự giúp đỡ là yếu tố quan trọng để đạt được thành công."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "39. When I first moved to a new school, I didn’t know anyone, and making friends felt difficult. I often sat alone during lunch and felt out of place. __________. a. One day, a classmate invited me to join their group for lunch. b. We began to spend time together outside of school, and soon we became close friends. c. At first, I was nervous about meeting new people, but eventually, I realized how kind and welcoming they were."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686370]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Move /muːv/ (v) chuyển đến"
+  },
+  {
+   "t": "- Classmate /ˈklɑːs.meɪt/ (n) bạn cùng lớp"
+  },
+  {
+   "t": "- Invite /ɪnˈvaɪt/ (v) mời"
+  },
+  {
+   "t": "- Nervous /ˈnɜː.vəs/ (adj) lo lắng"
+  },
+  {
+   "t": "- Kind /kaɪnd/ (adj) tốt bụng"
+  },
+  {
+   "t": "- Welcoming /ˈwel.kəmɪŋ/ (adj) chào đón"
+  },
+  {
+   "t": "- Spend /spɛnd/ (v) dành (thời gian)"
+  },
+  {
+   "t": "- Outside /ˈaʊt.saɪd/ (preposition) ngoài"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. One day, a classmate invited me to join their group for lunch."
+  },
+  {
+   "t": "(Một ngày, một bạn cùng lớp đã mời tôi tham gia nhóm của họ ăn trưa.)"
+  },
+  {
+   "t": "b. We began to spend time together outside of school, and soon we became close friends."
+  },
+  {
+   "t": "(Chúng tôi bắt đầu dành thời gian với nhau ngoài trường, và chẳng bao lâu, chúng tôi trở thành những người bạn thân.)"
+  },
+  {
+   "t": "c. At first, I was nervous about meeting new people, but eventually, I realized how kind and welcoming they were."
+  },
+  {
+   "t": "(Ban đầu, tôi cảm thấy lo lắng khi gặp gỡ những người mới, nhưng cuối cùng, tôi nhận ra họ thật tốt bụng và chào đón.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "When I first moved to a new school, I didn’t know anyone, and making friends felt difficult. I often sat alone during lunch and felt out of place. One day, a classmate invited me to join their group for lunch."
+  },
+  {
+   "t": "At first, I was nervous about meeting new people, but eventually, I realized how kind and welcoming they were. We began to spend time together outside of school, and soon we became close friends."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi tôi lần đầu chuyển đến một trường mới, tôi không quen ai, và việc kết bạn cảm thấy khó khăn. Tôi thường ngồi một mình trong giờ ăn trưa và cảm thấy lạc lõng. Một ngày, một bạn cùng lớp đã mời tôi tham gia nhóm của họ ăn trưa. Ban đầu, tôi cảm thấy lo lắng khi gặp gỡ những người mới, nhưng cuối cùng, tôi nhận ra họ thật tốt bụng và chào đón. Chúng tôi bắt đầu dành thời gian với nhau ngoài trường, và chẳng bao lâu, chúng tôi trở thành những người bạn thân."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "40. Choose the sentence that can end the text (in Question 39) most appropriately."
+  },
+  {
+   "t": "A.\nThanks to them, I felt like I belonged and enjoyed going to school again.\nB.\nHowever, our friendship didn’t last long, and I had to start all over.\nC.\nUnfortunately, I started to drift away from my old friends.\nD.\nMaking friends turned out to be even the easiest part at school.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686371]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Thanks to them, I felt like I belonged and enjoyed going to school again."
+  },
+  {
+   "t": "(Nhờ họ, tôi cảm thấy mình thuộc về và lại thích đi học.)"
+  },
+  {
+   "t": "B. However, our friendship didn’t last long, and I had to start all over."
+  },
+  {
+   "t": "(Tuy nhiên, tình bạn của chúng tôi không kéo dài lâu, và tôi phải bắt đầu lại từ đầu.)"
+  },
+  {
+   "t": "C. Unfortunately, I started to drift away from my old friends."
+  },
+  {
+   "t": "(Thật không may, tôi bắt đầu dần xa cách với những người bạn cũ.)"
+  },
+  {
+   "t": "D. Making friends turned out to be even the easiest part at school."
+  },
+  {
+   "t": "(Việc kết bạn hóa ra lại là phần dễ nhất ở trường.)"
+  },
+  {
+   "t": "=> Câu A là lựa chọn phù hợp để kết thúc đoạn văn vì nó thể hiện cảm giác tích cực mà người viết đạt được sau khi kết bạn và hòa nhập vào nhóm bạn mới. Đoạn văn mô tả sự cô đơn và khó khăn ban đầu khi chuyển trường, nhưng cuối cùng, người viết đã tìm được những người bạn tốt bụng và chào đón, nhờ đó mà cảm thấy mình thuộc về và thích đi học trở lại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "41. Moving out and living on my own for the first time was exciting, but it also came with many challenges. At first, I struggled to manage my finances and keep up with all the responsibilities. __________. a. After a few months, I learned to cook for myself and budget my money wisely. b. I realized that living independently was harder than I had imagined, especially when unexpected bills came up. c. Eventually, I got the hang of it and started to enjoy the freedom and responsibility of managing my own life."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - a - b\nD.\nb - c - a",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686372]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Independently /ˌɪn.dɪˈpen.dənt.li/ (adv) một cách độc lập"
+  },
+  {
+   "t": "- Finance /ˈfaɪ.næns/ (n) tài chính"
+  },
+  {
+   "t": "- Responsibility /rɪˌspɒn.sɪˈbɪl.ɪ.ti/ (n) trách nhiệm"
+  },
+  {
+   "t": "- Unexpected /ˌʌn.ɪkˈspek.tɪd/ (adj) bất ngờ"
+  },
+  {
+   "t": "- Bill /bɪl/ (n) hóa đơn"
+  },
+  {
+   "t": "- Manage /ˈmæn.ɪdʒ/ (v) quản lý"
+  },
+  {
+   "t": "- Budget /ˈbʌdʒ.ɪt/ (v) lập ngân sách"
+  },
+  {
+   "t": "- Freedom /ˈfriː.dəm/ (n) tự do"
+  },
+  {
+   "t": "- Challenge /ˈtʃæl.ɪndʒ/ (n) thử thách"
+  },
+  {
+   "t": "- Responsibility /rɪˌspɒn.sɪˈbɪl.ɪ.ti/ (n) trách nhiệm"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. After a few months, I learned to cook for myself and budget my money wisely."
+  },
+  {
+   "t": "(Sau vài tháng, tôi đã học cách tự nấu ăn và lên kế hoạch chi tiêu một cách khôn ngoan.)"
+  },
+  {
+   "t": "b. I realized that living independently was harder than I had imagined, especially when unexpected bills came up."
+  },
+  {
+   "t": "(Tôi nhận ra rằng sống độc lập khó khăn hơn những gì tôi tưởng tượng, đặc biệt là khi có những khoản chi phí bất ngờ phát sinh.)"
+  },
+  {
+   "t": "c. Eventually, I got the hang of it and started to enjoy the freedom and responsibility of managing my own life."
+  },
+  {
+   "t": "(Cuối cùng, tôi đã quen dần và bắt đầu tận hưởng sự tự do cũng như trách nhiệm của việc quản lý cuộc sống của chính mình.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Moving out and living on my own for the first time was exciting, but it also came with many challenges. At first, I struggled to manage my finances and keep up with all the responsibilities. I realized that living independently was harder than I had imagined, especially when unexpected bills came up. After a few months, I learned to cook for myself and budget my money wisely. Eventually, I got the hang of it and started to enjoy the freedom and responsibility of managing my own life."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Chuyển ra ngoài và sống một mình lần đầu tiên thật thú vị, nhưng nó cũng đi kèm với nhiều thử thách. Ban đầu, tôi gặp khó khăn trong việc quản lý tài chính và đảm đương tất cả các trách nhiệm. Tôi nhận ra rằng sống độc lập khó khăn hơn những gì tôi tưởng tượng, đặc biệt là khi có những khoản chi phí bất ngờ phát sinh. Sau vài tháng, tôi đã học cách tự nấu ăn và lên kế hoạch chi tiêu một cách khôn ngoan. Cuối cùng, tôi đã quen dần và bắt đầu tận hưởng sự tự do cũng như trách nhiệm của việc quản lý cuộc sống của chính mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "42. Choose the sentence that can end the text (in Question 41) most appropriately."
+  },
+  {
+   "t": "A.\nMy friends often came over to help me out, but I still found it hard to keep up with everything.\nB.\nI decided to move back home because it was too overwhelming.\nC.\nEven though it was hard at first, living independently helped me grow in ways I never expected.\nD.\nEventually, I realized that I wasn't ready for this level of responsibility and asked my parents for help.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686373]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. My friends often came over to help me out, but I still found it hard to keep up with everything."
+  },
+  {
+   "t": "(Bạn bè của tôi thường ghé qua để giúp đỡ tôi, nhưng tôi vẫn cảm thấy khó để xoay xở mọi thứ.)"
+  },
+  {
+   "t": "B. I decided to move back home because it was too overwhelming."
+  },
+  {
+   "t": "(Tôi quyết định quay về nhà vì mọi thứ quá áp lực.)"
+  },
+  {
+   "t": "C. Even though it was hard at first, living independently helped me grow in ways I never expected."
+  },
+  {
+   "t": "(Mặc dù ban đầu rất khó khăn, nhưng việc sống độc lập đã giúp tôi trưởng thành theo những cách mà tôi không ngờ tới.)"
+  },
+  {
+   "t": "D. Eventually, I realized that I wasn't ready for this level of responsibility and asked my parents for help."
+  },
+  {
+   "t": "(Cuối cùng, tôi nhận ra rằng mình chưa sẵn sàng với mức độ trách nhiệm này và đã nhờ bố mẹ giúp đỡ.)"
+  },
+  {
+   "t": "=> Đáp án C phù hợp nhất vì nó khái quát kết quả tích cực của trải nghiệm này, nhấn mạnh rằng mặc dù khó khăn, việc sống độc lập đã mang lại sự trưởng thành và những bài học ý nghĩa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "43. Last summer, I decided to take a trip to the countryside to get away from the busy city. At first, I found the quiet and slower pace a bit strange. __________. a. I spent my days hiking through the beautiful landscapes and breathing in the fresh air. b. As the days went by, I started to appreciate the peace and quiet and felt more relaxed. c. By the end of the trip, I didn’t want to leave and promised myself I would come back next year."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686374]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Countryside /ˈkʌn.tri.saɪd/ (n) vùng quê"
+  },
+  {
+   "t": "- Pace /peɪs/ (n) nhịp độ"
+  },
+  {
+   "t": "- Strange /streɪndʒ/ (adj) lạ lẫm"
+  },
+  {
+   "t": "- Landscape /ˈlænd.skeɪp/ (n) cảnh quan"
+  },
+  {
+   "t": "- Fresh /freʃ/ (adj) tươi mới"
+  },
+  {
+   "t": "- Appreciate /əˈpriː.ʃi.eɪt/ (v) trân trọng"
+  },
+  {
+   "t": "- Peace /piːs/ (n) sự yên bình"
+  },
+  {
+   "t": "- Relaxed /rɪˈlækst/ (adj) thư thái"
+  },
+  {
+   "t": "- Promise /ˈprɒm.ɪs/ (v) hứa"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. I spent my days hiking through the beautiful landscapes and breathing in the fresh air."
+  },
+  {
+   "t": "(Tôi đã dành những ngày của mình để đi bộ đường dài qua những cảnh quan tuyệt đẹp và hít thở không khí trong lành.)"
+  },
+  {
+   "t": "b. As the days went by, I started to appreciate the peace and quiet and felt more relaxed."
+  },
+  {
+   "t": "(Khi những ngày trôi qua, tôi bắt đầu trân trọng sự bình yên và cảm thấy thư thái hơn.)"
+  },
+  {
+   "t": "c. By the end of the trip, I didn’t want to leave and promised myself I would come back next year."
+  },
+  {
+   "t": "(Đến cuối chuyến đi, tôi không muốn rời đi và tự hứa với bản thân rằng sẽ quay lại vào năm sau.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Last summer, I decided to take a trip to the countryside to get away from the busy city. At first, I found the quiet and slower pace a bit strange. I spent my days hiking through the beautiful landscapes and breathing in the fresh air. As the days went by, I started to appreciate the peace and quiet and felt more relaxed. By the end of the trip, I didn’t want to leave and promised myself I would come back next year."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mùa hè năm ngoái, tôi quyết định thực hiện một chuyến đi về vùng quê để tránh xa sự ồn ào của thành phố. Ban đầu, tôi cảm thấy sự yên tĩnh và nhịp sống chậm rãi có chút lạ lẫm. Tôi đã dành những ngày của mình để đi bộ đường dài qua những cảnh quan tuyệt đẹp và hít thở không khí trong lành. Khi những ngày trôi qua, tôi bắt đầu trân trọng sự bình yên và cảm thấy thư thái hơn. Đến cuối chuyến đi, tôi không muốn rời đi và tự hứa với bản thân rằng sẽ quay lại vào năm sau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "44. Choose the sentence that can end the text (in Question 43) most appropriately."
+  },
+  {
+   "t": "A.\nI realized that life in the countryside was too boring for me.\nB.\nI returned to the city feeling refreshed and recharged.\nC.\nUnfortunately, I didn’t enjoy my time as much as I had hoped.\nD.\nI ended up missing the city and left earlier than planned.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686375]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I realized that life in the countryside was too boring for me."
+  },
+  {
+   "t": "( Tôi nhận ra rằng cuộc sống ở vùng quê quá buồn tẻ đối với tôi.)"
+  },
+  {
+   "t": "B. I returned to the city feeling refreshed and recharged."
+  },
+  {
+   "t": "(Tôi trở về thành phố với cảm giác tươi mới và tràn đầy năng lượng.)"
+  },
+  {
+   "t": "C. Unfortunately, I didn’t enjoy my time as much as I had hoped."
+  },
+  {
+   "t": "(Thật không may, tôi đã không tận hưởng thời gian ở đó như tôi mong đợi.)"
+  },
+  {
+   "t": "D. I ended up missing the city and left earlier than planned."
+  },
+  {
+   "t": "(Cuối cùng, tôi nhớ thành phố và rời đi sớm hơn dự định.)"
+  },
+  {
+   "t": "=> Đáp án B phù hợp nhất vì nó nhấn mạnh kết quả tích cực của chuyến đi, là cảm giác thư giãn và tái tạo năng lượng sau khi trở về thành phố, phù hợp với nội dung của đoạn văn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "45. Shopping can be an enjoyable and productive experience if done wisely. To make the most of your shopping trips, it's important to plan ahead. __________. a. Start by creating a shopping list that includes everything you need to buy. b. After shopping, take some time to review your purchases and reflect on what you bought. c. While shopping, keep an eye out for discounts and special offers to save money."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - a - c\nC.\nc - b - a\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686376]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Enjoyable /ɪnˈdʒɔɪəbl/ (adj) thú vị"
+  },
+  {
+   "t": "- Productive /prəˈdʌktɪv/ (adj) hiệu quả"
+  },
+  {
+   "t": "- Experience /ɪkˈspɪərɪəns/ (n) trải nghiệm"
+  },
+  {
+   "t": "- Wisely /ˈwaɪzli/ (adv) một cách khôn ngoan"
+  },
+  {
+   "t": "- Plan /plæn/ (v) lên kế hoạch"
+  },
+  {
+   "t": "- List /lɪst/ (n) danh sách"
+  },
+  {
+   "t": "- Discount /ˈdɪskaʊnt/ (n) sự giảm giá"
+  },
+  {
+   "t": "- Offer /ˈɒfə(r)/ (n) ưu đãi"
+  },
+  {
+   "t": "- Reflect /rɪˈflɛkt/ (v) suy ngẫm"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. Start by creating a shopping list that includes everything you need to buy."
+  },
+  {
+   "t": "(Bắt đầu bằng việc tạo một danh sách mua sắm bao gồm tất cả những gì bạn cần mua.)"
+  },
+  {
+   "t": "b. After shopping, take some time to review your purchases and reflect on what you bought."
+  },
+  {
+   "t": "(Sau khi mua sắm, dành chút thời gian để xem lại những món đã mua và suy ngẫm về những gì bạn đã chọn.)"
+  },
+  {
+   "t": "c. While shopping, keep an eye out for discounts and special offers to save money."
+  },
+  {
+   "t": "(Trong khi mua sắm, hãy chú ý đến các chương trình giảm giá và ưu đãi đặc biệt để tiết kiệm tiền.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Shopping can be an enjoyable and productive experience if done wisely. To make the most of your shopping trips, it's important to plan ahead. Start by creating a shopping list that includes everything you need to buy. While shopping, keep an eye out for discounts and special offers to save money. After shopping, take some time to review your purchases and reflect on what you bought."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mua sắm có thể là một trải nghiệm thú vị và hiệu quả nếu được thực hiện một cách khôn ngoan. Để tận dụng tối đa các chuyến mua sắm của mình, điều quan trọng là cần lên kế hoạch trước. Bắt đầu bằng việc tạo một danh sách mua sắm bao gồm tất cả những gì bạn cần mua. Trong khi mua sắm, hãy chú ý đến các chương trình giảm giá và ưu đãi đặc biệt để tiết kiệm tiền. Sau khi mua sắm, dành chút thời gian để xem lại những món đã mua và suy ngẫm về những gì bạn đã chọn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "46. Choose the sentence that can end the text (in Question 45) most appropriately."
+  },
+  {
+   "t": "A.\nShopping can sometimes be easy, especially during holiday seasons.\nB.\nMany people find shopping to be a waste of time and prefer to order online instead.\nC.\nIt’s always best to shop with a plan, and do not use discounts.\nD.\nYour shopping experience can be both enjoyable and efficient by following these steps.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [686377]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Shopping can sometimes be easy, especially during holiday seasons."
+  },
+  {
+   "t": "(Mua sắm đôi khi có thể dễ dàng, đặc biệt là trong mùa lễ hội.)"
+  },
+  {
+   "t": "B. Many people find shopping to be a waste of time and prefer to order online instead."
+  },
+  {
+   "t": "(Nhiều người cho rằng mua sắm là lãng phí thời gian và thích đặt hàng trực tuyến thay vì đi mua sắm.)"
+  },
+  {
+   "t": "C. It’s always best to shop with a plan, and do not use discounts."
+  },
+  {
+   "t": "(Luôn tốt nhất là mua sắm có kế hoạch và không sử dụng các chương trình giảm giá.)"
+  },
+  {
+   "t": "D. Your shopping experience can be both enjoyable and efficient by following these steps."
+  },
+  {
+   "t": "(Trải nghiệm mua sắm của bạn có thể vừa thú vị vừa hiệu quả nếu làm theo những bước này.)"
+  },
+  {
+   "t": "=> Đáp án D phù hợp vì nó tóm tắt lại các bước được đề cập trong đoạn văn và nhấn mạnh rằng khi làm theo những bước này, bạn có thể có một trải nghiệm mua sắm vừa thú vị vừa hiệu quả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "47. Participating in sports can offer numerous benefits for individuals of all ages. Engaging in regular physical activity is important for maintaining good health. __________. a. It helps improve physical fitness by increasing strength, flexibility, and endurance. b. Playing sports can also enhance social skills by providing opportunities to meet new people and work as a team. c. Finally, sports can also contribute to better mental health by reducing stress and improving mood."
+  },
+  {
+   "t": "A.\nc - a - b\nB.\nb - c - a\nC.\na - b - c\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686378]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Participate /pɑːˈtɪsɪpeɪt/ (v) tham gia"
+  },
+  {
+   "t": "- Engage /ɪnˈɡeɪdʒ/ (v) thu hút, lôi cuốn"
+  },
+  {
+   "t": "- Improve /ɪmˈpruːv/ (v) cải thiện"
+  },
+  {
+   "t": "- Increase /ɪnˈkriːs/ (v) tăng cường"
+  },
+  {
+   "t": "- Enhance /ɪnˈhæns/ (v) nâng cao"
+  },
+  {
+   "t": "- Work /wɜːk/ (v) làm việc"
+  },
+  {
+   "t": "- Contribute /kənˈtrɪbjuːt/ (v) đóng góp"
+  },
+  {
+   "t": "- Reduce /rɪˈdjuːs/ (v) giảm bớt"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. It helps improve physical fitness by increasing strength, flexibility, and endurance."
+  },
+  {
+   "t": "(Nó giúp cải thiện thể lực bằng cách tăng cường sức mạnh, sự linh hoạt và sức bền.)"
+  },
+  {
+   "t": "b. Playing sports can also enhance social skills by providing opportunities to meet new people and work as a team."
+  },
+  {
+   "t": "(Chơi thể thao cũng có thể nâng cao kỹ năng xã hội thông qua việc tạo cơ hội gặp gỡ những người mới và làm việc nhóm.)"
+  },
+  {
+   "t": "c. Finally, sports can also contribute to better mental health by reducing stress and improving mood."
+  },
+  {
+   "t": "(Cuối cùng, thể thao cũng góp phần cải thiện sức khỏe tinh thần bằng cách giảm căng thẳng và cải thiện tâm trạng.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Participating in sports can offer numerous benefits for individuals of all ages. Engaging in regular physical activity is important for maintaining good health. It helps improve physical fitness by increasing strength, flexibility, and endurance. Playing sports can also enhance social skills by providing opportunities to meet new people and work as a team. Finally, sports can also contribute to better mental health by reducing stress and improving mood."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tham gia thể thao mang lại nhiều lợi ích cho mọi đối tượng ở mọi lứa tuổi. Việc tham gia hoạt động thể chất thường xuyên rất quan trọng để duy trì sức khỏe tốt. Nó giúp cải thiện thể lực bằng cách tăng cường sức mạnh, sự linh hoạt và sức bền. Chơi thể thao cũng có thể nâng cao kỹ năng xã hội thông qua việc tạo cơ hội gặp gỡ những người mới và làm việc nhóm. Cuối cùng, thể thao cũng góp phần cải thiện sức khỏe tinh thần bằng cách giảm căng thẳng và cải thiện tâm trạng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "48. Choose the sentence that can end the text (in Question 47) most appropriately."
+  },
+  {
+   "t": "A.\nFor these reasons, playing sports is a great way to lead a healthier lifestyle.\nB.\nSome people prefer to exercise alone rather than participate in team sports.\nC.\nMany sports require a lot of practice and dedication to see improvements.\nD.\nHowever, not everyone enjoys physical activities, and that's okay.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [686379]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. For these reasons, playing sports is a great way to lead a healthier lifestyle."
+  },
+  {
+   "t": "(Vì những lý do này, chơi thể thao là một cách tuyệt vời để có một lối sống lành mạnh hơn.)"
+  },
+  {
+   "t": "B. Some people prefer to exercise alone rather than participate in team sports."
+  },
+  {
+   "t": "(Một số người thích tập thể dục một mình hơn là tham gia vào các môn thể thao đồng đội.)"
+  },
+  {
+   "t": "C. Many sports require a lot of practice and dedication to see improvements."
+  },
+  {
+   "t": "(Nhiều môn thể thao đòi hỏi phải luyện tập và cống hiến nhiều mới thấy được sự tiến bộ.)"
+  },
+  {
+   "t": "D. However, not everyone enjoys physical activities, and that's okay."
+  },
+  {
+   "t": "(Tuy nhiên, không phải ai cũng thích các hoạt động thể chất, và điều đó cũng không sao.)"
+  },
+  {
+   "t": "=> Đoạn văn nói về nhiều lợi ích của việc tham gia thể thao, bao gồm cải thiện sức khỏe thể chất, phát triển kỹ năng xã hội, và nâng cao sức khỏe tinh thần."
+  },
+  {
+   "t": "=> Đáp án A tóm tắt và kết luận về những lợi ích này, khẳng định rằng chơi thể thao là một cách tuyệt vời để có một lối sống lành mạnh hơn, phù hợp với nội dung của đoạn văn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "49. Household chores are important tasks that everyone in a home should help with, regardless of whether they are male or female. __________. a. For example, when everyone helps tidy the house, it can make cleaning and organizing faster and more fun. b. Therefore, doing chores together teaches teamwork and responsibility to all family members. c. Sharing chores helps create a fair environment where everyone contributes."
+  },
+  {
+   "t": "A.\na - b - c\nB.\nb - c - a\nC.\nc - a - b\nD.\na - c - b",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [686380]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có các từ vựng cần nhớ:"
+  },
+  {
+   "t": "- Chore /tʃɔːr/ (n) công việc nhà"
+  },
+  {
+   "t": "- Important /ɪmˈpɔːtnt/ (adj) quan trọng"
+  },
+  {
+   "t": "- Task /tæsk/ (n) nhiệm vụ"
+  },
+  {
+   "t": "- Regardless /rɪˈɡɑːdləs/ (adv) bất kể"
+  },
+  {
+   "t": "- Share /ʃeə(r)/ (v) chia sẻ"
+  },
+  {
+   "t": "- Fair /feə(r)/ (adj) công bằng"
+  },
+  {
+   "t": "- Tidy /ˈtaɪdi/ (v) dọn dẹp"
+  },
+  {
+   "t": "- Teamwork /ˈtiːm.wɜːk/ (n) làm việc nhóm"
+  },
+  {
+   "t": "- Responsibility /rɪˌspɒnsɪˈbɪləti/ (n) trách nhiệm"
+  },
+  {
+   "t": "=> Dịch các đáp án:"
+  },
+  {
+   "t": "a. For example, when everyone helps tidy the house, it can make cleaning and organizing faster and more fun."
+  },
+  {
+   "t": "(Ví dụ, khi mọi người cùng giúp dọn dẹp nhà cửa, việc lau chùi và tổ chức sẽ nhanh chóng và thú vị hơn.)"
+  },
+  {
+   "t": "b. Therefore, doing chores together teaches teamwork and responsibility to all family members."
+  },
+  {
+   "t": "(Vì vậy, làm việc nhà cùng nhau dạy cho các thành viên trong gia đình về tinh thần làm việc nhóm và trách nhiệm.)"
+  },
+  {
+   "t": "c. Sharing chores helps create a fair environment where everyone contributes."
+  },
+  {
+   "t": "(Chia sẻ công việc nhà giúp tạo ra một môi trường công bằng, nơi mọi người đều đóng góp.)"
+  },
+  {
+   "t": "=> Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Household chores are important tasks that everyone in a home should help with, regardless of whether they are male or female. Sharing chores helps create a fair environment where everyone contributes. For example, when everyone helps tidy the house, it can make cleaning and organizing faster and more fun. Therefore, doing chores together teaches teamwork and responsibility to all family members."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Công việc nhà là những nhiệm vụ quan trọng mà mọi người trong gia đình đều nên tham gia, không phân biệt nam hay nữ. Chia sẻ công việc nhà giúp tạo ra một môi trường công bằng, nơi mọi người đều đóng góp. Ví dụ, khi mọi người cùng giúp dọn dẹp nhà cửa, việc lau chùi và tổ chức sẽ nhanh chóng và thú vị hơn. Vì vậy, làm việc nhà cùng nhau dạy cho các thành viên trong gia đình về tinh thần làm việc nhóm và trách nhiệm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "50. Choose the sentence that can end the text (in Question 49) most appropriately."
+  },
+  {
+   "t": "A.\nIn short, some people still believe that only women should do housework.\nB.\nIn conclusion, sharing household chores leads to a happier home.\nC.\nTo summarize, children often watch and learn how to do chores from their parents.\nD.\nTo conclude, many families find it difficult to split chores evenly.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [686381]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. In short, some people still believe that only women should do housework."
+  },
+  {
+   "t": "(Tóm lại, một số người vẫn tin rằng chỉ phụ nữ mới nên làm việc nhà.)"
+  },
+  {
+   "t": "B. In conclusion, sharing household chores leads to a happier home."
+  },
+  {
+   "t": "(Tóm lại, chia sẻ công việc nhà dẫn đến một mái ấm hạnh phúc hơn.)"
+  },
+  {
+   "t": "C. To summarize, children often watch and learn how to do chores from their parents."
+  },
+  {
+   "t": "(Tóm lại, trẻ em thường quan sát và học cách làm việc nhà từ cha mẹ.)"
+  },
+  {
+   "t": "D. To conclude, many families find it difficult to split chores evenly."
+  },
+  {
+   "t": "(Tóm lại, nhiều gia đình cảm thấy khó khăn trong việc phân chia công việc nhà một cách công bằng.)"
+  },
+  {
+   "t": "=> Đáp án B tóm tắt đúng những lợi ích của việc chia sẻ công việc nhà và kết luận rằng việc chia sẻ công việc nhà sẽ dẫn đến một mái ấm hạnh phúc hơn, phù hợp với thông điệp của đoạn văn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Dạng 1. Đề có câu hỏi kết luận (theo cặp 2 câu) - Đề 2"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. A",
+   "r": "button"
+  },
+  {
+   "t": "8. D",
+   "r": "button"
+  },
+  {
+   "t": "9. C",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "11. A",
+   "r": "button"
+  },
+  {
+   "t": "12. C",
+   "r": "button"
+  },
+  {
+   "t": "13. D",
+   "r": "button"
+  },
+  {
+   "t": "14. A",
+   "r": "button"
+  },
+  {
+   "t": "15. B",
+   "r": "button"
+  },
+  {
+   "t": "16. B",
+   "r": "button"
+  },
+  {
+   "t": "17. B",
+   "r": "button"
+  },
+  {
+   "t": "18. C",
+   "r": "button"
+  },
+  {
+   "t": "19. C",
+   "r": "button"
+  },
+  {
+   "t": "20. A",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. D",
+   "r": "button"
+  },
+  {
+   "t": "23. C",
+   "r": "button"
+  },
+  {
+   "t": "24. B",
+   "r": "button"
+  },
+  {
+   "t": "25. D",
+   "r": "button"
+  },
+  {
+   "t": "26. A",
+   "r": "button"
+  },
+  {
+   "t": "27. C",
+   "r": "button"
+  },
+  {
+   "t": "28. B",
+   "r": "button"
+  },
+  {
+   "t": "29. B",
+   "r": "button"
+  },
+  {
+   "t": "30. D",
+   "r": "button"
+  },
+  {
+   "t": "31. C",
+   "r": "button"
+  },
+  {
+   "t": "32. A",
+   "r": "button"
+  },
+  {
+   "t": "33. B",
+   "r": "button"
+  },
+  {
+   "t": "34. B",
+   "r": "button"
+  },
+  {
+   "t": "35. B",
+   "r": "button"
+  },
+  {
+   "t": "36. D",
+   "r": "button"
+  },
+  {
+   "t": "37. C",
+   "r": "button"
+  },
+  {
+   "t": "38. A",
+   "r": "button"
+  },
+  {
+   "t": "39. D",
+   "r": "button"
+  },
+  {
+   "t": "40. A",
+   "r": "button"
+  },
+  {
+   "t": "41. B",
+   "r": "button"
+  },
+  {
+   "t": "42. C",
+   "r": "button"
+  },
+  {
+   "t": "43. A",
+   "r": "button"
+  },
+  {
+   "t": "44. B",
+   "r": "button"
+  },
+  {
+   "t": "45. D",
+   "r": "button"
+  },
+  {
+   "t": "46. D",
+   "r": "button"
+  },
+  {
+   "t": "47. C",
+   "r": "button"
+  },
+  {
+   "t": "48. A",
+   "r": "button"
+  },
+  {
+   "t": "49. C",
+   "r": "button"
+  },
+  {
+   "t": "50. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

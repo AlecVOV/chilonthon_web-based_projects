@@ -1,0 +1,272 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710030,
+ "lesson_name": "Passage 27",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709584,
+ "panel_name": "Passage 26-30",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710030",
+ "captured_at": "2026-12-08T10:32:20.138Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "I know that many people, myself included, each year make a promise to themselves to get fit and slim, join a gym and start a diet. But what happens to these gym visits and the lettuce diet? At least half of us who try to get fit and thinner give up after less than a month. Many people seem to blame their failure on lack of time. Lack of willpower is even more important, though. Much of this has to do with the fact that we set unrealistic fitness goals like a flat stomach in eight weeks or celebrity diet plans - instead of doing what we know will have the best results in the long term: exercising a bit more and eating a bit less. Most fitness clubs get many new members from January to March, but their use of the gym tends to decline after that. So how can someone beat the temptation to give up? No one should expect to fail as soon as they start; we must stay positive, even if we've failed before. You also need to change the way you think about things. Women, for example, feel particularly guilty about exercising two or three hours a week, thinking this is 'selfish time' that takes them away from responsibilities to family and friends. But it is much better to see this as vital 'self-care' time. Many people also think that three hours is a lot of time out of their ordinary week, but as we spend around 98 hours a week awake, that leaves us nearly 95 hours to do everything else that we need to do."
+  },
+  {
+   "t": "Adapted from Succeed PET"
+  },
+  {
+   "t": "Bài dịch tham khảo: Tôi biết rằng mỗi năm có rất nhiều người, bao gồm cả bản thân tôi, tự hứa với chính mình rằng sẽ trở nên khỏe mạnh và thon gọn hơn, đăng ký tập gym và bắt đầu một chế độ ăn kiêng. Nhưng chuyện gì xảy ra với những lần đến phòng tập và chế độ ăn kiêng chỉ toàn rau diếp đó? Ít nhất một nửa số người cố gắng tập thể dục và giảm cân đều bỏ cuộc sau chưa đầy một tháng. Nhiều người dường như đổ lỗi cho sự thất bại của họ là do thiếu thời gian. Tuy nhiên, thiếu ý chí mới là yếu tố quan trọng hơn. Điều này phần lớn liên quan đến việc chúng ta đặt ra những mục tiêu thể hình phi thực tế, như có bụng phẳng trong tám tuần hoặc làm theo chế độ ăn kiêng của người nổi tiếng – thay vì làm những điều mà chúng ta biết sẽ mang lại kết quả tốt nhất trong dài hạn: tập thể dục nhiều hơn một chút và ăn ít đi một chút. Hầu hết các câu lạc bộ thể hình có nhiều hội viên mới từ tháng Một đến tháng Ba, nhưng sau đó số lượng người sử dụng phòng tập thường giảm dần. Vậy làm thế nào để ai đó có thể vượt qua sự cám dỗ của việc bỏ cuộc? Không ai nên nghĩ rằng mình sẽ thất bại ngay từ khi bắt đầu; chúng ta phải luôn giữ tinh thần tích cực, ngay cả khi đã từng thất bại trước đây. Bạn cũng cần thay đổi cách suy nghĩ của mình. Phụ nữ, chẳng hạn, thường cảm thấy đặc biệt tội lỗi khi dành hai đến ba giờ mỗi tuần để tập thể dục, vì họ cho rằng đây là “thời gian ích kỷ” lấy đi thời gian dành cho gia đình và bạn bè. Nhưng tốt hơn hết là nên coi đó là thời gian “chăm sóc bản thân” cần thiết. Nhiều người cũng nghĩ rằng ba giờ là quá nhiều thời gian trong một tuần bận rộn, nhưng vì chúng ta có khoảng 98 giờ tỉnh táo mỗi tuần, điều đó có nghĩa là vẫn còn gần 95 giờ để làm tất cả những việc khác mà chúng ta cần làm."
+  },
+  {
+   "t": "1. What is the main idea of the passage?"
+  },
+  {
+   "t": "A.\nHow gyms operate and attract new members\nB.\nCommon reasons why people fail to keep their fitness goals\nC.\nThe best diet plans to achieve a flat stomach\nD.\nThe selfishness of spending time at the gym",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ 1. Ý chính của đoạn văn là gì?"
+  },
+  {
+   "t": "Đoạn văn tập trung vào việc nhiều người đặt mục tiêu thể dục nhưng không thể duy trì và nhanh chóng từ bỏ. Tác giả đưa ra những lý do chính như: - Thiếu ý chí \"Many people seem to blame their failure on lack of time. Lack of willpower is even more important, though\" (Nhiều người dường như đổ lỗi cho sự thất bại của họ là do thiếu thời gian. Tuy nhiên, thiếu ý chí mới là yếu tố quan trọng hơn). - Đặt mục tiêu phi thực tế \"Much of this has to do with the fact that we set unrealistic fitness goals like a flat stomach in eight weeks or celebrity diet plans - instead of doing what we know will have the best results in the long term: exercising a bit more and eating a bit less\" (Điều này phần lớn liên quan đến việc chúng ta đặt ra những mục tiêu thể hình phi thực tế, như có bụng phẳng trong tám tuần hoặc làm theo chế độ ăn kiêng của người nổi tiếng – thay vì làm những điều mà chúng ta biết sẽ mang lại kết quả tốt nhất trong dài hạn: tập thể dục nhiều hơn một chút và ăn ít đi một chút). - Cảm giác tội lỗi khi dành thời gian tập luyện \"Women, for example, feel particularly guilty about exercising two or three hours a week, thinking this is 'selfish time' that takes them away from responsibilities to family and friends\" (Phụ nữ, chẳng hạn, thường cảm thấy đặc biệt tội lỗi khi dành hai đến ba giờ mỗi tuần để tập thể dục, vì họ cho rằng đây là “thời gian ích kỷ” lấy đi thời gian dành cho gia đình và bạn bè).  => B. Những lý do phổ biến khiến mọi người không thể duy trì mục tiêu thể dục của mình."
+  },
+  {
+   "t": "A. Cách các phòng gym hoạt động và thu hút thành viên mới => Sai. Bài viết không nói về cách phòng gym hoạt động hay thu hút thành viên."
+  },
+  {
+   "t": "C. Những kế hoạch ăn kiêng tốt nhất để có bụng phẳng => Sai. Bài viết không đề cập đến thông tin này."
+  },
+  {
+   "t": "D. Sự ích kỷ của việc dành thời gian ở phòng gym => Sai. Bài viết khuyến khích coi việc tập luyện là \"chăm sóc bản thân\" thay vì ích kỷ \"Women, for example, feel particularly guilty about exercising two or three hours a week, thinking this is 'selfish time' that takes them away from responsibilities to family and friends. But it is much better to see this as vital 'self-care' time\" (Phụ nữ, chẳng hạn, thường cảm thấy đặc biệt tội lỗi khi dành hai đến ba giờ mỗi tuần để tập thể dục, vì họ cho rằng đây là “thời gian ích kỷ” lấy đi thời gian dành cho gia đình và bạn bè. Nhưng tốt hơn hết là nên coi đó là thời gian “chăm sóc bản thân” cần thiết). => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. According to the passage, what is one common reason people fail to stick with fitness plans?"
+  },
+  {
+   "t": "A.\nThey cannot find a gym that fits their needs.\nB.\nThey set unrealistic fitness goals.\nC.\nThey do not like lettuce or vegetables.\nD.\nThey cannot afford a gym membership.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Theo đoạn văn, một lý do phổ biến khiến mọi người không thể duy trì kế hoạch tập luyện là gì?"
+  },
+  {
+   "t": "Căn cứ thông tin: \"Much of this has to do with the fact that we set unrealistic fitness goals like a flat stomach in eight weeks or celebrity diet plans - instead of doing what we know will have the best results in the long term: exercising a bit more and eating a bit less\" (Điều này phần lớn liên quan đến việc chúng ta đặt ra những mục tiêu thể hình phi thực tế, như có bụng phẳng trong tám tuần hoặc làm theo chế độ ăn kiêng của người nổi tiếng – thay vì làm những điều mà chúng ta biết sẽ mang lại kết quả tốt nhất trong dài hạn: tập thể dục nhiều hơn một chút và ăn ít đi một chút). => B. Họ đặt ra các mục tiêu thể chất phi thực tế."
+  },
+  {
+   "t": "A. Họ không thể tìm được phòng gym phù hợp với nhu cầu của mình. => Sai. Bài không đề cập đến vấn đề này."
+  },
+  {
+   "t": "C. Họ không thích rau diếp hoặc rau củ. => Sai. Bài viết có nhắc đến “lettuce diet” (chế độ ăn kiêng với rau diếp), nhưng không phải lý do chính khiến mọi người bỏ cuộc."
+  },
+  {
+   "t": "D. Họ không đủ khả năng chi trả cho thẻ thành viên phòng gym. => Sai. Bài có nói về số lượng người đăng ký phòng gym giảm dần sau tháng 3 \"Most fitness clubs get many new members from January to March, but their use of the gym tends to decline after that\" (Hầu hết các câu lạc bộ thể hình có nhiều hội viên mới từ tháng Một đến tháng Ba, nhưng sau đó số lượng người sử dụng phòng tập thường giảm dần) nhưng không đề cập đến việc họ bỏ cuộc vì vấn đề tài chính. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The word \"temptation\" in the passage is closest in meaning to _____."
+  },
+  {
+   "t": "A.\ndesire\nB.\nmotivation\nC.\nweakness\nD.\nprocess",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 3. Từ \"temptation\" trong đoạn văn gần nghĩa nhất với từ nào sau đây? Căn cứ thông tin: \"So how can someone beat the temptation to give up?\" (Vậy làm thế nào để ai đó có thể vượt qua sự cám dỗ của việc bỏ cuộc?) A. desire /dɪˈzaɪr/ (n): mong muốn, khao khát B. motivation /ˌmoʊ.t̬əˈveɪ.ʃən/ (n): động lực C. weakness /ˈwiːk.nəs/ (n): điểm yếu D. process /ˈprɑː.ses/ (n): quá trình => Chọn A. temptation /tempˈteɪ.ʃən/ (n): sự cám dỗ, mong muốn ~ desire /dɪˈzaɪr/ (n): mong muốn, khao khát."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. According to the passage, what factor is the most important in getting fit?"
+  },
+  {
+   "t": "A.\nlettuce diet\nB.\ntime\nC.\nwillpower\nD.\ncelebrity",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 4. Theo đoạn văn, yếu tố nào là quan trọng nhất trong việc giữ dáng? Tác giả khẳng định rằng ý chí quan trọng hơn thời gian \"Many people seem to blame their failure on lack of time. Lack of willpower is even more important, though\" (Nhiều người dường như đổ lỗi cho sự thất bại của họ là do thiếu thời gian. Tuy nhiên, thiếu ý chí mới là yếu tố quan trọng hơn). => C. ý chí A. chế độ ăn kiêng với rau diếp => Sai. Chế độ ăn kiêng là cách duy trì thói quen lâu dài, nhưng không phải yếu tố quan trọng nhất. B. thời gian => Sai. Dù thời gian cũng quan trọng, nhưng tác giả nhấn mạnh rằng ý chí quan trọng hơn. D. người nổi tiếng => Sai. Đoạn văn chỉ nhắc đến \"celebrity diet plans\" để chỉ những chế độ ăn uống không thực tế giống người nổi tiếng, không phải là yếu tố quan trọng nhất để giữ dáng. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. What can be inferred about the author's view on “celebrity diet plans”?"
+  },
+  {
+   "t": "A.\nThe author believes they are impractical for most people.\nB.\nThe author suggests they are the best method to stay fit.\nC.\nThe author views them as inspiring for setting goals.\nD.\nThe author doesn’t believe they are widely popular.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi suy luận/ 5. Có thể suy ra điều gì về quan điểm của tác giả đối với \"các chế độ ăn kiêng của người nổi tiếng\"? Căn cứ thông tin: \"Much of this has to do with the fact that we set unrealistic fitness goals like a flat stomach in eight weeks or celebrity diet plans - instead of doing what we know will have the best results in the long term: exercising a bit more and eating a bit less\" (Điều này phần lớn liên quan đến việc chúng ta đặt ra những mục tiêu thể hình không thực tế, như có bụng phẳng trong tám tuần hoặc áp dụng các chế độ ăn kiêng của người nổi tiếng - thay vì làm những gì chúng ta biết sẽ mang lại kết quả tốt nhất trong dài hạn: tập thể dục nhiều hơn một chút và ăn ít hơn một chút). Có thể thấy, tác giả đề cập đến các chế độ ăn kiêng của người nổi tiếng như một ví dụ về mục tiêu không thực tế thay vì phương pháp hiệu quả lâu dài. => A. Tác giả cho rằng chúng không thực tế đối với hầu hết mọi người B. Tác giả cho rằng chúng là phương pháp tốt nhất để giữ dáng. => Sai. Tác giả khuyên nên tập thể dục nhiều hơn và ăn ít hơn thay vì theo chế độ ăn kiêng của người nổi tiếng. C. Tác giả coi chúng là nguồn cảm hứng để đặt mục tiêu. => Sai. Tác giả không nói rằng chúng truyền cảm hứng, mà chỉ nói rằng chúng không thực tế. D. Tác giả không tin rằng chúng phổ biến rộng rãi. => Sai. Tác giả không đề cập đến mức độ phổ biến của chúng. => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The word \"guilty\" in the passage is opposite in meaning to _____."
+  },
+  {
+   "t": "A.\ndepressed\nB.\nanxious\nC.\nillegal\nD.\ninnocent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng trái nghĩa/ 6. Từ \"guillty\" trong đoạn văn trái nghĩa với từ nào sau đây? Căn cứ thông tin: \"Women, for example, feel particularly guilty about exercising two or three hours a week, thinking this is 'selfish time' that takes them away from responsibilities to family and friends\" (Phụ nữ, chẳng hạn, thường cảm thấy đặc biệt tội lỗi khi dành hai đến ba giờ mỗi tuần để tập thể dục, vì họ cho rằng đây là “thời gian ích kỷ” lấy đi thời gian dành cho gia đình và bạn bè). A. depressed /dɪˈprest/ (adj): chán nản, trầm cảm B. anxious /ˈæŋk.ʃəs/ (adj): lo lắng, bồn chồn C. illegal /ɪˈliː.ɡəl/ (adj): bất hợp pháp"
+  },
+  {
+   "t": "D. innocent /ˈɪn.ə.sənt/ (adj): vô tội => Chọn D. guilty /ˈɡɪl.ti/ (adj): tội lỗi, áy náy ~ innocent /ˈɪn.ə.sənt/ (adj): vô tội"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 27"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

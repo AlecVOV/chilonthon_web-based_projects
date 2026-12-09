@@ -1,0 +1,194 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706259,
+ "lesson_name": "Exercise 65: Support people in need",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706245,
+ "panel_name": "Exercise 61-65",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706259",
+ "captured_at": "2026-12-08T09:19:19.446Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "SUPPORT PEOPLE IN NEED"
+  },
+  {
+   "t": "• Announcer: the monitor (1) _____ class 10G • Event: (2) _____ musical performance of class 10G to raise money for people in (3) _____ areas • Time: 7:30 pm, Thursday 4th November • Ticket price: 20,000 VND"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: SUPPORT PEOPLE IN NEED • Announcer: the monitor of class 10G • Event: a musical performance of class 10G to raise money for people in flooded areas • Time: 7:30 pm, Thursday 4th November • Ticket price: 20,000 VND => Tạm dịch: HỖ TRỢ NGƯỜI DÂN CẦN GIÚP ĐỠ • Người thông báo: Lớp trưởng lớp 10G • Sự kiện: Buổi biểu diễn âm nhạc của lớp 10G để gây quỹ hỗ trợ người dân ở khu vực bị ngập lụt • Thời gian: 7:30 tối, Thứ Năm, ngày 4 tháng 11 • Giá vé: 20.000 VND"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\non\nB.\nat\nC.\nof\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án: A. on: trên B. at: ở, tại (dùng để chỉ vị trí cụ thể, thời gian, hoặc điểm nhất định) C. of: của D. for: dành cho, vì, để => Chọn C vì nó thể hiện mối quan hệ (lớp trưởng của lớp 10G) => Tạm dịch: Announcer: the monitor of class 10G (Người thông báo: Lớp trưởng của lớp 10G.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nØ\nB.\nthe\nC.\nan\nD.\na",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- a: đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "- an: đi với danh từ số ít bắt đầu bằng nguyên âm"
+  },
+  {
+   "t": "- the: đi với các danh từ cụ thể, đã xác định, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "=> Chọn D vì \"musical performance\" là danh từ đếm được số ít"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Event: a musical performance of class 10G to raise money for people in flooded areas."
+  },
+  {
+   "t": "(Sự kiện: Một buổi biểu diễn âm nhạc của lớp 10G để gây quỹ cho những người ở các khu vực bị ngập lụt.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nflooding\nB.\nfloods\nC.\nflood\nD.\nflooded",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. flooding /ˈflʌdɪŋ/ (n) tình trạng ngập lụt"
+  },
+  {
+   "t": "B. floods /flʌdz/ (n) những trận lụt (số nhiều)"
+  },
+  {
+   "t": "C. flood /flʌd/ (n) trận lụt"
+  },
+  {
+   "t": "D. flooded /ˈflʌdɪd/ (adj) bị ngập lụt"
+  },
+  {
+   "t": "=> Chọn D vì cần một tính từ trước danh từ \"areas\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Event: a musical performance of class 10G to raise money for people in flooded areas."
+  },
+  {
+   "t": "(Sự kiện: Một buổi biểu diễn âm nhạc của lớp 10G để gây quỹ cho những người ở các khu vực bị ngập lụt.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 65: Support people in need"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

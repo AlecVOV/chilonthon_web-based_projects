@@ -1,0 +1,250 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705555,
+ "lesson_name": "Exercise 2: What to do during a earthquake",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340195,
+ "panel_name": "Exercise 1-5",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705555",
+ "captured_at": "2026-12-08T08:19:28.429Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "WHAT TO DO DURING AN EARTHQUAKE"
+  },
+  {
+   "t": "• Stay calm! • If you're indoors, stand against a wall near the center of the building, or crawl (1) _____ a desk or table. • If you're outdoors, stay away from power lines or (2) _____ that might fall. • If you're in a car, stop the car and stay inside the car (3) _____ the earthquake stops. • Don't use elevators because they may (4) ______ down by buiding managers."
+  },
+  {
+   "t": "Ta có bài hoàn chỉnh: WHAT TO DO DURING AN EARTHQUAKE • Stay calm! • If you're indoors, stand against a wall near the center of the building, or crawl under a desk or table. • If you're outdoors, stay away from power lines or anything that might fall. • If you're in a car, stop the car and stay inside the car until the earthquake stops. • Don't use elevators because they may be shut down by buiding managers. => Tạm dịch: CẦN LÀM GÌ TRONG TRẬN ĐỘNG ĐẤT • Giữ bình tĩnh! • Nếu bạn ở trong nhà, hãy đứng dựa vào một bức tường gần trung tâm của tòa nhà, hoặc chui dưới một chiếc bàn hoặc ghế. • Nếu bạn ở ngoài trời, hãy tránh xa các đường dây điện hoặc bất cứ thứ gì có thể rơi xuống. • Nếu bạn đang trong ô tô, dừng xe và ở lại trong xe cho đến khi trận động đất kết thúc. • Đừng sử dụng thang máy vì chúng có thể bị tắt bởi các quản lí tòa nhà."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nunder\nB.\nbehind\nC.\non\nD.\nabove",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. under /ˈʌndər/ (pre): bên dưới"
+  },
+  {
+   "t": "B. behind /bɪˈhaɪnd/ (pre): ở sau"
+  },
+  {
+   "t": "C. on /ɒn/ (pre): trên, ở trên bề mặt"
+  },
+  {
+   "t": "D. above /əˈbʌv/ (pre): phía trên, ở trên cao"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "If you're indoors, stand against a wall near the center of the building, or crawl under a desk or table."
+  },
+  {
+   "t": "(Nếu bạn ở trong nhà, hãy đứng dựa vào tường gần trung tâm tòa nhà, hoặc bò xuống dưới một cái bàn hoặc bàn làm việc.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nnothing\nB.\neveryone\nC.\nanything\nD.\nsomething",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án: A. nothing /ˈnʌθɪŋ/: không có gì B. everyone /ˈɛvrɪwʌn/: mọi người C. anything /ˈɛniθɪŋ/: bất cứ thứ gì D. something /ˈsʌmθɪŋ/: một thứ gì đó => Chọn C => Tạm dịch: If you're outdoors, stay away from power lines or anything that might fall. (Nếu bạn ở ngoài trời, hãy tránh xa đường dây điện hoặc bất cứ thứ gì có thể rơi xuống.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nas soon as\nB.\nuntil\nC.\nwhile\nD.\nwhen",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức liên từ:"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A.  as soon as /əz suːn æz/: ngay sau khi (chỉ ra hành động xảy ra ngay lập tức sau một sự kiện)"
+  },
+  {
+   "t": "B. until /ʌnˈtɪl/: cho đến khi (chỉ thời gian kéo dài cho đến một sự kiện xảy ra)"
+  },
+  {
+   "t": "C. while /waɪl/: trong khi (thường dùng để chỉ hành động xảy ra đồng thời với một hành động khác)"
+  },
+  {
+   "t": "D. when /wɛn/: khi (thường dùng để chỉ một sự kiện xảy ra ở một thời điểm xác định)"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "If you're in a car, stop the car and stay inside the car until the earthquake stops."
+  },
+  {
+   "t": "(Nếu bạn đang trong xe, hãy dừng xe và ở trong xe cho đến khi động đất dừng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nshut\nB.\nbe shut\nC.\nshutting\nD.\nshuts",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức câu bị động"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "- May + be P2: có thể bị làm gì"
+  },
+  {
+   "t": "=> \"May\" là động từ khuyết thiếu nên sẽ theo sau bằng một động từ nguyên thể"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Don't use elevators because they may be shut down by buiding managers."
+  },
+  {
+   "t": "(Đừng sử dụng thang máy vì chúng có thể bị tắt bởi các quản lý tòa nhà.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2: What to do during a earthquake"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,450 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24196792,
+ "lesson_name": "[TOPIC 2-CL] Flash Card - Từ vựng bảng 1.2",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24094995,
+ "group_name": "TOPIC 2: CITY LIFE",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24196792",
+ "captured_at": "2026-12-08T12:51:58.391Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 60,
+ "keyCount": 60,
+ "nodes": [
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (60)"
+  },
+  {
+   "t": "1. arrange\nverb /əˈreɪndʒ/\ndàn xếp; thu xếp",
+   "r": "button"
+  },
+  {
+   "t": "2. arrive\nv /əˈraɪv/\nđến",
+   "r": "button"
+  },
+  {
+   "t": "3. arrival\nn /əˈraɪvl/\nsự đến nơi; sự xuất hiện\nVí dụ:\nCheck the screen for the arrival time of flight BA-449.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "4. attractive\nadj /əˈtræktɪv/\nhấp dẫn; đáng mong muốn",
+   "r": "button"
+  },
+  {
+   "t": "5. bustling\nadj /ˈbʌslɪŋ/\nnhộn nhịp\nVí dụ:\nThe city center is bustling every weekend.",
+   "r": "group"
+  },
+  {
+   "t": "6. hustle and bustle\nphr /ˈhʌsl/ /ˈbʌsl/\nhối hả và nhộn nhịp\nVí dụ:\nWe wanted to get away from the hustle and bustle of Saigon.",
+   "r": "group"
+  },
+  {
+   "t": "7. coastal\nadj /ˈkəʊstl/\n(thuộc) ven biển\nVí dụ:\nWe decided to spend our vacation in a beautiful coastal town.",
+   "r": "group"
+  },
+  {
+   "t": "8. concern\nn /kənˈsɜːn/\nmối lo ngại; sự quan tâm\nVí dụ:\nOur primary concern is to give our clients practical care. \nHọ từ:\nconcern, concerned, concerned, unconcerned, unconcerned, concerning, concerning",
+   "r": "group"
+  },
+  {
+   "t": "9. the cost of living\nphr /ðə ˌkɔːst əv ˈlɪvɪŋ/\nchi phí sống, sinh hoạt\nVí dụ:\nThe cost of living in big cities is much higher than in rural areas.",
+   "r": "group"
+  },
+  {
+   "t": "10. crime rate\nphr /kraɪm reɪt/\ntỉ lệ tội phạm\nVí dụ:\nThe government has implemented new policies to reduce the crime rate in the city.",
+   "r": "group"
+  },
+  {
+   "t": "11. crowded\na /ˈkraʊdɪd/\nđông đúc\nVí dụ:\nThe beach can get really crowded in summer. ",
+   "r": "group"
+  },
+  {
+   "t": "12. dense\nadj /dens/\ndày đặc\nVí dụ:\nThe plane was forced to delay its flight due to the dense fog.",
+   "r": "group"
+  },
+  {
+   "t": "13. develop\nv /dɪˈveləp/\nphát triển",
+   "r": "button"
+  },
+  {
+   "t": "14. development\nn /dɪˈveləpmənt/\nsự phát triển\nVí dụ:\nThis is a perfectly normal stage of development.",
+   "r": "group"
+  },
+  {
+   "t": "15. discount\nn /ˈdɪskaʊnt/\nsự giảm giá; khoản giảm giá\nVí dụ:\nThe store offered a significant discount to attract more customers during the holiday season.",
+   "r": "group"
+  },
+  {
+   "t": "16. disturb\nv /dɪˈstɜːrb/\nlàm phiền\nVí dụ:\nIf you get up early, try not to disturb everyone else.",
+   "r": "group"
+  },
+  {
+   "t": "17. drawback\nn /ˈdrɔːbæk/\nbất lợi; hạn chế",
+   "r": "button"
+  },
+  {
+   "t": "18. dull\nadj /dʌl/\nbuồn tẻ; không thú vị\nHọ từ:\ndull, dullness, dully",
+   "r": "group"
+  },
+  {
+   "t": "19. dusty\nadj /ˈdʌsti/\nbụi bặm\nVí dụ:\nThe room was dusty because it had been closed for months without being cleaned.",
+   "r": "group"
+  },
+  {
+   "t": "20. dweller\nn /ˈdwel.ər/\nngười dân\nVí dụ:\nApartment dwellers are still primarily couples and singles.",
+   "r": "group"
+  },
+  {
+   "t": "21. eco-friendly\nadj /ˌiːkəʊ ˈfrendli/\nthân thiện với môi trường",
+   "r": "button"
+  },
+  {
+   "t": "22. encounter\nv   /ɪnˈkaʊntər/\ngặp phải, đối mặt",
+   "r": "button"
+  },
+  {
+   "t": "23. entertain\nv /ˌentərˈteɪn/\nlàm cho vui\nVí dụ:\nThe aim of the series is both to entertain and inform.",
+   "r": "group"
+  },
+  {
+   "t": "24. entertainment\nn /ˌentəˈteɪnmənt/\nsự giải trí\nVí dụ:\nDifferent forms of entertainment can widen generation gaps when parents dismiss online games as useless.",
+   "r": "group"
+  },
+  {
+   "t": "25. food stall\nnp /ˈfuːd stɔːl/\nquầy bán đồ ăn\nVí dụ:\nWe bought a bowl of hot noodles from a small food stall near the night market.\nCụm từ liên quan:\nsmall food stall, food stall at a night market, run a food stall",
+   "r": "group"
+  },
+  {
+   "t": "26. get around\nphr /ɡet/ /əˈraʊnd/\nđi xung quanh\nVí dụ:\nMy grandfather is 90 years old, but he can still get around quite well.",
+   "r": "group"
+  },
+  {
+   "t": "27. grand\nadj /ɡrænd/\nlớn, vĩ đại\nVí dụ:\nThe wedding was held in a grand hotel in the city center.",
+   "r": "group"
+  },
+  {
+   "t": "28. ignore\nv /ɪɡˈnɔː/\nphớt lờ",
+   "r": "button"
+  },
+  {
+   "t": "29. implement\nv /ˈɪmplɪment/\ntriển khai; thực hiện\nVí dụ:\nThe company implemented a new policy to improve productivity.",
+   "r": "group"
+  },
+  {
+   "t": "30. in advance\nphr /ədˈvæns/\ntrước\nVí dụ:\nIt is highly recommended to book your tickets in advance to avoid sold-out shows.",
+   "r": "group"
+  },
+  {
+   "t": "31. itchy\nadj /ˈɪtʃi/\nngứa\nVí dụ:\nMy skin is very itchy after the mosquito bites.",
+   "r": "group"
+  },
+  {
+   "t": "32. leftover\nn /ˈleftəʊvə(r)/\nthức ăn thừa\nVí dụ:\nThere are plenty of leftovers in the fridge. ",
+   "r": "group"
+  },
+  {
+   "t": "33. liveable\nadj /ˈlɪvəbl/\nđáng sống; có thể sinh sống",
+   "r": "button"
+  },
+  {
+   "t": "34. lively\n/ˈlaɪvli/ a\nsôi động; nhộn nhịp\nVí dụ:\nThe market is always lively in the morning. ",
+   "r": "group"
+  },
+  {
+   "t": "35. modern\na /ˈmɒdn/\nhiện đại",
+   "r": "group"
+  },
+  {
+   "t": "36. narrow\nadjective /ˈnærəʊ/\nhẹp; thiếu toàn diện\nVí dụ:\nThey walked along a narrow path.",
+   "r": "group"
+  },
+  {
+   "t": "37. noise\nn /nˈɔɪz/\ntiếng ồn",
+   "r": "button"
+  },
+  {
+   "t": "38. noisy\nadj /ˈnɔɪzi/\nồn ào",
+   "r": "button"
+  },
+  {
+   "t": "39. occur\nv /əˈtɜː(r)/\nxảy ra\nVí dụ:\nUnexpected problems may occur if proper planning is not carried out in advance.",
+   "r": "group"
+  },
+  {
+   "t": "40. overcome\nv /ˌəʊvəˈkʌm/\nvượt qua\nVí dụ:\nShe overcame her fear of speaking in public.",
+   "r": "group"
+  },
+  {
+   "t": "41. petrol\nn /ˈpetrəl/\nxăng",
+   "r": "button"
+  },
+  {
+   "t": "42. pickpocket\nn /ˈpɪkpɑːkɪt/\nkẻ móc túi\nVí dụ:\nA pickpocket stole my passport while I was on the subway.",
+   "r": "group"
+  },
+  {
+   "t": "43. population\nn /ˌpɒpjuˈleɪʃn/\ndân số\nHọ từ:\npopulate, populated, populous, population, overpopulation",
+   "r": "group"
+  },
+  {
+   "t": "44. populous\nadj /ˈpɒpjələs/\nđông dân",
+   "r": "button"
+  },
+  {
+   "t": "45. pricey\nadj /ˈpraɪsi/\nđắt tiền",
+   "r": "button"
+  },
+  {
+   "t": "46. produce\nv /prəˈdjuːs/\nsản xuất",
+   "r": "button"
+  },
+  {
+   "t": "47. proper\na /ˈprɒpə(r)/\nphù hợp; đúng cách\nVí dụ:\nProper training is proper preparation for handling emergency situations at work.",
+   "r": "group"
+  },
+  {
+   "t": "48. properly\nadv /ˈprɒpəli/\nđúng cách\nVí dụ:\nYou need to follow the instructions properly to achieve the desired results.",
+   "r": "group"
+  },
+  {
+   "t": "49. recommend\nv /ˌrekəˈmend/\nđề nghị; giới thiệu",
+   "r": "button"
+  },
+  {
+   "t": "50. reliable\n(adj) /rɪˈlaɪəbl/\nđáng tin cậy\nHọ từ:\nreliable, rely, reliability, reliably, unreliable",
+   "r": "group"
+  },
+  {
+   "t": "51. reluctant\nadj /rɪˈlʌktənt/\nlưỡng lự\nVí dụ:\nShe was reluctant to admit she was wrong.",
+   "r": "group"
+  },
+  {
+   "t": "52. resident\nn /ˈrezɪdent/\ncư dân",
+   "r": "button"
+  },
+  {
+   "t": "53. residential\na /ˌrezɪˈdenʃl/\nthuộc khu dân cư\nVí dụ:\nThe business was disturbing people in the usually quiet residential area.",
+   "r": "group"
+  },
+  {
+   "t": "54. rush hour\nnp /ˈrʌʃ aʊə(r)/\ngiờ cao điểm\nVí dụ:\nIt's hard to drive in the rush hour, the traffic is terrible.",
+   "r": "group"
+  },
+  {
+   "t": "55. security\nn /sɪˈkjʊərəti/\nsự an toàn; an ninh",
+   "r": "button"
+  },
+  {
+   "t": "56. silent\nadj /'sailənt/\nim lặng",
+   "r": "button"
+  },
+  {
+   "t": "57. solution\n(n) /səˈluːʃn/\ngiải pháp\nHọ từ:\nsolvable, solve, solution, solvable, solvable, solve, soluble, solver, unsolved",
+   "r": "group"
+  },
+  {
+   "t": "58. sort\nv /sɔːt/\nsắp xếp theo loại",
+   "r": "button"
+  },
+  {
+   "t": "59. stuck\nv /stʌk/\nmắc kẹt\nVí dụ:\nRichard Ryan is stuck in traffic.",
+   "r": "group"
+  },
+  {
+   "t": "60. terrible\na /ˈterəbl/\nkinh khủng",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/20369d6d-b757-4143-b701-643b7b1a2994.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/bd947bab-0c62-4a39-b826-fede538528d1.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/dbeb9efe-d00e-4e4e-9e43-88e4f44a07e8.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/78a02ebb-94ff-4c3f-afe7-1e55bde60941.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2024/10/cd0d130c-ba13-4da5-a2f9-bc18fe02eb16.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/fa0a2f7e-c2a5-469b-ab6d-38b9054d2eb4.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/aeb42b8b-3087-4b92-972d-25716dafc041.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/504c0fdf-0767-4c7f-848e-9f1751ab1ed6.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/f030d719-cc0e-4c29-bbdd-43e8af90260e.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/1/4c8da88c-6967-4392-aaf4-e1ad492d3643.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/1d05c499-b439-4f13-b462-6002f8a9b4c8.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/e2172b6f-974b-407e-8b10-42a75dd6ade8.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/e0cd4cf0-8182-41aa-9690-77676a759697.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/4a0240ab-ba5f-4d64-9d10-c19cb908dfeb.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/90790a66-7da1-4ca8-bde8-0c484e1443f0.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/e0d33520-3ccb-4a1c-bf00-7c61cd724f31.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/5b0c4d40-e871-4701-9585-66085d2dc4ed.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/2484edd7-7026-4b5b-899f-48d0dee2a3d7.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/36034cb8-99d6-4f4a-aade-6c20ca6bca31.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/69f0011a-b0b1-4df9-834b-61c16742dcce.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/ba069c1c-277b-4657-8f90-df52b8848200.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/c1c54b4e-0ef2-4a43-a524-7120b92f1cc7.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/6bbb3ca2-7cbf-4a52-89fe-ad03b1273a15.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/319c2e00-69fc-4164-9cd6-e95ad6e5dba5.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/85bc0f4f-0753-4898-b88a-eac1a1528ae5.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/10/1e439597-236e-45db-b3ba-754897e7e70e.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/da0863fe-40f4-44e2-8350-03e3861dbc22.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/120badef-3ef0-4c14-b2e4-52f2862551c5.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/1c710681-bd0b-41a2-a25f-2d241b3e9448.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/815df97c-83cf-498f-b135-cda8ec809d5c.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/8629e117-9535-41d4-aa19-820acffdc66c.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/124e557f-af89-4643-9523-26c8ec0970c6.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/41f12208-3224-4e6b-b3b0-4c8fa7e39476.jpg",
+   "visibleQ": null,
+   "afterNode": 66
+  }
+ ]
+}

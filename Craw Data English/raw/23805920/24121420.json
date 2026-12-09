@@ -1,0 +1,275 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24121420,
+ "lesson_name": "[TOPIC 4-RTP] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24121283,
+ "group_name": "TOPIC 4: REMEMBERING THE PAST",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24121420",
+ "captured_at": "2026-12-08T11:18:11.983Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Mark the letter A, B, C, or D to indicate the word or phrase that is OPPOSITE in meaning to the underlined part in each of the following questions."
+  },
+  {
+   "t": "1. The result was not instant, so people had to wait."
+  },
+  {
+   "t": "A.\nquick\nB.\nslow\nC.\nsudden\nD.\nimmediate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184009]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "instant /ˈɪn.stənt/ (adj): ngay lập tức, tức thì"
+  },
+  {
+   "t": "=> Trái nghĩa với: slow /sləʊ/ (adj): chậm chạp, lâu"
+  },
+  {
+   "t": "Tạm dịch: Kết quả không có ngay lập tức, vì vậy mọi người đã phải chờ đợi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. The palace has an enormous hall used for imperial ceremonies."
+  },
+  {
+   "t": "A.\nspacious\nB.\nbeautiful\nC.\nwide\nD.\ntiny",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184010]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "enormous /ɪˈnɔː.məs/ (adj): to lớn, khổng lồ"
+  },
+  {
+   "t": "=> Trái nghĩa với: tiny /ˈtaɪ.ni/ (adj): tí hon, rất nhỏ"
+  },
+  {
+   "t": "Tạm dịch: Cung điện có một đại sảnh khổng lồ được sử dụng cho các nghi lễ hoàng gia."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The government cannot ignore the importance of preserving old buildings."
+  },
+  {
+   "t": "A.\nconsider\nB.\nunderstand\nC.\npay attention to\nD.\ndestroy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184011]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "ignore /ɪɡˈnɔːr/ (v): lờ đi, phớt lờ, bỏ qua"
+  },
+  {
+   "t": "=> Trái nghĩa với: pay attention to /peɪ əˈten.ʃən tuː/ (v.phr): chú ý đến, lưu tâm đến"
+  },
+  {
+   "t": "Tạm dịch: Chính phủ không thể ngó lơ tầm quan trọng của việc bảo tồn các tòa nhà cổ kính."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The festival created a magnificent atmosphere."
+  },
+  {
+   "t": "A.\nboring\nB.\nlively\nC.\nexciting\nD.\ncolorful",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184012]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "magnificent /mæɡˈnɪf.ɪ.sənt/ (adj): tráng lệ, ấn tượng, náo nhiệt"
+  },
+  {
+   "t": "=> Trái nghĩa với: boring /ˈbɔː.rɪŋ/ (adj): tẻ nhạt, nhàm chán"
+  },
+  {
+   "t": "Tạm dịch: Lễ hội đã tạo nên một bầu không khí náo nhiệt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. The ancient artifact is unique and cannot be found anywhere else."
+  },
+  {
+   "t": "A.\nspecial\nB.\ncommon\nC.\nrare\nD.\noriginal",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184013]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "unique /juːˈniːk/ (adj): độc nhất, duy nhất, độc đáo"
+  },
+  {
+   "t": "=> Trái nghĩa với: common /ˈkɒm.ən/ (adj): phổ biến, thông thường"
+  },
+  {
+   "t": "Tạm dịch: Cổ vật có từ lâu đời này là độc nhất vô nhị và không thể tìm thấy ở bất kỳ nơi nào khác."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 4-RTP] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,490 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116834,
+ "lesson_name": "[CD11-LT] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114480,
+ "group_name": "CHUYÊN ĐỀ 11: LIÊN TỪ (CONJUNCTIONS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116834",
+ "captured_at": "2026-12-08T12:01:23.277Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Circle the answer (A, B, C or D) to identify the mistake in each sentence."
+  },
+  {
+   "t": "1. Although her tiredness , she tried to finish the report on time."
+  },
+  {
+   "t": "A.\nAlthough\nB.\ntiredness\nC.\nto finish\nD.\non time.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187335]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Phía sau chỗ trống là một cụm danh từ \"her tiredness\", không phải một mệnh đề."
+  },
+  {
+   "t": "=> Do đó, Although => Despite/ In spite of"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mặc dù mệt mỏi, cô ấy vẫn cố gắng hoàn thành bản báo cáo đúng hạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. My sister is much more intelligent as anyone else in my family."
+  },
+  {
+   "t": "A.\nmuch\nB.\nmore\nC.\nas\nD.\nin",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187336]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Câu này sử dụng cấu trúc so sánh hơn với tính từ dài \"more intelligent\"."
+  },
+  {
+   "t": "=> Do đó: as => than"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Chị gái tôi thông minh hơn nhiều so với bất kỳ ai khác trong gia đình tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Because of it was raining heavily, the football match was cancelled yesterday."
+  },
+  {
+   "t": "A.\nBecause of\nB.\nwas raining\nC.\nwas\nD.\nyesterday",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1187337]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Theo sau \"Because of\" là một cụm danh từ/V-ing, trong khi \"it was raining heavily\" là một mệnh đề."
+  },
+  {
+   "t": "=> Because of => Because"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bởi vì trời mưa to, trận đấu bóng đá đã bị hủy vào ngày hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Of the two books I read last week, this one is the most interesting."
+  },
+  {
+   "t": "A.\nOf\nB.\nread\nC.\nmost\nD.\ninteresting.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187338]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Khi so sánh giữa hai đối tượng \"Of the two books\", ta phải dùng cấu trúc so sánh hơn."
+  },
+  {
+   "t": "=> most => more"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trong số hai cuốn sách tôi đọc tuần trước, cuốn này thú vị hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. He is not only a talented musician and also a famous actor."
+  },
+  {
+   "t": "A.\nis\nB.\nnot only\nC.\nand\nD.\na",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187339]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc đúng là \"not only... but also...\" (không những... mà còn...)"
+  },
+  {
+   "t": "=> and => but"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Anh ấy không chỉ là một nhạc sĩ tài năng mà còn là một diễn viên nổi tiếng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The cost of this new car is higher than my old car."
+  },
+  {
+   "t": "A.\ncost\nB.\nnew\nC.\nhigher\nD.\nmy old car.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1187340]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Chủ ngữ vế đầu là \"the cost of this new car\" (giá của chiếc xe mới) nên không thể so sánh với \"my old car\" (chiếc xe cũ)."
+  },
+  {
+   "t": "=> my old car => that of my old car"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Giá của chiếc xe mới này cao hơn giá chiếc xe cũ của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. You can neither stay here or go home with your friends."
+  },
+  {
+   "t": "A.\ncan\nB.\nneither\nC.\nor\nD.\nwith",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187341]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Liên từ đúng phải là \"neither... nor...\" (không... cũng không...)"
+  },
+  {
+   "t": "=> or => nor"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bạn không thể ở lại đây mà cũng không thể về nhà cùng bạn bè được."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. The faster you drive, the most dangerous it is."
+  },
+  {
+   "t": "A.\nfaster\nB.\ndrive\nC.\nthe most\nD.\nis",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187342]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc so sánh kép \"càng... càng...\" (The + so sánh hơn..., the + so sánh hơn...)"
+  },
+  {
+   "t": "=> the most => the more"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bạn lái xe càng nhanh thì càng nguy hiểm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Even though she had a bad cold, she still goes to work."
+  },
+  {
+   "t": "A.\nEven though\nB.\na\nC.\ncold\nD.\ngoes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1187343]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Mệnh đề nhượng bộ đang kể lại sự việc ở quá khứ \"had a bad cold\", nên mệnh đề chính cũng phải chia theo thì quá khứ đơn."
+  },
+  {
+   "t": "=> goes => went"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mặc dù bị cảm lạnh nặng, cô ấy vẫn đi làm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Despite the fact that he was exhausted, but he agreed to help us with the project."
+  },
+  {
+   "t": "A.\nthe fact that\nB.\nexhausted\nC.\nbut\nD.\nto help",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187344]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Khi đầu câu đã dùng các từ chỉ sự nhượng bộ như \"Despite/Although/Even though\" thì không được dùng liên từ \"but\" ở giữa câu nữa."
+  },
+  {
+   "t": "=> but => X"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mặc dù thực tế là anh ấy đã kiệt sức, anh ấy vẫn đồng ý giúp chúng tôi thực hiện dự án."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD11-LT] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  },
+  {
+   "t": "7. C",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. D",
+   "r": "button"
+  },
+  {
+   "t": "10. C",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

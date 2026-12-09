@@ -1,0 +1,1116 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113326,
+ "lesson_name": "[TOPIC 1-LC] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094989,
+ "group_name": "TOPIC 1: LOCAL COMMUNITY",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113326",
+ "captured_at": "2026-12-08T10:57:44.880Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 20,
+ "keyCount": 20,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Circle the best correct answer (A, B, C or D) for each of following questions."
+  },
+  {
+   "t": "1. This village is famous for its silk weaving ________."
+  },
+  {
+   "t": "A.\ntechnique\nB.\npurpose\nC.\noccasion\nD.\nproperty",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183823]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Từ vựng và cụm từ cố định."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. technique (kỹ thuật, phương pháp)"
+  },
+  {
+   "t": "B. purpose (mục đích)"
+  },
+  {
+   "t": "C. occasion (dịp, cơ hội)"
+  },
+  {
+   "t": "D. property (tài sản)"
+  },
+  {
+   "t": "-> technique đúng vì kết hợp với cụm \"silk weaving\" phía trước tạo thành một cụm danh từ có nghĩa phù hợp với ngữ cảnh của câu."
+  },
+  {
+   "t": "Tạm dịch: Ngôi làng này nổi tiếng với kỹ thuật dệt lụa."
+  },
+  {
+   "t": "*Note: famous for: nổi tiếng vì/ với điều gì, cái gì"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The government is trying to ________ traditional craft villages through tourism programs."
+  },
+  {
+   "t": "A.\nshorten\nB.\npreserve\nC.\nwrap\nD.\nguess",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183824]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Động từ chỉ hành động đối với làng nghề truyền thống."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. shorten (làm ngắn lại)"
+  },
+  {
+   "t": "B. preserve (bảo tồn, giữ gìn)"
+  },
+  {
+   "t": "C. wrap (gói, bọc)"
+  },
+  {
+   "t": "D. guess (đoán)"
+  },
+  {
+   "t": "-> preserve đúng vì xét về nghĩa, hành động phù hợp nhất của chính phủ đối với các \"traditional craft villages\" (làng nghề truyền thống) thông qua các chương trình du lịch là bảo tồn."
+  },
+  {
+   "t": "Tạm dịch: Chính phủ đang cố gắng bảo tồn các làng nghề truyền thống thông qua các chương trình du lịch."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The final ________ of this process is a high-quality ceramic vase."
+  },
+  {
+   "t": "A.\nproduction\nB.\nproduct\nC.\nprocess\nD.\ntechnique",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183825]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Phân biệt các danh từ có cùng trường từ vựng liên quan đến sản xuất."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. production (sự sản xuất, sản lượng)"
+  },
+  {
+   "t": "B. product (sản phẩm)"
+  },
+  {
+   "t": "C. process (quá trình)"
+  },
+  {
+   "t": "D. technique (kỹ thuật)"
+  },
+  {
+   "t": "-> product đúng vì vị trí này cần một danh từ chỉ kết quả cuối cùng (\"The final ...\") của một quá trình, và vật thể cụ thể được nhắc đến phía sau là \"a high-quality ceramic vase\" (một chiếc bình gốm chất lượng cao)."
+  },
+  {
+   "t": "Tạm dịch: Sản phẩm cuối cùng của quá trình này là một chiếc bình gốm chất lượng cao."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Handmade products often have a higher value because they are ________."
+  },
+  {
+   "t": "A.\noriginal\nB.\nsuburban\nC.\ncriminal\nD.\nparticular",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183826]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Tính từ chỉ đặc tính của sản phẩm."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. original (nguyên bản, gốc)"
+  },
+  {
+   "t": "B. suburban (thuộc ngoại ô)"
+  },
+  {
+   "t": "C. criminal (thuộc tội phạm)"
+  },
+  {
+   "t": "D. particular (đặc biệt, cụ thể)"
+  },
+  {
+   "t": "-> original đúng vì các sản phẩm thủ công (handmade products) thường có giá trị cao hơn nhờ tính nguyên bản của chúng."
+  },
+  {
+   "t": "Tạm dịch: Các sản phẩm thủ công thường có giá trị cao hơn vì chúng mang tính nguyên bản."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The artist decided to ________ traditional and modern styles in his work."
+  },
+  {
+   "t": "A.\nobey\nB.\nappreciate\nC.\ncombine\nD.\ndecorate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183827]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Động từ chỉ việc kết hợp các phong cách nghệ thuật."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. obey (vâng lời, tuân theo)"
+  },
+  {
+   "t": "B. appreciate (trân trọng, đánh giá cao)"
+  },
+  {
+   "t": "C. combine (kết hợp, phối hợp)"
+  },
+  {
+   "t": "D. decorate (trang trí)"
+  },
+  {
+   "t": "-> combine đúng vì câu đề cập đến hai đối tượng song song là \"traditional and modern styles\" (phong cách truyền thống và hiện đại) trong tác phẩm, hành động phù hợp nhất là kết hợp chúng lại."
+  },
+  {
+   "t": "Tạm dịch: Người nghệ sĩ đã quyết định kết hợp phong cách truyền thống và hiện đại trong tác phẩm của mình."
+  },
+  {
+   "t": "*Note: decide to + V nguyên thể: quyết định làm một việc gì đó (sau khi suy nghĩ cẩn thận)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. We need to ________ what caused the problem before making a decision."
+  },
+  {
+   "t": "A.\nrun out\nB.\nfind out\nC.\ntake away\nD.\nremind",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183828]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cụm động từ với \"find\"."
+  },
+  {
+   "t": "Cấu trúc: find out: tìm ra, phát hiện ra thông tin"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. run out (cạn kiệt, hết sạch)"
+  },
+  {
+   "t": "B. find out (tìm ra, tìm hiểu)"
+  },
+  {
+   "t": "C. take away (mang đi, lấy đi)"
+  },
+  {
+   "t": "D. remind (nhắc nhở)"
+  },
+  {
+   "t": "-> find out vì ngữ cảnh yêu cầu một hành động tìm hiểu rõ \"what caused the problem\" (điều gì đã gây ra vấn đề) trước khi đưa ra quyết định."
+  },
+  {
+   "t": "Tạm dịch: Chúng ta cần tìm hiểu điều gì đã gây ra vấn đề trước khi đưa ra quyết định."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. This area used to be a quiet ________, but now it is crowded thanks to the traditional crafts."
+  },
+  {
+   "t": "A.\noutskirt\nB.\ntool\nC.\nregion\nD.\nfacility",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183829]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Danh từ chỉ khu vực địa lý."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. outskirt (vùng ngoại ô)"
+  },
+  {
+   "t": "B. tool (công cụ)"
+  },
+  {
+   "t": "C. region (vùng, miền, khu vực)"
+  },
+  {
+   "t": "D. facility (cơ sở vật chất)"
+  },
+  {
+   "t": "-> region phù hợp về ngữ nghĩa để chỉ một vùng/ khu vực cụ thể từng rất yên tĩnh nhưng nay đã đông đúc nhờ nghề truyền thống."
+  },
+  {
+   "t": "Tạm dịch: Khu vực này từng là một khu vực yên tĩnh, nhưng bây giờ nó đã đông đúc nhờ vào các nghề truyền thống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. This restaurant is famous for its selection of ________ wine."
+  },
+  {
+   "t": "A.\nuseful\nB.\nresponsible\nC.\nancient\nD.\nfine",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183830]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Tính từ dùng để miêu tả chất lượng đồ ăn, thức uống."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. useful (hữu ích)"
+  },
+  {
+   "t": "B. responsible (có trách nhiệm)"
+  },
+  {
+   "t": "C. ancient (cổ kính, cổ xưa)"
+  },
+  {
+   "t": "D. fine (chất lượng tốt, hảo hạng)"
+  },
+  {
+   "t": "-> wine khi đi với các loại đồ uống hoặc thực phẩm thượng hạng như \"wine\" (rượu vang) được dùng để chỉ chất lượng hảo hạng, cao cấp."
+  },
+  {
+   "t": "Tạm dịch: Nhà hàng này nổi tiếng với sự lựa chọn rượu vang hảo hạng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Hoi An is famous for its colorful ________ that light up the streets at night."
+  },
+  {
+   "t": "A.\nfunction\nB.\nlanterns\nC.\npottery\nD.\nlayers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183831]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Danh từ chỉ sản phẩm biểu tượng của Hội An."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. function (chức năng)"
+  },
+  {
+   "t": "B. lanterns (đèn lồng)"
+  },
+  {
+   "t": "C. pottery (đồ gốm)"
+  },
+  {
+   "t": "D. layers (các lớp)"
+  },
+  {
+   "t": "-> lanterns phù hợp với đặc trưng của Hội An và đi liền với mệnh đề bổ ngữ phía sau \"that light up the streets at night\" (những thứ thắp sáng đường phố vào ban đêm)."
+  },
+  {
+   "t": "Tạm dịch: Hội An nổi tiếng với những chiếc đèn lồng đầy màu sắc thắp sáng đường phố vào ban đêm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Planting more trees is an important ______ to make our community greener."
+  },
+  {
+   "t": "A.\nstep\nB.\nlevel\nC.\ntool\nD.\ndesign",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183832]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Danh từ chỉ giai đoạn trong một quá trình."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. step (bước, giai đoạn)"
+  },
+  {
+   "t": "B. level (mức độ, cấp độ)"
+  },
+  {
+   "t": "C. tool (công cụ)"
+  },
+  {
+   "t": "D. design (thiết kế)"
+  },
+  {
+   "t": "-> step đúng vì việc trồng nhiều cây xanh được coi là một bước đi/ hành động quan trọng (\"an important step\") để đạt được mục tiêu làm cho cộng đồng xanh hơn."
+  },
+  {
+   "t": "Tạm dịch: Trồng nhiều cây xanh hơn là một bước quan trọng để làm cho cộng đồng của chúng ta xanh hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. The police are working hard to prevent ______ such as theft and robbery in the neighborhood."
+  },
+  {
+   "t": "A.\ncrime\nB.\ncase\nC.\nproblem\nD.\naccident",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183833]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Danh từ tổng quát chỉ các hành vi phạm pháp."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. crime (tội phạm, tệ nạn, hành vi phạm tội)"
+  },
+  {
+   "t": "B. case (vụ án, trường hợp)"
+  },
+  {
+   "t": "C. problem (vấn đề)"
+  },
+  {
+   "t": "D. accident (tai nạn)"
+  },
+  {
+   "t": "-> crime dùng để gọi tên cho các hành vi phạm pháp cụ thể được liệt kê ngay sau đó là \"theft and robbery\" (trộm cắp và cướp giật)."
+  },
+  {
+   "t": "Tạm dịch: Cảnh sát đang làm việc chăm chỉ để ngăn chặn hành vi tội phạm như trộm cắp và cướp giật trong khu dân cư."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. She asked her neighbors to ______ her a hand with carrying heavy boxes."
+  },
+  {
+   "t": "A.\nmake\nB.\ngive\nC.\ndo\nD.\ntake",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183834]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cụm từ cố định mang nghĩa giúp đỡ."
+  },
+  {
+   "t": "Cấu trúc: give somebody a hand with something/ doing something: giúp đỡ ai một tay làm việc gì"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã nhờ những người hàng xóm giúp cô ấy một tay trong việc bê những chiếc hộp nặng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. Firefighters worked hard to ________ the fire quickly."
+  },
+  {
+   "t": "A.\nput on\nB.\nrun out\nC.\ntake out\nD.\nput out",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183835]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cụm động từ về chủ đề cứu hỏa."
+  },
+  {
+   "t": "Cấu trúc: put out the fire: (dập tắt lửa/ đám cháy"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. put on (mặc vào, đi vào)"
+  },
+  {
+   "t": "B. run out (cạn kiệt, hết sạch)"
+  },
+  {
+   "t": "C. take out (mang ra ngoài)"
+  },
+  {
+   "t": "D. put out (dập tắt)"
+  },
+  {
+   "t": "-> put out đúng vì đây là cụm động từ cố định chỉ hành động dập lửa của lực lượng cứu hỏa (\"firefighters\")."
+  },
+  {
+   "t": "Tạm dịch: Các chiến sĩ cứu hỏa đã làm việc chăm chỉ để dập tắt đám cháy một cách nhanh chóng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. It is important to ______ your neighbors to build a friendly community."
+  },
+  {
+   "t": "A.\ntake part in\nB.\nlook forward to\nC.\nget on well with\nD.\nrun out of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183836]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cụm động từ chỉ mối quan hệ hòa thuận giữa con người."
+  },
+  {
+   "t": "Cấu trúc: get on well with somebody: hòa thuận, có mối quan hệ tốt đẹp với ai"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. take part in (tham gia vào)"
+  },
+  {
+   "t": "B. look forward to (mong đợi, trông ngóng)"
+  },
+  {
+   "t": "C. get on well with (hòa thuận với, ăn ý với)"
+  },
+  {
+   "t": "D. run out of (hết sạch, cạn kiệt cái gì)"
+  },
+  {
+   "t": "Tạm dịch: Việc hòa thuận với những người hàng xóm của bạn là điều quan trọng để xây dựng một cộng đồng thân thiện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. Many local ________ depend on handicraft production for their income."
+  },
+  {
+   "t": "A.\nhouseholds\nB.\ncriminals\nC.\nattractions\nD.\nworkshops",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183837]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Danh từ chỉ đơn vị dân cư."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. households (các hộ gia đình)"
+  },
+  {
+   "t": "B. criminals (những tên tội phạm)"
+  },
+  {
+   "t": "C. attractions (các điểm thu hút du lịch)"
+  },
+  {
+   "t": "D. workshops (các phân xưởng)"
+  },
+  {
+   "t": "-> households đúng vì xét về ngữ cảnh kinh tế, các hộ gia đình ở địa phương (\"local households\") là đối tượng trực tiếp sống phụ thuộc vào thu nhập từ sản xuất thủ công (\"depend on handicraft production for their income\")."
+  },
+  {
+   "t": "Tạm dịch: Nhiều hộ gia đình địa phương phụ thuộc vào việc sản xuất đồ thủ công để có thu nhập."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. ________ opening the window? It’s quite hot in here."
+  },
+  {
+   "t": "A.\nDo you mind\nB.\nWould you mind\nC.\nCould you\nD.\nA & B are correct",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183838]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Cấu trúc câu yêu cầu lịch sự với động từ \"mind\"."
+  },
+  {
+   "t": "Cấu trúc:"
+  },
+  {
+   "t": "Do you mind + V-ing...? (Bạn có phiền... không?)"
+  },
+  {
+   "t": "Would you mind + V-ing...? (Bạn có phiền... không?)"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. Do you mind (Bạn có phiền)"
+  },
+  {
+   "t": "B. Would you mind (Bạn có phiền)"
+  },
+  {
+   "t": "C. Could you (Bạn có thể - cấu trúc này đi với V nguyên mẫu: Could you open...)"
+  },
+  {
+   "t": "D. A & B are correct (Cả A và B đều đúng)"
+  },
+  {
+   "t": "Tạm dịch: Bạn có phiền mở cửa sổ ra không? Trong này khá nóng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. Bánh tráng is a local ______ of Tây Ninh."
+  },
+  {
+   "t": "A.\nspeciality\nB.\nservice\nC.\ncustom\nD.\nmaterial",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183839]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Danh từ chỉ ẩm thực đặc trưng của một vùng miền."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. speciality (đặc sản)"
+  },
+  {
+   "t": "B. service (dịch vụ)"
+  },
+  {
+   "t": "C. custom (phong tục, tập quán)"
+  },
+  {
+   "t": "D. material (nguyên liệu, chất liệu)"
+  },
+  {
+   "t": "-> speciality đúng vì \"Bánh tráng\" là một món ăn đặc trưng, nổi tiếng của Tây Ninh."
+  },
+  {
+   "t": "Tạm dịch: Bánh tráng là một đặc sản địa phương của Tây Ninh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. Please ______ the gift before giving it to the charity winner."
+  },
+  {
+   "t": "A.\ncollect\nB.\nplant\nC.\nwrap\nD.\nborrow",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183840]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Từ vựng chỉ hành động chuẩn bị quà tặng."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. collect (thu gom, sưu tầm)"
+  },
+  {
+   "t": "B. plant (trồng cây)"
+  },
+  {
+   "t": "C. wrap (gói, bọc)"
+  },
+  {
+   "t": "D. borrow (mượn)"
+  },
+  {
+   "t": "-> wrap đúng vì hành động phù hợp nhất cần làm đối với \"the gift\" (món quà) trước khi trao cho người thắng cuộc."
+  },
+  {
+   "t": "Tạm dịch: Vui lòng gói món quà lại trước khi trao nó cho người chiến thắng giải thưởng từ thiện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. The teacher warned students not to behave in an ______ way during volunteer work."
+  },
+  {
+   "t": "A.\nirresponsible\nB.\nimpressive\nC.\nimportant\nD.\nindependent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183841]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Tính từ mang nghĩa phủ định chỉ tính cách/ thái độ làm việc."
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. irresponsible (vô trách nhiệm)"
+  },
+  {
+   "t": "B. impressive (ấn tượng)"
+  },
+  {
+   "t": "C. important (quan trọng)"
+  },
+  {
+   "t": "D. independent (độc lập)"
+  },
+  {
+   "t": "-> irresponsible đúng vì đi với động từ cảnh báo \"warned... not to behave\" (cảnh báo không được cư xử) -> cần một tính từ mang nghĩa tiêu cực, không tốt khi làm công việc tình nguyện."
+  },
+  {
+   "t": "Tạm dịch: Giáo viên đã cảnh báo học sinh không được cư xử một cách vô trách nhiệm trong suốt chuyến làm việc tình nguyện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. Could you show me ________ your school is located?"
+  },
+  {
+   "t": "A.\nwhat\nB.\nhow\nC.\nwhere\nD.\nwhich",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1183842]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức áp dụng: Đại từ quan hệ chỉ nơi chốn trong câu hỏi gián tiếp."
+  },
+  {
+   "t": "Cấu trúc: show somebody where + S + V (chỉ cho ai đó nơi mà...)"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. what (cái gì)"
+  },
+  {
+   "t": "B. how (như thế nào)"
+  },
+  {
+   "t": "C. where (ở đâu, nơi mà)"
+  },
+  {
+   "t": "D. which (cái nào)"
+  },
+  {
+   "t": "-> where đúng vì mệnh đề phía sau chứa động từ \"is located\" (được tọa lạc/ nằm ở) dùng để hỏi về vị trí, địa điểm của ngôi trường."
+  },
+  {
+   "t": "Tạm dịch: Bạn có thể chỉ cho tôi biết trường của bạn nằm ở đâu không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 1-LC] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. B",
+   "r": "button"
+  },
+  {
+   "t": "7. C",
+   "r": "button"
+  },
+  {
+   "t": "8. D",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  },
+  {
+   "t": "11. A",
+   "r": "button"
+  },
+  {
+   "t": "12. B",
+   "r": "button"
+  },
+  {
+   "t": "13. D",
+   "r": "button"
+  },
+  {
+   "t": "14. C",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "16. D",
+   "r": "button"
+  },
+  {
+   "t": "17. A",
+   "r": "button"
+  },
+  {
+   "t": "18. C",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. C",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

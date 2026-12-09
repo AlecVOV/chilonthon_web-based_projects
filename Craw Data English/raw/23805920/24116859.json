@@ -1,0 +1,370 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116859,
+ "lesson_name": "[TOPIC 11-ED] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114531,
+ "group_name": "TOPIC 11: ELECTRONIC DEVICES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116859",
+ "captured_at": "2026-12-08T12:05:36.184Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Choose the sentence (A, B, C, or D) that is closest in meaning to each of the original sentences."
+  },
+  {
+   "t": "1. “Why don’t we have a drink after school?” said Chloe."
+  },
+  {
+   "t": "A.\nChloe was required to have a drink after school.\nB.\nChloe told us to have a drink after school.\nC.\nChloe ordered them to have a drink after school.\nD.\nChloe suggested having a drink after school.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035246]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Tại sao chúng ta không đi uống nước sau giờ học?\" Chloe nói. Ta có cấu trúc Why don’t we + V? = S + suggested/proposed/recommended + V-ng: ai đó gợi ý/đề xuất làm gì Xét các đáp án A. Chloe được yêu cầu uống nước sau giờ học => Đây là một yêu cầu, không phải là gợi ý, không đúng với nghĩa câu gốc B. Chloe nói với chúng tôi rằng chúng tôi phải uống nước sau giờ học => Đây là một chỉ dẫn hoặc yêu cầu, không đúng với nghĩa câu gốc C. Chloe ra lệnh cho họ uống nước sau giờ học => Câu này là mệnh lệnh, không đúng với nghĩa câu gốc D. Chloe đề nghị uống nước sau giờ học => Đúng => Đáp án D"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. “If I were you, I would accept his apology.” Linda said to me."
+  },
+  {
+   "t": "A.\nLinda advised me to accept his apology.\nB.\nLinda was thinking about accepting his apology.\nC.\nLinda said that she would accept his apology.\nD.\nLinda advised against accepting his apology.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035247]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Nếu tôi là bạn, tôi sẽ chấp nhận lời xin lỗi của anh ấy.\" Linda nói với tôi. Cấu trúc: If I were you, I would + V = S + advised + to + V: ai đó đưa ra lời khuyên để làm gì Xét các đáp án A. Linda khuyên tôi chấp nhận lời xin lỗi của anh ấy => Đây là một lời khuyên của Linda để chấp nhận lời xin lỗi, phù hợp với nghĩa câu gốc B. Linda đang suy nghĩ về việc chấp nhận lời xin lỗi của anh ấy => Đây không phải là lời khuyên, mà chỉ là sự suy nghĩ, không đúng với nghĩa câu gốc. C. Linda nói rằng cô ấy sẽ chấp nhận lời xin lỗi của anh ấy => Đây là sự khẳng định của Linda, không phải lời khuyên. D. Linda khuyên tôi không chấp nhận lời xin lỗi của anh ấy => Đây là lời khuyên ngược lại, không đúng với câu gốc => Đáp án A"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. “Sure, I will buy the toy for you.” said my Mom."
+  },
+  {
+   "t": "A.\nMy mom refused to buy me the toy.\nB.\nMy mom agreed to buy me the toy.\nC.\nMy mom asked me to buy her the toy.\nD.\nMy mom suggested buying me the toy.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035248]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Chắc chắn rồi, mẹ sẽ mua món đồ chơi cho con.\" Mẹ tôi nói Xét các đáp án A. Mẹ tôi từ chối mua món đồ chơi cho tôi => Đây là sự từ chối, nhưng câu gốc là sự đồng ý, không phải từ chối B. Mẹ tôi đồng ý mua món đồ chơi cho tôi => Đây là sự đồng ý của mẹ, phù hợp với câu gốc C. Mẹ tôi yêu cầu tôi mua món đồ chơi cho mẹ => Đây là yêu cầu, không phải sự đồng ý từ mẹ D. Mẹ tôi gợi ý mua món đồ chơi cho tôi => Đây là gợi ý, không phải sự đồng ý, không đúng với câu gốc. => Đáp án B"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. “Don’t forget to pick up our son.” said my wife."
+  },
+  {
+   "t": "A.\nMy wife advised me to pick up our son.\nB.\nMy wife aplogized to me for picking up our son.\nC.\nMy wife reminded me to pick up our son.\nD.\nMy wife recommended picking up our son.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035249]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Đừng quên đón con trai chúng ta.\" Vợ tôi nói Cấu trúc: Don’t forget to + V = S + reminded + to + V: ai đó nhắc nhở làm gì Xét các đáp án: A. Vợ tôi khuyên tôi đón con trai chúng ta => Đây là một lời khuyên, không phải sự nhắc nhở, nên không đúng với nghĩa câu gốc. B. Vợ tôi xin lỗi tôi vì đã đón con trai chúng ta => Đây là sự xin lỗi, nhưng câu gốc là sự nhắc nhở, không phải xin lỗi C. Vợ tôi nhắc nhở tôi đón con trai chúng ta => Đây là sự nhắc nhở đúng với câu gốc D. Vợ tôi khuyến nghị đón con trai chúng ta => Đây là khuyến nghị, không phải sự nhắc nhở, không đúng với nghĩa câu gốc => Đáp án C"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. “I will pay back the money, Nam.” said Kien."
+  },
+  {
+   "t": "A.\nKien suggested paying back the money.\nB.\nKien offered to pay back the money.\nC.\nKien agreed to pay back the money.\nD.\nKien promised to pay back the money.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035250]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Tôi sẽ trả lại tiền, Nam.\" Kiên nói Xét các đáp án A. Kiên gợi ý trả lại tiền => Đây là một gợi ý, không phải lời hứa, không đúng với câu gốc B. Kiên đề nghị trả lại tiền => Đây là một lời đề nghị, nhưng câu gốc là một lời hứa, không phải đề nghị C. Kiên đồng ý trả lại tiền => Đây là sự đồng ý, nhưng câu gốc là một lời hứa, không phải sự đồng ý D. Kien hứa trả lại tiền => Đây là lời hứa, đúng với nghĩa câu gốc => Đáp án D"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. “Let’s go out for dinner tonight,” said Sarah."
+  },
+  {
+   "t": "A.\nSarah warned us to go out for dinner that night.\nB.\nSarah suggested going out for dinner that night.\nC.\nSarah ordered us to go out for dinner that night.\nD.\nSarah reminded us to go out for dinner that night.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035251]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Chúng ta đi ăn tối nhé\" Sarah nói Cấu trúc: Let’s + V = S + suggested + V-ing: ai đó gợi ý làm gì Xét các đáp án: A. Sarah cảnh báo chúng ta đi ăn tối tối hôm đó => Đây là một cảnh báo, không phải lời gợi ý, không đúng với nghĩa câu gốc B. Sarah gợi ý đi ăn tối tối hôm đó => Đây là một lời gợi ý đúng với cấu trúc câu gốc C. Sarah ra lệnh cho chúng ta đi ăn tối tối hôm đó => Đây là mệnh lệnh, không phải gợi ý, không đúng với câu gốc D. Sarah nhắc nhở chúng ta đi ăn tối tối hôm đó => Đây là sự nhắc nhở, không phải gợi ý, không đúng với câu gốc => Đáp án B"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. “You should check your laptop for viruses,” said the technician."
+  },
+  {
+   "t": "A.\nThe technician offered to check my laptop for viruses.\nB.\nThe technician advised me to check my laptop for viruses.\nC.\nThe technician agreed to check my laptop for viruses.\nD.\nThe technician reminded me to check my laptop for viruses.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035252]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Bạn nên kiểm tra laptop của bạn xem có virus không,\" kỹ thuật viên nói Cấu trúc You should + V = S + advised + to + V: ai đó khuyên làm gì Xét các đáp án A. Kỹ thuật viên đề nghị kiểm tra laptop của tôi cho virus => Đây là một lời đề nghị, nhưng câu gốc là lời khuyên, không phải đề nghị B. Kỹ thuật viên khuyên tôi kiểm tra laptop của tôi xem có virus không => Đây là một lời khuyên, phù hợp với câu gốc C. Kỹ thuật viên đồng ý kiểm tra laptop của tôi cho virus => Đây là sự đồng ý, nhưng câu gốc là lời khuyên, không phải sự đồng ý D. Kỹ thuật viên nhắc nhở tôi kiểm tra laptop của tôi cho virus => Đây là sự nhắc nhở, không phải lời khuyên => Đáp án B"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. “Can you help me fix my computer?” he said to me."
+  },
+  {
+   "t": "A.\nHe advised me to fix his computer.\nB.\nHe promised to help me fix my computer.\nC.\nHe asked me to help him fix his computer.\nD.\nHe reminded me to help him fix his computer.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035253]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Bạn có thể giúp tôi sửa máy tính của tôi không?\" anh ấy nói với tôi. Xét các đáp án: A. Anh ấy khuyên tôi sửa máy tính của anh ấy => Đây là lời khuyên, nhưng câu gốc là yêu cầu, không phải lời khuyên B. Anh ấy hứa giúp tôi sửa máy tính của tôi => Đây là lời hứa, nhưng câu gốc là yêu cầu, không phải lời hứa C. Anh ấy yêu cầu/nhờ tôi giúp anh ấy sửa máy tính của anh ấy => Đây là yêu cầu, nhờ vả đúng với câu gốc D. Anh ấy nhắc nhở tôi giúp anh ấy sửa máy tính của anh ấy => Đây là sự nhắc nhở, không phải yêu cầu => Đáp án C"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. “I won’t forget to send you the files,” said Anna."
+  },
+  {
+   "t": "A.\nAnna agreed to send me the files.\nB.\nAnna suggested sending me the files.\nC.\nAnna reminded me to send the files.\nD.\nAnna promised to send me the files.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035254]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Tôi sẽ không quên gửi bạn các tập tin,\" Anna nói. Xét các đáp án: A. Anna đồng ý gửi tôi các tập tin => Đây là sự đồng ý, nhưng câu gốc là lời hứa, không phải sự đồng ý B. Anna gợi ý gửi tôi các tập tin => Đây là gợi ý, nhưng câu gốc là lời hứa, không phải gợi ý C. Anna nhắc nhở tôi gửi các tập tin => Đây là sự nhắc nhở, không phải lời hứa D. Anna hứa gửi tôi các tập tin => Đây là lời hứa, đúng với nghĩa câu gốc => Đáp án D"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. “Please don’t turn off the router,” my brother said to me."
+  },
+  {
+   "t": "A.\nMy brother offered to turn off the router.\nB.\nMy brother warned me to turn off the router.\nC.\nMy brother told me not to turn off the router.\nD.\nMy brother suggested not turning off the router.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035255]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu gốc: \"Làm ơn đừng tắt bộ định tuyến,\" anh trai tôi nói với tôi Xét các đáp án: A. Anh trai tôi đề nghị tắt bộ định tuyến => Đây là lời đề nghị tắt, nhưng câu gốc là yêu cầu không tắt, không phù hợp nghĩa với câu gốc B. Anh trai tôi cảnh báo tôi tắt bộ định tuyến => Đây là sự cảnh báo, không phải yêu cầu không tắt C. Anh trai tôi bảo tôi đừng tắt bộ định tuyến => Đây là sự yêu cầu không làm gì, đúng với nghĩa câu gốc D. Anh trai tôi gợi ý không tắt bộ định tuyến => Đây là gợi ý, không phải yêu cầu, nên không đúng => Đáp án C"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 11-ED] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. B",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. D",
+   "r": "button"
+  },
+  {
+   "t": "10. C",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

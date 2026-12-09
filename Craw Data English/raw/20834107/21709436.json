@@ -1,0 +1,248 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709436,
+ "lesson_name": "Passage 29",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706578,
+ "panel_name": "Passage 26-30",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709436",
+ "captured_at": "2026-12-08T09:46:11.514Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Alexander Graham Bell was born in Scotland in 1847. His father, an expert on speech, developed a way of teaching how words would be pronounced. He translated the (1) __________ of words into straight or curvy lines. His brother was also associated (2) _____ work on speech. As a young child, Alexander, like his brothers, received his early schooling at home from his father. His main interest remained in the sciences, especially biology. Later, Alexander (3) ___________ to be a teacher and, when his mother went deaf, he started to be (4) ___________ in how deaf people communicate. In 1870, because his children were in poor health, Alexander and his family (5) _________ to the United States. He hoped that a warmer climate would be better for the whole family. It was while he was teaching deaf children there (6) ___________ he invented a new machine. It was very similar to the human ear itself, and Bell discovered it could carry human speech through a wire from one place to another."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ncalls\nB.\nvoices\nC.\nnoises\nD.\nsounds",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. Alexander Graham Bell was born in Scotland in 1847. His father, an expert on speech, developed a way of teaching how words would be pronounced. He translated the (1) sounds of words into straight or curvy lines. Xét các đáp án: A. calls (n) /kɔːlz/: các cuộc gọi, tiếng gọi  B. voices (n) /vɔɪsɪz/: giọng nói  C. noises (n) /nɔɪzɪz/: tiếng ồn  D. sounds (n) /saʊndz/: âm thanh  => Dựa trên dịch nghĩa, ta chọn đáp án D  Tạm dịch: Alexander Graham Bell sinh ra ở Scotland năm 1847. Cha ông, một chuyên gia về ngôn ngữ, đã phát triển một phương pháp dạy cách phát âm từ. Ông đã chuyển đổi âm thanh của các từ thành các đường thẳng hoặc cong."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nfor\nB.\nwith\nC.\nin\nD.\nof",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. His brother was also associated (2) with work on speech. Giải thích: - Cấu trúc: be associated with: liên quan đến  Tạm dịch: Anh trai ông cũng làm công việc liên quan tới ngôn ngữ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ntrained\nB.\nbecame\nC.\neducated\nD.\ntaught",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. Later, Alexander (3) trained to be a teacher and,.. Xét các đáp án: A. trained (v) /treɪnd/: rèn luyện  B. became (v) /bɪˈkeɪm/: đã trở thành => Sai ngữ pháp: không có cụm \"become to be..\" C. educated (v) /ˈedjʊˌkeɪtɪd/: được giáo dục => không phù hợp ngữ cảnh: phải dùng dạng bị động \"be +VPII\" mà trong câu không có động từ tobe D. taught (v) /tɔːt/: được dạy => không phù hợp ngữ cảnh: phải dùng dạng bị động \"be +VPII\" mà trong câu không có động từ tobe Tạm dịch: Sau này, Alexander đã rèn luyện để trở thành một giáo viên và.."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\namazed\nB.\ninterested\nC.\nsurprised\nD.\nexcited",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. when his mother went deaf, he started to be (4) interested in how deaf people communicate.. Xét các đáp án: A. be amazed at: kinh ngạc về  B. be interested in: yêu thích, quan tâm tới  C. be surprised at/by: ngạc nhiên về/bởi  D. be excited about: hào hứng về  Tạm dịch: và khi mẹ ông bị điếc, ông bắt đầu quan tâm đến cách người khiếm thính giao tiếp.."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nwent\nB.\nmoved\nC.\nflew\nD.\narrived",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. In 1870, because his children were in poor health, Alexander and his family (5) moved to the United States. Xét các đáp án: A. went (v) /ɡoʊ/: đi => không diễn tả việc chuyển nhà B. moved (v) /muːvd/: chuyển đến  C. flew (v) /fluː/: bay => không phù hợp ngữ cảnh  D. arrived (v) /əˈraɪvd/: đến nơi => không phù hợp ngữ cảnh  Tạm dịch: Năm 1870, vì sức khỏe của các con không tốt, Alexander và gia đình đã chuyển đến Hoa Kỳ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nso\nB.\nbe\nC.\nsince\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. It was while he was teaching deaf children there (6) that the invented a new machine. Giải thích: - Câu chẻ nhấn mạnh trạng ngữ: It + be + trạng ngữ (adverb) + that + S + V + O Tạm dịch: Chính khi ông đang dạy trẻ khiếm thính tại đây rằng ông đã phát minh ra một cỗ máy mới. Dịch đoạn văn:  Alexander Graham Bell was born in Scotland in 1847. His father, an expert on speech,developed a way of teaching how words would be pronounced. He translated the (1)__________ of words into straight or curvy lines. His brother was also associated (2) _____work on speech.As a young child, Alexander, like his brothers, received his early schooling at home from hisfather. His main interest remained in the sciences, especially biology. Later, Alexander (3)___________ to be a teacher and, when his mother went deaf, he started to be (4) ___________in how deaf people communicate. In 1870, because his children were in poor health, Alexanderand his family (5) _________ to the United States. He hoped that a warmer climate would be better for the whole family. It was while he was teaching deaf children there (6) ___________he invented a new machine. It was very similar to the human ear itself, and Bell discovered itcould carry human speech through a wire from one place to another. Alexander Graham Bell sinh ra ở Scotland năm 1847. Cha ông, một chuyên gia về ngôn ngữ, đã phát triển một phương pháp dạy cách phát âm từ. Ông đã chuyển đổi âm thanh của các từ thành các đường thẳng hoặc cong. Anh trai ông cũng liên quan đến công việc về ngôn ngữ.Khi còn nhỏ, Alexander, giống như các anh em trai của mình, được cha dạy học tại nhà. Niềm đam mê chính của ông vẫn là khoa học, đặc biệt là sinh học. Sau này, Alexander đã rèn luyện để trở thành giáo viên, và khi mẹ ông bị điếc, ông bắt đầu quan tâm đến cách người khiếm thính giao tiếp. Năm 1870, vì sức khỏe của các con không tốt, Alexander và gia đình đã chuyển đến Hoa Kỳ. Ông hy vọng rằng khí hậu ấm áp hơn sẽ tốt cho cả gia đình. Chính khi ông đang dạy trẻ khiếm thính tại đây rằng ông đã phát minh ra một cỗ máy mới. Nó rất giống với chính tai người, và Bell đã phát hiện ra rằng nó có thể truyền giọng nói của con người qua dây từ nơi này đến nơi khác."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 29"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/41bbca21-e15a-4647-9c9c-5a67183fa605.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 62
+  }
+ ]
+}

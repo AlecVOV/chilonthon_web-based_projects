@@ -1,0 +1,271 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706247,
+ "lesson_name": "Exercise 61: Grand opening",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706245,
+ "panel_name": "Exercise 61-65",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706247",
+ "captured_at": "2026-12-08T09:18:28.463Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "GRAND OPENING"
+  },
+  {
+   "t": "We are excited to announce (1) _____ grand opening of our new store next week! Here's what to expect: Confirm your visit by signing up on our website or in-store Enjoy special discounts (2) _____ all items throughout the opening week. You can bring one friend or family member to join in the (3) _____. We look forward to (4) _____ you there and sharing this exciting event!"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: We are excited to announce the grand opening of our new store next week! Here's what to expect: Confirm your visit by signing up on our website or in-store Enjoy special discounts on all items throughout the opening week. You can bring one friend or family member to join in the celebration. We look forward to seeing you there and sharing this exciting event! => Tạm dịch: Chúng tôi rất hào hứng thông báo về sự kiện khai trương lớn của cửa hàng mới vào tuần tới! Dưới đây là những gì bạn có thể mong đợi: Xác nhận tham gia bằng cách đăng ký trên website của chúng tôi hoặc tại cửa hàng. Hưởng các ưu đãi đặc biệt trên tất cả các mặt hàng trong suốt tuần khai trương. Bạn có thể mang theo một người bạn hoặc thành viên trong gia đình để tham gia buổi lễ tổ chức. Chúng tôi rất mong được gặp bạn và chia sẻ sự kiện thú vị này!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- a: đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "- an: đi với danh từ số ít bắt đầu bằng nguyên âm"
+  },
+  {
+   "t": "- the: đi với các danh từ cụ thể, đã xác định, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "=> Chọn C vì \"grand opening\" được xác định bởi cụm từ \"of our new store\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We are excited to announce the grand opening of our new store next week!"
+  },
+  {
+   "t": "(Chúng tôi rất hào hứng thông báo về sự kiện khai trương lớn của cửa hàng mới vào tuần tới!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\non\nB.\nfor\nC.\nwith\nD.\nover",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- discount on sth /ˈdɪskaʊnt/: ưu đãi, giảm giá cái gì"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Enjoy special discounts on all items throughout the opening week."
+  },
+  {
+   "t": "(Hưởng các ưu đãi đặc biệt trên tất cả các mặt hàng trong suốt tuần khai trương.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ncelebrity\nB.\ncelebrated\nC.\ncelebration\nD.\ncelebrate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. celebrity /səˈlebrɪti/ (n): người nổi tiếng"
+  },
+  {
+   "t": "B. celebrated /ˈsɛlɪˌbreɪtɪd/ (adj): nổi tiếng, được ca ngợi"
+  },
+  {
+   "t": "C. celebration /ˌsɛləˈbreɪʃən/ (n): buổi lễ, sự kỷ niệm"
+  },
+  {
+   "t": "D. celebrate /ˈsɛlɪˌbreɪt/ (v): kỷ niệm, ăn mừng"
+  },
+  {
+   "t": "=> Chọn C vì cần một danh từ sau mạo từ \"the\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "You can bring one friend or family member to join in the celebration."
+  },
+  {
+   "t": "(Bạn có thể mang theo một người bạn hoặc thành viên trong gia đình để tham gia buổi lễ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nseeing\nB.\navoiding\nC.\nchasing\nD.\nmissing",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. seeing /ˈsiːɪŋ/ (v): nhìn thấy"
+  },
+  {
+   "t": "B. avoiding /əˈvɔɪdɪŋ/ (v): tránh, tránh khỏi"
+  },
+  {
+   "t": "C. chasing /ˈʧeɪsɪŋ/ (v): săn đuổi, đuổi theo"
+  },
+  {
+   "t": "D. missing /ˈmɪsɪŋ/ (v): bỏ lỡ, thiếu, mất"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We look forward to seeing you there and sharing this exciting event!"
+  },
+  {
+   "t": "(Chúng tôi mong được gặp bạn ở đó và chia sẻ sự kiện thú vị này!)"
+  },
+  {
+   "t": "Note:"
+  },
+  {
+   "t": "- look forward to + Ving: mong đợi, mong chờ làm gì"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 61: Grand opening"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,400 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113679,
+ "lesson_name": "[CD2-Mục III. Đại từ] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094992,
+ "group_name": "CHUYÊN ĐỀ 2: MỆNH ĐỀ, CÂU & ĐẠI TỪ (CLAUSES, SENTENCES & PRONOUNS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113679",
+ "captured_at": "2026-12-08T11:01:21.516Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 5. Each sentence contains ONE mistake. Circle the mistake and correct it."
+  },
+  {
+   "t": "1. The books on the table belong to mine. → _________"
+  },
+  {
+   "t": "me"
+  },
+  {
+   "t": "Đáp án me"
+  },
+  {
+   "t": "ID [1189253]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: mine Giải thích: Cấu trúc đúng là \"belong to + O\" để chỉ vật thuộc sở hữu của ai. \"Mine\" là đại từ sở hữu, không đứng sau giới từ \"to\" trong cấu trúc này mà phải chuyển thành tân ngữ \"me\". → me Tạm dịch: Những cuốn sách trên bàn thuộc về tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Him is one of the best students in the class. → _________"
+  },
+  {
+   "t": "He"
+  },
+  {
+   "t": "Đáp án He"
+  },
+  {
+   "t": "ID [1189254]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: Him Giải thích: Từ đứng đầu câu làm chủ ngữ trước động từ \"is\" phải là đại từ nhân xưng đóng vai trò chủ ngữ. Vì \"Him\" là đại từ đóng vai trò tân ngữ, nên cần sửa thành \"He\". → He Tạm dịch: Cậu ấy là một trong những học sinh giỏi nhất lớp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Who bag is this? → _________"
+  },
+  {
+   "t": "Whose"
+  },
+  {
+   "t": "Đáp án Whose"
+  },
+  {
+   "t": "ID [1189255]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: Who Giải thích: Từ đứng trước danh từ \"bag\" để hỏi về sự sở hữu phải là từ hỏi chỉ sở hữu \"Whose\". \"Who\" chỉ dùng để hỏi người đóng vai trò chủ ngữ/ tân ngữ. → Whose Tạm dịch: Cái túi này của ai?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The children enjoyed themself at the party. → _________"
+  },
+  {
+   "t": "themselves"
+  },
+  {
+   "t": "Đáp án themselves"
+  },
+  {
+   "t": "ID [1189256]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: themself Giải thích: Chủ ngữ \"The children\" là danh từ số nhiều. Đại từ phản thân tương ứng của danh từ số nhiều phải là \"themselves\". → themselves Tạm dịch: Lũ trẻ đã vui chơi thỏa thích tại bữa tiệc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. I don’t need somebody to share. → _________"
+  },
+  {
+   "t": "anybody"
+  },
+  {
+   "t": "Đáp án anybody"
+  },
+  {
+   "t": "ID [1189257]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: somebody Giải thích: Câu chứa trạng từ phủ định \"don't\" là câu phủ định. Trong câu phủ định, ta thông thường sử dụng đại từ bất định \"anybody\" hoặc \"anyone\" thay vì \"somebody\". → anybody (hoặc anyone) Tạm dịch: Tôi không cần ai để chia sẻ cùng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. These is my favorite notebook. → _________"
+  },
+  {
+   "t": "This"
+  },
+  {
+   "t": "Đáp án This"
+  },
+  {
+   "t": "ID [1189258]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: These Giải thích: Động từ tobe \"is\" và danh từ \"notebook\" ở phía sau đều là dạng số ít. Do đó, từ chỉ định đứng đầu câu làm chủ ngữ phải là từ chỉ định số ít \"This\". → This Tạm dịch: Đây là cuốn vở yêu thích của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. Everyone should finish their homework by ourselves. → _________"
+  },
+  {
+   "t": "themselves"
+  },
+  {
+   "t": "Đáp án themselves"
+  },
+  {
+   "t": "ID [1189259]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: ourselves Giải thích: Chủ ngữ \"Everyone\" là đại từ bất định ngôi thứ ba số ít, khi dùng đại từ phản thân để nhấn mạnh việc tự họ làm tương ứng với tính từ sở hữu \"their\" ở trước phải là \"themselves\", không dùng \"ourselves\". → themselves Tạm dịch: Mọi người nên tự mình hoàn thành bài tập về nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Whose are coming to the meeting tomorrow? → _________"
+  },
+  {
+   "t": "Who"
+  },
+  {
+   "t": "Đáp án Who"
+  },
+  {
+   "t": "ID [1189260]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: Whose Giải thích: Ngữ cảnh câu hỏi đang muốn hỏi về chủ ngữ thực hiện hành động \"coming to the meeting\". Vì vậy phải dùng từ hỏi chỉ người đóng vai trò chủ ngữ \"Who\". → Who Tạm dịch: Ai sẽ đến dự buổi họp vào ngày mai?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. She looked at hisself in the mirror. → _________"
+  },
+  {
+   "t": "herself"
+  },
+  {
+   "t": "Đáp án herself"
+  },
+  {
+   "t": "ID [1189261]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: hisself Giải thích: Chủ ngữ của câu là \"She\". Đại từ phản thân tương ứng để biểu thị hành động cô ấy tự soi gương phải là \"herself\". → herself Tạm dịch: Cô ấy tự nhìn mình trong gương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. There isn’t nothing in the refrigerator. → _________"
+  },
+  {
+   "t": "anything"
+  },
+  {
+   "t": "Đáp án anything"
+  },
+  {
+   "t": "ID [1189262]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định lỗi sai: nothing Giải thích: Trong tiếng Anh, cấu trúc một mệnh đề tránh dùng phủ định kép. Câu đã có từ phủ định \"isn't\", do đó từ bất định theo sau phải đổi từ mang nghĩa phủ định \"nothing\" thành dạng khẳng định \"anything\". → anything Tạm dịch: Không có gì trong tủ lạnh cả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD2-Mục III. Đại từ] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 me",
+   "r": "button"
+  },
+  {
+   "t": "2 He",
+   "r": "button"
+  },
+  {
+   "t": "3 Whose",
+   "r": "button"
+  },
+  {
+   "t": "4 themselves",
+   "r": "button"
+  },
+  {
+   "t": "5 anybody",
+   "r": "button"
+  },
+  {
+   "t": "6 This",
+   "r": "button"
+  },
+  {
+   "t": "7 themselves",
+   "r": "button"
+  },
+  {
+   "t": "8 Who",
+   "r": "button"
+  },
+  {
+   "t": "9 herself",
+   "r": "button"
+  },
+  {
+   "t": "10 anything",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

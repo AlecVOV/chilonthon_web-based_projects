@@ -1,0 +1,1361 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116770,
+ "lesson_name": "[TOPIC 10-PE] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114447,
+ "group_name": "TOPIC 10: PLANET EARTH",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116770",
+ "captured_at": "2026-12-08T11:58:43.540Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 25,
+ "keyCount": 25,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Circle the best correct answer (A, B, C or D) for each of the following questions."
+  },
+  {
+   "t": "1. The __________ is home to many different plants and animals."
+  },
+  {
+   "t": "A.\nbalance\nB.\necosystem\nC.\necology\nD.\nhabitat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573956]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. balance /ˈbæl.əns/(n) sự cân bằng"
+  },
+  {
+   "t": "B. ecosystem /ˈiː.kəʊˌsɪs.təm/ (n) hệ sinh thái"
+  },
+  {
+   "t": "C. ecology /ɪˈkɒl.ə.dʒi/ (n) sinh thái học"
+  },
+  {
+   "t": "D. habitat /ˈhæb.ɪ.tæt/ (n) môi trường sống"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Môi trường sống là nơi sinh sống của nhiều loài thực vật và động vật khác nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Trees help to keep the air _________ by absorbing carbon dioxide."
+  },
+  {
+   "t": "A.\npure\nB.\npolluted\nC.\nclear\nD.\nclean",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573957]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. pure /pjʊər/ (adj) tinh khiết"
+  },
+  {
+   "t": "B. polluted /pəˈluː.tɪd/(adj) bị ô nhiễm"
+  },
+  {
+   "t": "C. clear /klɪər/(adj) trong sạch, rõ ràng"
+  },
+  {
+   "t": "D. clean /kliːn/ (adj) sạch"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cây cối giúp giữ cho không khí sạch bằng cách hấp thụ khí carbon."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Plastic bags are harmful to the environment because they can __________ animals."
+  },
+  {
+   "t": "A.\nbenefit\nB.\nprotect\nC.\nharm\nD.\naid",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573960]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. benefit /ˈbɛnɪfɪt/ (n) lợi ích, có lợi"
+  },
+  {
+   "t": "B. protect /prəˈtɛkt/ (v) bảo vệ"
+  },
+  {
+   "t": "C. harm /hɑːrm/ (v) gây hại"
+  },
+  {
+   "t": "D. aid /eɪd/ (v) hỗ trợ, giúp đỡ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Túi nhựa có hại cho môi trường vì chúng có thể làm tổn thương động vật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. Many eco-friendly cleaning products are _______ to aquatic life."
+  },
+  {
+   "t": "A.\nharmful\nB.\ndangerous\nC.\nharmless\nD.\nendangered",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573968]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. harmful /ˈhɑːrm.fəl/ (adj) có hại"
+  },
+  {
+   "t": "B. dangerous /ˈdeɪn.dʒər.əs/ (adj) nguy hiểm"
+  },
+  {
+   "t": "C. harmless /ˈhɑːm.ləs/ (adj) vô hại"
+  },
+  {
+   "t": "D. endangered /ɪnˈdeɪn.dʒərd/(adj) bị đe dọa, gặp nguy hiểm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nhiều sản phẩm tẩy rửa thân thiện với môi trường là vô hại đối với đời sống thủy sinh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. _________ loss is a serious concern because it can destroy ecosystem."
+  },
+  {
+   "t": "A.\nBiodiversity\nB.\nDeforestation\nC.\nPollution\nD.\nRecycling",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573969]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Biodiversity /ˌbaɪ.oʊˈdaɪ.vɜːr.sɪ.ti/ (n) đa dạng sinh học"
+  },
+  {
+   "t": "B. Deforestation /diːˌfɔːrɪˈsteɪʃən/ (n) phá rừng"
+  },
+  {
+   "t": "C. Pollution /pəˈluː.ʃən/ (n) ô nhiễm"
+  },
+  {
+   "t": "D. Recycling /ˌriːˈsaɪ.klɪŋ/ (n) sự tái chế"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự mất đa dạng sinh học là một mối quan tâm nghiêm trọng vì nó có thể phá hủy các hệ sinh thái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. Scientists believe there are more than 350,000 __________ of plants, but no one knows for sure."
+  },
+  {
+   "t": "A.\nspecies\nB.\nlots\nC.\ncategories\nD.\nvarieties",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573970]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. species /ˈspiː.ʃiːz/ (n) loài"
+  },
+  {
+   "t": "B. lots /lɒts/: nhiều"
+  },
+  {
+   "t": "C. categories /ˈkæt.ə.ɡoːr.iːz/(n) loại, danh mục"
+  },
+  {
+   "t": "D. varieties /vəˈraɪ.ə.tiz/ (n) các loại, giống"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Các nhà khoa học tin rằng có hơn 350,000 loài thực vật, nhưng không ai biết chắc chắn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. The hunting of __________ animals pose a significant threat to their survival in the wild."
+  },
+  {
+   "t": "A.\nendangered\nB.\nharmful\nC.\ndangerous\nD.\nextinct",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573971]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. endangered /ɪnˈdeɪn.dʒərd/ (adj) bị đe dọa"
+  },
+  {
+   "t": "B. harmful /ˈhɑːm.fəl/ (adj) có hại"
+  },
+  {
+   "t": "C. dangerous /ˈdeɪn.dʒər.əs/ (adj) nguy hiểm"
+  },
+  {
+   "t": "D. extinct /ɪkˈstɪŋkt/ (adj) tuyệt chủng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Việc săn bắn các loài động vật gặp nguy hiểm là mối đe dọa nghiêm trọng đến sự sống còn của chúng trong tự nhiên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Planting trees and reducing carbon emissions can help _______ climate change."
+  },
+  {
+   "t": "A.\nrecycle\nB.\nincrease\nC.\nprevent\nD.\nproduce",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573973]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. recycle /ˌriːˈsaɪ.klɪŋ/ (v) tái chế"
+  },
+  {
+   "t": "B. increase /ɪnˈkriːs/ (v) tăng"
+  },
+  {
+   "t": "C. prevent /prɪˈvent/ (v) phòng ngừa, ngăn cản"
+  },
+  {
+   "t": "D. produce /prəˈdjuːs/ (v) sản xuất"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trồng cây và giảm lượng khí thải carbon có thể giúp ngăn ngừa biến đổi khí hậu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Deforestation has a deep _______ on the biodiversity of ecosystems."
+  },
+  {
+   "t": "A.\naffect\nB.\neffectively\nC.\neffect\nD.\neffective",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573974]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. affect /əˈfɛkt/ (v) ảnh hưởng"
+  },
+  {
+   "t": "B. effectively /ɪˈfɛktɪvli/ (adv) một cách hiệu quả"
+  },
+  {
+   "t": "C. effect /ɪˈfɛkt/ (n) tác động"
+  },
+  {
+   "t": "D. effective /ɪˈfɛktɪv/ (adj) hiệu quả"
+  },
+  {
+   "t": "=> Chọn C vì cần danh từ (Cấu trúc tính từ+ danh từ)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự phá rừng có tác động sâu rộng đến sự đa dạng sinh học của các hệ sinh thái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Some local factories are _______ for dumping waste into the river."
+  },
+  {
+   "t": "A.\ncareless\nB.\nresponsible\nC.\nsignificant\nD.\nencouraged",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573977]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. careless /ˈkeə.ləs/ (adj) bất cẩn, cẩu thả"
+  },
+  {
+   "t": "B. responsible /rɪˈspɒn.sɪ.bəl/ (adj) chịu trách nhiệm"
+  },
+  {
+   "t": "C. significant /sɪɡˈnɪf.ɪ.kənt/ (adj) quan trọng, đáng kể"
+  },
+  {
+   "t": "D. encouraged /ɪnˈkʌr.ɪdʒd/(adj) được khuyến khích"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Một số nhà máy địa phương chịu trách nhiệm về việc xả rác thải xuống sông."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. Conservationists look forward _______ more green spaces in urban areas."
+  },
+  {
+   "t": "A.\nto see\nB.\nseeing\nC.\nto seeing\nD.\nsee",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573978]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "look forward to + Ving: mong chờ làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Các nhà bảo tồn mong chờ được thấy nhiều không gian xanh hơn trong các khu đô thị."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. _______ have provided invaluable data for tracking changes in sea level based on movement of the moon."
+  },
+  {
+   "t": "A.\nSatellites\nB.\nBinoculars\nC.\nCharities\nD.\nSolar panels",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573980]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Satellites /ˈsæt.əl.aɪts/ (n) vệ tinh"
+  },
+  {
+   "t": "B. Binoculars /bɪˈnɒk.jə.ləz/ (n) ống nhòm"
+  },
+  {
+   "t": "C. Charities /ˈtʃær.ɪ.tiz/ (n) tổ chức từ thiện"
+  },
+  {
+   "t": "D. Solar panels /ˈsəʊ.lər ˈpæn.əlz/ (n) tấm pin mặt trời"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Các vệ tinh đã cung cấp dữ liệu vô giá để theo dõi sự thay đổi mực nước biển dựa trên sự chuyển động của mặt trăng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. Many countries __________ agriculture as their main source of food and income."
+  },
+  {
+   "t": "A.\ncontribute to\nB.\ndepend in\nC.\nthrow away\nD.\nrely on",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573983]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. contribute to /kənˈtrɪb.juːt/ (v) đóng góp vào"
+  },
+  {
+   "t": "B. depend in: sai cụm (=> depend on: phụ thuôc vào)"
+  },
+  {
+   "t": "C. throw away /θrəʊ əˈweɪ/ (v): vứt bỏ"
+  },
+  {
+   "t": "D. rely on /rɪˈlaɪ ɒn/ (v): phụ thuộc vào"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nhiều quốc gia phụ thuộc vào nông nghiệp như là nguồn chính về thực phẩm và thu nhập của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. Nature reserves are established to _______ natural habitats and wildlife."
+  },
+  {
+   "t": "A.\nconverse\nB.\nrecycle\nC.\nprevent\nD.\npreserve",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184475]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. converse /kənˈvɜːrs/ (v): trò chuyện, giao tiếp"
+  },
+  {
+   "t": "B. recycle /ˌriːˈsaɪkl/ (v): tái chế"
+  },
+  {
+   "t": "C. prevent /prɪˈvent/ (v): ngăn chặn, phòng chống"
+  },
+  {
+   "t": "D. preserve /prɪˈzɜːrv/ (v): bảo tồn, giữ gìn"
+  },
+  {
+   "t": "=> Tạm dịch: Các khu bảo tồn thiên nhiên được thành lập để bảo tồn môi trường sống tự nhiên và động vật hoang dã."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. A lion is a ______ because it hunts other animals for food."
+  },
+  {
+   "t": "A.\nprey\nB.\npredator\nC.\nhabitat\nD.\ninsect",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184476]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. prey /preɪ/ (n): con mồi"
+  },
+  {
+   "t": "B. predator /ˈpredətər/ (n): động vật săn mồi"
+  },
+  {
+   "t": "C. habitat /ˈhæbɪtæt/ (n): môi trường sống"
+  },
+  {
+   "t": "D. insect /ˈɪnsekt/ (n): côn trùng"
+  },
+  {
+   "t": "=> Tạm dịch: Sư tử là một loài động vật săn mồi vì nó săn các động vật khác để làm thức ăn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. During the summer, the ______ in tropical regions often rises significantly, making the weather extremely hot and uncomfortable for people."
+  },
+  {
+   "t": "A.\ntemperature\nB.\ngrassland\nC.\nbalance\nD.\nsurface",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184477]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. temperature /ˈtemprətʃər/ (n): nhiệt độ"
+  },
+  {
+   "t": "B. grassland /ˈɡræslænd/ (n): đồng cỏ"
+  },
+  {
+   "t": "C. balance /ˈbæləns/ (n): sự cân bằng"
+  },
+  {
+   "t": "D. surface /ˈsɜːrfɪs/ (n): bề mặt"
+  },
+  {
+   "t": "=> Tạm dịch: Trong suốt mùa hè, nhiệt độ ở các vùng nhiệt đới thường tăng lên đáng kể, khiến thời tiết trở nên cực kỳ nóng bức và khó chịu cho con người."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. Scientists often ______ different methods with modern technology to solve environmental problems."
+  },
+  {
+   "t": "A.\nobserve\nB.\nvary\nC.\ncombine\nD.\nthreaten",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184478]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. observe /əbˈzɜːrv/ (v): quan sát"
+  },
+  {
+   "t": "B. vary /ˈværi/ (v): thay đổi, biến đổi"
+  },
+  {
+   "t": "C. combine /kəmˈbaɪn/ (v): kết hợp"
+  },
+  {
+   "t": "D. threaten /ˈθretn/ (v): đe dọa"
+  },
+  {
+   "t": "=> Tạm dịch: Các nhà khoa học thường kết hợp các phương pháp khác nhau với công nghệ hiện đại để giải quyết các vấn đề môi trường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. The small village is located in a deep ______ surrounded by high mountains."
+  },
+  {
+   "t": "A.\nvalley\nB.\ndesert\nC.\nplateau\nD.\nplain",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184479]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. valley /ˈvæli/ (n): thung lũng"
+  },
+  {
+   "t": "B. desert /ˈdezərt/ (n): sa mạc"
+  },
+  {
+   "t": "C. plateau /plæˈtəʊ/ (n): cao nguyên"
+  },
+  {
+   "t": "D. plain /pleɪn/ (n): đồng bằng"
+  },
+  {
+   "t": "=> Tạm dịch: Ngôi làng nhỏ nằm trong một thung lũng sâu được bao quanh bởi những ngọn núi cao."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. Everyone should try to ______ environmental protection by reducing waste and saving energy."
+  },
+  {
+   "t": "A.\ngive a hand\nB.\ntake responsibility\nC.\nplay a role\nD.\nmake a contribution to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184480]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. give a hand (v.phr): giúp một tay (thường đi với with sth hoặc to do sth)"
+  },
+  {
+   "t": "B. take responsibility (v.phr): chịu trách nhiệm (thường đi với for sth/V-ing)"
+  },
+  {
+   "t": "C. play a role (v.phr): đóng một vai trò (thường đi với in sth/V-ing)"
+  },
+  {
+   "t": "D. make a contribution to (v.phr): đóng góp vào việc gì"
+  },
+  {
+   "t": "=> Chọn D (do sau chỗ trống có danh từ \"environmental protection\")"
+  },
+  {
+   "t": "=> Tạm dịch: Mọi người nên cố gắng đóng góp vào việc bảo vệ môi trường bằng cách giảm thiểu rác thải và tiết kiệm năng lượng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. A blue whale is a ______ animal that can grow up to 30 meters long."
+  },
+  {
+   "t": "A.\ntiny\nB.\ngiant\nC.\nharmless\nD.\nidentical",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184481]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. tiny /ˈtaɪni/ (adj): tí hon, rất nhỏ"
+  },
+  {
+   "t": "B. giant /ˈdʒaɪənt/ (adj): khổng lồ, to lớn"
+  },
+  {
+   "t": "C. harmless /ˈhɑːrmləs/ (adj): vô hại"
+  },
+  {
+   "t": "D. identical /aɪˈdentɪkl/ (adj): giống hệt nhau"
+  },
+  {
+   "t": "=> Tạm dịch: Cá voi xanh là một loài động vật khổng lồ có thể phát triển chiều dài lên tới 30 mét."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. Forests are important to the Earth because each ______ supports a wide variety of plants and animals."
+  },
+  {
+   "t": "A.\necosystem\nB.\ncontinent\nC.\ntemperature\nD.\nsurface",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184482]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. ecosystem /ˈiːkəʊsɪstəm/ (n): hệ sinh thái"
+  },
+  {
+   "t": "B. continent /ˈkɑːntɪnənt/ (n): lục địa"
+  },
+  {
+   "t": "C. temperature /ˈtemprətʃər/ (n): nhiệt độ"
+  },
+  {
+   "t": "D. surface /ˈsɜːrfɪs/ (n): bề mặt"
+  },
+  {
+   "t": "=> Tạm dịch: Rừng rất quan trọng đối với Trái Đất vì mỗi hệ sinh thái nuôi dưỡng một sự đa dạng phong phú các loài động thực vật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. Amazon forest is often called the “______ of the Earth” because it helps clean the air and provide oxygen."
+  },
+  {
+   "t": "A.\nheart\nB.\nhand\nC.\nhead\nD.\nlung",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184483]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. heart /hɑːrt/ (n): trái tim"
+  },
+  {
+   "t": "B. hand /hænd/ (n): bàn tay"
+  },
+  {
+   "t": "C. head /hed/ (n): cái đầu"
+  },
+  {
+   "t": "D. lung /lʌŋ/ (n): lá phổi"
+  },
+  {
+   "t": "=> Tạm dịch: Rừng Amazon thường được gọi là \"lá phổi của Trái Đất\" vì nó giúp làm sạch không khí và cung cấp oxy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. Many scientists find outer space ______ because it is full of mysteries waiting to be discovered."
+  },
+  {
+   "t": "A.\nidentical\nB.\ndangerous\nC.\nfascinating\nD.\nharmful",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184484]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. identical /aɪˈdentɪkl/ (adj): giống hệt nhau"
+  },
+  {
+   "t": "B. dangerous /ˈdeɪndʒərəs/ (adj): nguy hiểm"
+  },
+  {
+   "t": "C. fascinating /ˈfæsɪneɪtɪŋ/ (adj): lôi cuốn, thú vị"
+  },
+  {
+   "t": "D. harmful /ˈhɑːrmfl/ (adj): có hại"
+  },
+  {
+   "t": "=> Tạm dịch: Nhiều nhà khoa học thấy ngoài không gian rất lôi cuốn vì nó chứa đầy những bí ẩn đang chờ được khám phá."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. Many people donate money to ______ to help protect endangered animals and support poor communities."
+  },
+  {
+   "t": "A.\ncharity\nB.\npost offices\nC.\nplanets\nD.\nhospitals",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184485]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. charity /ˈtʃærəti/ (n): tổ chức từ thiện, việc từ thiện"
+  },
+  {
+   "t": "B. post offices /ˈpəʊst ɑːfɪsɪz/ (n): bưu điện"
+  },
+  {
+   "t": "C. planets /ˈplænɪts/ (n): các hành tinh"
+  },
+  {
+   "t": "D. hospitals /ˈhɑːspɪtlz/ (n): bệnh viện"
+  },
+  {
+   "t": "=> Tạm dịch: Nhiều người quyên góp tiền cho tổ chức từ thiện để giúp bảo vệ các loài động vật gặp nguy hiểm và hỗ trợ các cộng đồng nghèo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. The Earth moves in a fixed ______ around the Sun, which takes about 365 days to complete."
+  },
+  {
+   "t": "A.\nloss\nB.\nsurface\nC.\ncontinent\nD.\norbit",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184486]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. loss /lɔːs/ (n): sự mất mát, tổn thất"
+  },
+  {
+   "t": "B. surface /ˈsɜːrfɪs/ (n): bề mặt"
+  },
+  {
+   "t": "C. continent /ˈkɑːntɪnənt/ (n): lục địa"
+  },
+  {
+   "t": "D. orbit /ˈɔːrbɪt/ (n): quỹ đạo"
+  },
+  {
+   "t": "=> Tạm dịch: Trái Đất di chuyển theo một quỹ đạo cố định quanh Mặt Trời, mất khoảng 365 ngày để hoàn thành một vòng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 10-PE] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. A",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. C",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. A",
+   "r": "button"
+  },
+  {
+   "t": "13. D",
+   "r": "button"
+  },
+  {
+   "t": "14. D",
+   "r": "button"
+  },
+  {
+   "t": "15. B",
+   "r": "button"
+  },
+  {
+   "t": "16. A",
+   "r": "button"
+  },
+  {
+   "t": "17. C",
+   "r": "button"
+  },
+  {
+   "t": "18. A",
+   "r": "button"
+  },
+  {
+   "t": "19. D",
+   "r": "button"
+  },
+  {
+   "t": "20. B",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. D",
+   "r": "button"
+  },
+  {
+   "t": "23. C",
+   "r": "button"
+  },
+  {
+   "t": "24. A",
+   "r": "button"
+  },
+  {
+   "t": "25. D",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,123 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24188772,
+ "lesson_name": "[TOPIC 8-TOURISM] Flash Card - Cấu trúc",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24188772",
+ "captured_at": "2026-12-08T13:02:37.171Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 8,
+ "keyCount": 8,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (8)"
+  },
+  {
+   "t": "1. get a notice about sth\nđược thông báo về điều gì\nVí dụ:\nI just got a notice about the flight delay from the airline.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. hunt for sth\nsăn\nVí dụ:\nSome people still hunt for wild animals in the forest, which is completely illegal.",
+   "r": "group"
+  },
+  {
+   "t": "3. require sb to V\nyêu cầu ai làm gì\nVí dụ:\nThe embassy requires us to submit our passports before Friday.",
+   "r": "group"
+  },
+  {
+   "t": "4. on sb’s own = by oneself\ntự làm\nVí dụ:\nShe prefers traveling on her own because she loves freedom.",
+   "r": "group"
+  },
+  {
+   "t": "5. be curious about sth\ntò mò về điều gì\nVí dụ:\nThe tourists are very curious about the local culture of the ancient town.",
+   "r": "group"
+  },
+  {
+   "t": "6. in exchange (for sth)\nđổi lại\nVí dụ:\nI helped him carry the luggage, and he bought me a coffee in exchange.",
+   "r": "group"
+  },
+  {
+   "t": "7. be amazed at sth\nkinh ngạc về\nVí dụ:\nWe were amazed at the breathtaking beauty of the terraced fields in Sapa.",
+   "r": "group"
+  },
+  {
+   "t": "8. be rich in\ngiàu về\nVí dụ:\nVietnam is rich in natural landmarks and delicious traditional cuisines.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2025/8/78705194-d7f3-40ec-b669-d914346f2e3e.jpg",
+   "visibleQ": null,
+   "afterNode": 16
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/eb822578-5ab7-4932-95f0-13c2ee7d9ce4.jpg",
+   "visibleQ": null,
+   "afterNode": 16
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/3315a859-ece1-4559-8e01-f78338aed7d6.jpg",
+   "visibleQ": null,
+   "afterNode": 16
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/e5a4d4ee-83b2-4626-a484-0165dcf11070.jpg",
+   "visibleQ": null,
+   "afterNode": 16
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/657d01b3-548a-4f8b-a4c4-c1348490540e.jpg",
+   "visibleQ": null,
+   "afterNode": 16
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/3c154aec-7a14-4757-9d52-073cd547e173.jpg",
+   "visibleQ": null,
+   "afterNode": 16
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/d3e0338b-3a06-42e9-b38f-70f9517c032b.jpg",
+   "visibleQ": null,
+   "afterNode": 16
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/024b1598-a7e4-499b-b5d6-983386a3a717.jpg",
+   "visibleQ": null,
+   "afterNode": 16
+  }
+ ]
+}

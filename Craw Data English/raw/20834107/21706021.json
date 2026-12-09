@@ -1,0 +1,274 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706021,
+ "lesson_name": "Exercise 15: Join our team as a bartender",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706010,
+ "panel_name": "Exercise 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706021",
+ "captured_at": "2026-12-08T09:10:23.263Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "JOIN OUR TEAM AS A BARTENDER"
+  },
+  {
+   "t": "Louge Town Bistro (1) _____ the bartender position with employee benefits. Here are some requirements: • Experience (2) _____ preparing and serving alcoholic drinks. • Good (3) ______ skills. • Relevant qualifications and problem-solving skills are a plus. Apply now to show your skills and develop in (4) _____ dynamic working environment."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Louge Town Bistro offers the bartender position with employee benefits. Here are some requirements: • Experience in preparing and serving alcoholic drinks. • Good communication skills. • Relevant qualifications and problem-solving skills are a plus. Apply now to show your skills and develop in a dynamic working environment. => Tạm dịch: Louge Town Bistro tuyển dụng vị trí nhân viên pha chế với các chế độ phúc lợi cho nhân viên. Dưới đây là một số yêu cầu: • Có kinh nghiệm pha chế và phục vụ đồ uống có cồn. • Kỹ năng giao tiếp tốt. • Có bằng cấp liên quan và kỹ năng giải quyết vấn đề là một lợi thế. Hãy nộp đơn ngay để thể hiện kỹ năng của bạn và phát triển trong môi trường làm việc năng động."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\noffers\nB.\napplies\nC.\nintroduces\nD.\ninvites",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. offers /ˈɒfərz/: cung cấp, đưa ra"
+  },
+  {
+   "t": "B. applies /əˈplaɪz/: nộp đơn, áp dụng"
+  },
+  {
+   "t": "C. introduces /ˌɪntrəˈdjuːsɪz/: giới thiệu"
+  },
+  {
+   "t": "D. invites /ɪnˈvaɪts/: mời"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Louge Town Bistro offers the bartender position with employee benefits."
+  },
+  {
+   "t": "(Louge Town Bistro cung cấp vị trí bartender với các quyền lợi cho nhân viên.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\non\nB.\nfor\nC.\nin\nD.\nof",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. on /ɒn/: trên"
+  },
+  {
+   "t": "B. for /fɔːr/: cho, vì"
+  },
+  {
+   "t": "C. in /ɪn/: trong"
+  },
+  {
+   "t": "D. of /ɒv/: của"
+  },
+  {
+   "t": "=> Chọn C vì phù hợp nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Experience in preparing and serving alcoholic drinks."
+  },
+  {
+   "t": "(Kinh nghiệm trong việc chuẩn bị và phục vụ đồ uống có cồn.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ncommunicate\nB.\ncommunication\nC.\ncommunicated\nD.\ncommunity",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. communicate /kəˈmjunɪkeɪt/ (v): giao tiếp"
+  },
+  {
+   "t": "B. communication /kəˌmjunɪˈkeɪʃən/ (n): giao tiếp"
+  },
+  {
+   "t": "C. communicated /kəˈmjunɪkeɪtɪd/ (v-ed): giao tiếp"
+  },
+  {
+   "t": "D. community /kəˈmjuːnəti/ (n): cộng đồng"
+  },
+  {
+   "t": "=> Chọn B vì cần danh từ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Good communication skills"
+  },
+  {
+   "t": "(Kỹ năng giao tiếp tốt)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- a : một (dùng trước danh từ đếm được số ít bắt đầu bằng phụ âm)"
+  },
+  {
+   "t": "- an: một (dùng trước danh từ đếm được số ít bắt đầu bằng nguyên âm hoặc âm phát âm như nguyên âm)"
+  },
+  {
+   "t": "- the: dùng trước đối tượng cụ thể đã xác định hoặc đã được đề cấp trước đó"
+  },
+  {
+   "t": "=> Chọn A vì dynamic bắt đầu bằng một phụ âm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Apply now to show your skills and develop in a dynamic working environment."
+  },
+  {
+   "t": "(Nộp đơn ngay để thể hiện kỹ năng của bạn và phát triển trong một môi trường làm việc năng động.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 15: Join our team as a bartender"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

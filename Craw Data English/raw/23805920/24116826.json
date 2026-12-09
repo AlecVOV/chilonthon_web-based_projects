@@ -1,0 +1,1327 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116826,
+ "lesson_name": "[CD11-LT] Exercise 2 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114480,
+ "group_name": "CHUYÊN ĐỀ 11: LIÊN TỪ (CONJUNCTIONS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116826",
+ "captured_at": "2026-12-08T12:00:40.337Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 40,
+ "keyCount": 40,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. English is not only spoken in the United States _______ it is also the primary language of business and diplomacy."
+  },
+  {
+   "t": "A.\nbut\nB.\nand\nC.\nso\nD.\nbecause",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573580]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ - Not only ... but also: không những ... mà còn Tạm dịch: Tiếng Anh không chỉ được nói ở Hoa Kỳ mà còn là ngôn ngữ chính trong kinh doanh và ngoại giao."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Deforestation continues to be a major issue _______ it leads to loss of biodiversity."
+  },
+  {
+   "t": "A.\nalthough\nB.\ndue to\nC.\nhowever\nD.\nbecause",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573581]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ A. although: liên từ chỉ sự đối lập, được dùng để nối hai mệnh đề trái ngược =>  không hợp lý vì không có sự đối lập giữa việc phá rừng và việc mất đa dạng sinh học, mà chỉ là mối quan hệ nguyên nhân – kết quả. B. due to + N/V-ing: bởi vì => không phù hợp vì sau chỗ trống là mệnh đề  C. however: tuy nhiên, liên từ chỉ nhượng bộ => không hợp lý vì câu này chỉ diễn tả mối quan hệ nguyên nhân – kết quả. D. because + S + V: liên từ chỉ lý do hoặc nguyên nhân => đáp án đúng  Tạm dịch: Nạn phá rừng tiếp tục là một vấn đề lớn vì nó dẫn đến mất đa dạng sinh học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Some people really enjoy mountain climbing; _______, others are afraid of height."
+  },
+  {
+   "t": "A.\nwhile\nB.\nbut\nC.\nhowever\nD.\nin spite of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573582]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. while: trong khi  B. but: nhưng C. however: tuy nhiên  D. in spite of + N/V-ing: mặc dù  => Trạng từ liên kết \"however\" khi đứng ở giữa câu, nó sẽ đứng sau dấu chấm phẩy và theo sau bởi dấu phẩy. Tạm dịch: Một số người thực sự thích leo núi; tuy nhiên, những người khác lại sợ độ cao."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. My family really loves Vietnamese food, _______ we order it twice a week."
+  },
+  {
+   "t": "A.\nor\nB.\nso\nC.\nbut\nD.\nnor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573583]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. or: hoặc => dùng để nối hai lựa chọn hoặc điều kiện B. so: nên, vì vậy => dùng để chỉ kết quả C. but: nhưng => dùng để chỉ sự đối lập hoặc trái ngược D. nor: cũng không => dùng để nối hai mệnh đề phủ định => Chọn B Tạm dịch: Gia đình tôi rất thích món ăn Việt Nam, vì vậy chúng tôi gọi món đó hai lần mỗi tuần."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. She really wanted to apply for the manager position _______ she lacked the required experience."
+  },
+  {
+   "t": "A.\nso\nB.\nbut\nC.\nand\nD.\nor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573584]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. so: nên, vì vậy => dùng để chỉ kết quả B. but: nhưng => dùng để chỉ sự đối lập C. and: và => dùng để nối hai sự việc D. or: hoặc => dùng để chỉ lựa chọn Tạm dịch: Cô ấy thực sự muốn nộp đơn cho vị trí quản lý nhưng cô ấy thiếu kinh nghiệm cần thiết."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. _______ extremely bad weather in the mountains, we're no longer considering our skiing trip."
+  },
+  {
+   "t": "A.\nDue to\nB.\nBecause\nC.\nSince\nD.\nAlthough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573585]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. Due to + N/V-ing: bởi vì => dùng để chỉ nguyên nhân B. Because + S + V: bởi vì => dùng để chỉ nguyên nhân C. Since + S + V: bởi vì => dùng để chỉ nguyên nhân D. Although + S + V: mặc dù => dùng để chỉ sự nhượng bộ  => Sau vị trí cần điền là cụm danh từ \"extremely bad weather\" => \"due to\" là đáp án đúng  Tạm dịch: Do thời tiết xấu cực kỳ ở vùng núi, chúng tôi không còn xem xét chuyến đi trượt tuyết nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The store will remain open _____ midnight for the holiday sale."
+  },
+  {
+   "t": "A.\nbefore\nB.\nuntil\nC.\ndespite\nD.\nso",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573586]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. before: trước  B. until: cho đến khi => until midnight: cho đến nửa đêm (đáp án phù hợp)  C. despite + N/V-ing: mặc dù D. so: nên, vì vậy  Tạm dịch: Cửa hàng sẽ mở cửa cho đến nửa đêm trong đợt giảm giá dịp lễ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. _______ I enjoy baking desserts, I rarely have time to do it during the week."
+  },
+  {
+   "t": "A.\nWhile\nB.\nDespite\nC.\nBecause\nD.\nAlthough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573587]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. While: trong khi => chỉ sự xảy ra đồng thời  B. Despite + N/V-ing: mặc dù => chỉ sự nhượng bộ C. Because + S + V: bởi vì => chỉ nguyên nhân D. Although + S + V: mặc dù => chỉ sự nhượng bộ  => Sau vị trí cần điền là một mệnh đề \"I enjoy baking desserts\" => dựa trên dịch nghĩa, ta chọn đáp án D Tạm dịch: Mặc dù tôi thích làm bánh tráng miệng, tôi hiếm khi có thời gian để làm điều đó trong tuần."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. After his grandfather passed away, he rarely smile _______ laugh."
+  },
+  {
+   "t": "A.\nbut\nB.\nfor\nC.\nor\nD.\nand",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573588]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. but: nhưng => dùng để chỉ sự đối lập B. for: vì => chỉ lý do hoặc giải thích C. or: hoặc => dùng để chỉ lựa chọn D. and: và => dùng để nối hai sự việc  => Dựa trên dịch nghĩa, ta chọn đáp án C  Tạm dịch: Sau khi ông của anh ấy qua đời, anh ấy hiếm khi mỉm cười hoặc cười."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. _______ many local artisans use traditional techniques, others incorporate modern methods."
+  },
+  {
+   "t": "A.\nAlthough\nB.\nSince\nC.\nBecause\nD.\nWhile",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573589]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. Although + S + V: mặc dù => chỉ sự nhượng bộ  B. Since + S+ V: bởi vì => chỉ nguyên nhân  C. Because + S+ V: bởi vì => chỉ nguyên nhân  D. While: trong khi => chỉ sự xảy ra đồng thời  => Dựa trên dịch nghĩa, ta chọn đáp án D  Tạm dịch: Trong khi nhiều nghệ nhân địa phương sử dụng các kỹ thuật truyền thống, những người khác lại kết hợp phương pháp hiện đại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. I will ask Rachel to run the office while I'm gone _______ you come back."
+  },
+  {
+   "t": "A.\nunless\nB.\nsince\nC.\nalthough\nD.\ntherefore",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573590]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. unless: trừ khi => dùng để chỉ điều kiện ngoại trừ B. since + S + V: bởi vì => dùng để chỉ nguyên nhân C. although + S + V: mặc dù => dùng để chỉ sự nhượng bộ  D. therefore: vì vậy => dùng để chỉ kết quả  => Dựa trên dịch nghĩa, ta chọn đáp án A Tạm dịch: Tôi sẽ nhờ Rachel điều hành văn phòng khi tôi đi vắng, trừ khi bạn quay lại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. _______ public transportation systems in cities have improved, their congestion remains a significant issue."
+  },
+  {
+   "t": "A.\nWhen\nB.\nEven though\nC.\nSince\nD.\nDue to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573591]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ A. When: khi => dùng để chỉ thời gian B. Even though + S + V: mặc dù => dùng để chỉ sự nhượng bộ  C. Since + S + V: bởi vì => dùng để chỉ nguyên nhân D. Due to + N/V-ing: bởi vì => dùng để chỉ nguyên nhân  => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Mặc dù các hệ thống giao thông công cộng trong các thành phố đã được cải thiện, vấn đề tắc nghẽn vẫn là một vấn đề đáng kể."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. We have invited Mrs. Hoa, ________ she may decide what to come."
+  },
+  {
+   "t": "A.\nso\nB.\nbut\nC.\ntherefore\nD.\nmoreover",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573592]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. so: nên, vì vậy => dùng để chỉ kết quả B. but: nhưng => dùng để chỉ sự đối lập C. therefore: vì vậy => dùng để chỉ kết quả D. moreover: thêm vào đó, hơn thế nữa => dùng để bổ sung thông tin  => Dựa trên dịch nghĩa, ta chọn đáp án B  Tạm dịch: Chúng tôi đã mời bà Hoa, nhưng bà ấy có thể quyết định xem có đến không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. I will wait for Lan here ________ it stops raining."
+  },
+  {
+   "t": "A.\nfor\nB.\nsince\nC.\nby\nD.\nuntil",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573593]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. for: vì => dùng để chỉ nguyên nhân B. until: cho đến khi => dùng để chỉ thời điểm kết thúc C. despite + N/V-ing: mặc dù => dùng để chỉ sự nhượng bộ D. so: vì vậy, nên => dùng để chỉ kết quả  => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Tôi sẽ đợi Lan ở đây cho đến khi trời ngừng mưa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. ______ cities are crowded, many people prefer to live there because they can approach convenient public amenities."
+  },
+  {
+   "t": "A.\nBecause\nB.\nOnly if\nC.\nEven if\nD.\nUnless",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573594]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. Because: vì => dùng để chỉ nguyên nhân hoặc lý do B. Only if: chỉ khi => dùng để chỉ điều kiện cần thiết C. Even if: kể cả khi => dùng để chỉ sự nhượng bộ  D. Unless: trừ khi => dùng để chỉ điều kiện loại trừ => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Mặc dù các thành phố rất đông đúc, nhiều người vẫn thích sống ở đó vì họ có thể tiếp cận các tiện ích công cộng tiện lợi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. He managed to finish the marathon _____ having twisted his ankle halfway through the race."
+  },
+  {
+   "t": "A.\ndespite\nB.\nalthough\nC.\nin spite\nD.\nthough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573595]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. despite + N/V-ing: mặc dù => dùng để chỉ sự nhượng bộ  B. although + S + V: mặc dù => dùng để chỉ sự nhượng bộ  C. in spite => sai vì không có cụm \"in spite\", chỉ có cụm \"in spite of\" D. though + S + V: mặc dù => dùng để chỉ sự nhượng bộ  => Sau vị trí cần điền là  \"having twisted..\" => đáp án A là đáp án đùng  Tạm dịch: Anh ấy đã hoàn thành cuộc thi marathon mặc dù đã bị trẹo mắt cá chân giữa cuộc đua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. Tom wanted to go to the beach ____ his friends preferred to stay home ____ watch movies."
+  },
+  {
+   "t": "A.\nand/and\nB.\nbut/and\nC.\nso/but\nD.\nbecause/but",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573596]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. and/and: và/và. B. but/and: nhưng/và C. so/but: vì vậy/nhưng D. because/but: bởi vì/nhưng  => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Tom muốn đi biển nhưng bạn anh ấy lại thích ở nhà và xem phim."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. She turned off the lights ____ she could save electricity."
+  },
+  {
+   "t": "A.\nin order to\nB.\nin addition\nC.\nso that\nD.\nas long as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573597]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. in order to + V-inf: để B. in addition: thêm vào đó  C. so that + S + V: để D. as long as: miễn là  => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Cô ấy tắt đèn để có thể tiết kiệm điện"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. They planned to travel next week; _______, they might have to postpone their trip."
+  },
+  {
+   "t": "A.\ntherefore\nB.\nas a result\nC.\nhowever\nD.\nas soon as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573598]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. therefore: vì vậy => dùng để chỉ kết quả B. as a result: vì vậy => dùng để chỉ kết quả   C. however: tuy nhiên D. as soon as: ngay sau khi  => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Họ dự định đi du lịch vào tuần sau; tuy nhiên, họ có thể phải hoãn chuyến đi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. We couldn’t play soccer outside in this weather condition. _______, we can play board games inside."
+  },
+  {
+   "t": "A.\nInstead\nB.\nUnless\nC.\nIn case\nD.\nOnly if",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573599]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. Instead: thay vì  B. Unless: trừ khi C. In case: trong trường hợp, phòng khi D. Only if: chỉ khi => Dựa trên dịch nghĩa, ta chọn đáp án A Tạm dịch: Chúng tôi không thể chơi bóng đá ngoài trời trong điều kiện thời tiết này. Thay vào đó, chúng tôi có thể chơi trò chơi bàn trong nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. Televisions _______ computers are dominating our daily life."
+  },
+  {
+   "t": "A.\nor\nB.\nand\nC.\nnor\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573600]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. or: hoặc => dùng để nối 2 lựa chọn hoặc chỉ điều kiện  B. and: và => dùng để nối 2 sự việc  C. nor: cũng không => dùng để nối 2 mệnh đề phủ định  D. for: vì => dùng để chỉ nguyên nhân  => Dựa trên dịch nghĩa, ta chọn đáp án B  Tạm dịch: TV và máy tính đang chi phối cuộc sống hàng ngày của chúng ta."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. Sarah can join us for the trip _______ she finishes her presentation on time."
+  },
+  {
+   "t": "A.\nbecause\nB.\neven if\nC.\nas long as\nD.\ntherefore",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573601]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. because: bởi vì => dùng để chỉ nguyên nhân  B. even if: kể cả khi  C. as long as: miễn là  D. therefore: vì vậy => dùng để chỉ kết quả  => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Sarah có thể tham gia chuyến đi miễn là cô ấy hoàn thành bài thuyết trình đúng giờ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. The new restaurant serves _____ traditional Italian pasta dishes _____ hamburgers."
+  },
+  {
+   "t": "A.\nboth/and\nB.\neither/or\nC.\nneither/nor\nD.\nboth/or",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573602]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. both ... and: cả ... và (cả hai đều) B. either ... or: hoặc ... hoặc (một trong hai) C. neither ... nor: cả ... và ... đều không (cả hai đều không) D. Sai ngữ pháp  => Dựa trên dịch nghĩa, ta chọn đáp án A Tạm dịch: Nhà hàng mới phục vụ cả món pasta Ý truyền thống và hamburger."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. _________ beautiful tourist attractions, Paris is famous for its food culture."
+  },
+  {
+   "t": "A.\nBecause of\nB.\nIn spite of\nC.\nIn case of\nD.\nBesides",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573603]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. Because of + N/V-ing: bởi vì  B. In spite of + N/V-ing: mặc dù  C. In case of + trong trường hợp, phòng khi  D. Besides: Bên cạnh đó, ngoài ra => dùng để bổ sung thông tin  => Dựa trên dịch nghĩa, ta chọn đáp án D Tạm dịch: Ngoài các điểm tham quan du lịch đẹp, Paris còn nổi tiếng với văn hóa ẩm thực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. Louis often takes the plane to Europe on his business _______ hating flying."
+  },
+  {
+   "t": "A.\nbecause\nB.\nin spite of\nC.\nalthough\nD.\nbecause of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573604]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. because + S + V: bởi vì => dùng để chỉ lý do, nguyên nhân B. in spite of + N/V-ing: mặc dù => dùng để chỉ sự nhượng bộ  C. although + S + V: mặc dù => dùng để chỉ sự nhượng bộ  D. because of + N/V-ing: bởi vì => dùng để chỉ lý do, nguyên nhân => \"In spite of\" có nghĩa là mặc dù có điều gì đó xảy ra, nhưng hành động vẫn diễn ra như bình thường. Trong câu này, mặc dù Louis ghét bay, anh ấy vẫn đi máy bay vì công việc. Tạm dịch: Louis thường xuyên đi máy bay đến Châu Âu vì công việc, mặc dù anh ấy ghét bay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. It was raining outside, and Tom brought his raincoat with him ______ he wouldn’t get wet."
+  },
+  {
+   "t": "A.\nin case\nB.\nso that\nC.\ntherefore\nD.\nbut",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573605]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. in case: trong trường hợp, phòng khi  B. so that: để => dùng để chỉ mục đích  C. therefore: vì vậy => dùng để chỉ kết quả  D. but: nhưng => dùng để chỉ sự đối lập  => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Trời đang mưa ngoài trời, và Tom mang theo áo mưa với anh ấy để tránh bị ướt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. ___________ the storm had passed, they went outside to assess the damage."
+  },
+  {
+   "t": "A.\nAfter\nB.\nIf\nC.\nThough\nD.\nUntil",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573606]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. After: sau => dùng để chỉ sự kiện xảy ra sau một sự kiện khác B. If: nếu => dùng để chỉ điều kiện  C. Though: mặc dù => dùng để chỉ sự nhượng bộ  D. Until: cho đến khi  => Dựa trên dịch nghĩa, ta chọn đáp án A Tạm dịch: Sau khi cơn bão qua đi, họ ra ngoài để đánh giá thiệt hại"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. Please fasten your seatbelt _________ you drive!"
+  },
+  {
+   "t": "A.\nwhen\nB.\nafter\nC.\nas soon as\nD.\nas long as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573607]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. when: khi => dùng để chỉ thời điểm xảy ra hành động  B. after: sau => dùng để chỉ sự kiện xảy ra sau một sự kiện khác  C. as soon as: ngay sau khi => dùng để chỉ sự kiện xảy ra ngay sau khi một sự kiện khác diễn ra D. as long as: miễn là  => Dựa trên dịch nghĩa, ta chọn đáp án A Tạm dịch: Xin vui lòng thắt dây an toàn khi bạn lái xe!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. The weather was forecasted to be rainy all day; _____, we decided to cancel the outdoor event."
+  },
+  {
+   "t": "A.\nso\nB.\nhowever\nC.\ntherefore\nD.\nalthough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573608]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. so: vì vậy => dùng để chỉ kết quả  B. however: tuy nhiên  C. therefore: vì vậy => dùng để chỉ kết quả  D. although: mặc dù => dùng để chỉ sự nhượng bộ  => Cả liên từ \"so\" và \"therefore\" đều dùng để chỉ kết quả, tuy nhiên chỉ liên từ \"therefore\" đứng sau dấu chấm phẩy và theo sau bởi dấu phẩy => đáp án C là đáp án đúng  Tạm dịch: Dự báo thời tiết sẽ mưa cả ngày; do đó, chúng tôi quyết định hủy sự kiện ngoài trời."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. I have two beautiful dresses. I should choose _____ the red dress ___ the blue one for the party."
+  },
+  {
+   "t": "A.\nneither/nor\nB.\nboth/and\nC.\neither/or\nD.\nneither/or",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573609]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. neither ... nor: cả ... và ... đều không (cả hai đều không) B. both ... and: cả ... và (cả hai đều) C. either ... or: hoặc ... hoặc (một trong hai) D. Sai ngữ pháp  => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Tôi có hai chiếc váy đẹp. Tôi nên chọn chiếc váy đỏ hoặc chiếc váy xanh cho bữa tiệc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "31. _____ the loud noise outside, she managed to concentrate on her work."
+  },
+  {
+   "t": "A.\nDespite\nB.\nDespite of\nC.\nIn spite\nD.\nAlthough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573610]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  - Although + S + V = In spite of/ Despite + N/V-ing: mặc dù  - Sau vị trí cần điền là cụm danh từ \"the loud noise outside\" => đáp án A là đáp án đúng  Tạm dịch: Mặc dù có tiếng ồn ngoài trời, cô ấy vẫn quản lý để tập trung vào công việc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "32. _____ his fear of water, he couldn't enjoy surfing on the most beautiful beach on this vacation."
+  },
+  {
+   "t": "A.\nBecause\nB.\nDue to\nC.\nSince\nD.\nIn spite of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573611]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. Because + S + V: bởi vì  B. Due to + N/V-ing: bởi vì  C. Since + S + V: bởi vì  D. In spite of + N/V-ing: mặc dù  Tạm dịch: Bởi vì anh ấy sợ nước, anh ấy không thể tận hưởng việc lướt sóng trên bãi biển đẹp nhất trong kỳ nghỉ này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "33. She has written the phone number down for you, _______ you forget the password."
+  },
+  {
+   "t": "A.\nso as to\nB.\ntherefore\nC.\nin case\nD.\nin order that",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573612]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. so as to + V-inf: để làm gì  B. therefore: vì vậy => trạng từ liên kết khi đứng ở đầu câu, nó sẽ được ngăn cách với mệnh đề bằng dấu phẩy; khi đứng ở giữa câu, nó sẽ đứng sau dấu chấm phẩy và theo sau bởi dấu phẩy C. in case + S + V: trong trường hợp, phòng khi  D. in order that + S + V: để => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Cô ấy đã viết số điện thoại xuống cho bạn, phòng khi bạn quên mật khẩu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "34. Michael prepared so hard for the interview; ______, he didn’t pass."
+  },
+  {
+   "t": "A.\nbut\nB.\ntherefore\nC.\nso\nD.\nhowever",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573613]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. but: nhưng  B. therefore: vì vậy => trạng từ liên kết khi đứng ở đầu câu, nó sẽ được ngăn cách với mệnh đề bằng dấu phẩy; khi đứng ở giữa câu, nó sẽ đứng sau dấu chấm phẩy và theo sau bởi dấu phẩy C. so: nên  D. however: tuy nhiên => trạng từ liên kết khi đứng ở đầu câu, nó sẽ được ngăn cách với mệnh đề bằng dấu phẩy; khi đứng ở giữa câu, nó sẽ đứng sau dấu chấm phẩy và theo sau bởi dấu phẩy => Dựa trên dịch nghĩa, ta chọn đáp án D Tạm dịch: Michael đã chuẩn bị rất kỹ cho cuộc phỏng vấn; tuy nhiên, anh ấy đã không vượt qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "35. I didn't understand the instructions _____ she explained them again."
+  },
+  {
+   "t": "A.\nbefore\nB.\nuntil\nC.\nalthough\nD.\nhowever",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573614]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. before: trước  B. until: cho đến khi  C. although + S + V: mặc dù  D. however: tuy nhiên => trạng từ liên kết khi đứng ở đầu câu, nó sẽ được ngăn cách với mệnh đề bằng dấu phẩy; khi đứng ở giữa câu, nó sẽ đứng sau dấu chấm phẩy và theo sau bởi dấu phẩy => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Tôi đã không hiểu các hướng dẫn cho đến khi cô ấy giải thích lại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "36. She doesn’t mind working overtime _______ she’s paid for it."
+  },
+  {
+   "t": "A.\nas long as\nB.\nas soon as\nC.\nas a result\nD.\nas well as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573615]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. as long as: miễn là  B. as soon as: ngay sau khi  C. as a result: vì vậy => trạng từ liên kết khi đứng ở đầu câu, nó sẽ được ngăn cách với mệnh đề bằng dấu phẩy; khi đứng ở giữa câu, nó sẽ đứng sau dấu chấm phẩy và theo sau bởi dấu phẩy D. as well as: cũng như => dùng để nối hai hành động hoặc sự vật tương đương => Dựa trên dịch nghĩa, ta chọn đáp án A Tạm dịch: Cô ấy không ngại làm thêm giờ miễn là cô ấy được trả tiền cho công việc đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "37. ______ Taylor became famous, she shouldn’t ignore her old friends."
+  },
+  {
+   "t": "A.\nIf\nB.\nEven if\nC.\nEven though\nD.\nDue to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573616]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. If: nếu  B. Even if: kể cả khi  C. Even though: mặc dù  D. Due to + N/V_ing: bởi vì  => Dựa trên dịch nghĩa, ta chọn đáp án B  Tạm dịch: Kể cả khi Taylor trở nên nổi tiếng, cô ấy không nên bỏ qua những người bạn cũ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "38. I am watching TV, _______ my sister is playing in the garden and my mom is cooking dinner."
+  },
+  {
+   "t": "A.\nwhen\nB.\nwhile\nC.\nbefore\nD.\nuntil",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573617]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. when: khi B. while: trong khi => dùng để chỉ sự xảy ra đồng thời  C. before: trước  D. until: cho đến khi  => hành động của người này (xem TV) xảy ra đồng thời với hành động của những người khác (chơi trong vườn, nấu ăn) => đáp án B là đáp án đúng  Tạm dịch: Tôi đang xem TV, trong khi chị gái tôi đang chơi ngoài vườn và mẹ tôi đang nấu bữa tối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "39. He could find ______ his glasses ______ his car keys. What a terrible holiday!"
+  },
+  {
+   "t": "A.\neither/or\nB.\nneither/nor\nC.\nboth/and\nD.\nnot only/but also",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573618]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. either ... or: hoặc ... hoặc (một trong hai) B. neither ... nor: cả ... và ... đều không (cả hai đều không) C. both ... and: cả ... và (cả hai đều) D. not only ... but also: không những ... mà còn => dùng để bổ sung thông tin  => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Anh ấy không thể tìm thấy kính mắt và chìa khóa ô tô của mình. Thật là một kỳ nghỉ tồi tệ!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "40. It rained yesterday ______ the weather forecast had predicted there would be sunny weather."
+  },
+  {
+   "t": "A.\nhowever\nB.\neven though\nC.\nin spite of\nD.\nbecause",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573619]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về liên từ  A. however: tuy nhiên => trạng từ liên kết khi đứng ở đầu câu, nó sẽ được ngăn cách với mệnh đề bằng dấu phẩy; khi đứng ở giữa câu, nó sẽ đứng sau dấu chấm phẩy và theo sau bởi dấu phẩy B. even though + S + V: mặc dù  C. in spite of + N/V-ing: mặc dù  D. because + S + V: bởi vì  => Dựa trên dịch nghĩa, ta chọn đáp án B  Tạm dịch: Hôm qua trời đã mưa mặc dù dự báo thời tiết đã dự đoán sẽ có thời tiết nắng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD11-LT] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. D",
+   "r": "button"
+  },
+  {
+   "t": "9. C",
+   "r": "button"
+  },
+  {
+   "t": "10. D",
+   "r": "button"
+  },
+  {
+   "t": "11. A",
+   "r": "button"
+  },
+  {
+   "t": "12. B",
+   "r": "button"
+  },
+  {
+   "t": "13. B",
+   "r": "button"
+  },
+  {
+   "t": "14. D",
+   "r": "button"
+  },
+  {
+   "t": "15. C",
+   "r": "button"
+  },
+  {
+   "t": "16. A",
+   "r": "button"
+  },
+  {
+   "t": "17. B",
+   "r": "button"
+  },
+  {
+   "t": "18. C",
+   "r": "button"
+  },
+  {
+   "t": "19. C",
+   "r": "button"
+  },
+  {
+   "t": "20. A",
+   "r": "button"
+  },
+  {
+   "t": "21. B",
+   "r": "button"
+  },
+  {
+   "t": "22. C",
+   "r": "button"
+  },
+  {
+   "t": "23. A",
+   "r": "button"
+  },
+  {
+   "t": "24. D",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. B",
+   "r": "button"
+  },
+  {
+   "t": "27. A",
+   "r": "button"
+  },
+  {
+   "t": "28. A",
+   "r": "button"
+  },
+  {
+   "t": "29. C",
+   "r": "button"
+  },
+  {
+   "t": "30. C",
+   "r": "button"
+  },
+  {
+   "t": "31. A",
+   "r": "button"
+  },
+  {
+   "t": "32. B",
+   "r": "button"
+  },
+  {
+   "t": "33. C",
+   "r": "button"
+  },
+  {
+   "t": "34. D",
+   "r": "button"
+  },
+  {
+   "t": "35. B",
+   "r": "button"
+  },
+  {
+   "t": "36. A",
+   "r": "button"
+  },
+  {
+   "t": "37. B",
+   "r": "button"
+  },
+  {
+   "t": "38. B",
+   "r": "button"
+  },
+  {
+   "t": "39. B",
+   "r": "button"
+  },
+  {
+   "t": "40. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

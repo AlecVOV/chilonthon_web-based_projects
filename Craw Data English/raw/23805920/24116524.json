@@ -1,0 +1,512 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116524,
+ "lesson_name": "[CD8-MĐQH] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114422,
+ "group_name": "CHUYÊN ĐỀ 8: MỆNH ĐỀ QUAN HỆ (RELATIVE CLAUSES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116524",
+ "captured_at": "2026-12-08T11:42:22.034Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 5. Use reduced relative clauses in place of the relative clauses."
+  },
+  {
+   "t": "1. The book that I borrowed from the library was incredibly informative. → _______________________________________________________________."
+  },
+  {
+   "t": "The book, borrowed from the library, was incredibly informative"
+  },
+  {
+   "t": "Đáp án The book, borrowed from the library, was incredibly informative"
+  },
+  {
+   "t": "ID [573430]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The book, borrowed from the library, was incredibly informative. Giải thích: - Rút gọn mệnh đề quan hệ dạng bị động => dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): borrowed from the library Tạm dịch: Cuốn sách được mượn từ thư viện rất nhiều thông tin."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Trump Building, which was built in 1930, has 58 floors. → _______________________________________________________________."
+  },
+  {
+   "t": "built in 1930"
+  },
+  {
+   "t": "Đáp án built in 1930"
+  },
+  {
+   "t": "ID [573431]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → Trump Building, built in 1930, has 58 floors. Giải thích: - Rút gọn mệnh đề quan hệ dạng bị động => dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): built in 1930 Tạm dịch: Tòa nhà Trump, được xây dựng vào năm 1930, có 58 tầng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. She was the last person that was interviewed this morning. → _______________________________________________________________."
+  },
+  {
+   "t": "She was the last person to be interviewed this morning"
+  },
+  {
+   "t": "Đáp án She was the last person to be interviewed this morning"
+  },
+  {
+   "t": "ID [573432]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → She was the last person to be interviewed this morning. Giải thích: - Khi đại từ quan hệ làm chủ ngữ có \"the last\" => rút gọn mệnh đề quan hệ cách dùng động từ nguyên mẫu có to (to-infinitive): to be interviewed (dạng bị động) Tạm dịch: Cô ấy là người cuối cùng được phỏng vấn sáng nay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The car which was parked outside had a flat tire. → _______________________________________________________________."
+  },
+  {
+   "t": "The car parked outside had a flat tire"
+  },
+  {
+   "t": "Đáp án The car parked outside had a flat tire"
+  },
+  {
+   "t": "ID [573433]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The car parked outside had a flat tire. Giải thích: - Rút gọn mệnh đề quan hệ dạng bị động => dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): parked outside Tạm dịch: Chiếc xe được đậu bên ngoài bị xẹp lốp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Mr. Parker is the most suitable manager who can take on this job. → _______________________________________________________________."
+  },
+  {
+   "t": "Mr. Parker is the most suitable manager to take on this job"
+  },
+  {
+   "t": "Đáp án Mr. Parker is the most suitable manager to take on this job"
+  },
+  {
+   "t": "ID [573434]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → Mr. Parker is the most suitable manager to take on this job. Giải thích: - Khi đại từ quan hệ làm chủ ngữ có so sánh nhất (the most suitable) => rút gọn mệnh đề quan hệ cách dùng động từ nguyên mẫu có to (to-infinitive): to take on this job Tạm dịch: Ông Parker là người quản lý phù hợp nhất để đảm nhận công việc này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The plays which were written by William Shakespeare are interesting. → _______________________________________________________________."
+  },
+  {
+   "t": "The plays written by William Shakespeare are interesting"
+  },
+  {
+   "t": "Đáp án The plays written by William Shakespeare are interesting"
+  },
+  {
+   "t": "ID [573435]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The plays written by William Shakespeare are interesting. Giải thích: - Rút gọn mệnh đề quan hệ dạng bị động => dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): written by William Shakespeare Tạm dịch: Những vở kịch được viết bởi William Shakespeare rất thú vị."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. Tom was the last student who left the room. → _______________________________________________________________."
+  },
+  {
+   "t": "Tom was the last student to leave the room"
+  },
+  {
+   "t": "Đáp án Tom was the last student to leave the room"
+  },
+  {
+   "t": "ID [573436]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → Tom was the last student to leave the room. Giải thích: - Khi đại từ quan hệ làm chủ ngữ có \"the last\" => rút gọn mệnh đề quan hệ cách dùng động từ nguyên mẫu có to (to-infinitive): to leave the room Tạm dịch: Tom là học sinh cuối cùng rời khỏi phòng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. The sport event which was held in 2014 in Brazil was World Cup. → _______________________________________________________________."
+  },
+  {
+   "t": "The sport event held in 2014 in Brazil was World Cup"
+  },
+  {
+   "t": "Đáp án The sport event held in 2014 in Brazil was World Cup"
+  },
+  {
+   "t": "ID [573437]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ"
+  },
+  {
+   "t": "The sport event held in 2014 in Brazil was World Cup. Giải thích: - Rút gọn mệnh đề quan hệ dạng bị động => dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): held in 2014 in Brazil Tạm dịch: Sự kiện thể thao được tổ chức vào năm 2014 tại Brazil là World Cup."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Uncle Ho, who was the first president of Vietnam, is a symbol of patriotism. → _______________________________________________________________."
+  },
+  {
+   "t": "Uncle Ho, the first president of Vietnam, is a symbol of patriotism"
+  },
+  {
+   "t": "Đáp án Uncle Ho, the first president of Vietnam, is a symbol of patriotism"
+  },
+  {
+   "t": "ID [573438]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → Uncle Ho, the first president of Vietnam, is a symbol of patriotism. Giải thích:  - Rút gọn mệnh đề quan hệ dạng cụm danh từ => lược bỏ đại từ quan hệ và động từ to-be, chỉ giữ lại cụm danh từ: the first president of Vietnam Tạm dịch: Bác Hồ, vị chủ tịch đầu tiên của Việt Nam, là biểu tượng của lòng yêu nước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. The man who was caught by the police last night was a criminal. → _______________________________________________________________."
+  },
+  {
+   "t": "The man caught by the police last night was a criminal"
+  },
+  {
+   "t": "Đáp án The man caught by the police last night was a criminal"
+  },
+  {
+   "t": "ID [573439]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The man caught by the police last night was a criminal. Giải thích: - Rút gọn mệnh đề quan hệ dạng bị động => dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): caught by the police last night Tạm dịch: Người đàn ông bị cảnh sát bắt giữ đêm qua là tội phạm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. I stayed in a cozy room which overlooked the garden. → _______________________________________________________________."
+  },
+  {
+   "t": "I stayed in a cozy room overlooking the garden"
+  },
+  {
+   "t": "Đáp án I stayed in a cozy room overlooking the garden"
+  },
+  {
+   "t": "ID [573440]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → I stayed in a cozy room overlooking the garden. Giải thích: - Rút gọn mệnh đề quan hệ dạng chủ động => dùng hiện tại phân từ (bỏ đại từ quan hệ và trợ động từ, đưa động từ chính về nguyên mẫu rồi thêm -ing): overlooking the garden Tạm dịch: Tôi đã ở trong một căn phòng ấm cúng nhìn ra khu vườn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. The boy who was attacked by a dog was taken to hospital. → _______________________________________________________________."
+  },
+  {
+   "t": "The boy attacked by a dog was taken to hospital"
+  },
+  {
+   "t": "Đáp án The boy attacked by a dog was taken to hospital"
+  },
+  {
+   "t": "ID [573441]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The boy attacked by a dog was taken to hospital. Giải thích: - Rút gọn mệnh đề quan hệ dạng bị động => dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): attacked by a dog Tạm dịch: Cậu bé bị chó tấn công đã được đưa vào bệnh viện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. Jack is the first person who was chosen for the team. → _______________________________________________________________."
+  },
+  {
+   "t": "Jack is the first person to be chosen for the team"
+  },
+  {
+   "t": "Đáp án Jack is the first person to be chosen for the team"
+  },
+  {
+   "t": "ID [573442]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → Jack is the first person to be chosen for the team. Giải thích: - Khi đại từ quan hệ làm chủ ngữ có \"the first\" => rút gọn mệnh đề quan hệ cách dùng động từ nguyên mẫu có to (to-infinitive): to be chosen for the team Tạm dịch: Jack là người đầu tiên được chọn vào đội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. The people that exercised every day lost the most weight. → _______________________________________________________________."
+  },
+  {
+   "t": "The people exercising every day lost the most weight"
+  },
+  {
+   "t": "Đáp án The people exercising every day lost the most weight"
+  },
+  {
+   "t": "ID [573443]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The people exercising every day lost the most weight. Giải thích:  - Rút gọn mệnh đề quan hệ dạng chủ động => dùng hiện tại phân từ (bỏ đại từ quan hệ và trợ động từ, đưa động từ chính về nguyên mẫu rồi thêm -ing): exercising every day Tạm dịch: Những người tập thể dục mỗi ngày đã giảm cân nhiều nhất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. The elephant, which was born in the local zoo, was a female. → _______________________________________________________________."
+  },
+  {
+   "t": "The elephant, born in the local zoo, was a female"
+  },
+  {
+   "t": "Đáp án The elephant, born in the local zoo, was a female"
+  },
+  {
+   "t": "ID [573444]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về mệnh đề quan hệ  → The elephant, born in the local zoo, was a female. Giải thích:  - Rút gọn mệnh đề quan hệ dạng bị động => dùng quá khứ phân từ (bỏ đại từ quan hệ và trợ động từ bắt đầu cụm từ bằng VPII): born in the local zoo Tạm dịch: Con voi, sinh ra tại vườn thú địa phương, là con cái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD8-MĐQH] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 The book, ...",
+   "r": "button"
+  },
+  {
+   "t": "2 built in 1...",
+   "r": "button"
+  },
+  {
+   "t": "3 She was th...",
+   "r": "button"
+  },
+  {
+   "t": "4 The car pa...",
+   "r": "button"
+  },
+  {
+   "t": "5 Mr. Parker...",
+   "r": "button"
+  },
+  {
+   "t": "6 The plays ...",
+   "r": "button"
+  },
+  {
+   "t": "7 Tom was th...",
+   "r": "button"
+  },
+  {
+   "t": "8 The sport ...",
+   "r": "button"
+  },
+  {
+   "t": "9 Uncle Ho, ...",
+   "r": "button"
+  },
+  {
+   "t": "10 The man ca...",
+   "r": "button"
+  },
+  {
+   "t": "11 I stayed i...",
+   "r": "button"
+  },
+  {
+   "t": "12 The boy at...",
+   "r": "button"
+  },
+  {
+   "t": "13 Jack is th...",
+   "r": "button"
+  },
+  {
+   "t": "14 The people...",
+   "r": "button"
+  },
+  {
+   "t": "15 The elepha...",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

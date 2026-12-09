@@ -1,0 +1,344 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24114826,
+ "lesson_name": "[TOPIC 3-HLFT] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114278,
+ "group_name": "TOPIC 3: HEALTHY LIVING FOR TEENS",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24114826",
+ "captured_at": "2026-12-08T11:11:58.883Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Mark the letter A, B, C, or D to indicate the word or phrase that is CLOSEST in meaning to the underlined part in each of the following questions."
+  },
+  {
+   "t": "1. The noise from the construction site outside tends to interrupt me while I'm studying."
+  },
+  {
+   "t": "A.\nhurt\nB.\nassist\nC.\nboost\nD.\ndistract",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574234]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. hurt /hɜrt/ (v) làm tổn thương"
+  },
+  {
+   "t": "B. assist /əˈsɪst/ (v) hỗ trợ"
+  },
+  {
+   "t": "C. boost /buːst/ (v) nâng cao, thúc đẩy"
+  },
+  {
+   "t": "D. distract /dɪsˈtrækt/ (v) làm phân tâm"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "interrupt /ˌɪn.təˈrʌpt/ (v) làm gián đoạn = distract /dɪsˈtrækt/ (v) làm phân tâm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tiếng ồn từ công trường bên ngoài thường làm tôi gián đoạn khi tôi đang học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. I go for a run in the park frequently to stay fit and healthy."
+  },
+  {
+   "t": "A.\nrarely\nB.\nregularly\nC.\nnever\nD.\nearly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574235]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. rarely /ˈrɛrli/ (adv) hiếm khi"
+  },
+  {
+   "t": "B. regularly /ˈrɛɡjələrli/ (adv) thường xuyên"
+  },
+  {
+   "t": "C. never /ˈnɛvər/ (adv) không bao giờ"
+  },
+  {
+   "t": "D. early /ˈɜrli/ (adv) sớm"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "frequently /ˈfriːkwəntli/ = regularly (adv) thường xuyên"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Tôi thường xuyên đi chạy trong công viên để giữ dáng và khỏe mạnh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Teenagers who want to achieve better results in school need to study hard and stay focused."
+  },
+  {
+   "t": "A.\nfail\nB.\naccomplish\nC.\ndelay\nD.\nreduce",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183963]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. fail /feɪl/ (v) thất bại"
+  },
+  {
+   "t": "B. accomplish /əˈkʌm.plɪʃ/ (v) hoàn thành, đạt được"
+  },
+  {
+   "t": "C. delay /dɪˈleɪ/ (v) hoãn lại"
+  },
+  {
+   "t": "D. reduce /rɪˈdʒuːs/ (v) làm giảm, làm bớt"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "achieve /əˈtʃiːv/ (v) đạt được, có được = accomplish (v) hoàn thành, đạt được"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Các bạn trẻ muốn đạt kết quả học tập tốt hơn cần phải học hành chăm chỉ và tập trung cao độ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. The deadline for submitting the project is tomorrow, so completing it is the top priority."
+  },
+  {
+   "t": "A.\nurgent\nB.\neffective\nC.\nanxious\nD.\nhappy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574237]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. urgent /ˈɜrdʒənt/ (adj) cấp bách, khẩn cấp"
+  },
+  {
+   "t": "B. effective /ɪˈfɛktɪv/ (adj) hiệu quả"
+  },
+  {
+   "t": "C. anxious /ˈæŋkʃəs/ (adj) lo âu, lo lắng"
+  },
+  {
+   "t": "D. happy /ˈhæpi/ (adj) hạnh phúc"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "top priority /tɒp praɪˈɔːrɪti/ (n) ưu tiên hàng đầu = urgent (adj) cấp bách, khẩn cấp"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Hạn chót để nộp dự án là ngày mai, vì vậy việc hoàn thành nó là ưu tiên hàng đầu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. With determination and endeavor, she managed to climb to the top of the mountain."
+  },
+  {
+   "t": "A.\nlaziness\nB.\neffort\nC.\ndangers\nD.\nimpatience",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574238]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. laziness /ˈleɪzinəs/ (n) sự lười biếng"
+  },
+  {
+   "t": "B. effort /ˈɛfərt/ (n) nỗ lực"
+  },
+  {
+   "t": "C. dangers /ˈdeɪndʒərz/ (n) nguy hiểm"
+  },
+  {
+   "t": "D. impatience /ɪmˈpeɪʃəns/ (n) sự thiếu kiên nhẫn"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "endeavor /ɪnˈdɛvər/ = effort (n) nỗ lực, cố gắng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Với quyết tâm và nỗ lực, cô ấy đã thành công trong việc leo lên đỉnh núi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 3-HLFT] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

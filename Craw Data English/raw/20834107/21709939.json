@@ -1,0 +1,404 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709939,
+ "lesson_name": "Passage 16",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709581,
+ "panel_name": "Passage 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709939",
+ "captured_at": "2026-12-08T10:29:56.698Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Many scientists believe our love of sugar may actually be an addiction. When we eat or drink sugary foods, sugar enters our blood and affects parts of our brain that make us feel good. Then the good feeling goes away, leaving us wanting more. All tasty foods do this, but sugar has a particularly strong effect. In this way, it is in fact an addictive drug, one that doctors recommend we all cut down on. \"It seems like every time I study an illness and trace a path to the first cause, I find my way back to sugar,\" says scientist Richard Johnson. One - third of adults worldwide have high blood pressure, and up to 347 million have diabetes. Why? \"Sugar, we believe, is one of the culprits, if not the major one,\" says Johnson. So, what is the solution? It's obvious that we need to eat less sugar. The trouble is, in today's world, it's extremely difficult to avoid. From breakfast cereals to after-dinner desserts, our foods are increasingly filled with it. Some manufacturers even use sugar to replace taste in foods that are advertised as low in fat. But there are those who are fighting back against sugar. Many schools are replacing sugary desserts with healthier options like fruit. Other schools are growing their own food in gardens or building facilities like walking tracks so students and others in the community can exercise. The battle has not yet been lost."
+  },
+  {
+   "t": "Bài dịch tham khảo: Nhiều nhà khoa học tin rằng tình yêu của chúng ta đối với đường thực chất có thể là một chứng nghiện. Khi chúng ta ăn hoặc uống thực phẩm có đường, đường đi vào máu và ảnh hưởng đến các phần của não bộ khiến chúng ta cảm thấy vui vẻ. Sau đó, cảm giác dễ chịu này biến mất, khiến chúng ta muốn ăn thêm. Tất cả các loại thực phẩm ngon đều có tác động này, nhưng đường có ảnh hưởng đặc biệt mạnh. Theo cách này, đường thực sự là một loại thuốc gây nghiện, và các bác sĩ khuyên rằng tất cả chúng ta nên cắt giảm lượng đường tiêu thụ. \"Có vẻ như mỗi khi tôi nghiên cứu về một căn bệnh và lần theo nguyên nhân đầu tiên, tôi đều quay trở lại với đường,\" nhà khoa học Richard Johnson nói. Một phần ba số người trưởng thành trên thế giới bị huyết áp cao, và có tới 347 triệu người mắc bệnh tiểu đường. Tại sao? \"Chúng tôi tin rằng đường là một trong những thủ phạm, nếu không muốn nói là thủ phạm chính,\" Johnson nói. Vậy giải pháp là gì? Rõ ràng là chúng ta cần ăn ít đường hơn. Vấn đề là, trong thế giới ngày nay, điều đó cực kỳ khó tránh. Từ ngũ cốc ăn sáng đến món tráng miệng sau bữa tối, thực phẩm của chúng ta ngày càng chứa nhiều đường hơn. Một số nhà sản xuất thậm chí còn sử dụng đường để thay thế hương vị trong các thực phẩm được quảng cáo là ít chất béo. Nhưng vẫn có những người đang chống lại đường. Nhiều trường học đang thay thế món tráng miệng có đường bằng các lựa chọn lành mạnh hơn như trái cây. Một số trường khác tự trồng thực phẩm trong vườn hoặc xây dựng các cơ sở như đường đi bộ để học sinh và cộng đồng có thể tập thể dục. Trận chiến vẫn chưa kết thúc."
+  },
+  {
+   "t": "1. What is this passage mainly about?"
+  },
+  {
+   "t": "A.\nOur addiction to sugar\nB.\nIllnesses caused by sugar\nC.\nGood sugar versus bad sugar\nD.\nWays to avoid sugar",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý chính của đoạn văn là gì?"
+  },
+  {
+   "t": "A. Sự nghiện đường của chúng ta"
+  },
+  {
+   "t": "-> đúng vì đoạn văn chủ yếu nói về việc con người có thể bị nghiện đường như một loại thuốc gây nghiện"
+  },
+  {
+   "t": "B. Các bệnh do đường gây ra"
+  },
+  {
+   "t": "-> sai vì đoạn văn có nhắc đến bệnh cao huyết áp và tiểu đường do đường gây ra nhưng không phải ý chính"
+  },
+  {
+   "t": "C. Đường tốt so với đường xấu"
+  },
+  {
+   "t": "-> sai vì không đề cập sự so sánh ở đây"
+  },
+  {
+   "t": "D. Cách tránh đường"
+  },
+  {
+   "t": "-> sai vì Đoạn văn có đề cập đến một số giải pháp như thay thế đường bằng trái cây hoặc khuyến khích tập thể dục nhưng không phải ý chính"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The word \"culprits\" in paragraph 2 is closest in meaning to __________."
+  },
+  {
+   "t": "A.\ndiseases\nB.\nunknown things\nC.\nsweet food\nD.\ncauses of the problem",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"culprits\" ở đoạn 2 gần nghĩa với ______"
+  },
+  {
+   "t": "A. diseases: căn bệnh"
+  },
+  {
+   "t": "B. unknown things: những thứ chưa được biết đến"
+  },
+  {
+   "t": "C. sweet food: đồ ăn ngọt"
+  },
+  {
+   "t": "D. causes of the problem: nguyên nhân của vấn đề"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "culprit /ˈkʌl.prɪt/ (n) thủ phạm, nguyên nhân gây ra vấn đề = causes of the problem"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "Sugar, we believe, is one of the culprits, if not the major one"
+  },
+  {
+   "t": "(Chúng tôi tin rằng đường là một trong những thủ phạm, nếu không muốn nói là thủ phạm chính)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. According to scientist Richard Johnson, what is the relationship between sugar and diseases?"
+  },
+  {
+   "t": "A.\nSugar is the leading cause of all illnesses.\nB.\nSugar may be a major cause of high blood pressure and diabetes.\nC.\nSugar has little to do with health problems.\nD.\nSugar only causes minor illnesses",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo nhà khoa học Richard Johnson, mối quan hệ giữa đường và các bệnh là gì?"
+  },
+  {
+   "t": "A. Đường là nguyên nhân hàng đầu của tất cả các bệnh"
+  },
+  {
+   "t": "B. Đường có thể là nguyên nhân chính gây ra huyết áp cao và tiểu đường"
+  },
+  {
+   "t": "C. Đường hầu như không liên quan đến các vấn đề sức khỏe"
+  },
+  {
+   "t": "D. Đường chỉ gây ra các bệnh nhẹ"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "\"One-third of adults worldwide have high blood pressure, and up to 347 million have diabetes. Why? \"Sugar, we believe, is one of the culprits, if not the major one\""
+  },
+  {
+   "t": "(Một phần ba số người trưởng thành trên thế giới bị huyết áp cao, và có tới 347 triệu người mắc bệnh tiểu đường. Tại sao? 'Chúng tôi tin rằng đường là một trong những thủ phạm, nếu không muốn nói là thủ phạm chính.\")"
+  },
+  {
+   "t": "=> Điều này có nghĩa là đường có thể là nguyên nhân chính gây ra huyết áp cao và tiểu đường, chứ không phải tất cả các bệnh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. According to the passage, why is it so hard to avoid sugar?"
+  },
+  {
+   "t": "A.\nWe like candy too much.\nB.\nIt gives us the needed energy.\nC.\nIt's in so many foods and drinks.\nD.\nWe get used to eating it at school.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo đoạn văn, tại sao rất khó để tránh đường?"
+  },
+  {
+   "t": "A. Chúng ta quá thích kẹo."
+  },
+  {
+   "t": "B. Đường cung cấp cho chúng ta năng lượng cần thiết."
+  },
+  {
+   "t": "C. Đường có trong rất nhiều thực phẩm và đồ uống."
+  },
+  {
+   "t": "D. Chúng ta quen ăn đường ở trường."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "The trouble is, in today's world, it's extremely difficult to avoid. From breakfast cereals to after-dinner desserts, our foods are increasingly filled with it."
+  },
+  {
+   "t": "(Vấn đề là, trong thế giới ngày nay, điều đó cực kỳ khó tránh. Từ ngũ cốc ăn sáng đến món tráng miệng sau bữa tối, thực phẩm của chúng ta ngày càng chứa nhiều đường hơn.)"
+  },
+  {
+   "t": "=> Điều này cho thấy đường có mặt trong rất nhiều loại thực phẩm và đồ uống, khiến việc tránh nó trở nên khó khăn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The word “it” in the passage refers to _____."
+  },
+  {
+   "t": "A.\nfoods\nB.\nafter-dinner desserts\nC.\nsugar\nD.\nbreakfast cereals",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"it\" trong đoạn văn đề cập tới _____"
+  },
+  {
+   "t": "A. foods: đồ ăn"
+  },
+  {
+   "t": "B. after-dinner desserts: món tráng miệng sau bữa tối"
+  },
+  {
+   "t": "C. sugar: đường"
+  },
+  {
+   "t": "D. breakfast cereals: ngũ cốc cho bữa sáng"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "\"It's obvious that we need to eat less sugar. The trouble is, in today's world, it's extremely difficult to avoid. From breakfast cereals to after-dinner desserts, our foods are increasingly filled with it.\""
+  },
+  {
+   "t": "(Rõ ràng là chúng ta cần ít đường hơn. Vấn đề là, trong thế giới ngày nay, điều đó cực kỳ khó tránh. Từ ngũ cốc ăn sáng đến món tráng miệng sau bữa tối, thực phẩm của chúng ta ngày càng chứa nhiều đường hơn.)"
+  },
+  {
+   "t": "=> Từ \"it\" ở đây dùng để chỉ thứ rất khó tránh, và câu sau nói rằng thực phẩm ngày càng chứa nhiều nó hơn. Điều mà đoạn văn đang nói đến từ đầu chính là đường"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Which of the following statements about sugar is TRUE?"
+  },
+  {
+   "t": "A.\nSugar makes us feel good.\nB.\nOur bodies store sugar as fat.\nC.\nWe need very little to survive.\nD.\nOnly adults need to stop eating sugar.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Câu nào sau đây về đường không đúng?"
+  },
+  {
+   "t": "A. Đường khiến chúng ta cảm thấy vui vẻ."
+  },
+  {
+   "t": "-> Đúng vì trong đoạn văn có đề cập \"When we eat or drink sugary foods, sugar enters our blood and affects parts of our brain that make us feel good.\" (Khi chúng ta ăn hoặc uống thực phẩm có đường, đường đi vào máu và ảnh hưởng đến các phần của não bộ khiến chúng ta cảm thấy vui vẻ. )"
+  },
+  {
+   "t": "B. Cơ thể chúng ta lưu trữ đường dưới dạng chất béo."
+  },
+  {
+   "t": "-> Trong bàI chỉ nhắc đến một vài nhà sản xuất quảng cáo không chất béo nhưng lại thêm đường chứ không có thông tin cơ thể lưu trữ đường dưới dạng chất béo."
+  },
+  {
+   "t": "C. Chúng ta chỉ cần một lượng rất nhỏ để tồn tại."
+  },
+  {
+   "t": "-> Trong bài không nhắc đến điều này"
+  },
+  {
+   "t": "D. Chỉ người lớn mới cần ngừng ăn đường."
+  },
+  {
+   "t": "-> Căn cứ thông tin đoạn 1: In this way, it is in fact an addictive drug, one that doctors recommend we all cut down on."
+  },
+  {
+   "t": "(Theo cách này, đường thực sự là một loại thuốc gây nghiện, và các bác sĩ khuyên rằng tất cả chúng ta nên cắt giảm lượng đường tiêu thụ.)"
+  },
+  {
+   "t": "-> Thông tin cho thấy mọi người đều cần cắt giảm đường, không chỉ người lớn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 16"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,248 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709459,
+ "lesson_name": "Passage 40",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706581,
+ "panel_name": "Passage 36-40",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709459",
+ "captured_at": "2026-12-08T10:21:13.606Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "In Western countries, electricity, gas, and water are not luxuries but (1) _____. Companies now realize that consumers want products that will not only work effectively, (2) ____also save money. For most North American households, lighting (3) _____ for 10 percent to 15 percent of the electricity bill. However, this amount can be reduced by replacing an ordinary 100-watt light bulb with an (4) _____ bulb. These bulbs use a quarter of the electricity of standard bulbs and last eight times longer. Therefore, consumers can save about US 7 t o U S 21 per bulb. In Europe, there is a labeling scheme for refrigerators, freezers, washing machines and dryers. The label tells the consumers (5) _____ , compared with other appliances in the same category. Ultimately, these innovations will save money (6) _____ conserve the Earth's resources."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nnecessities\nB.\nnecessary\nC.\nnecessarily\nD.\nnecessity",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. In Western countries, electricity, gas, and water are not luxuries but (1) necessities. Xét các đáp án: A. necessities (n) /nəˈsɛsɪtiz/: nhu yếu phẩm B. necessary (adj) /ˈnɛsəsəri/: cần thiết C. necessarily (adv) /ˌnɛsəˈsɛrəli/: nhất thiết D. necessity (n) /nəˈsɛsɪti/: sự cần thiết => Vị trí cần điền là một danh từ, mang nghĩa \"nhu yếu phẩm\" Tạm dịch: Ở các nước phương Tây, điện, gas, và nước không phải là thứ xa xỉ mà là nhu yếu phẩm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nand\nB.\nbut\nC.\nfor\nD.\nyet",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. Companiesnow realize that consumers want products that will not only work effectively, (2) but also savemoney. Giải thích: - Cấu trúc: not only...but also...: không chỉ...mà còn... Tạm dịch:  Các công ty giờ đây nhận ra rằng người tiêu dùng muốn sản phẩm không chỉ hoạt động hiệu quả, mà còn tiết kiệm tiền."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\naccounts\nB.\ntakes\nC.\napplies\nD.\nprepare",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. For most North American households, lighting (3) accounts for 10 percent to 15 percent of the electricity bill. Giải thích => Cụm từ: account for: chiếm  Tạm dịch: Đối với hầu hết các hộ gia đình ở Bắc Mỹ, chiếu sáng chiếm từ 10% đến 15% hóa đơn tiền điện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nenergy - saved\nB.\nenergetic save\nC.\nenergetic saved\nD.\nenergy-saving",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. However, this amount can be reduced by replacing an ordinary 100-watt light bulb with an (4) energy-saving bulb. Giải thích: - energy-saving (adj) /ˈɛnədʒi ˈseɪvɪŋ/: tiết kiệm năng lượng Tạm dịch: Tuy nhiên, số tiền này có thể được giảm bằng cách thay bóng đèn 100-watt thông thường bằng một bóng đèn tiết kiệm năng lượng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nhow long energy has a model used\nB.\nhow many energy the model is\nC.\nhow often was a model used\nD.\nhow much energy a model has",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. The label tells the consumers (5) how much energy a model has, compared with other appliances in the same category. Xét các đáp án: A. how long energy has a model used => sai vì không dùng \"how long\" trước danh từ, cấu trúc \"how long\" (bao lâu) cũng không phù hợp trong ngữ cảnh này  B. how many energy the model is => sai vì không dùng \"how many\" trước danh từ không đếm được (\"energy\") C. how often was a model used => sai vì cấu trúc \"how often\" (bao lâu một lần) không phù hợp với ngữ cảnh này  D. how much energy a model has: bao nhiêu năng lượng một mẫu sử dụng Tạm dịch: Nhãn này cho người tiêu dùng biết một mẫu thiết bị tiêu thụ bao nhiêu năng lượng so với các thiết bị khác cùng loại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nas long as\nB.\nas good as\nC.\nas well as\nD.\nas soon as",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. Ultimately, these innovations will save money (6) as well as conserve the Earth's resources. Xét các đáp án: A. as long as: miễn là B. as good as: tốt như C. as well as: cũng như D. as soon as: ngay khi => Câu này đang liệt kê hai lợi ích của các đổi mới: \"save money\" (tiết kiệm tiền) và \"conserve the Earth's resources\" (bảo tồn tài nguyên Trái đất). \"As well as\" mang nghĩa \"cũng như\" hoặc \"bên cạnh đó,\" dùng để nối hai ý tương đồng hoặc bổ sung. Tạm dịch: Cuối cùng, những đổi mới này sẽ tiết kiệm tiền cũng như bảo tồn tài nguyên của Trái đất. Dịch đoạn văn: In Western countries, electricity, gas, and water are not luxuries but (1) necessities. Companies now realize that consumers want products that will not only work effectively, (2) but also save money. For most North American households, lighting (3) accounts for 10 percent to 15 percent of the electricity bill. However, this amount can be reduced by replacing an ordinary 100-watt light bulb with an (4) energy-saving bulb. These bulbs use a quarter of the electricity of standard bulbs and last eight times longer. Therefore, consumers can save about US 7 t o U S 21 per bulb. In Europe, there is a labeling scheme for refrigerators, freezers, washing machines and dryers. The label tells the consumers (5) how much energy a model has, compared with other appliances in the same category. Ultimately, these innovations will save money (6) as well as conserve the Earth's resources. Ở các nước phương Tây, điện, gas, và nước không phải là thứ xa xỉ mà là nhu yếu phẩm. Các công ty giờ đây nhận ra rằng người tiêu dùng muốn sản phẩm không chỉ hoạt động hiệu quả, mà còn tiết kiệm tiền. Đối với hầu hết các hộ gia đình ở Bắc Mỹ, chiếu sáng chiếm từ 10% đến 15% hóa đơn tiền điện. Tuy nhiên, số tiền này có thể được giảm bằng cách thay bóng đèn 100-watt thông thường bằng một bóng đèn tiết kiệm năng lượng. Những bóng đèn này sử dụng một phần tư điện năng của bóng đèn tiêu chuẩn và kéo dài gấp tám lần. Do đó, người tiêu dùng có thể tiết kiệm khoảng 7 đến 21 đô la mỗi bóng đèn. Ở châu Âu, có một hệ thống dán nhãn cho tủ lạnh, máy giặt, và máy sấy. Nhãn này cho người tiêu dùng biết một mẫu thiết bị tiêu thụ bao nhiêu năng lượng so với các thiết bị khác cùng loại. Cuối cùng, những đổi mới này sẽ tiết kiệm tiền cũng như bảo tồn tài nguyên của Trái đất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 40"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/5c4f899a-ff4a-4514-a2e1-4c3ec68b3b34.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 62
+  }
+ ]
+}

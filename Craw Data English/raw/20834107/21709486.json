@@ -1,0 +1,216 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709486,
+ "lesson_name": "Passage 43",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706583,
+ "panel_name": "Passage 41-45",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709486",
+ "captured_at": "2026-12-08T10:21:55.607Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Bau Truc pottery (1) _____ are made from clay from the Quao River mixed with sand. Clay is collected from the river only once a year, each lasting for half a month. Clay is taken (2) _____ or less depending on the ability of each person. In the clay collecting season, local people try to take as much clay as they can to store, for use in the entire year. Currently, people (3) _____ houses in Bau Truc pottery village still make pottery items in the traditional way. They do not use the wheel, (4) _____ the craftsmen have to turn around the products. The potters shape their products by skillful hands and feet around a pole-round pillar, rather than on the wheel. From this step, silky clay block initially gradually forms a smooth rounded hollow block, then the formation of flower vases, or water pots. Bau Truc's craftsmen use wet cloths to make the product surface smooth. These items are decorated with seashells, snails or (5) _____ paintings featuring the daily life of Bau Truc's people."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nhousehold\nB.\nitems\nC.\nthings\nD.\ntools",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. Bau Truc pottery (1) items are made from clay from the Quao River mixed with sand. Xét các đáp án: A. household (adj/n) /ˈhaʊs.həʊld/: dùng trong gia đình; hộ gia đình B. items (n) /ˈaɪ.təmz/: vật phẩm, đồ vật C. things (n) /θɪŋz/: đồ vật, sự vật D. tools (n) /tuːlz/: dụng cụ => Câu nói về các sản phẩm gốm được làm từ đất sét, nên từ phù hợp nhất để chỉ các sản phẩm này là \"items\" (vật phẩm). Các đáp án còn lại không phù hợp về nghĩa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nmore\nB.\nmany\nC.\na few\nD.\na lot of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. Clay is taken (2) more or less depending on the ability of each person. Giải thích: - more or less: ít nhiều  Tạm dịch: Đất sét được lấy ít nhiều tùy theo khả năng của từng người."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nwhat\nB.\nwho\nC.\nwhich\nD.\nwhose",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. Currently, people (3) whose houses in Bau Truc pottery village still make pottery items in the traditional way. Giải thích: - Từ cần điền là đại từ quan hệ để chỉ sự sở hữu, vì mệnh đề muốn nói rằng những \"người mà ngôi nhà của họ\" liên quan đến hành động làm đồ gốm. - \"Whose\" phù hợp để diễn đạt sự sở hữu (ngôi nhà thuộc về những người đó). Tạm dịch: Hiện nay, những người dân sống trong các ngôi nhà ở làng gốm Bàu Trúc vẫn làm các sản phẩm gốm theo cách truyền thống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nbut\nB.\nalthough\nC.\nhowever\nD.\ntherefore",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Theydo not use the wheel, (4) but the craftsmen have to turn around the products. Xét các đáp án: A. but (conj): nhưng (chỉ sự đối lập)  B. although (conj): mặc dù (chỉ sự nhượng bộ) C. however (adv): tuy nhiên (diễn tả sự tương phản, đối lập giữa hai mệnh đề) D. therefore (adv): do đó (chỉ mối quan hệ nguyên nhân - kết quả) => Câu nói về sự đối lập giữa việc \"không sử dụng bàn xoay\" và \"nghệ nhân phải tự xoay sản phẩm bằng tay. \"But\" là liên từ chỉ sự đối lập, phù hợp nhất trong trường hợp này. Các đáp án còn lại không phù hợp ngữ cảnh.  Tạm dịch: Họ không dùng bàn xoay, nhưng các nghệ nhân phải xoay sản phẩm bằng tay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nhomemake\nB.\nhand-made\nC.\nhome-made\nD.\nhouse-made",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. These items aredecorated with seashells, snails or (5) hand-made paintings featuring the daily life of Bau Truc'speople. Xét các đáp án: A. homemake (adj): không có từ này  B. hand-made (adj): làm thủ công C. home-made (adj): làm tại nhà D. house-made (adj): dùng để mô tả món ăn hoặc sản phẩm được chế biến, sản xuất trực tiếp tại một nhà hàng, quán café, hoặc cơ sở thực phẩm, thay vì được mua từ nhà cung cấp bên ngoài  => Câu nói về các vật phẩm trang trí ở làng gốm Bàu Trúc. \"Hand-made paintings\" (tranh thủ công) là lựa chọn phù hợp nhất, nhấn mạnh yếu tố thủ công trong việc tạo ra các sản phẩm này. Tạm dịch: Những vật phẩm này được trang trí bằng vỏ sò, ốc hoặc những bức tranh thủ công miêu tả cuộc sống hàng ngày của người dân Bàu Trúc. Dịch đoạn văn: Bau Truc pottery (1) items are made from clay from the Quao River mixed with sand. Clay is collected from the river only once a year, each lasting for half a month. Clay is taken (2) more or less depending on the ability of each person. In the clay collecting season, local people try to take as much clay as they can to store, for use in the entire year. Currently, people (3) whose houses in Bau Truc pottery village still make pottery items in the traditional way. They do not use the wheel, (4) but the craftsmen have to turn around the products. The potters shape their products by skillful hands and feet around a pole-round pillar, rather than on the wheel. From this step, the silky clay block initially gradually forms a smooth rounded hollow block, then the formation of flower vases, or water pots.Bau Truc's craftsmen use wet cloths to make the product surface smooth. These items are decorated with seashells, snails or (5) hand-made paintings featuring the daily life of Bau Truc's people. Đồ gốm Bàu Trúc được làm từ đất sét ở sông Quao pha với cát. Đất sét chỉ được lấy từ sông mỗi năm một lần, mỗi đợt kéo dài nửa tháng. Lượng đất sét được lấy ít hay nhiều tùy thuộc vào khả năng của từng người. Vào mùa lấy đất sét, người dân địa phương cố gắng lấy càng nhiều càng tốt để dự trữ và sử dụng trong suốt cả năm. Hiện nay, những người mà ngôi nhà của họ ở làng gốm Bàu Trúc vẫn làm các sản phẩm gốm theo cách truyền thống. Họ không sử dụng bàn xoay, nhưng các nghệ nhân phải tự xoay sản phẩm bằng tay. Thợ gốm tạo hình sản phẩm bằng đôi tay và chân khéo léo quanh một cột trụ, thay vì dùng bàn xoay. Từ bước này, khối đất sét mịn ban đầu dần dần trở thành một khối rỗng tròn mịn, sau đó được định hình thành bình hoa hoặc bình đựng nước. Những vật phẩm này được trang trí bằng vỏ sò, ốc hoặc những bức tranh thủ công miêu tả cuộc sống hàng ngày của người dân Bàu Trúc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 43"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/5c721729-a21b-4941-a6f8-a0073e083178.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 53
+  }
+ ]
+}

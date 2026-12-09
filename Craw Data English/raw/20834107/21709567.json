@@ -1,0 +1,222 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709567,
+ "lesson_name": "Passage 62",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706589,
+ "panel_name": "Passage 56-62",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709567",
+ "captured_at": "2026-12-08T10:26:22.756Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Dirty, dangerous, and dull. These are three words you do not want to (1) _____ your job. While many jobs are a little dirty, dangerous, or dull, some are (2) _____ much that it is better not to have humans performing them at all. Would you want to be the first person to go into a building with a fire? What if a robot could assess and fix the situation? This is already happening all around the world. Japan leads the way, followed (3) _____ Singapore, South Korea, and Germany. The most common type of robotic device is a mechanical arm. This is often used in manufacturing. These arms move in many directions, and perform precise and repetitive tasks with ease. A robot named Demeter is an agricultural harvester that can move around a field of crops, planting every kind of trees and (4) _____ by using GPS, controllers, and sensors. Robots will play a more important role in the future. Surely they will continue to explore the ocean and analyze the surface of distant planets. But what else? Will more robots drive our cars for us? Is there some laundry for them to (5) _____? Perhaps. When someone invents that window-cleaning robot, they will be rewarded by a grateful population."
+  },
+  {
+   "t": "Adapted from Skillful Reading and Writing"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nreveal\nB.\nobserve\nC.\ndescribe\nD.\nobtain",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. Dirty, dangerous, and dull. These are three words you do not want to (1) describe your job. Xét các đáp án: A. reveal /rɪˈviːl/ (v): tiết lộ, bộc lộ B. observe /əbˈzɜːv/ (v): quan sát C. describe /dɪˈskraɪb/ (v): miêu tả D. obtain /əbˈteɪn/ (v): đạt được => Câu đang nói về ba đặc điểm không mong muốn trong công việc, và từ \"describe\" tự nhiên để ám chỉ việc sử dụng những từ đó để miêu tả công việc. Tạm dịch: Bẩn, nguy hiểm và tẻ nhạt. Đây là ba từ bạn không muốn dùng để miêu tả công việc của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nso\nB.\ntoo\nC.\nsuch\nD.\nenough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. While many jobs are a little dirty, dangerous, or dull, some are (2) so much that it is better not to have humans performing them at all. A. so much: nhiều lắm, rất nhiều (dùng để nhấn mạnh mức độ cao hoặc số lượng lớn, thường dẫn đến một kết quả cụ thể) B. too much: nhiều quá (diễn tả sự vượt quá mức chịu đựng hoặc giới hạn, mang nghĩa tiêu cực) C. không có cụm \"such much\" D. không có cụm \"enough much\" => Trong ngữ cảnh này, một số công việc \"bẩn, nguy hiểm, hoặc tẻ nhạt đến mức tốt hơn là không để con người thực hiện.\" \"So much that\" là cấu trúc phù hợp để diễn tả mức độ cao của tính chất và kết quả dẫn đến. Tạm dịch: Mặc dù nhiều công việc hơi bẩn, nguy hiểm hoặc tẻ nhạt, một số công việc thì rất nhiều đến nỗi tốt hơn là không để con người thực hiện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nby\nB.\nwith\nC.\nnext\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. Japan leads the way, followed (3) by Singapore, South Korea, and Germany. Giải thích: - followed by: theo sau bởi  => Câu này muốn nói rằng sau Nhật Bản, Singapore, Hàn Quốc và Đức là những quốc gia tiếp bước trong lĩnh vực phát triển robot. Tạm dịch: Nhật Bản dẫn đầu, theo sau là Singapore, Hàn Quốc và Đức."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nharvester\nB.\nharvesting\nC.\nharvested\nD.\nharvest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. A robot named Demeter is an agricultural harvester that can move around a field of crops, planting every kind of trees and (4) harvesting by using GPS, controllers, and sensors. Giải thích: - Xét cấu trúc ngữ pháp của câu:  + Chủ ngữ (subject): \"A robot named Demeter\" + Động từ chính (main verb): \"is\" + Bổ ngữ (complement): \"an agricultural harvester\" + Mệnh đề quan hệ (relative clause): \"that can move around a field of crops\" => bổ nghĩa cho \"harvester\" + Đồng vị ngữ (appositive): \"planting every kind of trees and harvesting by using GPS, controllers, and sensors\" => bổ sung thông tin về cách hoạt động của \"harvester\" => Theo cấu trúc song song trong tiếng anh, liên từ \"and\" trong câu này nối hai động từ dạng V-ing (diễn tả các hành động mà robot thực hiện): \"planting\" và \"harvesting\" Tạm dịch: Một robot tên là Demeter là một máy gặt nông nghiệp có thể di chuyển trên cánh đồng, trồng các loại cây và thu hoạch bằng cách sử dụng GPS, bộ điều khiển và cảm biến."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nmake\nB.\nclean\nC.\npractise\nD.\ndo",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. Will they (5) do our laundry? Giải thích: - do the/one's laundry: giặt đồ  Tạm dịch: Chúng có giặt đồ giúp chúng ta không? Dịch đoạn văn: Dirty, dangerous, and dull. These are three words you do not want to (1) describe your job. While many jobs are a little dirty, dangerous, or dull, some are (2) so much that it is better not to have humans performing them at all. Would you want to be the first person to go into a building with a fire? What if a robot could assess and fix the situation? This is already happening all around the world. Japan leads the way, followed (3) by Singapore, South Korea, and Germany. The most common type of robotic device is a mechanical arm. This is often used in manufacturing. These arms move in many directions, and perform precise and repetitive tasks with ease. A robot named Demeter is an agricultural harvester that can move around a field of crops, planting every kind of trees and (4) harvesting by using GPS, controllers, and sensors. Robots will play a more important role in the future. Surely they will continue to explore the ocean and analyze the surface of distant planets. But what else? Will more robots drive our cars for us? Will they (5) do our laundry? Perhaps. When someone invents that window-cleaning robot, they will be rewarded by a grateful population. Bẩn, nguy hiểm và tẻ nhạt. Đây là ba từ bạn không muốn dùng để miêu tả công việc của mình. Mặc dù nhiều công việc hơi bẩn, nguy hiểm hoặc tẻ nhạt, một số công việc thì rất nhiều đến nỗi tốt hơn là không để con người thực hiện. Bạn có muốn trở thành người đầu tiên bước vào một tòa nhà đang cháy không? Thế nếu một robot có thể đánh giá và khắc phục tình huống thì sao? Điều này đã và đang diễn ra trên toàn thế giới. Nhật Bản dẫn đầu, theo sau là Singapore, Hàn Quốc và Đức. Loại thiết bị robot phổ biến nhất là cánh tay cơ học. Chúng thường được sử dụng trong sản xuất. Những cánh tay này có thể di chuyển theo nhiều hướng và thực hiện các nhiệm vụ chính xác, lặp đi lặp lại một cách dễ dàng. Một robot tên là Demeter là một máy gặt nông nghiệp có thể di chuyển trên cánh đồng, trồng các loại cây và thu hoạch bằng cách sử dụng GPS, bộ điều khiển và cảm biến. Robot sẽ đóng vai trò quan trọng hơn trong tương lai. Chúng chắc chắn sẽ tiếp tục khám phá đại dương và phân tích bề mặt các hành tinh xa xôi. Nhưng còn gì nữa? Liệu nhiều robot sẽ lái xe giúp chúng ta không? Chúng có giặt đồ giúp chúng ta không? Có lẽ. Khi ai đó phát minh ra robot lau cửa sổ, họ sẽ nhận được sự biết ơn từ toàn dân."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 62"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/7009f334-fb83-4e87-a6e3-7a88bf66da6f.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 54
+  }
+ ]
+}

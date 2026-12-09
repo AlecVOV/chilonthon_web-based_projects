@@ -1,0 +1,265 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705605,
+ "lesson_name": "Exercise 7",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340198,
+ "panel_name": "Exercise 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705605",
+ "captured_at": "2026-12-08T08:40:36.165Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Meg, I’m so busy until late in the afternoon and so is your mom. This note is just to (1) _____ you of what needs to be done today. I’m glad if you can (2) _____ us a hand. 1. Wash the car 2. Pick (3) _____ my clothes at the laundry shop 3. Return the video we watched last night 4. Make a pizza for dinner and check Stewie’s homework (4) _______. Thanks so much, Peter Griffin"
+  },
+  {
+   "t": "Ta có bài văn hoàn chỉnh: Meg, I’m so busy until late in the afternoon and so is your mom. This note is just to remind you of what needs to be done today. I’m glad if you can give us a hand. 1. Wash the car 2. Pick up my clothes at the laundry shop 3. Return the video we watched last night 4. Make a pizza for dinner and check Stewie’s homework carefully. Thanks so much, Peter Griffin => Tạm dịch: Ba rất bận đến chiều muộn, và mẹ con cũng vậy. Ghi chú này chỉ để nhắc con những công việc cần làm hôm nay. Ba sẽ rất cảm ơn nếu con có thể giúp đỡ ba mẹ. 1. Rửa xe 2. Lấy quần áo của ba ở tiệm giặt dồ 3. Trả lại video mà chúng ta đã xem tối qua 4. Làm pizza cho bữa tối và kiểm tra bài tập của Stewie thật kỹ. Cảm ơn con rất nhiều, Peter Griffin"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nremember\nB.\nreduce\nC.\nregret\nD.\nremind",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. remember /rɪˈmɛmbə/ (v): nhớ"
+  },
+  {
+   "t": "B. reduce /rɪˈdjuːs/ (v): giảm bớt"
+  },
+  {
+   "t": "C. regret /rɪˈɡrɛt/ (v): hối tiếc"
+  },
+  {
+   "t": "D. remind /rɪˈmaɪnd/ (v): nhắc nhở"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "This note is just to remind you of what needs to be done today."
+  },
+  {
+   "t": "(Mẩu ghi chú này chỉ để nhắc con về những việc cần làm hôm nay.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ntake\nB.\ngive\nC.\nmake\nD.\ndo",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "Give sb a hand: giúp đỡ ai đó"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "I’m glad if you can give us a hand."
+  },
+  {
+   "t": "(Ba rất vui nếu con có thể giúp đỡ ba mẹ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\noff\nB.\non\nC.\nup\nD.\nin",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "- pick off: bắn, tiêu diệt"
+  },
+  {
+   "t": "- pick on: chỉ trích, bắt nạt"
+  },
+  {
+   "t": "- pick up: lấy, nhặt lên"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Pick up my clothes at the laundry shop."
+  },
+  {
+   "t": "(Lấy quần áo của ba ở tiệm giặt đồ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\ncareful\nB.\ncarefully\nC.\ncareless\nD.\ncarelessly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. careful /ˈkeə.fəl/ (adj): cẩn thận"
+  },
+  {
+   "t": "B. carefully /ˈkeə.fəl.i/ (adv): một cách cẩn thận"
+  },
+  {
+   "t": "C. careless /ˈkeə.ləs/ (adj): bất cẩn"
+  },
+  {
+   "t": "D. carelessly /ˈkeə.ləs.li/ (adv): một cách bất cẩn"
+  },
+  {
+   "t": "=> Vị trí cần điền là một trạng từ để bổ sung ý nghĩa cho động từ \"check\""
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Make a pizza for dinner and check Stewie’s homework carefully."
+  },
+  {
+   "t": "(Làm một chiếc bánh pizza cho bữa tối và kiểm tra bài tập về nhà của Stewie một cách cẩn thận.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 7"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

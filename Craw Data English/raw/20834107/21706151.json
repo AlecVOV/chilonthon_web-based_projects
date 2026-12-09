@@ -1,0 +1,212 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706151,
+ "lesson_name": "Exercise 42: Film club",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706146,
+ "panel_name": "Exersice 41-45",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706151",
+ "captured_at": "2026-12-08T09:14:30.244Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Film club"
+  },
+  {
+   "t": "Are you (1) _____ films? We are! We meet at Lauren’s house every Thursday at four o’clock to watch and talk about our favorite DVDs. Every month, we meet to decide the next four films and also vote (2) _____ the best film we saw the month before. We usually bring the DVDs, but sometimes we (3) _____ them. Call Lauren White on 0983 - 833 – 342"
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Are you into films? We are! We meet at Lauren’s house every Thursday at four o’clock to watch and talk about our favorite DVDs. Every month, we meet to decide the next four films and also vote for the best film we saw the month before. We usually bring the DVDs, but sometimes we hire them. Call Lauren White on 0983 - 833 – 342 => Tạm dịch: Bạn có thích phim không? Chúng tôi thì có! Chúng tôi gặp nhau tại nhà Lauren vào mỗi thứ Năm lúc 4 giờ chiều để xem và trò chuyện về những bộ DVD yêu thích. Mỗi tháng, chúng tôi gặp nhau để quyết định bốn bộ phim tiếp theo và cũng bỏ phiếu về bộ phim hay nhất mà chúng tôi đã xem trong tháng trước. Chúng tôi thường mang theo DVD, nhưng đôi khi cũng thuê chúng. Hãy gọi Lauren White qua số: 0983 - 833 - 342."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nlike\nB.\ninterested\nC.\ninto\nD.\nkeen",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. like /laɪk/ (v) thích (=> cấu trúc: like + N/V-ing)"
+  },
+  {
+   "t": "B. interested /ˈɪn.tər.es.tɪd/ (adj) quan tâm, hứng thú (=> cấu trúc: \"be interested in + N/V-ing\")"
+  },
+  {
+   "t": "C. into /ˈɪntuː/: thích (=> cấu trúc: \"be into + N/V-ing\")"
+  },
+  {
+   "t": "D. keen /kiːn/ (adj) đam mê, nhiệt tình (=> cấu trúc: \"be keen on + N/V-ing\")"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Are you into films?"
+  },
+  {
+   "t": "(Bạn có thích phim không?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nby\nB.\nfor\nC.\nto\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- vote for sb/sth: ủng hộ, bỏ phiếu cho ai/cái gì"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Every month, we meet to decide the next four films and also vote for the best film we saw the month before."
+  },
+  {
+   "t": "(Mỗi tháng, chúng tôi gặp nhau để quyết định bốn bộ phim tiếp theo và cũng bỏ phiếu về bộ phim hay nhất mà chúng tôi đã xem trong tháng trước.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nrent\nB.\nhire\nC.\nlease\nD.\nowe",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. rent /rent/ (v): thuê, mướn (thường dùng cho nhà hoặc tài sản lâu dài)"
+  },
+  {
+   "t": "B. hire /haɪər/ (v): thuê (dùng cho người lao động, dịch vụ hoặc vật dụng trong thời gian ngắn)"
+  },
+  {
+   "t": "C. lease /liːs/ (v): cho thuê (dài hạn, mang tính pháp lý như tài sản hoặc nhà đất)"
+  },
+  {
+   "t": "D. owe /əʊ/ (v): nợ (thường dùng khi mắc nợ tiền)"
+  },
+  {
+   "t": "=> Chọn B vì thuê trong thời gian ngắn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We usually bring the DVDs, but sometimes we hire them."
+  },
+  {
+   "t": "(Chúng tôi thường mang theo DVD, nhưng đôi khi chúng tôi thuê chúng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 42: Film club"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

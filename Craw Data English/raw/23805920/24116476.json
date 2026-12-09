@@ -1,0 +1,574 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116476,
+ "lesson_name": "[TOPIC 7-NWOTW] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114415,
+ "group_name": "TOPIC 7: NATURAl WONDERS OF THE WORLD",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116476",
+ "captured_at": "2026-12-08T11:39:23.693Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Rearrange the words to make complete sentences."
+  },
+  {
+   "t": "1. majestic / attracts / This / thousands / of / landscape / tourists / annually. → ____________________________________________________________________"
+  },
+  {
+   "t": "This majestic landscape attracts thousands of tourists annually"
+  },
+  {
+   "t": "Đáp án This majestic landscape attracts thousands of tourists annually"
+  },
+  {
+   "t": "ID [1184214]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- This majestic landscape (Chủ ngữ)"
+  },
+  {
+   "t": "- attracts (Động từ)"
+  },
+  {
+   "t": "- thousands of tourists (Tân ngữ)"
+  },
+  {
+   "t": "- annually (Trạng từ)."
+  },
+  {
+   "t": "→ This majestic landscape attracts thousands of tourists annually."
+  },
+  {
+   "t": "Tạm dịch: Phong cảnh hùng vĩ này thu hút hàng ngàn khách du lịch hàng năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. are / Many / at risk / species / of / extinction / rare / now. → ____________________________________________________________________"
+  },
+  {
+   "t": "Many rare species are at risk of extinction now"
+  },
+  {
+   "t": "Đáp án Many rare species are at risk of extinction now"
+  },
+  {
+   "t": "ID [1184215]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- Many rare species (Chủ ngữ)"
+  },
+  {
+   "t": "- are (Động từ)"
+  },
+  {
+   "t": "- Cụm từ cố định: at risk of extinction"
+  },
+  {
+   "t": "- now (Trạng từ chỉ thời gian)."
+  },
+  {
+   "t": "→ Many rare species are at risk of extinction now."
+  },
+  {
+   "t": "Tạm dịch: Nhiều loài quý hiếm hiện đang có nguy cơ tuyệt chủng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The / government / measures / has / taken / to / protect / ecosystem. / the → ____________________________________________________________________"
+  },
+  {
+   "t": "The government has taken measures to protect the ecosystem"
+  },
+  {
+   "t": "Đáp án The government has taken measures to protect the ecosystem"
+  },
+  {
+   "t": "ID [1184216]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- The government (Chủ ngữ)"
+  },
+  {
+   "t": "- has taken (Động từ)"
+  },
+  {
+   "t": "- Cụm từ cố định: take measures"
+  },
+  {
+   "t": "- to protect the ecosystem (hành động cụ thể)"
+  },
+  {
+   "t": "→ The government has taken measures to protect the ecosystem."
+  },
+  {
+   "t": "Tạm dịch: Chính phủ đã thực hiện các biện pháp để bảo vệ hệ sinh thái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. flows / valley. / The / river / through / beautiful / a → ____________________________________________________________________"
+  },
+  {
+   "t": "The river flows through a beautiful valley"
+  },
+  {
+   "t": "Đáp án The river flows through a beautiful valley"
+  },
+  {
+   "t": "ID [1184217]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- The river (Chủ ngữ)"
+  },
+  {
+   "t": "- flows (Động từ)"
+  },
+  {
+   "t": "- through a beautiful valley (Trạng ngữ chỉ nơi chốn)."
+  },
+  {
+   "t": "→ The river flows through a beautiful valley."
+  },
+  {
+   "t": "Tạm dịch: Con sông chảy qua một thung lũng xinh đẹp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Visitors / without / enter / are / not / the / cave / allowed / permission. / to → ____________________________________________________________________"
+  },
+  {
+   "t": "Visitors are not allowed to enter the cave without permission"
+  },
+  {
+   "t": "Đáp án Visitors are not allowed to enter the cave without permission"
+  },
+  {
+   "t": "ID [1184218]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- Visitors (Chủ ngữ)"
+  },
+  {
+   "t": "- are not allowed to enter the cave (Vị ngữ)"
+  },
+  {
+   "t": "- without permission"
+  },
+  {
+   "t": "→ Visitors are not allowed to enter the cave without permission."
+  },
+  {
+   "t": "Tạm dịch: Khách tham quan không được phép vào trong hang động nếu không có sự cho phép."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. Many tourists / every year. / visit / to enjoy / the beautiful caves / Phong Nha-Ke Bang National Park → ____________________________________________________________________"
+  },
+  {
+   "t": "Many tourists visit Phong Nha-Ke Bang National Park to enjoy the beautiful caves every year"
+  },
+  {
+   "t": "Đáp án Many tourists visit Phong Nha-Ke Bang National Park to enjoy the beautiful caves every year"
+  },
+  {
+   "t": "ID [1184219]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- Many tourists (Chủ ngữ)"
+  },
+  {
+   "t": "- visit Phong Nha-Ke Bang National Park (Động từ + Địa danh)"
+  },
+  {
+   "t": "- to enjoy the beautiful caves (Cụm chỉ mục đích)"
+  },
+  {
+   "t": "- every year (Trạng từ chỉ thời gian)"
+  },
+  {
+   "t": "→ Many tourists visit Phong Nha-Ke Bang National Park to enjoy the beautiful caves every year."
+  },
+  {
+   "t": "Tạm dịch: Nhiều du khách đến thăm Vườn quốc gia Phong Nha - Kẻ Bàng để thưởng ngoạn những hang động tuyệt đẹp mỗi năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. known for / its / breathtaking / Ha Giang / is / landscape. → ____________________________________________________________________"
+  },
+  {
+   "t": "Ha Giang is known for its breathtaking landscape"
+  },
+  {
+   "t": "Đáp án Ha Giang is known for its breathtaking landscape"
+  },
+  {
+   "t": "ID [1184220]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- Ha Giang (Chủ ngữ)"
+  },
+  {
+   "t": "- is (Động từ to be)"
+  },
+  {
+   "t": "- Cụm từ cố định: known for (nổi tiếng về cái gì)"
+  },
+  {
+   "t": "- its breathtaking landscape"
+  },
+  {
+   "t": "→ Ha Giang is known for its breathtaking landscape."
+  },
+  {
+   "t": "Tạm dịch: Hà Giang nổi tiếng với phong cảnh đẹp đến ngỡ ngàng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. one / largest / in / Son Doong Cave / the / caves / is / of / Southeast Asia. → ____________________________________________________________________"
+  },
+  {
+   "t": "Son Doong Cave is one of the largest caves in Southeast Asia"
+  },
+  {
+   "t": "Đáp án Son Doong Cave is one of the largest caves in Southeast Asia"
+  },
+  {
+   "t": "ID [1184221]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- Son Doong Cave (Chủ ngữ)"
+  },
+  {
+   "t": "- is one of the largest caves (Cấu trúc so sánh nhất)"
+  },
+  {
+   "t": "- in Southeast Asia"
+  },
+  {
+   "t": "→ Son Doong Cave is one of the largest caves in Southeast Asia."
+  },
+  {
+   "t": "Tạm dịch: Hang Sơn Đoòng là một trong những hang động lớn nhất ở Đông Nam Á."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. overwhelmed / terraced fields / in / Everyone / by / was / of / the / Mu Cang Chai. / the beauty → ____________________________________________________________________"
+  },
+  {
+   "t": "Everyone was overwhelmed by the beauty of the terraced fields in Mu Cang Chai"
+  },
+  {
+   "t": "Đáp án Everyone was overwhelmed by the beauty of the terraced fields in Mu Cang Chai"
+  },
+  {
+   "t": "ID [1184222]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- Everyone (Chủ ngữ)"
+  },
+  {
+   "t": "- was overwhelmed by"
+  },
+  {
+   "t": "- the beauty of the terraced fields"
+  },
+  {
+   "t": "- in Mu Cang Chai"
+  },
+  {
+   "t": "→ Everyone was overwhelmed by the beauty of the terraced fields in Mu Cang Chai."
+  },
+  {
+   "t": "Tạm dịch: Mọi người đều bị choáng ngợp trước vẻ đẹp của những thửa ruộng bậc thang ở Mù Cang Chải."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Local people / join / to / should / the environment / protect / hands / natural wonders / of / . → ____________________________________________________________________"
+  },
+  {
+   "t": "Local people should join hands to protect the environment of natural wonders"
+  },
+  {
+   "t": "Đáp án Local people should join hands to protect the environment of natural wonders"
+  },
+  {
+   "t": "ID [1184223]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xác định thành phần:"
+  },
+  {
+   "t": "- Local people (Chủ ngữ)"
+  },
+  {
+   "t": "- should (Động từ khuyết thiếu)"
+  },
+  {
+   "t": "- Cụm từ cố định: join hands (chung tay)"
+  },
+  {
+   "t": "- to protect"
+  },
+  {
+   "t": "- the environment of natural wonders"
+  },
+  {
+   "t": "→ Local people should join hands to protect the environment of natural wonders."
+  },
+  {
+   "t": "Tạm dịch: Người dân địa phương nên chung tay bảo vệ môi trường của các kỳ quan thiên nhiên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 7-NWOTW] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 This majes...",
+   "r": "button"
+  },
+  {
+   "t": "2 Many rare ...",
+   "r": "button"
+  },
+  {
+   "t": "3 The govern...",
+   "r": "button"
+  },
+  {
+   "t": "4 The river ...",
+   "r": "button"
+  },
+  {
+   "t": "5 Visitors a...",
+   "r": "button"
+  },
+  {
+   "t": "6 Many touri...",
+   "r": "button"
+  },
+  {
+   "t": "7 Ha Giang i...",
+   "r": "button"
+  },
+  {
+   "t": "8 Son Doong ...",
+   "r": "button"
+  },
+  {
+   "t": "9 Everyone w...",
+   "r": "button"
+  },
+  {
+   "t": "10 Local peop...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,1646 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116946,
+ "lesson_name": "[TOPIC 13-CTCĐTH] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114542,
+ "group_name": "TOPIC 13: CỤM TỪ CỐ ĐỊNH TỔNG HỢP",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116946",
+ "captured_at": "2026-12-08T12:15:09.428Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 30,
+ "keyCount": 30,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Circle the best correct answer (A, B, C or D) for each of following questions."
+  },
+  {
+   "t": "1. There has been ______ interest in learning English among students recently."
+  },
+  {
+   "t": "A.\nmore and more\nB.\nless and less\nC.\na set of\nD.\na number of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184519]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm từ chỉ số lượng / mức độ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. more and more: ngày càng nhiều"
+  },
+  {
+   "t": "B. less and less: ngày càng ít"
+  },
+  {
+   "t": "C. a set of: một bộ"
+  },
+  {
+   "t": "D. a number of: một số (+ danh từ số nhiều)"
+  },
+  {
+   "t": "Tạm dịch: Trong thời gian gần đây, mối quan tâm của học sinh đối với việc học tiếng Anh ngày càng gia tăng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. She completed the project ______, so she had extra time to relax."
+  },
+  {
+   "t": "A.\nin time\nB.\nahead of time\nC.\non time\nD.\nat last",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184520]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm từ chỉ thời gian"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. in time: kịp lúc"
+  },
+  {
+   "t": "B. ahead of time: trước thời hạn"
+  },
+  {
+   "t": "C. on time: đúng giờ"
+  },
+  {
+   "t": "D. at last: cuối cùng"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã hoàn thành dự án trước thời hạn, vì vậy cô ấy có thêm thời gian để nghỉ ngơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. ______, I didn’t like the course, but now I find it useful."
+  },
+  {
+   "t": "A.\nAt last\nB.\nAt first\nC.\nIn time\nD.\nIn advance",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184521]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm từ chỉ thời gian"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. At last: Cuối cùng"
+  },
+  {
+   "t": "B. At first: Lúc đầu"
+  },
+  {
+   "t": "C. In time: Kịp lúc"
+  },
+  {
+   "t": "D. In advance: Trước"
+  },
+  {
+   "t": "Tạm dịch: Lúc đầu, tôi không thích khóa học này, nhưng bây giờ tôi thấy nó rất hữu ích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. She always ______ during class, so she understands the lesson well."
+  },
+  {
+   "t": "A.\nmakes a mistake\nB.\npays attention\nC.\nbreaks the rules\nD.\ntakes a break",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184522]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm động từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. makes a mistake: mắc lỗi"
+  },
+  {
+   "t": "B. pays attention: chú ý (lắng nghe/theo dõi)"
+  },
+  {
+   "t": "C. breaks the rules: phạm quy / phá luật"
+  },
+  {
+   "t": "D. takes a break: nghỉ ngơi"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy luôn chú ý trong giờ học, vì vậy cô ấy hiểu bài rất tốt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. He didn’t listen to advice and finally ______."
+  },
+  {
+   "t": "A.\ngot into trouble\nB.\nmade progress\nC.\ntook a break\nD.\nset an example",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184523]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm động từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. got into trouble: vướng vào rắc rối"
+  },
+  {
+   "t": "B. made progress: tiến bộ"
+  },
+  {
+   "t": "C. took a break: nghỉ ngơi"
+  },
+  {
+   "t": "D. set an example: làm gương"
+  },
+  {
+   "t": "Tạm dịch: Anh ấy đã không nghe lời khuyên và cuối cùng đã vướng vào rắc rối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. It is important to ______ before making a final decision."
+  },
+  {
+   "t": "A.\ntake action\nB.\nmake an effort\nC.\nmake a plan\nD.\ngive advice",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184524]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm động từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. take action: hành động"
+  },
+  {
+   "t": "B. make an effort: nỗ lực"
+  },
+  {
+   "t": "C. make a plan: lập kế hoạch"
+  },
+  {
+   "t": "D. give advice: đưa ra lời khuyên"
+  },
+  {
+   "t": "Tạm dịch: Điều quan trọng là phải lập kế hoạch trước khi đưa ra quyết định cuối cùng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. She is ______ organizing the school event this year."
+  },
+  {
+   "t": "A.\nin advance\nB.\nout of order\nC.\non display\nD.\nin charge of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184525]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm giới từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. in advance: trước"
+  },
+  {
+   "t": "B. out of order: hỏng / không hoạt động"
+  },
+  {
+   "t": "C. on display: đang trưng bày"
+  },
+  {
+   "t": "D. in charge of: phụ trách"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy chịu trách nhiệm phụ trách tổ chức sự kiện của trường trong năm nay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Learning English is ______ if you practice regularly."
+  },
+  {
+   "t": "A.\na piece of cake\nB.\nunder the weather\nC.\nout of hand\nD.\non fire",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184526]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. a piece of cake: rất dễ"
+  },
+  {
+   "t": "B. under the weather: không khỏe / bị ốm"
+  },
+  {
+   "t": "C. out of hand: ngoài tầm kiểm soát"
+  },
+  {
+   "t": "D. on fire: đang cháy"
+  },
+  {
+   "t": "Tạm dịch: Học tiếng Anh rất dễ nếu bạn luyện tập thường xuyên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. They don’t ______ on this issue, so they keep arguing."
+  },
+  {
+   "t": "A.\nbreak the rules\nB.\nsee eye to eye\nC.\ntake action\nD.\ngo for a walk",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184527]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. break the rules: phá luật"
+  },
+  {
+   "t": "B. see eye to eye: đồng ý / có cùng quan điểm"
+  },
+  {
+   "t": "C. take action: hành động"
+  },
+  {
+   "t": "D. go for a walk: đi dạo"
+  },
+  {
+   "t": "Tạm dịch: Họ không đồng ý với nhau về vấn đề này, vì vậy họ cứ cãi nhau liên tục."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Life is full of ______, so we must stay positive."
+  },
+  {
+   "t": "A.\nflying colors\nB.\nmidnight oil\nC.\ncouch potato\nD.\nups and downs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184528]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. flying colors: kết quả xuất sắc"
+  },
+  {
+   "t": "B. midnight oil: (burn the midnight oil) thức khuya học/làm việc"
+  },
+  {
+   "t": "C. couch potato: người ì ạch, nằm một chỗ"
+  },
+  {
+   "t": "D. ups and downs: thăng trầm"
+  },
+  {
+   "t": "Tạm dịch: Cuộc sống có nhiều thăng trầm, vì vậy chúng ta phải luôn tích cực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. She finished her homework ______ and submitted it right before the deadline."
+  },
+  {
+   "t": "A.\nahead of time\nB.\nat last\nC.\nin time\nD.\nall along",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184529]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm từ chỉ thời gian"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. ahead of time: trước thời hạn"
+  },
+  {
+   "t": "B. at last: cuối cùng"
+  },
+  {
+   "t": "C. in time: kịp lúc"
+  },
+  {
+   "t": "D. all along: suốt từ đầu"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã hoàn thành bài tập về nhà kịp lúc và nộp nó ngay trước hạn chót."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. ______, the project was successful despite some difficulties."
+  },
+  {
+   "t": "A.\nHowever\nB.\nOn the other hand\nC.\nFor example\nD.\nAll in all",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184530]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về từ liên kết"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. However: Tuy nhiên"
+  },
+  {
+   "t": "B. On the other hand: Mặt khác"
+  },
+  {
+   "t": "C. For example: Ví dụ"
+  },
+  {
+   "t": "D. All in all: Nhìn chung"
+  },
+  {
+   "t": "Tạm dịch: Nhìn chung, dự án đã thành công dù gặp một số khó khăn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. The teacher told us to ______ and try harder next time."
+  },
+  {
+   "t": "A.\nmake progress\nB.\nmake an effort\nC.\ntake advice\nD.\ngive an opinion",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184531]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm động từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. make progress: tiến bộ"
+  },
+  {
+   "t": "B. make an effort: nỗ lực / cố gắng"
+  },
+  {
+   "t": "C. take advice: nhận lời khuyên"
+  },
+  {
+   "t": "D. give an opinion: đưa ra ý kiến"
+  },
+  {
+   "t": "Tạm dịch: Giáo viên bảo chúng tôi hãy nỗ lực và cố gắng hơn vào lần sau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. He felt tired and ______, so he decided to stay home."
+  },
+  {
+   "t": "A.\nunder the weather\nB.\non fire\nC.\non display\nD.\nat ease",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184532]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. under the weather: không khỏe / mệt mỏi"
+  },
+  {
+   "t": "B. on fire: đang cháy"
+  },
+  {
+   "t": "C. on display: đang trưng bày"
+  },
+  {
+   "t": "D. at ease: thoải mái"
+  },
+  {
+   "t": "Tạm dịch: Anh ấy cảm thấy mệt mỏi và không khỏe, vì vậy anh ấy quyết định ở nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. The teacher was pleased to see that her students were ______ good progress."
+  },
+  {
+   "t": "A.\nmaking\nB.\ndoing\nC.\ntaking\nD.\ngetting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184533]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về kết hợp từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. making: kết hợp với progress thành cụm make progress (tiến bộ)"
+  },
+  {
+   "t": "B. doing: làm (không đi với progress)"
+  },
+  {
+   "t": "C. taking: lấy (không đi với progress)"
+  },
+  {
+   "t": "D. getting: có được (không đúng collocations)"
+  },
+  {
+   "t": "Tạm dịch: Giáo viên rất vui khi thấy các học sinh của mình đang có nhiều tiến bộ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. Although they come from different countries, they have many things ______common."
+  },
+  {
+   "t": "A.\nat\nB.\non\nC.\nin\nD.\nby",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184534]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm giới từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. at: ở"
+  },
+  {
+   "t": "B. on: trên"
+  },
+  {
+   "t": "C. in: kết hợp trong cụm in common (có điểm chung)"
+  },
+  {
+   "t": "D. by: bởi"
+  },
+  {
+   "t": "Tạm dịch: Mặc dù đến từ các quốc gia khác nhau, họ có nhiều điểm chung."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. After hearing the good news, he was ______."
+  },
+  {
+   "t": "A.\nonce in a blue moon\nB.\nhitting the books\nC.\nout of hand\nD.\non cloud nine",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184535]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. once in a blue moon: hiếm khi"
+  },
+  {
+   "t": "B. hitting the books: học chăm / học bài"
+  },
+  {
+   "t": "C. out of hand: ngoài tầm kiểm soát"
+  },
+  {
+   "t": "D. on cloud nine: cực kỳ vui / hạnh phúc"
+  },
+  {
+   "t": "Tạm dịch: Sau khi nghe tin tốt, anh ấy đã cực kỳ vui sướng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. The situation is now ______ after the manager solved the problem."
+  },
+  {
+   "t": "A.\nunder pressure\nB.\nout of hand\nC.\nunder control\nD.\nat risk",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184536]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm giới từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. under pressure: chịu áp lực"
+  },
+  {
+   "t": "B. out of hand: ngoài tầm kiểm soát"
+  },
+  {
+   "t": "C. under control: dưới sự kiểm soát / trong tầm kiểm soát"
+  },
+  {
+   "t": "D. at risk: gặp nguy cơ"
+  },
+  {
+   "t": "Tạm dịch: Tình hình hiện đã trong tầm kiểm soát sau khi quản lý giải quyết vấn đề."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. The old machine is ______ and needs repairing."
+  },
+  {
+   "t": "A.\non purpose\nB.\nout of order\nC.\nunder pressure\nD.\nin common",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184537]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm giới từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. on purpose: cố ý"
+  },
+  {
+   "t": "B. out of order: hỏng / không hoạt động"
+  },
+  {
+   "t": "C. under pressure: chịu áp lực"
+  },
+  {
+   "t": "D. in common: có điểm chung"
+  },
+  {
+   "t": "Tạm dịch: Cỗ máy cũ đã bị hỏng và cần được sửa chữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. Lucy passed the exam with ______, which made her parents proud."
+  },
+  {
+   "t": "A.\nups and downs\nB.\na piece of cake\nC.\nflying colors\nD.\non cloud nine",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184538]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. ups and downs: thăng trầm"
+  },
+  {
+   "t": "B. a piece of cake: rất dễ"
+  },
+  {
+   "t": "C. flying colors: kết quả xuất sắc (kỳ tích)"
+  },
+  {
+   "t": "D. on cloud nine: cực kỳ vui"
+  },
+  {
+   "t": "Tạm dịch: Lucy đã vượt qua kỳ thi với kết quả xuất sắc, điều này làm cha mẹ cô ấy rất tự hào."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. It’s better to plan your trip ______ so that you don’t face problems later."
+  },
+  {
+   "t": "A.\nin advance\nB.\nin time\nC.\non time\nD.\nat first",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184539]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm giới từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. in advance: trước"
+  },
+  {
+   "t": "B. in time: kịp lúc"
+  },
+  {
+   "t": "C. on time: đúng giờ"
+  },
+  {
+   "t": "D. at first: lúc đầu"
+  },
+  {
+   "t": "Tạm dịch: Tốt nhất bạn nên lên kế hoạch cho chuyến đi từ trước để không gặp phải rắc rối sau này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. After dinner, we usually ______ in the park near our house."
+  },
+  {
+   "t": "A.\ntake a walk\nB.\ngo on a walk\nC.\ngo for a walk\nD.\ndo a walk",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184540]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm động từ"
+  },
+  {
+   "t": "- Ta có: go for a walk: đi dạo"
+  },
+  {
+   "t": "Tạm dịch: Sau bữa tối, chúng tôi thường đi dạo ở công viên gần nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. She has learned to solve problems ______ without asking for help."
+  },
+  {
+   "t": "A.\non her own\nB.\nby her own\nC.\nin her own\nD.\nwith her own",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184541]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm giới từ"
+  },
+  {
+   "t": "- Ta có: on her own: tự cô ấy (không cần trợ giúp)"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã học cách tự giải quyết các vấn đề mà không cần nhờ trợ giúp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. Without proper management, problems can easily get ______."
+  },
+  {
+   "t": "A.\non purpose\nB.\nunder control\nC.\nin common\nD.\nout of hand",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184542]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm giới từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. on purpose: cố ý"
+  },
+  {
+   "t": "B. under control: trong tầm kiểm soát"
+  },
+  {
+   "t": "C. in common: có điểm chung"
+  },
+  {
+   "t": "D. out of hand: ngoài tầm kiểm soát"
+  },
+  {
+   "t": "Tạm dịch: Nếu không có sự quản lý phù hợp, các vấn đề có thể dễ dàng vượt ngoài tầm kiểm soát."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. Buying a house in the city center will ______ these days."
+  },
+  {
+   "t": "A.\nbreak the ice\nB.\ncost an arm and a leg\nC.\nhit the books\nD.\nsave for a rainy day",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184543]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. break the ice: phá vỡ bầu không khí ngại ngùng"
+  },
+  {
+   "t": "B. cost an arm and a leg: rất đắt đỏ"
+  },
+  {
+   "t": "C. hit the books: học chăm"
+  },
+  {
+   "t": "D. save for a rainy day: để dành (tiền) cho lúc khó khăn"
+  },
+  {
+   "t": "Tạm dịch: Mua một ngôi nhà ở trung tâm thành phố sẽ rất đắt đỏ vào thời buổi này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "26. Andy didn’t hurt your feelings ______; it was just a misunderstanding."
+  },
+  {
+   "t": "A.\non purpose\nB.\non time\nC.\nin advance\nD.\nall along",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184544]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm giới từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. on purpose: cố ý"
+  },
+  {
+   "t": "B. on time: đúng giờ"
+  },
+  {
+   "t": "C. in advance: trước"
+  },
+  {
+   "t": "D. all along: suốt từ đầu"
+  },
+  {
+   "t": "Tạm dịch: Andy không cố ý làm tổn thương cảm xúc của bạn đâu; đó chỉ là một sự hiểu lầm thôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "27. The manager always tries to ______ for his team."
+  },
+  {
+   "t": "A.\ntake a break\nB.\nmake a noise\nC.\nset an example\nD.\nlose control",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184545]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm động từ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. take a break: nghỉ ngơi"
+  },
+  {
+   "t": "B. make a noise: làm ồn"
+  },
+  {
+   "t": "C. set an example: làm gương"
+  },
+  {
+   "t": "D. lose control: mất kiểm soát"
+  },
+  {
+   "t": "Tạm dịch: Người quản lý luôn cố gắng làm gương cho đội ngũ của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "28. He felt ______ after winning the first prize in the competition."
+  },
+  {
+   "t": "A.\non purpose\nB.\nin trouble\nC.\nout of order\nD.\nover the moon",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184546]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. on purpose: cố ý"
+  },
+  {
+   "t": "B. in trouble: gặp rắc rối"
+  },
+  {
+   "t": "C. out of order: bị hỏng"
+  },
+  {
+   "t": "D. over the moon: rất vui / sướng phát điên"
+  },
+  {
+   "t": "Tạm dịch: Anh ấy cảm thấy rất vui sau khi giành giải nhất trong cuộc thi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "29. We meet ______, not very often but still keep in touch."
+  },
+  {
+   "t": "A.\nfrom time to time\nB.\non time\nC.\nat first\nD.\nin the long run",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184547]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về cụm từ chỉ thời gian"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. from time to time: thỉnh thoảng"
+  },
+  {
+   "t": "B. on time: đúng giờ"
+  },
+  {
+   "t": "C. at first: lúc đầu"
+  },
+  {
+   "t": "D. in the long run: về lâu dài"
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi thỉnh thoảng mới gặp nhau, không thường xuyên lắm nhưng vẫn giữ liên lạc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "30. Successful people often ______ instead of following traditional methods."
+  },
+  {
+   "t": "A.\nthink outside the box\nB.\nmake progress\nC.\npay attention\nD.\ntake action",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184548]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về thành ngữ"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. think outside the box: tư duy đột phá / suy nghĩ sáng tạo"
+  },
+  {
+   "t": "B. make progress: tiến bộ"
+  },
+  {
+   "t": "C. pay attention: chú ý"
+  },
+  {
+   "t": "D. take action: hành động"
+  },
+  {
+   "t": "Tạm dịch: Những người thành công thường tư duy đột phá thay vì làm theo các phương pháp truyền thống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 13-CTCĐTH] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. D",
+   "r": "button"
+  },
+  {
+   "t": "8. A",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. D",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. D",
+   "r": "button"
+  },
+  {
+   "t": "13. B",
+   "r": "button"
+  },
+  {
+   "t": "14. A",
+   "r": "button"
+  },
+  {
+   "t": "15. A",
+   "r": "button"
+  },
+  {
+   "t": "16. C",
+   "r": "button"
+  },
+  {
+   "t": "17. D",
+   "r": "button"
+  },
+  {
+   "t": "18. C",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. C",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. C",
+   "r": "button"
+  },
+  {
+   "t": "23. A",
+   "r": "button"
+  },
+  {
+   "t": "24. D",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. A",
+   "r": "button"
+  },
+  {
+   "t": "27. C",
+   "r": "button"
+  },
+  {
+   "t": "28. D",
+   "r": "button"
+  },
+  {
+   "t": "29. A",
+   "r": "button"
+  },
+  {
+   "t": "30. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

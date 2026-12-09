@@ -1,0 +1,560 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116742,
+ "lesson_name": "[TOPIC 10-PE] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114447,
+ "group_name": "TOPIC 10: PLANET EARTH",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116742",
+ "captured_at": "2026-12-08T11:58:06.650Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Odd one out."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ncactus\nB.\nalgae\nC.\ngrassland\nD.\nprey",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184465]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. cactus /'kæktəs/ (n): cây xương rồng"
+  },
+  {
+   "t": "B. algae /'ældʒi:/ (n): tảo"
+  },
+  {
+   "t": "C. grassland /'ɡræslænd/ (n): đồng cỏ"
+  },
+  {
+   "t": "D. prey /preɪ/ (n): con mồi"
+  },
+  {
+   "t": "Giải thích: A, B, C đều thuộc nhóm thực vật hoặc môi trường thực vật. D thuộc nhóm động vật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nplain\nB.\ngorgeous\nC.\nplateau\nD.\nhill",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184466]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. plain /pleɪn/ (n): đồng bằng"
+  },
+  {
+   "t": "B. gorgeous /'ɡɔːrdʒəs/ (adj): lộng lẫy"
+  },
+  {
+   "t": "C. plateau /plæ'təʊ/ (n): cao nguyên"
+  },
+  {
+   "t": "D. hill /hɪl/ (n): đồi"
+  },
+  {
+   "t": "Giải thích: A, C, D là các danh từ chỉ địa hình. B là tính từ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nmaintain\nB.\naffect\nC.\nthreaten\nD.\nlandform",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184467]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. maintain /meɪn'teɪn/ (v): duy trì"
+  },
+  {
+   "t": "B. affect /ə'fekt/ (v): ảnh hưởng"
+  },
+  {
+   "t": "C. threaten /'θretn/ (v): đe dọa"
+  },
+  {
+   "t": "D. landform /'lændfɔːrm/ (n): địa hình, địa mạo"
+  },
+  {
+   "t": "Giải thích: A, B, C là các động từ. D là danh từ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nvalley\nB.\nmountain\nC.\ngiant\nD.\nglacier",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184468]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. valley /'væli/ (n): thung lũng"
+  },
+  {
+   "t": "B. mountain /'maʊntən/ (n): núi"
+  },
+  {
+   "t": "C. giant /'dʒaɪənt/ (adj): khổng lồ"
+  },
+  {
+   "t": "D. glacier /'ɡleɪʃər/ (n): tảng băng, sông băng"
+  },
+  {
+   "t": "Giải thích: A, B, D là các danh từ chỉ địa hình tự nhiên. C là tính từ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\neffective\nB.\nharmful\nC.\npolluted\nD.\nuseless",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184469]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. effective /ɪ'fektɪv/ (adj): có hiệu quả"
+  },
+  {
+   "t": "B. harmful /'hɑːrmfl/ (adj): có hại"
+  },
+  {
+   "t": "C. polluted /pə'luːtɪd/ (adj): bị ô nhiễm"
+  },
+  {
+   "t": "D. useless /'juːsləs/ (adj): vô dụng"
+  },
+  {
+   "t": "Giải thích: B, C, D là các tính từ mang nghĩa tiêu cực đối với môi trường. A mang nghĩa tích cực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nappealing\nB.\nfascinating\nC.\ninteresting\nD.\nvarious",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184470]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. appealing /ə'piːlɪŋ/ (adj): cuốn hút"
+  },
+  {
+   "t": "B. fascinating /'fæsɪneɪtɪŋ/ (adj): lôi cuốn"
+  },
+  {
+   "t": "C. interesting /'ɪntrəstɪŋ/ (adj): thú vị"
+  },
+  {
+   "t": "D. various /'væriəs/ (adj): đa dạng, nhiều loại"
+  },
+  {
+   "t": "Giải thích: A, B, C là nhóm tính từ miêu tả vẻ đẹp, sự hấp dẫn. D mang nghĩa chỉ số lượng/ chủng loại khác nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7."
+  },
+  {
+   "t": "A.\nprey\nB.\npredator\nC.\ninsect\nD.\nconvince",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184471]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. prey /preɪ/ (n): con mồi"
+  },
+  {
+   "t": "B. predator /'predətər/ (n): động vật săn mồi"
+  },
+  {
+   "t": "C. insect /'ɪnsekt/ (n): côn trùng"
+  },
+  {
+   "t": "D. convince /kən'vɪns/ (v): thuyết phục"
+  },
+  {
+   "t": "Giải thích: A, B, C là các danh từ chỉ sinh vật. D là động từ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8."
+  },
+  {
+   "t": "A.\ngorgeous\nB.\ndangerous\nC.\nbreathtaking\nD.\nspectacular",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184472]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. gorgeous /'ɡɔːrdʒəs/ (adj): lộng lẫy"
+  },
+  {
+   "t": "B. dangerous /'deɪndʒərəs/ (adj): nguy hiểm"
+  },
+  {
+   "t": "C. breathtaking /'breθteɪkɪŋ/ (adj): đẹp đến ngạt thở"
+  },
+  {
+   "t": "D. spectacular /spek'tækjələr/ (adj): hùng vĩ, ngoạn mục"
+  },
+  {
+   "t": "Giải thích: A, C, D là các tính từ miêu tả cảnh đẹp tự nhiên. B miêu tả tính chất nguy hiểm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9."
+  },
+  {
+   "t": "A.\nessential\nB.\nvital\nC.\nvoluntary\nD.\nnecessary",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184473]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. essential /ɪ'senʃl/ (adj): thiết yếu"
+  },
+  {
+   "t": "B. vital /'vaɪtl/ (adj): quan trọng, sống còn"
+  },
+  {
+   "t": "C. voluntary /'vɑːlənteri/ (adj): tự nguyện"
+  },
+  {
+   "t": "D. necessary /'nesəseri/ (adj): cần thiết"
+  },
+  {
+   "t": "Giải thích: A, B, D là các tính từ đồng nghĩa chỉ tầm quan trọng/ bắt buộc. C mang nghĩa tự nguyện/ không bắt buộc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10."
+  },
+  {
+   "t": "A.\nspecific\nB.\ngeologist\nC.\nhunter\nD.\necologist",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184474]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "A. specific /spə'sɪfɪk/ (adj): cụ thể"
+  },
+  {
+   "t": "B. geologist /dʒi'ɑːlədʒɪst/ (n): nhà địa chất học"
+  },
+  {
+   "t": "C. hunter /'hʌntər/ (n): thợ săn"
+  },
+  {
+   "t": "D. ecologist /i'kɑːlədʒɪst/ (n): nhà sinh thái học"
+  },
+  {
+   "t": "Giải thích: B, C, D là các danh từ chỉ người/nghề nghiệp. A là tính từ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 10-PE] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  },
+  {
+   "t": "7. D",
+   "r": "button"
+  },
+  {
+   "t": "8. B",
+   "r": "button"
+  },
+  {
+   "t": "9. C",
+   "r": "button"
+  },
+  {
+   "t": "10. A",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

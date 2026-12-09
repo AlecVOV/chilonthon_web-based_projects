@@ -1,0 +1,251 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709445,
+ "lesson_name": "Passage 34",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706580,
+ "panel_name": "Passage 31-35",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709445",
+ "captured_at": "2026-12-08T09:47:15.869Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "The railway system in Viet Nam was first built in 1899, when Viet Nam was still a French colony. The total (1) _______ of the railroad is over 3,000 km, with the main route being the North-South railway which is 1,726 km long. This track was considered the backbone of Indochina at the time. Now, the rail system (2) ______ 35 out of the 63 cities and provinces of Viet Nam. However, the system was (3) __________ damaged by bombings during the war. In 1975, after reunification of the north and the south, the Vietnamese government decided to (4) _____ system. In the space of a year, hundreds of bridges, tunnels, and stations were restored, along with 660 km of tracks. The new and improved system was (5) _____ the Thong Nhat Express. Thanks to the rail system, travelling from north to south has become much more (6) _____ for tens of thousands of people. In the past, in order to be able to buy train tickets, people had to wait in long lines. Now, passengers can buy tickets online, or at the central station, without having to wait that long."
+  },
+  {
+   "t": "Adapted from Tiếng Anh 9 – Thí điểm tập 1"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nlong\nB.\nlength\nC.\nwide\nD.\nwill",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. The total (1) length of the railroad is over 3,000 km, with the main route being the North-South railway which is 1,726 km long. Xét các đâp án: A. long /lɒŋ/ (adj): dài – Sai, vì \"long\" là tính từ, không phù hợp về ngữ pháp khi đứng sau \"total\". B. length /leŋkθ/ (n): chiều dài – Đúng, vì \"length\" là danh từ phù hợp để miêu tả tổng chiều dài của đường sắt. C. wide /waɪd/ (adj): rộng – Sai, không phù hợp với ngữ cảnh nói về chiều dài. D. will /wɪl/ (modal verb): sẽ – Sai, \"will\" là trợ động từ, không liên quan đến ý nghĩa câu. Tạm dịch: Tổng chiều dài của hệ thống đường sắt là hơn 3.000 km, với tuyến chính là tuyến đường sắt Bắc - Nam dài 1.726 km."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nuncovers\nB.\ndiscovers\nC.\ncovers\nD.\nstretches",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. Now, the rail system (2) covers 35 out of the 63 cities and provinces of Viet Nam. Xét các đáp án: A. uncovers /ʌnˈkʌvəz/ (v): khám phá – Sai, không phù hợp ngữ nghĩa khi nói về việc bao phủ. B. discovers /dɪsˈkʌvəz/ (v): tìm ra – Sai, không đúng trong ngữ cảnh nói về phạm vi. C. covers /ˈkʌvəz/ (v): bao phủ, bao gồm – Đúng, vì hệ thống đường sắt bao phủ 35 tỉnh thành. D. stretches /ˈstrɛtʃɪz/ (v): kéo dài – Sai, \"kéo dài\" không diễn tả ý nghĩa \"bao phủ các tỉnh\". Tạm dịch: Hiện nay, hệ thống đường sắt bao phủ 35 trong số 63 tỉnh và thành phố của Việt Nam."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nseriously\nB.\nimportantly\nC.\nserious\nD.\nvery",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. However, the system was (3) seriously damaged by bombings during the war. Xét các đáp án: A. seriously /ˈsɪəriəsli/ (adv): nghiêm trọng – Đúng, trạng từ này bổ nghĩa cho động từ \"damaged\" (bị phá hủy). B. importantly /ɪmˈpɔːtəntli/ (adv): quan trọng – Sai, không phù hợp ngữ cảnh. C. serious /ˈsɪəriəs/ (adj): nghiêm trọng – Sai, vì cần trạng từ, không phải tính từ. D. very /ˈvɛri/ (adv): rất – Sai, không thể đứng độc lập trước \"damaged\" mà không có từ bổ sung. Tạm dịch: Tuy nhiên, hệ thống này đã bị phá hủy nghiêm trọng bởi các vụ đánh bom trong chiến tranh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nbuild\nB.\nrestore\nC.\ngrow\nD.\nupgrade",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. In 1975, after reunification of the north and the south, the Vietnamese government decided to (4) restore system. Xét các đáp án: A. build /bɪld/ (v): xây dựng – Sai, không phù hợp vì không xây mới mà là khôi phục. B. restore /rɪˈstɔː/ (v): khôi phục – Đúng, chính phủ khôi phục lại hệ thống đường sắt sau chiến tranh. C. grow /ɡrəʊ/ (v): phát triển – Sai, \"phát triển\" không diễn tả đúng ý nghĩa phục hồi. D. upgrade /ʌpˈɡreɪd/ (v): nâng cấp – Sai, \"nâng cấp\" không phù hợp với bối cảnh phục hồi sau chiến tranh. Tạm dịch: Vào năm 1975, sau khi đất nước thống nhất, chính phủ Việt Nam đã quyết định khôi phục hệ thống này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nrecalled\nB.\nknown\nC.\nconsidered\nD.\nrenamed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. The new and improved system was (5) renamed the Thong Nhat Express. Xét các đáp án: A. recalled /rɪˈkɔːld/ (v): gọi lại – Sai, không phù hợp ngữ nghĩa. B. known /nəʊn/ (v): được biết đến – Sai, không phù hợp ngữ nghĩa. C. considered /kənˈsɪdəd/ (v): được coi là – Sai, không phù hợp ngữ nghĩa. D. renamed /ˌriːˈneɪmd/ (v): đổi tên – Đúng, hệ thống được đổi tên thành Thống Nhất Express. Tạm dịch: Hệ thống mới và cải tiến này được đổi tên thành tàu Thống Nhất Express."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nconvenient\nB.\nuncomfortable\nC.\nharder\nD.\nmodern",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. Thanks to the rail system, travelling from north to south has become much more (6) convenient fortens of thousands of people. Xét các đáp án: A. convenient /kənˈviːniənt/ (adj): thuận tiện – Đúng, vì hệ thống đường sắt giúp việc đi lại trở nên dễ dàng hơn. B. uncomfortable /ʌnˈkʌmf(ə)təbl/ (adj): không thoải mái – Sai, trái nghĩa với ý tích cực trong câu. C. harder /ˈhɑːdə/ (adj): khó khăn hơn – Sai, không phù hợp với ý nghĩa thuận tiện. D. modern /ˈmɒdən/ (adj): hiện đại – Sai, không trực tiếp diễn tả sự tiện lợi khi đi lại. Tạm dịch: Nhờ hệ thống đường sắt, việc di chuyển từ Bắc vào Nam đã trở nên thuận tiện hơn rất nhiều đối với hàng chục nghìn người. Dịch đoạn văn: The railway system in Viet Nam was first built in 1899, when Viet Nam was still a French colony. The total (1) length of the railroad is over 3,000 km, with the main route being theNorth-South railway which is 1,726 km long. This track was considered the backbone of Indochina at the time. Now, the rail system (2) covers 35 out of the 63 cities and provinces of Viet Nam. However, the system was (3) seriously damaged by bombings during the war. In 1975, after reunification of the north and the south, the Vietnamese government decided to (4) restore system. In the space of a year, hundreds of bridges, tunnels, and stations were restored, along with 660 km of tracks. The new and improved system was (5) renamed the Thong Nhat Express. Thanks to the rail system, travelling from north to south has become much more (6) convenient for tens of thousands of people. In the past, in order to be able to buy train tickets, people had to wait in long lines. Now, passengers can buy tickets online, or at the central station, without having to wait that long. Hệ thống đường sắt tại Việt Nam được xây dựng lần đầu tiên vào năm 1899, khi Việt Nam vẫn còn là thuộc địa của Pháp. Tổng chiều dài của hệ thống đường sắt là hơn 3.000 km, với tuyến chính là tuyến đường sắt Bắc - Nam dài 1.726 km. Tuyến đường này được coi là xương sống của Đông Dương vào thời điểm đó. Hiện nay, hệ thống đường sắt bao phủ 35 trong số 63 tỉnh và thành phố của Việt Nam. Tuy nhiên, hệ thống này đã bị phá hủy nghiêm trọng bởi các vụ đánh bom trong chiến tranh. Vào năm 1975, sau khi đất nước thống nhất, chính phủ Việt Nam đã quyết định khôi phục hệ thống này. Trong vòng một năm, hàng trăm cây cầu, đường hầm và nhà ga đã được khôi phục, cùng với 660 km đường ray. Hệ thống mới và cải tiến này được đổi tên thành tàu Thống Nhất Express. Nhờ hệ thống đường sắt, việc di chuyển từ Bắc vào Nam đã trở nên thuận tiện hơn rất nhiều đối với hàng chục nghìn người. Trước đây, để mua vé tàu, người dân phải xếp hàng rất lâu. Giờ đây, hành khách có thể mua vé trực tuyến hoặc tại nhà ga trung tâm mà không phải chờ đợi quá lâu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 34"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/5a4da3ee-434f-4b6c-82ab-75c297e78f3b.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 63
+  }
+ ]
+}

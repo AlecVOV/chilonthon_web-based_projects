@@ -1,0 +1,215 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705592,
+ "lesson_name": "Exercise 6: Do you speak English? Are you interested in museums?",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340198,
+ "panel_name": "Exercise 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705592",
+ "captured_at": "2026-12-08T08:20:22.112Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Do you speak English? Are you interested in museums?"
+  },
+  {
+   "t": "Would you like a holiday job where you could meet people from all over (1) _______ world? We are looking for someone to work in the National Museum shop (2) _____the holidays. No experience is necessary, but you must be (3) _______ and helpful and have some interest in art. Contact Mrs. Donovan at the National Museum."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Would you like a holiday job where you could meet people from all over the world? We are looking for someone to work in the National Museum shop during the holidays. No experience is necessary, but you must be friendly and helpful and have some interest in art. Contact Mrs. Donovan at the National Museum. => Tạm dịch: Bạn có muốn một công việc mùa hè nơi bạn có thể gặp gỡ mọi người từ khắp nơi trên thế giới không? Chúng tôi đang tìm kiếm người làm việc tại cửa hàng của Bảo tàng Quốc gia trong kỳ nghỉ. Không yêu cầu kinh nghiệm, nhưng bạn phải thân thiện, sẵn lòng giúp đỡ và có một chút hứng thú với nghệ thuật. Liên hệ với bà Donovan tại Bảo tàng Quốc gia."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- A/an + N (số ít)"
+  },
+  {
+   "t": "- The: thường dùng cho các danh từ duy nhất, cụ thể hoặc đã xác định"
+  },
+  {
+   "t": "=> \"world\" là danh từ chỉ sự duy nhất nên ta dùng \"the\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Would you like a holiday job where you could meet people from all over the world?"
+  },
+  {
+   "t": "(Bạn có muốn một công việc mùa hè, nơi bạn có thể gặp gỡ những người từ khắp nơi trên thế giới không?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nduring\nB.\nat\nC.\nsince\nD.\nin",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. during /ˈdjʊərɪŋ/: trong suốt (khoảng thời gian)"
+  },
+  {
+   "t": "B. at /æt/: vào lúc (thường dùng cho giờ hoặc một thời điểm cụ thể)"
+  },
+  {
+   "t": "C. since /sɪns/: kể từ khi"
+  },
+  {
+   "t": "D. in /ɪn/: trong, vào (dùng cho tháng, năm, buổi, mùa hay các thời gian chung chung)"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We are looking for someone to work in the National Museum shop during the holidays."
+  },
+  {
+   "t": "(Chúng tôi đang tìm kiếm ai đó làm việc tại cửa hàng của Bảo tàng Quốc gia trong suốt kỳ nghỉ lễ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nfriend\nB.\nfriendship\nC.\nfriendliness\nD.\nfriendly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. friend /frɛnd/ (n): bạn"
+  },
+  {
+   "t": "B. friendship /ˈfrɛndʃɪp/ (n): tình bạn"
+  },
+  {
+   "t": "C. friendliness ˈfrɛndli.nəs/ (n): sự thân thiện"
+  },
+  {
+   "t": "D. friendly /ˈfrɛndli/ (adj): thân thiện"
+  },
+  {
+   "t": "=> Vị trí cần điền là tính từ vì đứng sau to be"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "No experience is necessary, but you must be friendly and helpful and have some interest in art."
+  },
+  {
+   "t": "(Không yêu cầu kinh nghiệm, nhưng bạn phải thân thiện và sẵn lòng giúp đỡ, và có một chút quan tâm đến nghệ thuật.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 6: Do you speak English? Are you interested in museums?"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,256 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706017,
+ "lesson_name": "Exercise 13: Field trip to ba be national park",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706010,
+ "panel_name": "Exercise 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706017",
+ "captured_at": "2026-12-08T08:27:44.414Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "FIELD TRIP TO BA BE NATIONAL PARK"
+  },
+  {
+   "t": "These are some information for the following trip to Ba Be National Park: • You don’t need to bring food because lunch is (1) _____, but you can bring some snacks in (2) _____ of being hungry. • Remember (3) _____ the life jacket as soon as you get (4) _____ the boat. • Tickets are 1 0 f o r a d u l t s a n d 5 for children. If you have any problem, please contact your travel agent."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: These are some information for the following trip to Ba Be National Park: • You don’t need to bring food because lunch is included, but you can bring some snacks in case of being hungry. • Remember to wear the life jacket as soon as you get on the boat. • Tickets are 1 0 f o r a d u l t s a n d 5 for children. If you have any problem, please contact your travel agent. => Tạm dịch: Đây là một số thông tin cho chuyến đi sắp tới đến Vườn Quốc gia Ba Bể: • Bạn không cần mang theo đồ ăn vì bữa trưa đã được bao gồm, nhưng bạn có thể mang theo một ít đồ ăn nhẹ phòng trường hợp đói. • Hãy nhớ mặc áo phao ngay khi bạn lên thuyền. • Vé có giá 10 đô la cho người lớn và 5 đô la cho trẻ em. Nếu bạn gặp bất kỳ vấn đề gì, vui lòng liên hệ với đại lý du lịch của bạn."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ninclude\nB.\nincluded\nC.\nincluding\nD.\nincludes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. include /ɪnˈkluːd/ (v): bao gồm"
+  },
+  {
+   "t": "B. included /ɪnˈkluːdɪd/ (adj): đã được bao gồm"
+  },
+  {
+   "t": "C. including /ɪnˈkluːdɪŋ/ (v-ing): bao gồm"
+  },
+  {
+   "t": "D. includes /ɪnˈkluːdz/ (v): bao gồm (động từ chia ở thì hiện tại đơn)"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng sau to be"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "You don’t need to bring food because the lunch is included."
+  },
+  {
+   "t": "(Bạn không cần mang theo đồ ăn vì bữa trưa đã được bao gồm.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nstead\nB.\nbecause\nC.\ncase\nD.\nlots",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "in case of /ɪn keɪs əv/: trong trường hợp, phòng khi"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "You don’t need to bring food because the lunch is included, but you can bring some snacks in case of being hungry."
+  },
+  {
+   "t": "(Bạn không cần mang theo đồ ăn vì bữa trưa đã được bao gồm, nhưng bạn có thể mang theo đồ ăn nhẹ phòng khi bị đói)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nwear\nB.\nwearing\nC.\nwore\nD.\nto wear",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "remember + to V /rɪˈmɛmbər/ (v): nhớ phải làm gì đó"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Remember to wear the life jacket"
+  },
+  {
+   "t": "(Hãy nhớ mặc áo phao)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nin\nB.\noff\nC.\non\nD.\nunder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- Get in: vào không gian nhỏ, kín (ô tô, taxi)"
+  },
+  {
+   "t": "- Get on: lên phương tiện lớn hoặc mở (xe buýt, tàu, thuyền, xe đạp)"
+  },
+  {
+   "t": "- Get off: xuống phương tiện"
+  },
+  {
+   "t": "=> Do đó chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Remember to wear the life jacket as soon as you get on the boat."
+  },
+  {
+   "t": "(Hãy nhớ mặc áo phao ngay khi bạn lên thuyền.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 13: Field trip to ba be national park"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

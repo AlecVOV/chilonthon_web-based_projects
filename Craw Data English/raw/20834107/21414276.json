@@ -1,0 +1,5022 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21414276,
+ "lesson_name": "BÀI TẬP VẬN DỤNG",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21414272,
+ "group_name": "Chương VII: CHỨC NĂNG GIAO TIẾP",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21414276",
+ "captured_at": "2026-12-08T10:46:17.824Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 75,
+ "keyCount": 75,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1: Choose the letter A, B, C or D to indicate the best correct answer of the following questions."
+  },
+  {
+   "t": "1. Dave congratulates Hannah on her performance in the music competition. Dave: \"Congratulations! You've given a great performance.\" Hannah: “ __________”"
+  },
+  {
+   "t": "A.\nI'm sorry to hear that.\nB.\nMe neither.\nC.\nIt's nice of you to say so.\nD.\nDon’t worry.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068796]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "“Congratulations! You’ve given a great performance.” (Chúc mừng nhé! Bạn đã có một màn trình diễn tuyệt vời.) → đây là lời khen."
+  },
+  {
+   "t": "⇒ Hannah cần đáp lại lời khen một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I'm sorry to hear that. (Tôi rất tiếc khi nghe điều đó.) → sai, dùng khi nghe tin buồn."
+  },
+  {
+   "t": "B. Me neither. (Tôi cũng không.) → sai, dùng để đồng ý với câu phủ định."
+  },
+  {
+   "t": "C. It's nice of you to say so. (Thật tốt khi bạn nói vậy.) → đúng, đây là cách đáp lại lời khen một cách lịch sự."
+  },
+  {
+   "t": "D. Don’t worry. (Đừng lo.) → sai, dùng để trấn an, không hợp ngữ cảnh."
+  },
+  {
+   "t": "=> Đáp án đúng: C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Dave: “Chúc mừng nhé! Bạn đã có một màn trình diễn tuyệt vời.”"
+  },
+  {
+   "t": "Hannah: “Thật tốt khi bạn nói vậy.”"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Mary is talking to a teacher in front of a classroom. Mary: \"Excuse me. Is this the Math class?\" Teacher: “_____”"
+  },
+  {
+   "t": "A.\nYes, it is. And I'm the teacher.\nB.\nYes, they are your Math teachers.\nC.\nNot really. He's the man over there.\nD.\nNo, he isn't here.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068797]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mary đang nói chuyện với giáo viên ở trước lớp học. Mary: “Excuse me. Is this the Math class?” (Xin lỗi, đây có phải là lớp Toán không?)"
+  },
+  {
+   "t": "→ Đây là câu hỏi xác nhận địa điểm (cụ thể là lớp học)"
+  },
+  {
+   "t": "→ Giáo viên cần xác nhận đúng lớp và có thể giới thiệu mình."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, it is. And I'm the teacher. (Vâng, đúng rồi. Và tôi là giáo viên.) → đúng, vì “it” thay cho “this (the Math class)”, và giáo viên xác nhận rằng đây là lớp Toán."
+  },
+  {
+   "t": "B. Yes, they are your Math teachers. (Vâng, họ là giáo viên Toán của em.) → sai, “they” không phù hợp vì chỉ có một người đang nói."
+  },
+  {
+   "t": "C. Not really. He's the man over there. (Không hẳn, ông ấy là người đàn ông ở đằng kia.) → sai, không liên quan đến câu hỏi về lớp học."
+  },
+  {
+   "t": "D. No, he isn't here. (Không, anh ấy không có ở đây.) → sai, “he” không phù hợp, Mary hỏi về “class” chứ không hỏi về người."
+  },
+  {
+   "t": "=> Đáp án: A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mary: “Xin lỗi, đây có phải là lớp Toán không?”"
+  },
+  {
+   "t": "Giáo viên: “Đúng rồi. Và tôi là giáo viên của lớp này.”"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Doris has just taken Emily to the station. Emily: \"Thank you for giving me a ride to the station.\" Doris: “_____”"
+  },
+  {
+   "t": "A.\nYou’re welcome\nB.\nNever mind\nC.\nIt doesn’t matter\nD.\nYeah, okay",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068798]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Doris vừa đưa Emily đến ga."
+  },
+  {
+   "t": "Emily: “Thank you for giving me a ride to the station.” (Cảm ơn bạn đã chở tôi đến ga.)"
+  },
+  {
+   "t": "→ Đây là lời cảm ơn, nên Doris cần đáp lại một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You’re welcome. (Không có gì / Rất hân hạnh.) → đúng, đây là cách đáp lại lời cảm ơn lịch sự và tự nhiên nhất."
+  },
+  {
+   "t": "B. Never mind. (Không sao đâu.) → thường dùng khi ai đó xin lỗi, không hợp ngữ cảnh khi cảm ơn."
+  },
+  {
+   "t": "C. It doesn’t matter. (Không quan trọng đâu.) → dùng khi ai đó xin lỗi, không dùng để đáp lại lời cảm ơn."
+  },
+  {
+   "t": "D. Yeah, okay. (Ừ, được thôi.) → không phù hợp trong tình huống lịch sự."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Emily: “Cảm ơn bạn đã chở tôi đến ga.”"
+  },
+  {
+   "t": "Doris: “Không có gì.”"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Diane: Would you mind telling me something about Dong Ba Market? Huong: “_____”"
+  },
+  {
+   "t": "A.\nYes, I would. It's a big market in Hue.\nB.\nNo, I wouldn't. You can ask another person.\nC.\nNot at all. It's the largest commercial centre in Hue.\nD.\nYes, I can buy a lot of things there.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068799]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Diane hỏi “Would you mind telling me something about Dong Ba Market” (Bạn có phiền khi nói cho tôi biết vài điều về chợ Đông Ba không?)"
+  },
+  {
+   "t": "→ Đây là cách hỏi lịch sự, nên người nghe cần đáp lại một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, I would (Vâng, tôi sẽ phiền đấy) → sai, vì thể hiện là không muốn nói, thiếu lịch sự"
+  },
+  {
+   "t": "B. No, I wouldn’t. You can ask another person (Không, tôi sẽ không phiền, bạn có thể hỏi người khác) → sai, mâu thuẫn về logic (đã nói không phiền mà lại bảo đi hỏi người khác)"
+  },
+  {
+   "t": "C. Not at all. It's the largest commercial centre in Hue (Không có gì. Đây là trung tâm thương mại lớn nhất ở Huế) → đúng, vì “Not at all” là câu trả lời phù hợp, lịch sự và tự nhiên nhất khi ai đó nói “Would you mind...”"
+  },
+  {
+   "t": "D. Yes, I can buy a lot of things there (Vâng, tôi có thể mua nhiều thứ ở đó) → sai, không trả lời đúng dạng câu hỏi"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Diane: Bạn có phiền khi nói cho tôi biết vài điều về chợ Đông Ba không?"
+  },
+  {
+   "t": "Huong: Không có gì. Đây là trung tâm thương mại lớn nhất ở Huế"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Mark: Thanks a lot for showing us around. This is a wonderful town. Tom: “_____”"
+  },
+  {
+   "t": "A.\nThat's a good idea.\nB.\nWill you go?\nC.\nYou are welcome.\nD.\nDid you go there?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068800]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mark nói “Thanks a lot for showing us around. This is a wonderful town.” (Cảm ơn bạn rất nhiều vì đã dẫn chúng tôi đi tham quan. Đây là một thị trấn tuyệt vời.)"
+  },
+  {
+   "t": "→ Đây là lời cảm ơn, nên Tom cần đáp lại một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That's a good idea. (Đó là một ý kiến hay.) → sai, không liên quan đến lời cảm ơn."
+  },
+  {
+   "t": "B. Will you go? (Bạn sẽ đi chứ?) → sai, không phù hợp ngữ cảnh."
+  },
+  {
+   "t": "C. You are welcome. (Không có gì / Rất hân hạnh.) → đúng, đây là cách đáp lại lời cảm ơn lịch sự và tự nhiên nhất."
+  },
+  {
+   "t": "D. Did you go there? (Bạn đã đi đó à?) → sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mark: Cảm ơn bạn rất nhiều vì đã dẫn chúng tôi đi tham quan. Đây là một thị trấn tuyệt vời."
+  },
+  {
+   "t": "Tom: Không có gì."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Daisy is talking to Mary after work. Daisy: \"Let's eat out tonight.\" Mary: “_____”"
+  },
+  {
+   "t": "A.\nYes, it's true\nB.\nThat's a great idea\nC.\nThe same to you\nD.\nMe too",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068801]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Daisy đang nói chuyện với Mary sau giờ làm."
+  },
+  {
+   "t": "Daisy: “Let's eat out tonight.” (“Tối nay chúng ta đi ăn ngoài nhé.”)"
+  },
+  {
+   "t": "→ Đây là lời đề nghị, gợi ý rủ cùng đi ăn, nên Mary cần đáp lại bằng câu thể hiện sự đồng ý, hưởng ứng."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, it's true (Vâng, đúng vậy) → sai, không phù hợp với lời đề nghị đi ăn."
+  },
+  {
+   "t": "B. That's a great idea (Đó là một ý kiến hay) → đúng, đây là cách đáp lại tự nhiên, thể hiện sự đồng ý và hào hứng."
+  },
+  {
+   "t": "C. The same to you (Bạn cũng vậy nhé) → sai, dùng để đáp lại lời chúc, không phù hợp ở đây."
+  },
+  {
+   "t": "D. Me too (Tôi cũng vậy) → sai, không hợp khi đáp lại lời đề nghị"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Daisy: Tối nay chúng ta đi ăn ngoài nhé."
+  },
+  {
+   "t": "Mary: Đó là một ý kiến hay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. Tom is thanking Peter for fixing his computer. Tom: \"It's very kind of you to help me. Thank you.\" Peter: “_____”"
+  },
+  {
+   "t": "A.\nYes, please\nB.\nSo do I\nC.\nYou're welcome\nD.\nMy bad",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068802]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Tôm đang cảm ơn Peter vì đã sửa máy tính cho anh ấy."
+  },
+  {
+   "t": "Tom: “It's very kind of you to help me. Thank you.” (Bạn thật tốt khi giúp tôi. Cảm ơn bạn.)"
+  },
+  {
+   "t": "→ Đây là lời cảm ơn, nên Peter cần đáp lại một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, please (Vâng, làm ơn) → sai, thường dùng để chấp nhận lời mời, không dùng để đáp lại lời cảm ơn."
+  },
+  {
+   "t": "B. So do I (Tôi cũng vậy) → sai, không phù hợp trong ngữ cảnh cảm ơn."
+  },
+  {
+   "t": "C. You're welcome (Không có gì / Rất hân hạnh) → đúng, đây là cách đáp lại lời cảm ơn lịch sự và tự nhiên nhất."
+  },
+  {
+   "t": "D. My bad (Lỗi của tôi) → sai, dùng khi xin lỗi, không phù hợp ở đây."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tom: Bạn thật tốt khi giúp tôi. Cảm ơn bạn."
+  },
+  {
+   "t": "Peter: Không có gì."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. Peter : Can I watch a cartoon, Mum? Peter's Mum: \"_____\". It's late now."
+  },
+  {
+   "t": "A.\nNo, dear, you can't.\nB.\nSure.\nC.\nThat's a good idea.\nD.\nI'd love",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068803]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Peter hỏi “Can I watch a cartoon, Mum?” (Mẹ ơi, con có thể xem phim hoạt hình không?)"
+  },
+  {
+   "t": "→ Mẹ trả lời thêm “It’s late now” (Bây giờ muộn rồi) → cho thấy mẹ đang từ chối yêu cầu của con một cách nhẹ nhàng."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. No, dear, you can't. (Không đâu con, con không được.) → đúng, vì phù hợp với lời từ chối khi đã muộn."
+  },
+  {
+   "t": "B. Sure. (Tất nhiên rồi.) → sai, vì mâu thuẫn với “It’s late now.”"
+  },
+  {
+   "t": "C. That's a good idea. (Đó là một ý kiến hay.) → sai, không phù hợp ngữ cảnh."
+  },
+  {
+   "t": "D. I'd love. → sai về ngữ pháp (phải là “I’d love to”), và cũng không hợp ngữ cảnh."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Peter: Mẹ ơi, con có thể xem phim hoạt hình không?"
+  },
+  {
+   "t": "Mẹ: Không đâu con, bây giờ muộn rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Hoa offers her friend a snack during break time. Hoa; \"Would you like some chocolate?\" Minh: “_____”"
+  },
+  {
+   "t": "A.\nYes, I'd love some. Thank you!\nB.\nCookie is good.\nC.\nNo, I not like.\nD.\nI will like now.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068804]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Hoa mời bạn cô ấy ăn vặt trong giờ giải lao."
+  },
+  {
+   "t": "Hoa nói “Would you like some chocolate?” (Bạn có muốn ăn một ít sô-cô-la không?)"
+  },
+  {
+   "t": "→ Đây là lời mời/lời đề nghị lịch sự, nên Minh cần đáp lại bằng cách chấp nhận hoặc từ chối lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, I'd love some. Thank you! (Vâng, mình rất thích. Cảm ơn nhé!) → đúng, đây là câu trả lời phù hợp nhất khi nhận lời mời."
+  },
+  {
+   "t": "B. No, I not like. (Không, tôi không thích.) → sai ngữ pháp (phải là “I don’t like”)."
+  },
+  {
+   "t": "C. Cookie is good. (Bánh quy ngon.) → sai, không trả lời đúng lời mời."
+  },
+  {
+   "t": "D. I will like now. (Tôi sẽ thích bây giờ.) → không tự nhiên."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Hoa: Bạn có muốn ăn một ít sô-cô-la không?"
+  },
+  {
+   "t": "Minh: Vâng, mình rất thích. Cảm ơn nhé!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Hoa and Tram are talking about next summer holiday. Hoa: \"I'm having a vacation in Ha Long with my classmates.\" Tram: “_____”"
+  },
+  {
+   "t": "A.\nThat was great.\nB.\nNo problem.\nC.\nHave a nice trip!\nD.\nYou're welcome.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068805]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Hoa và Trâm đang nói về kỳ nghỉ hè sắp tới."
+  },
+  {
+   "t": "Hoa nói “I'm having a vacation in Ha Long with my classmates.” (Mình sẽ đi nghỉ ở Hạ Long với các bạn cùng lớp.)"
+  },
+  {
+   "t": "→ Đây là lời chia sẻ về kế hoạch du lịch trong tương lai, nên Trâm cần đáp lại bằng một lời chúc phù hợp."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That was great. (Thật tuyệt.) → sai, vì “was” là thì quá khứ, không phù hợp khi nói về kế hoạch tương lai."
+  },
+  {
+   "t": "B. No problem. (Không sao đâu.) → sai, thường dùng để đáp lại lời xin lỗi hoặc lời cảm ơn, không phù hợp với ngữ cảnh này."
+  },
+  {
+   "t": "C. Have a nice trip! (Chúc chuyến đi vui vẻ nhé!) → đúng, đây là lời chúc tự nhiên và lịch sự khi ai đó nói về kỳ nghỉ."
+  },
+  {
+   "t": "D. You're welcome. (Không có gì.) → sai, dùng để đáp lại lời cảm ơn, không phù hợp với ngữ cảnh này."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Hoa: Mình sẽ đi nghỉ ở Hạ Long với các bạn cùng lớp."
+  },
+  {
+   "t": "Trâm: Chúc chuyến đi vui vẻ nhé!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. Two students are discussing what to do to relax. Nam: \"Let's go on a picnic after the examination.\" Linh: “_____”"
+  },
+  {
+   "t": "A.\nThat's a good idea.\nB.\nWhat a nice gift!\nC.\nI'm fine, thanks.\nD.\nI'm sorry to hear about that.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068806]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Hai học sinh đang bàn về việc làm gì để thư giãn."
+  },
+  {
+   "t": "Nam nói “Let's go on a picnic after the examination.” (Chúng ta đi dã ngoại sau kỳ thi nhé.)"
+  },
+  {
+   "t": "→ Đây là lời đề nghị, gợi ý cho hoạt động thư giãn sau khi thi xong, nên Linh cần đáp lại bằng cách thể hiện sự đồng ý và hưởng ứng."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That's a good idea. (Đó là một ý kiến hay.) → đúng, đây là phản hồi tự nhiên và lịch sự nhất cho một lời đề nghị “Let's...”."
+  },
+  {
+   "t": "B. What a nice gift! (Thật là một món quà đẹp!) → sai, đây là lời khen, không liên quan đến ngữ cảnh."
+  },
+  {
+   "t": "C. I'm fine, thanks. (Mình ổn, cảm ơn.) → sai, dùng để đáp lại lời hỏi thăm sức khỏe, không phù hợp ở đây."
+  },
+  {
+   "t": "D. I'm sorry to hear about that. (Mình rất tiếc khi nghe điều đó.) → sai, dùng khi chia sẻ tin buồn, không liên quan."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Nam: Chúng ta đi dã ngoại sau kỳ thi nhé."
+  },
+  {
+   "t": "Linh: Đó là một ý kiến hay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. Lan and her grandfather are talking about her school project called \"Vietnam in the past\". Lan: \"Thank you for your useful information, Grandpa.\" Grandpa: “_____”"
+  },
+  {
+   "t": "A.\nWell done!\nB.\nThat's a great idea!\nC.\nYou're right.\nD.\nNever mind.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068807]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Lan và ông đang nói chuyện về dự án học tập của cô ấy gọi là \"Việt Nam trong quá khứ\"."
+  },
+  {
+   "t": "Lan nói “Thank you for your useful information, Grandpa.” (Cảm ơn ông vì những thông tin hữu ích)"
+  },
+  {
+   "t": "→ Đây là lời cảm ơn, nên ông cần đáp lại một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Well done! (Làm tốt lắm!) → sai, đây là lời khen, không phù hợp để đáp lại lời cảm ơn."
+  },
+  {
+   "t": "B. That's a great idea! (Đó là một ý kiến hay!) → sai, không liên quan đến lời cảm ơn."
+  },
+  {
+   "t": "C. You're right. (Cháu đúng đấy.) → sai, dùng khi đồng ý với ý kiến, không phù hợp ở đây."
+  },
+  {
+   "t": "D. Never mind. (Không sao đâu / Không có gì.) → đúng, đây là cách đáp lại lời cảm ơn trong giao tiếp thân mật, đặc biệt giữa người thân."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Lan: Cảm ơn ông vì những thông tin hữu ích ạ."
+  },
+  {
+   "t": "Ông: Không có gì đâu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. Quang and Long are talking about their hometown. - Quang: \"When did you last visit your hometown?\" - Long: “_____”"
+  },
+  {
+   "t": "A.\nNo, I'm not.\nB.\nFive years ago.\nC.\nPlease tell me.\nD.\nI hope so.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068808]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Quang và Long đang nói chuyện về quê của họ."
+  },
+  {
+   "t": "Quang hỏi “When did you last visit your hometown?” (Cậu về thăm quê lần cuối khi nào?)"
+  },
+  {
+   "t": "→ Đây là câu hỏi về thời gian trong quá khứ, nên Long cần trả lời bằng một mốc thời gian."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. No, I'm not. (Không, tớ không phải.) → sai, không liên quan đến câu hỏi “When...?”"
+  },
+  {
+   "t": "B. Five years ago. (Cách đây năm năm.) → đúng, đây là câu trả lời phù hợp nhất cho câu hỏi về thời điểm quá khứ."
+  },
+  {
+   "t": "C. Please tell me. (Làm ơn nói cho tớ biết.) → sai, không hợp ngữ cảnh."
+  },
+  {
+   "t": "D. I hope so. (Tớ cũng mong vậy.) → sai, dùng để thể hiện hy vọng, không liên quan đến câu hỏi thời gian."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Quang: Cậu về thăm quê lần cuối khi nào?"
+  },
+  {
+   "t": "Long: Cách đây năm năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. Mr. John is informing his wife about his business trip to Da Nang. Mr. John: \"I'm going to Da Nang for business tomorrow.\" Mr. John's wife: “____”"
+  },
+  {
+   "t": "A.\nI don't remember.\nB.\nGo early, OK?\nC.\nHave a safe journey.\nD.\nWhy don't you do now?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068809]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Ông John đang thông báo cho vợ về chuyến công tác tới Đà Nẵng của ông ấy."
+  },
+  {
+   "t": "Ông John: “I'm going to Da Nang for business tomorrow.” (Anh sẽ đi Đà Nẵng công tác vào ngày mai.)"
+  },
+  {
+   "t": "→ Đây là lời thông báo về chuyến đi sắp tới, nên vợ ông John cần đáp lại bằng một lời chúc phù hợp."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I don't remember. (Em không nhớ.) → sai, không liên quan đến việc chúc trước chuyến đi."
+  },
+  {
+   "t": "B. Go early, OK? (Đi sớm nhé?) → nghe hơi thiếu tự nhiên và không thể hiện sự quan tâm/lịch sự như trong hội thoại vợ chồng."
+  },
+  {
+   "t": "C. Have a safe journey. (Chúc anh đi đường bình an.) → đúng, đây là câu chúc phù hợp và lịch sự nhất trong ngữ cảnh này."
+  },
+  {
+   "t": "D. Why don't you do now? (Sao anh không làm bây giờ?) → không liên quan."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mr. John: Anh sẽ đi Đà Nẵng công tác vào ngày mai."
+  },
+  {
+   "t": "Vợ ông John: Chúc anh đi đường bình an."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. Mai is talking to Ha about learning English. Mai: \"Would you like to practice speaking English with me?\" Ha: “_____”"
+  },
+  {
+   "t": "A.\nYou're welcome.\nB.\nYes, I'm sorry.\nC.\nNever mind.\nD.\nYes, I'd love to.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068810]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mai nói “Would you like to practice speaking English with me?” (Bạn có muốn luyện nói tiếng Anh với mình không?)"
+  },
+  {
+   "t": "→ Đây là lời mời/lời đề nghị lịch sự, nên Hà cần đáp lại bằng cách chấp nhận hoặc từ chối lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You're welcome. (Không có gì.) → sai, dùng để đáp lại lời cảm ơn, không phù hợp ở đây."
+  },
+  {
+   "t": "B. Yes, I'm sorry. (Vâng, xin lỗi.) → sai, mâu thuẫn ý nghĩa và không tự nhiên."
+  },
+  {
+   "t": "C. Never mind. (Không sao đâu.) → sai, thường dùng để xoa dịu khi có lỗi, không dùng để đáp lại lời mời."
+  },
+  {
+   "t": "D. Yes, I'd love to. (Vâng, mình rất thích.) → đúng, đây là cách chấp nhận lời mời lịch sự, tự nhiên và thân thiện nhất."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mai: Bạn có muốn luyện nói tiếng Anh với mình không?"
+  },
+  {
+   "t": "Hà: Vâng, mình rất thích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. David and Lan are talking on the corridor. David: \"I hear that you've won second prize in the Natural Wonders Contest. Congratulations!\" Lan: “_____”"
+  },
+  {
+   "t": "A.\nThank you\nB.\nNot at all\nC.\nGood job\nD.\nAbsolutely",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068811]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: David và Lan đang nối chuyện ở hành lang."
+  },
+  {
+   "t": "David nói “I hear that you've won second prize in the Natural Wonders Contest. Congratulations!”"
+  },
+  {
+   "t": "→ Nghĩa là “Tớ nghe nói cậu đã giành giải nhì trong cuộc thi Kỳ quan thiên nhiên. Chúc mừng nhé!”"
+  },
+  {
+   "t": "→ Đây là lời chúc mừng, nên Lan cần đáp lại bằng lời cảm ơn."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Thank you (Cảm ơn bạn.) → đúng, đây là phản hồi tự nhiên và lịch sự nhất khi nhận lời chúc mừng."
+  },
+  {
+   "t": "B. Not at all (Không có gì.) → sai, thường dùng để đáp lại lời cảm ơn, không dùng để đáp lại lời chúc."
+  },
+  {
+   "t": "C. Good job (Làm tốt lắm.) → sai, đây là lời khen, không phải câu trả lời."
+  },
+  {
+   "t": "D. Absolutely (Chắc chắn rồi.) → sai, không phù hợp với lời chúc mừng."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "David: Tớ nghe nói cậu đã giành giải nhì trong cuộc thi Kỳ quan thiên nhiên. Chúc mừng nhé!"
+  },
+  {
+   "t": "Lan: Cảm ơn bạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. Emily shares that she failed the drama club interview, and Phuong responds. - Emily: \"I didn't perform well at our school's drama club interview.\" - Phuong: “_____”"
+  },
+  {
+   "t": "A.\nThat club is too hard for them to try.\nB.\nI think I should join something else.\nC.\nDon't give up! You'll have another chance.\nD.\nMaybe you should try something more challenging.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068812]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Emily chia sẻ rằng cô ấy đã thất bại trong buổi phỏng vấn câu lạc bộ kịch của trường:"
+  },
+  {
+   "t": "“I didn't perform well at our school's drama club interview.” (“Tớ đã thể hiện không tốt trong buổi phỏng vấn vào câu lạc bộ kịch của trường.”)"
+  },
+  {
+   "t": "→ Đây là lời bày tỏ sự thất vọng, nên Phuong cần động viên và an ủi bạn mình."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That club is too hard for them to try. (Câu lạc bộ đó quá khó cho họ thử sức.) → Không liên quan, nói về “họ” chứ không động viên Emily."
+  },
+  {
+   "t": "B. I think I should join something else. (Tớ nghĩ tớ nên tham gia cái gì khác.) → Không hợp ngữ cảnh vì đây là câu của Emily."
+  },
+  {
+   "t": "C. Don't give up! You'll have another chance. (Đừng bỏ cuộc! Cậu sẽ có cơ hội khác mà.) → Phản hồi tích cực, mang tính động viên, phù hợp với tình huống."
+  },
+  {
+   "t": "D. Maybe you should try something more challenging. (Có lẽ cậu nên thử điều gì đó thử thách hơn.) → Không hợp lý, Emily vừa thất bại nên không nên khuyên thử cái khó hơn."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Emily: Tớ đã thể hiện không tốt trong buổi phỏng vấn vào câu lạc bộ kịch của trường."
+  },
+  {
+   "t": "Phuong: Đừng bỏ cuộc! Cậu sẽ có cơ hội khác mà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. - Tom: “I didn’t get the job I applied for.” - Anna: “_____”"
+  },
+  {
+   "t": "A.\nI knew you wouldn’t get it.\nB.\nBetter luck next time! Don’t lose hope.\nC.\nYou should stop applying for jobs.\nD.\nMaybe the job wasn’t good enough for you.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068813]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tom nói “I didn’t get the job I applied for.” (Tớ đã không được nhận vào công việc mà tớ đã ứng tuyển.)"
+  },
+  {
+   "t": "→ Đây là lời chia sẻ mang tính buồn, thất vọng."
+  },
+  {
+   "t": "→ Anna cần an ủi và khích lệ Tom, chứ không nên chê bai hay làm Tom buồn hơn."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I knew you wouldn’t get it. (Tớ biết là cậu sẽ không được nhận mà.) → Sai, quá tiêu cực và thiếu tế nhị."
+  },
+  {
+   "t": "B. Better luck next time! Don’t lose hope. (Chúc may mắn lần sau nhé! Đừng mất hy vọng.) → Đúng, đây là câu động viên nhẹ nhàng và phù hợp trong tình huống này."
+  },
+  {
+   "t": "C. You should stop applying for jobs. (Cậu nên ngừng nộp đơn xin việc đi.) → Sai, câu trả lời tiêu cực, không mang tính khích lệ."
+  },
+  {
+   "t": "D. Maybe the job wasn’t good enough for you. (Có lẽ công việc đó không đủ tốt cho cậu.) → Có thể an ủi, nhưng nghe hơi không tự nhiên bằng đáp án B."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tom: Tớ đã không được nhận vào công việc mà tớ đã ứng tuyển."
+  },
+  {
+   "t": "Anna: Chúc may mắn lần sau nhé! Đừng mất hy vọng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. Emma: “Excuse me. Could you tell me where the library is?” Student: “_____”"
+  },
+  {
+   "t": "A.\nSure! It’s next to the science building.\nB.\nGo away from me.\nC.\nWhy are you asking me?\nD.\nNo, you can’t.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068814]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Emma hỏi “Excuse me. Could you tell me where the library is?” → “Xin lỗi, bạn có thể nói cho tôi biết thư viện ở đâu không?”"
+  },
+  {
+   "t": "→ Đây là một câu hỏi lịch sự để xin chỉ đường, nên người nghe cần trả lời một cách lịch sự và giúp đỡ."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Sure! It’s next to the science building. (Chắc chắn rồi! Nó nằm cạnh tòa nhà khoa học.) → Đúng, là câu trả lời lịch sự, tự nhiên và cung cấp thông tin chính xác."
+  },
+  {
+   "t": "B. Go away from me. (Tránh xa tôi ra.) → Sai, thô lỗ và không phù hợp với tình huống lịch sự."
+  },
+  {
+   "t": "C. Why are you asking me? (Tại sao bạn lại hỏi tôi?) → Sai, thiếu lịch sự, không phải cách trả lời đúng."
+  },
+  {
+   "t": "D. No, you can’t. (Không, bạn không thể.) → Sai, không hợp lý vì Emma chỉ đang hỏi đường, không xin phép làm gì."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Emma: Xin lỗi, bạn có thể nói cho tôi biết thư viện ở đâu không?"
+  },
+  {
+   "t": "Student: Chắc chắn rồi! Nó nằm cạnh tòa nhà khoa học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. Anna: “In my opinion, students should wear uniforms to school.”Mai: “_____”"
+  },
+  {
+   "t": "A.\nI quite agree with you.\nB.\nThat’s out of the question!\nC.\nI don’t think uniforms are beautiful.\nD.\nYou shouldn’t say that.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068815]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Anna nói: “In my opinion, students should wear uniforms to school.” (Theo ý kiến của tôi, học sinh nên mặc đồng phục đến trường.)"
+  },
+  {
+   "t": "→ Đây là một ý kiến cá nhân, nên Mai cần đưa ra phản hồi thể hiện sự đồng ý hoặc không đồng ý một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I quite agree with you. (Tớ hoàn toàn đồng ý với bạn.) → Đúng, đây là phản hồi lịch sự và tự nhiên khi đồng ý với ý kiến của người khác."
+  },
+  {
+   "t": "B. That’s out of the question! (Không đời nào / Không thể chấp nhận được!) → Sai, quá mạnh, thể hiện phản đối gay gắt, không phù hợp."
+  },
+  {
+   "t": "C. I don’t think uniforms are beautiful. (Tớ không nghĩ đồng phục đẹp.) → Sai, không trực tiếp phản hồi ý “nên mặc đồng phục”, mà chỉ nói về vẻ đẹp, lệch ý."
+  },
+  {
+   "t": "D. You shouldn’t say that. (Bạn không nên nói vậy.) → Sai, nghe thô và không lịch sự trong cuộc trò chuyện."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Anna: Theo ý kiến của tôi, học sinh nên mặc đồng phục đến trường."
+  },
+  {
+   "t": "Mai: Tớ hoàn toàn đồng ý với bạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. Tuan: “Why don’t we join a volunteer group this summer?”Mai: “_____”"
+  },
+  {
+   "t": "A.\nWhat a good suggestion!\nB.\nNo, you shouldn’t.\nC.\nIt’s none of your business.\nD.\nThat’s what you think.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068816]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tuan nói: “Why don’t we join a volunteer group this summer?” (Sao chúng ta không tham gia một nhóm tình nguyện vào mùa hè này nhỉ?)"
+  },
+  {
+   "t": "→ Đây là một lời đề nghị / gợi ý tích cực, nên Mai cần đáp lại bằng cách đồng ý hoặc tán thành một cách thân thiện."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. What a good suggestion! (Đề nghị hay quá!) → Đúng, là phản hồi tự nhiên, thể hiện sự đồng ý và ủng hộ ý tưởng."
+  },
+  {
+   "t": "B. No, you shouldn’t. (Không, bạn không nên.) → Sai, phủ định thẳng thừng, không phù hợp với lời đề nghị mang tính hợp tác “we”."
+  },
+  {
+   "t": "C. It’s none of your business. (Không phải chuyện của bạn.) → Sai, vô lễ và không liên quan ngữ cảnh."
+  },
+  {
+   "t": "D. That’s what you think. (Đó là điều bạn nghĩ thôi.) → Sai, nghe lạnh nhạt, không phù hợp khi đáp lời đề nghị."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tuan: Sao chúng ta không tham gia một nhóm tình nguyện vào mùa hè này nhỉ?"
+  },
+  {
+   "t": "Mai: Đề nghị hay quá!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. Ann and Mia are talking about the use of electronic devices in class. - Ann: “Students should not be allowed to use electronic devices in class.” - Mia: “______. This will distract them from studying.”"
+  },
+  {
+   "t": "A.\nNot really\nB.\nNo way! It’s useful\nC.\nI’m of the opposite opinion\nD.\nI couldn’t agree more",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068817]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Ann nói: “Students should not be allowed to use electronic devices in class.” (Học sinh không nên được phép sử dụng thiết bị điện tử trong lớp học.)"
+  },
+  {
+   "t": "→ Đây là ý kiến phản đối việc dùng thiết bị điện tử trong lớp, nên Mia cần đồng ý và đưa thêm lý do ủng hộ (“This will distract them from studying” – Điều này sẽ khiến họ mất tập trung khi học)."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Not really (Không hẳn vậy đâu) → sai, thể hiện sự không đồng ý."
+  },
+  {
+   "t": "B. No way! It’s useful (Không đời nào! Nó hữu ích mà) → sai, trái ý hoàn toàn."
+  },
+  {
+   "t": "C. I’m of the opposite opinion (Tôi có ý kiến trái ngược) → sai, vì Mia đang đồng tình."
+  },
+  {
+   "t": "D. I couldn’t agree more (Tôi hoàn toàn đồng ý) → đúng, vì thể hiện sự đồng tình tuyệt đối."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Ann: Học sinh không nên được phép sử dụng thiết bị điện tử trong lớp học."
+  },
+  {
+   "t": "Mia: Tôi hoàn toàn đồng ý. Điều này sẽ khiến họ mất tập trung khi học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. - James: \"What a great haircut, Ben!\" - Ben: “______”"
+  },
+  {
+   "t": "A.\nIt's my pleasure.\nB.\nOh, yes. That's right.\nC.\nThanks. It's very kind of you to do this\nD.\nThank you. That's a nice compliment",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068818]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "James nói: “What a great haircut, Ben!” (Kiểu tóc của cậu thật tuyệt đó, Ben!)"
+  },
+  {
+   "t": "→ Đây là lời khen, nên Ben cần đáp lại bằng lời cảm ơn lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. It’s my pleasure. (Rất hân hạnh.) → sai, dùng khi khi phản hồi lời cảm ơn, không dùng khi được khen."
+  },
+  {
+   "t": "B. Oh, yes. That’s right. (Ồ, đúng vậy.) → sai, nghe hơi tự cao."
+  },
+  {
+   "t": "C. Thanks. It’s very kind of you to do this. (Cảm ơn. Bạn thật tốt khi làm vậy.) → sai ngữ pháp (“do this” không hợp)."
+  },
+  {
+   "t": "D. Thank you. That’s a nice compliment. (Cảm ơn. Đó là một lời khen dễ thương.) → đúng, là phản hồi lịch sự, tự nhiên."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "James: Kiểu tóc của cậu thật tuyệt đó, Ben!"
+  },
+  {
+   "t": "Ben: Cảm ơn, đó là một lời khen dễ thương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. Minh: “Do you think online learning is better than traditional learning?” Phong: “_____ It’s convenient but lacks face-to-face interaction.”"
+  },
+  {
+   "t": "A.\nAbsolutely right!\nB.\nI’m not sure about that.\nC.\nI don’t care.\nD.\nYou must be right.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068819]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Minh hỏi: “Do you think online learning is better than traditional learning?” (Bạn có nghĩ học trực tuyến tốt hơn học truyền thống không?)"
+  },
+  {
+   "t": "Phong đáp: “_____ It’s convenient but lacks face-to-face interaction.” (Nó tiện lợi nhưng thiếu tương tác trực tiếp.)"
+  },
+  {
+   "t": "→ Đây là ý kiến nửa đồng ý nửa phản đối, nên đáp án phải thể hiện sự do dự hoặc trung lập."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Absolutely right! (Hoàn toàn đúng!) → sai, vì Phong không hoàn toàn đồng ý."
+  },
+  {
+   "t": "B. I’m not sure about that. (Tôi không chắc về điều đó.) → đúng, vì phù hợp với cách mở đầu ý kiến trung lập."
+  },
+  {
+   "t": "C. I don’t care. (Tôi không quan tâm.) → sai, thiếu lịch sự."
+  },
+  {
+   "t": "D. You must be right. (Chắc bạn đúng rồi.) → sai, thể hiện đồng ý hoàn toàn."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Minh: Bạn có nghĩ học trực tuyến tốt hơn học truyền thống không?"
+  },
+  {
+   "t": "Phong: Tôi không chắc về điều đó. Nó tiện lợi nhưng thiếu tương tác trực tiếp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. - Mary: \"I think students should know how to use AI properly to assist their studying.\" - Peter: “_____. It's a useful tool for them.”"
+  },
+  {
+   "t": "A.\nThat's not true\nB.\nI don't agree\nC.\nI totally agree\nD.\nI have no idea",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068820]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mary nói: “I think students should know how to use AI properly to assist their studying.” (Tớ nghĩ học sinh nên biết cách sử dụng AI một cách đúng đắn để hỗ trợ việc học.)"
+  },
+  {
+   "t": "→ Đây là ý kiến tích cực, nên Peter cần đồng ý và nhấn mạnh tính hữu ích của AI (“It's a useful tool for them”)."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That's not true (Điều đó không đúng) → sai, phủ định."
+  },
+  {
+   "t": "B. I don't agree (Tớ không đồng ý) → sai, trái ngược hoàn toàn."
+  },
+  {
+   "t": "C. I totally agree (Tớ hoàn toàn đồng ý) → đúng, phù hợp và tự nhiên."
+  },
+  {
+   "t": "D. I have no idea (Tớ không biết) → sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mary: Tớ nghĩ học sinh nên biết cách sử dụng AI đúng cách để hỗ trợ học tập."
+  },
+  {
+   "t": "Peter: Tớ hoàn toàn đồng ý. Nó là một công cụ hữu ích cho họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. Linh and Ann are talking on the way home after school. Linh: \"Would you like to join us on the trip to Thai Nguyen this weekend?\" Ann: “_____”"
+  },
+  {
+   "t": "A.\nYes, I'd love to.\nB.\nI don't think so.\nC.\nBetter things happened.\nD.\nFor now.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068821]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Linh hỏi: “Would you like to join us on the trip to Thai Nguyen this weekend?” (Bạn có muốn đi cùng chúng mình trong chuyến đi đến Thái Nguyên cuối tuần này không?)"
+  },
+  {
+   "t": "→ Đây là lời mời, nên Ann cần đáp lại bằng cách chấp nhận hoặc từ chối một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, I'd love to. (Vâng, mình rất thích.) → đúng, là câu trả lời lịch sự và tự nhiên nhất khi chấp nhận lời mời."
+  },
+  {
+   "t": "B. Better things happened. (Chuyện tốt hơn đã xảy ra.) → sai, không liên quan."
+  },
+  {
+   "t": "C. I don't think so. (Tớ không nghĩ vậy.) → sai, không phù hợp với lời mời, nghe tiêu cực."
+  },
+  {
+   "t": "D. For now (Bây giờ thì...) → sai, không hoàn chỉnh ý."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Linh: Bạn có muốn đi cùng chúng mình trong chuyến đi đến Thái Nguyên cuối tuần này không?"
+  },
+  {
+   "t": "Ann: Vâng, mình rất thích."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. Nam and Tom are in front of the school gate. Nam: \"I have just received a scholarship to study abroad.\" Tom: “_____”"
+  },
+  {
+   "t": "A.\nThanks for letting me know. I must go now.\nB.\nWow. Congratulations on your achievement!\nC.\nNo worries, it's just a scholarship.\nD.\nMy pleasure. That's the least I can do.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068822]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Nam và Tom đang ở trước cổng trường."
+  },
+  {
+   "t": "Nam nói: “I have just received a scholarship to study abroad.” (Tớ vừa nhận được học bổng để đi du học.)"
+  },
+  {
+   "t": "→ Đây là một tin vui, nên Tom cần đáp lại bằng lời chúc mừng thích hợp."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Thanks for letting me know. I must go now. (Cảm ơn vì đã nói với tớ. Tớ phải đi rồi.) → sai, không thể hiện sự vui mừng."
+  },
+  {
+   "t": "B. Wow. Congratulations on your achievement! (Ồ, chúc mừng cậu vì thành tích này!) → đúng, là phản ứng tự nhiên, thể hiện sự chúc mừng."
+  },
+  {
+   "t": "C. No worries, it's just a scholarship. (Không sao, chỉ là học bổng thôi mà.) → sai, nghe tiêu cực."
+  },
+  {
+   "t": "D. My pleasure. That's the least I can do. (Rất hân hạnh. Đó là điều nhỏ nhất tớ có thể làm.) → sai, dùng khi giúp ai đó, không phù hợp ở đây."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Nam: Tớ vừa nhận được học bổng để đi du học."
+  },
+  {
+   "t": "Tom: Ồ, chúc mừng cậu vì thành tích này!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. David and Tony are talking on the way home after school. - David: \"What about going swimming this afternoon?\" - Tony: “ _____. It's too hot here.”"
+  },
+  {
+   "t": "A.\nThat's a good idea\nB.\nNever mind\nC.\nYou're welcome\nD.\nI'm glad you like it",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068823]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: David và Tony đang nói chuyện trên đường về nhà sau khi tan trường."
+  },
+  {
+   "t": "David nói: “What about going swimming this afternoon?” (Chiều nay đi bơi nhé?)"
+  },
+  {
+   "t": "→ Đây là lời đề nghị, nên Tony cần đồng ý hoặc bày tỏ sự ủng hộ. Câu sau “It’s too hot here” (Trời quá nóng) → là lý do hợp lý để đồng ý đi bơi."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That’s a good idea (Ý kiến hay đó.) → đúng, đồng ý và phù hợp ngữ cảnh."
+  },
+  {
+   "t": "B. Never mind (Không sao đâu.) → sai, không hợp ngữ cảnh đề nghị."
+  },
+  {
+   "t": "C. You’re welcome (Không có gì.) → sai, dùng khi ai đó cảm ơn."
+  },
+  {
+   "t": "D. I’m glad you like it (Tớ vui vì bạn thích nó.) → sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "David: Chiều nay đi bơi nhé?"
+  },
+  {
+   "t": "Tony: Ý kiến hay đó. Trời nóng quá."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. Liz: “Thanks for the nice gift you brought to us! Jenifer: “ _______”"
+  },
+  {
+   "t": "A.\nAll right. Do you know how much it cost\nB.\nNot at all. Don’t mention it\nC.\nActually speaking, I myself don’t like it\nD.\nWelcome. It’s very nice of you",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068824]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Liz nói: “Thanks for the nice gift you brought to us!” (Cảm ơn vì món quà dễ thương bạn mang cho chúng mình!)"
+  },
+  {
+   "t": "→ Jenifer cần đáp lại lời cảm ơn một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. All right. Do you know how much it cost (Được thôi. Bạn có biết nó giá bao nhiêu không?) → sai, không lịch sự."
+  },
+  {
+   "t": "B. Not at all. Don’t mention it (Không có gì đâu. Đừng nhắc đến nữa.) → đúng, là cách đáp lại lời cảm ơn tự nhiên, lịch sự."
+  },
+  {
+   "t": "C. Actually speaking, I myself don’t like it (Thực ra thì chính tôi cũng không thích nó.) → sai, nghe thô lỗ."
+  },
+  {
+   "t": "D. Welcome. It’s very nice of you (Chào mừng. Bạn thật tốt bụng.) → sai ngữ pháp và ngữ nghĩa."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Liz: Cảm ơn vì món quà dễ thương bạn mang cho chúng mình!"
+  },
+  {
+   "t": "Jenifer: Không có gì đâu, đừng nhắc đến nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. Huy is talking to Lucy after school. Huy: \"Thank you for helping me with my science peoject, Lucy,\" Lucy: “_____”"
+  },
+  {
+   "t": "A.\nIt's my pleasure.\nB.\nYes, I'd love to.\nC.\nCongratulations!\nD.\nThat's a good idea.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068825]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Huy đang nói chuyện với Lucy sau giờ học."
+  },
+  {
+   "t": "Huy nói: “Thank you for helping me with my science project, Lucy.” (Cảm ơn bạn đã giúp mình làm dự án khoa học, Lucy.)"
+  },
+  {
+   "t": "→ Lucy cần đáp lại lời cảm ơn một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. It’s my pleasure (Rất hân hạnh.) → đúng, lịch sự, thể hiện vui khi giúp đỡ."
+  },
+  {
+   "t": "B. Yes, I’d love to (Vâng, mình rất thích.) → sai, dùng khi nhận lời mời."
+  },
+  {
+   "t": "C. Congratulations! (Chúc mừng!) → sai, không phù hợp."
+  },
+  {
+   "t": "D. That’s a good idea (Ý kiến hay đó.) → sai, chỉ dùng khi đáp lại lời mời."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Huy: Cảm ơn bạn đã giúp mình làm dự án khoa học, Lucy."
+  },
+  {
+   "t": "Lucy: Rất hân hạnh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "31. Helen: Good luck with your English exam. Hanh: _____"
+  },
+  {
+   "t": "A.\nI'll try my best.\nB.\nOk, I'll think about that.\nC.\nSorry. I don't know.\nD.\nYes. Let's go.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068826]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Helen: “Good luck with your English exam.” (Chúc may mắn với bài thi tiếng Anh nhé.)"
+  },
+  {
+   "t": "→ Hanh cần đáp lại lời chúc một cách tự nhiên."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I’ll try my best (Mình sẽ cố hết sức.) → đúng, thể hiện tinh thần tích cực, phù hợp với lời chúc."
+  },
+  {
+   "t": "B. Ok, I’ll think about that (Được rồi, mình sẽ nghĩ về điều đó.) → sai, không liên quan."
+  },
+  {
+   "t": "C. Sorry. I don’t know (Xin lỗi. Mình không biết.) → sai."
+  },
+  {
+   "t": "D. Yes. Let’s go (Ừ, đi thôi.) → sai."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Helen: Chúc may mắn với bài thi tiếng Anh nhé."
+  },
+  {
+   "t": "Hanh: Mình sẽ cố hết sức."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "32. David: _____ Huong: Sure. But please be careful with it."
+  },
+  {
+   "t": "A.\nDo you need any help?\nB.\nCan you come with us tonight?\nC.\nWhy don't we go out for dinner?\nD.\nCan I try your new camera?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068827]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Huong nói: “Sure. But please be careful with it.” (Được thôi, nhưng hãy cẩn thận với nó nhé.)"
+  },
+  {
+   "t": "→ Đây là câu đồng ý cho mượn đồ vật, nên câu của David chắc chắn là xin phép mượn cái gì đó."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Do you need any help? (Bạn có cần giúp gì không?) → sai, không hợp phản hồi."
+  },
+  {
+   "t": "B. Can you come with us tonight? (Bạn có thể đi cùng tối nay không?) → sai, không liên quan."
+  },
+  {
+   "t": "C. Why don’t we go out for dinner? (Sao chúng ta không đi ăn tối?) → sai, không khớp."
+  },
+  {
+   "t": "D. Can I try your new camera? (Mình có thể thử máy ảnh mới của bạn không?) → đúng, phù hợp với phản hồi “Sure. But please be careful with it.”"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "David: Mình có thể thử máy ảnh mới của bạn không?"
+  },
+  {
+   "t": "Huong: Được thôi, nhưng hãy cẩn thận với nó nhé."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "33. Two friends are talking in the classroom. Jack: “How long does it take you to go to school?” Jill: “_____. I walk every day.”"
+  },
+  {
+   "t": "A.\nLet me see\nB.\nAbout 5 minutes\nC.\nAbout 20 kilometers\nD.\nMy father drives me to school",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068828]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Jack: “How long does it take you to go to school?” (Bạn mất bao lâu để đến trường?)"
+  },
+  {
+   "t": "→ Jill cần trả lời bằng khoảng thời gian, và câu sau “I walk every day” (Tớ đi bộ mỗi ngày) cho thấy khoảng cách gần."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Let me see (Để tớ xem nào) → sai, không phải câu trả lời."
+  },
+  {
+   "t": "B. About 5 minutes (Khoảng 5 phút.) → đúng, phù hợp với “I walk every day”."
+  },
+  {
+   "t": "C. About 20 kilometers (Khoảng 20 km) → sai vì đây là nói về khoảng cách, phải là khoảng thời gian."
+  },
+  {
+   "t": "D. My father drives me to school (Bố tớ chở tớ đến trường.) → sai, trái với “I walk every day”."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Jack: Bạn mất bao lâu để đến trường?"
+  },
+  {
+   "t": "Jill: Khoảng 5 phút. Tớ đi bộ mỗi ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "34. Tony: “I'll pick you up at eight o'clock on my way to the airport.” Cindy: “_____”"
+  },
+  {
+   "t": "A.\nI have a phone\nB.\nI don't know. Thanks\nC.\nI'll see you then\nD.\nFor pleasure",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068829]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tony nói: “I’ll pick you up at eight o’clock on my way to the airport.” (Tớ sẽ đón cậu lúc 8 giờ trên đường ra sân bay.)"
+  },
+  {
+   "t": "→ Cindy cần đáp lại bằng cách xác nhận kế hoạch hoặc cảm ơn."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I have a phone (Tớ có điện thoại.) → sai, không liên quan."
+  },
+  {
+   "t": "B. I don’t know. Thanks (Tớ không biết. Cảm ơn.) → sai."
+  },
+  {
+   "t": "C. I’ll see you then (Hẹn gặp cậu lúc đó.) → đúng, là phản hồi tự nhiên, xác nhận kế hoạch."
+  },
+  {
+   "t": "D. For pleasure (Vì niềm vui.) → sai, không liên quan"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tony: Tớ sẽ đón cậu lúc 8 giờ trên đường ra sân bay."
+  },
+  {
+   "t": "Cindy: Hẹn gặp cậu lúc đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "35. Jenifer: \"Shall we eat out tonight?\" Jack: “_____”"
+  },
+  {
+   "t": "A.\nSee you next time\nB.\nThat's a great idea\nC.\nThat's easy\nD.\nYou are welcome",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068830]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Jenifer nói: “Shall we eat out tonight?” (Tối nay chúng mình đi ăn ngoài nhé?)"
+  },
+  {
+   "t": "→ Đây là lời đề nghị, nên Jack cần đáp lại bằng cách đồng ý hoặc tán thành ý kiến."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. See you next time (Hẹn gặp lần sau) → sai, không liên quan."
+  },
+  {
+   "t": "B. That's a great idea (Ý hay đó) → đúng, phản hồi tự nhiên và đồng ý với đề nghị."
+  },
+  {
+   "t": "C. That's easy (Dễ mà) → sai, không phù hợp."
+  },
+  {
+   "t": "D. You are welcome (Không có gì) → sai, dùng khi đáp lại lời cảm ơn."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Jenifer: Tối nay chúng mình đi ăn ngoài nhé?"
+  },
+  {
+   "t": "Jack: Ý hay đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "36. Mr Brown, a foreign tourist, is talking to the tour guide. Mr Brown: \"Thank you for showing us around the Temple of Literature.\" The tour guide: “_____”"
+  },
+  {
+   "t": "A.\nThat's a good idea\nB.\nYes, I'd love to\nC.\nOf course\nD.\nYou are welcome",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068831]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mr Brown nói: “Thank you for showing us around the Temple of Literature.” (Cảm ơn bạn đã dẫn chúng tôi tham quan Văn Miếu.)"
+  },
+  {
+   "t": "→ Hướng dẫn viên cần đáp lại lời cảm ơn một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That's a good idea (Ý hay đó) → sai, không phù hợp. Thường dùng để phản hồi lời gợi ý, mời"
+  },
+  {
+   "t": "B. Yes, I'd love to (Vâng, mình rất thích) → sai, không phù hợp."
+  },
+  {
+   "t": "C. Of course (Tất nhiên) → sai, không tự nhiên để đáp lời cảm ơn."
+  },
+  {
+   "t": "D. You are welcome (Không có gì) → đúng, phản hồi tự nhiên khi nhận lời cảm ơn."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mr Brown: Cảm ơn bạn đã dẫn chúng tôi tham quan Văn Miếu."
+  },
+  {
+   "t": "Tour guide: Không có gì."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "37. “Would you mind sending those flowers to Mr.Carlos?” “________”"
+  },
+  {
+   "t": "A.\nHe wouldn’t mind.\nB.\nNo, I can handle it.\nC.\nI would if I were you.\nD.\nYes, I’ll do it now.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068832]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "“Would you mind sending those flowers to Mr. Carlos?” (Bạn có phiền gửi những bông hoa đó cho ông Carlos không?)"
+  },
+  {
+   "t": "→ Đây là lời yêu cầu lịch sự, nên người nghe cần phản hồi đồng ý một cách tự nhiên."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. He wouldn’t mind (Ông ấy sẽ không phiền) → sai, không phải phản hồi của người nghe."
+  },
+  {
+   "t": "B. No, I can handle it (Không đâu, tôi có thể làm được) → đúng."
+  },
+  {
+   "t": "C. I would if I were you (Tớ sẽ làm nếu là bạn) → sai, không tự nhận làm."
+  },
+  {
+   "t": "D. Yes, I’ll do it now (Vâng, tôi sẽ làm ngay) → sai vì \"yes\" thể hiện có phiền."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "“Bạn có phiền gửi những bông hoa đó cho ông Carlos không?”"
+  },
+  {
+   "t": "“Vâng, tôi sẽ làm ngay.”"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "38. Here. Genuine silk ties. Two for five dollars.” “_____”"
+  },
+  {
+   "t": "A.\nDo you have silk ties?\nB.\nWhat if I buy two?\nC.\nWould you take four fifty?\nD.\nDo you have any ties?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068833]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Người bán hàng nói: “Here. Genuine silk ties. Two for five dollars.” (Đây, cà vạt lụa thật. Hai cái năm đô-la.)"
+  },
+  {
+   "t": "→ Người mua cần thương lượng giá hoặc trả giá."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Do you have silk ties? (Bạn có cà vạt lụa không?) → sai, đã được biết có rồi."
+  },
+  {
+   "t": "B. What if I buy two? (Nếu tôi mua hai cái thì sao?) → sai, người bán đã đề cập số lượng."
+  },
+  {
+   "t": "C. Would you take four fifty? (Bạn có lấy bốn rưỡi không?) → đúng, phản hồi tự nhiên để trả giá."
+  },
+  {
+   "t": "D. Do you have any ties? (Bạn có cà vạt không?) → sai, đã biết có rồi."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Người bán: Đây, cà vạt lụa thật. Hai cái năm đô-la."
+  },
+  {
+   "t": "Người mua: Bạn có lấy bốn rưỡi không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "39. A: “May I take my break now?” B: “_______”"
+  },
+  {
+   "t": "A.\nI think I need 5 minutes.\nB.\nGo ahead.\nC.\nI’ll be back in 5 minutes.\nD.\nNo, you didn’t break it.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068834]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "A: “May I take my break now?” (Tôi có thể nghỉ giải lao bây giờ không?)"
+  },
+  {
+   "t": "→ B cần cho phép hoặc từ chối một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I think I need 5 minutes (Tôi nghĩ tôi cần 5 phút) → sai, vì không hỏi cần bao nhiêu phút."
+  },
+  {
+   "t": "B. Go ahead (Cứ làm đi) → đúng, cho phép trực tiếp và tự nhiên."
+  },
+  {
+   "t": "C. I’ll be back in 5 minutes (Tôi sẽ quay lại sau 5 phút) → sai, không phù hợp."
+  },
+  {
+   "t": "D. No, you didn’t break it (Không, bạn không làm vỡ nó) → sai ngữ nghĩa."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "A: Tôi có thể nghỉ giải lao bây giờ không?"
+  },
+  {
+   "t": "B: Cứ làm đi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "40. Liam visited Tom’s house for doing homwork. Tom: “Make yourself at home.” Liam: “_______”"
+  },
+  {
+   "t": "A.\nNot at all. Don’t mention it.\nB.\nYes. Can I help you?\nC.\nThat’s very kind. Thank you.\nD.\nThanks! Same to you",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1068835]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Liam đến nhà Tom để làm bài tập về nhà."
+  },
+  {
+   "t": "Tom nói: “Make yourself at home.” (Cứ tự nhiên như ở nhà đi.)"
+  },
+  {
+   "t": "→ Liam cần đáp lại một cách lịch sự và bày tỏ sự cảm kích."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Not at all. Don’t mention it (Không có gì đâu) → sai, dùng khi trả lời lời cảm ơn."
+  },
+  {
+   "t": "B. Yes. Can I help you? (Vâng. Tôi có thể giúp bạn không?) → sai, không phù hợp."
+  },
+  {
+   "t": "C. That’s very kind. Thank you (Bạn thật tốt. Cảm ơn nhé) → đúng, lịch sự và tự nhiên."
+  },
+  {
+   "t": "D. Thanks! Same to you (Cảm ơn! Cậu cũng vậy) → sai, không hợp bối cảnh."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tom: Cứ tự nhiên như ở nhà đi."
+  },
+  {
+   "t": "Liam: Bạn thật tốt. Cảm ơn nhé."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "41. Hannah: “How do you usually go to school?” Mandy: “_____”"
+  },
+  {
+   "t": "A.\nTwo kilometers\nB.\nOn foot\nC.\nHalf an hour\nD.\nFive days a week",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068836]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Hannah hỏi: “How do you usually go to school?” (Bạn thường đi học bằng cách nào?)"
+  },
+  {
+   "t": "→ Mandy cần trả lời bằng phương tiện di chuyển."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Two kilometers (Hai km) → sai vì đang trả lời khoảng cách, cần phải là phương tiện."
+  },
+  {
+   "t": "B. On foot (Đi bộ) → đúng, trả lời trực tiếp phương tiện đi lại."
+  },
+  {
+   "t": "C. Half an hour (Nửa giờ) → sai, trả lời thời gian, cần phải là phương tiện."
+  },
+  {
+   "t": "D. Five days a week (Năm ngày một tuần) → sai, trả lời tần suất, cần phải là phương tiện."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Hannah: Bạn thường đi học bằng cách nào?"
+  },
+  {
+   "t": "Mandy: Đi bộ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "42. Peter: “Have a nice weekend.” Sam: “_____.”"
+  },
+  {
+   "t": "A.\nYou are the same\nB.\nThe same to you\nC.\nSo do I\nD.\nWill you?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068837]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Peter: “Have a nice weekend.” (Chúc cậu cuối tuần vui vẻ.)"
+  },
+  {
+   "t": "→ Sam cần đáp lại lời chúc bằng cách chúc lại."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You are the same (Cậu cũng giống như vậy) → sai vì được sử dụng để nhấn mạnh sự tương đồng, không tự nhiên."
+  },
+  {
+   "t": "B. The same to you (Cậu cũng vậy nhé) → đúng, phản hồi tự nhiên cho lời chúc"
+  },
+  {
+   "t": "C. So do I (Tớ cũng vậy) → sai, không phù hợp."
+  },
+  {
+   "t": "D. Will you? (Cậu sẽ sao?) → sai, không phù hợp."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Peter: Chúc cậu cuối tuần vui vẻ."
+  },
+  {
+   "t": "Sam: Cậu cũng vậy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "43. Lan is congratulating Phong on his football match. Lan: “How well you are playing!” Phong: “ ________.”"
+  },
+  {
+   "t": "A.\nSay it again. I like to hear your words\nB.\nI think so. I am proud of myself\nC.\nThank you too much\nD.\nMany thanks. That is a nice compliment",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068838]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Lan đang chúc mừng Phong về trận đấu bóng đá của anh ấy."
+  },
+  {
+   "t": "Lan: “How well you are playing!” (Cậu chơi tốt quá!)"
+  },
+  {
+   "t": "→ Phong cần đáp lại lời khen một cách lịch sự bằng lời cảm ơn."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Say it again. I like to hear your words (Nói lại đi. Tớ thích nghe lời cậu nói) → sai, không tự nhiên."
+  },
+  {
+   "t": "B. I think so. I am proud of myself (Tớ nghĩ vậy. Tớ tự hào về bản thân) → sai, kiêu căng."
+  },
+  {
+   "t": "C. Thank you too much (Cảm ơn quá nhiều) → sai, ngữ pháp không chuẩn."
+  },
+  {
+   "t": "D. Many thanks. That is a nice compliment (Cảm ơn nhiều. Lời khen thật dễ thương) → đúng, lịch sự và tự nhiên."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Lan: Cậu chơi tốt quá!"
+  },
+  {
+   "t": "Phong: Cảm ơn nhiều. Lời khen thật dễ thương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "44. - A: \"Have they arrested the robber yet?” - B: “ _____”"
+  },
+  {
+   "t": "A.\nI don't think so\nB.\nThey are the worst\nC.\nI agree with them\nD.\nYes, they should",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068839]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "A hỏi: “Have they arrested the robber yet?” (Họ đã bắt tên cướp chưa?)"
+  },
+  {
+   "t": "→ B cần trả lời tình trạng hiện tại của vụ việc."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I don't think so (Tôi không nghĩ vậy) → đúng, trả lời tự nhiên khi chưa biết hay chưa xảy ra."
+  },
+  {
+   "t": "B. They are the worst (Họ tệ nhất) → sai, không trả lời câu hỏi."
+  },
+  {
+   "t": "C. I agree with them (Tôi đồng ý với họ) → sai, không liên quan."
+  },
+  {
+   "t": "D. Yes, they should (Vâng, họ nên làm) → sai, không trả lời tình trạng hiện tại."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "A: Họ đã bắt tên cướp chưa?"
+  },
+  {
+   "t": "B: Tôi không nghĩ vậy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "45. Michael: \"What a beautiful dress you are wearing!\" Chloe: “____”"
+  },
+  {
+   "t": "A.\nThat's rude!\nB.\nThank you. That is a nice compliment.\nC.\nThanks, I will give it back to you as soon as possible.\nD.\nI don't like your sayings.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068840]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Michae: “What a beautiful dress you are wearing!” (Cái váy cậu mặc đẹp quá!)"
+  },
+  {
+   "t": "→ Chloe cần đáp lại lời khen một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That's rude! (Thật thô lỗ!) → sai, phản ứng tiêu cực."
+  },
+  {
+   "t": "B. Thank you. That is a nice compliment (Cảm ơn. Lời khen thật dễ thương) → đúng, lịch sự và tự nhiên."
+  },
+  {
+   "t": "C. Thanks, I will give it back to you as soon as possible (Cảm ơn, tớ sẽ trả lại cho cậu sớm thôi) → sai, không hợp nghĩa."
+  },
+  {
+   "t": "D. I don't like your sayings (Tớ không thích lời cậu nói) → sai, phản ứng tiêu cực."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Michael: Cái váy cậu mặc đẹp quá!"
+  },
+  {
+   "t": "Chloe: Cảm ơn. Lời khen thật dễ thương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "46. Tom and Jerry are talking about their new boss. Tom: “Our new boss is really strict.” Jerry: “________”"
+  },
+  {
+   "t": "A.\nNever mind.\nB.\nYou can say that again.\nC.\nNo, I couldn’t agree more.\nD.\nI don’t it’s a good idea.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068841]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Tom và Jerry đang nói về ông sếp mới của họ."
+  },
+  {
+   "t": "Tom nói: “Our new boss is really strict.” (Sếp mới của chúng ta rất nghiêm khắc.)"
+  },
+  {
+   "t": "→ Jerry cần phản ứng đồng tình một cách tự nhiên."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Never mind (Không sao đâu) → sai, thường dùng để trả lời cho câu cảm ơn hoặc xin lỗi -> không liên quan."
+  },
+  {
+   "t": "B. You can say that again (Quả thật đúng vậy) → đúng, cách nói tự nhiên khi đồng tình với ý kiến nào đó."
+  },
+  {
+   "t": "C. No, I couldn’t agree more (Không, tớ hoàn toàn đồng ý) → sai nghĩa, không dùng “No” ở đầu."
+  },
+  {
+   "t": "D. I don’t it’s a good idea (Tớ không nghĩ đó là ý hay) → sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tom: Sếp mới của chúng ta rất nghiêm khắc."
+  },
+  {
+   "t": "Jerry: Quả thật đúng vậy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "47. Peter: “Do you mind if I open the window? It’s getting stuffy in here.” Linda: “_____”"
+  },
+  {
+   "t": "A.\nYes, please do.\nB.\nNo, go ahead.\nC.\nOf course, close it.\nD.\nYes, I’d rather you didn’t.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068842]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Peter: “Do you mind if I open the window? It’s getting stuffy in here.” (Bạn có phiền nếu tôi mở cửa sổ không? Ở đây đang bí quá.)"
+  },
+  {
+   "t": "→ Linda cần đáp lại đồng ý hoặc từ chối một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, please do (Vâng, làm đi) → sai, “Yes” thể hiện sự có phiền."
+  },
+  {
+   "t": "B. No, go ahead (Không, cứ mở đi) → đúng, phản hồi tự nhiên khi đồng ý với lời yêu cầu lịch sự."
+  },
+  {
+   "t": "C. Of course, close it (Tất nhiên, đóng lại đi) → sai, trái nghĩa."
+  },
+  {
+   "t": "D. Yes, I’d rather you didn’t (Vâng, tôi muốn bạn đừng mở) → \"yes\" mang ý nghĩa có phiền -> không được lịch sự"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Peter: Bạn có phiền nếu tôi mở cửa sổ không? Ở đây đang bí quá."
+  },
+  {
+   "t": "Linda: Không, cứ mở đi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "48. A teacher is giving feedback to a student. Teacher: “Your presentation was impressive, but you should speak more slowly next time.” Student: “_____”"
+  },
+  {
+   "t": "A.\nSorry, I didn’t like it either.\nB.\nI’ll try to do that. Thanks for your advice.\nC.\nI’d rather not do it.\nD.\nDon’t mention it.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068843]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Giáo viên: “Your presentation was impressive, but you should speak more slowly next time.” (Bài thuyết trình của bạn rất ấn tượng, nhưng lần sau bạn nên nói chậm hơn.)"
+  },
+  {
+   "t": "→ Học sinh cần phản hồi lịch sự, đồng ý hoặc thể hiện sẽ cải thiện."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Sorry, I didn’t like it either (Xin lỗi, tôi cũng không thích nó) → sai, không phù hợp."
+  },
+  {
+   "t": "B. I’ll try to do that. Thanks for your advice (Tôi sẽ cố gắng làm. Cảm ơn lời khuyên của bạn) → đúng, lịch sự và phù hợp."
+  },
+  {
+   "t": "C. I’d rather not do it (Tôi không muốn làm) → sai, không lịch sự và trái nghĩa."
+  },
+  {
+   "t": "D. Don’t mention it (Không có gì) → sai, dùng để đáp lại lời cảm ơn."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Teacher: Bài thuyết trình của bạn rất ấn tượng, nhưng lần sau bạn nên nói chậm hơn."
+  },
+  {
+   "t": "Student: Tớ sẽ cố gắng làm. Cảm ơn lời khuyên của thầy/cô."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "49. A: \"What a beautiful dress you are wearing!\" – B: “______”"
+  },
+  {
+   "t": "A.\nThat's rude!\nB.\nThank you. That is a nice compliment.\nC.\nI will give it back to you as soon as possible.\nD.\nI don't like your sayings.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068844]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "A: “What a beautiful dress you are wearing!” (Cái váy cậu mặc đẹp quá!)"
+  },
+  {
+   "t": "→ B cần phản hồi lời khen một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That's rude! (Thật thô lỗ!) → sai, phản ứng tiêu cực."
+  },
+  {
+   "t": "B. Thank you. That is a nice compliment (Cảm ơn. Lời khen thật dễ thương) → đúng, lịch sự và tự nhiên."
+  },
+  {
+   "t": "C. I will give it back to you as soon as possible (Tớ sẽ trả lại cho cậu sớm thôi) → sai, không hợp nghĩa."
+  },
+  {
+   "t": "D. I don't like your sayings (Tớ không thích lời cậu nói) → sai, phản ứng tiêu cực."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "A: Cái váy cậu mặc đẹp quá!"
+  },
+  {
+   "t": "B: Cảm ơn. Lời khen thật dễ thương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "50. Barbara: “Would you like to join us for dinner tonight?” Loren: “________. I have something to do.”"
+  },
+  {
+   "t": "A.\nI’d love to\nB.\nYes, thanks\nC.\nYou’re welcome\nD.\nI’m afraid I can’t",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068845]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Barbara: “Would you like to join us for dinner tonight?” (Bạn có muốn tham gia bữa tối cùng chúng tôi tối nay không?) Loren: \"______. Tôi có vài thứ cần làm.\""
+  },
+  {
+   "t": "→ Đây là lời mời. Câu sau Loren nói bận vì có vài thứ cần làm -> nên cần từ chối một cách lịch sự"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I’d love to (Mình rất muốn) → sai, vì cần đưa ra lời từ chối"
+  },
+  {
+   "t": "B. Yes, thanks (Vâng, cảm ơn) → sai"
+  },
+  {
+   "t": "C. You’re welcome (Không có gì) → sai, thường dùng trả lời câu cảm ơn."
+  },
+  {
+   "t": "D. I’m afraid I can’t (Tôi e rằng không thể) → đúng, từ chối lịch sự."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Barbara: Bạn có muốn tham gia bữa tối cùng chúng tôi tối nay không?"
+  },
+  {
+   "t": "Loren: Tôi e rằng không thể. Tôi có vài thứ cần làm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "51. David: “What do you think of the food at the new Italian restaurant?” Linda: “______”"
+  },
+  {
+   "t": "A.\nI really enjoyed the pasta; it was delicious.\nB.\nI don’t like something at all.\nC.\nSorry, I left my book at home.\nD.\nIt’s going to rain tomorrow.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068846]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "David: “What do you think of the food at the new Italian restaurant?” (Bạn nghĩ sao về đồ ăn ở nhà hàng Ý mới?)"
+  },
+  {
+   "t": "→ Linda cần đưa ra nhận xét về đồ ăn."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I really enjoyed the pasta; it was delicious (Mình rất thích món mì; nó ngon) → đúng, phản hồi tự nhiên và phù hợp."
+  },
+  {
+   "t": "B. I don’t like something at all (Mình hoàn toàn không thích gì cả) → sai, hơi bất lịch sự."
+  },
+  {
+   "t": "C. Sorry, I left my book at home (Xin lỗi, mình quên sách ở nhà) → sai, không liên quan."
+  },
+  {
+   "t": "D. It’s going to rain tomorrow (Ngày mai trời sẽ mưa) → sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "David: Bạn nghĩ sao về đồ ăn ở nhà hàng Ý mới?"
+  },
+  {
+   "t": "Linda: Mình rất thích món mì; nó ngon."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "52. Emma: “Have you decided where to go for your summer holiday?” Jack: “Not yet. ______ going to the mountains or the seaside.”"
+  },
+  {
+   "t": "A.\nI’m in two minds about\nB.\nI have no interest about\nC.\nI completely forgot about\nD.\nI’d rather stay at home",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068847]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Emma: “Have you decided where to go for your summer holiday?” (Bạn đã quyết định đi đâu cho kỳ nghỉ hè chưa?)"
+  },
+  {
+   "t": "Jack: “Not yet. ______ going to the mountains or the seaside.” (Chưa. ______ đi lên núi hay đi biển.)"
+  },
+  {
+   "t": "→ Cần một câu diễn tả băn khoăn, chưa quyết định."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I’m in two minds about (Mình đang phân vân về) → đúng, diễn tả sự lưỡng lự."
+  },
+  {
+   "t": "B. I have no interest about (Mình không hứng thú với) → sai, không phù hợp."
+  },
+  {
+   "t": "C. I completely forgot about (Mình hoàn toàn quên mất) → sai, không đúng nghĩa."
+  },
+  {
+   "t": "D. I’d rather stay at home (Mình muốn ở nhà hơn) → sai, không phù hợp bối cảnh."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Emma: Bạn đã quyết định đi đâu cho kỳ nghỉ hè chưa?"
+  },
+  {
+   "t": "Jack: Chưa. Mình đang phân vân giữa đi lên núi hay đi biển."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "53. Lisa is asking Tom to join her birthday party. Lisa: “I’m going to have a small party this Saturday. Would you like to come?” Tom: “Thanks for your invitation, but ______”"
+  },
+  {
+   "t": "A.\nI don’t think I can make it.\nB.\nWhat are you doing now?\nC.\nI’m really good at cooking.\nD.\nLet me show you something.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068848]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh: Lisa đang mời Tom tham gia bữa tiệc sinh nhật của cô ấy."
+  },
+  {
+   "t": "Lisa: “I’m going to have a small party this Saturday. Would you like to come?” (Mình sẽ tổ chức tiệc nhỏ vào thứ Bảy này. Cậu có muốn đến không?) Tom: \"Cảm ơn cậu vì lời mời nhưng ________.\""
+  },
+  {
+   "t": "→ Tom cần từ chối một cách lịch sự nếu không thể tham dự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I don’t think I can make it (Mình e rằng không thể) → đúng, từ chối lịch sự."
+  },
+  {
+   "t": "B. What are you doing now? (Cậu đang làm gì vậy?) → sai, không liên quan."
+  },
+  {
+   "t": "C. I’m really good at cooking (Mình nấu ăn rất giỏi) → sai, không liên quan."
+  },
+  {
+   "t": "D. Let me show you something (Để tớ cho cậu xem gì đó) → sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Lisa: Mình sẽ tổ chức tiệc nhỏ vào thứ Bảy này. Cậu có muốn đến không?"
+  },
+  {
+   "t": "Tom: Cảm ơn cậu vì lời mời nhưng mình e rằng không thể."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "54. Mai: “Have you joined the new English club at school yet?” An: “______. I think it’s a great way to practice speaking.”"
+  },
+  {
+   "t": "A.\nI don’t like English teachers.\nB.\nNot yet, but I plan to join soon.\nC.\nThe classroom is very far away.\nD.\nYes, but I hate learning languages.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1068849]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mai: “Have you joined the new English club at school yet?” (Bạn đã tham gia câu lạc bộ tiếng Anh mới ở trường chưa?) An: \"________. Tôi nghĩ nó là cách tuyệt vời để luyện tập nói.\""
+  },
+  {
+   "t": "→ An cần trả lời tình trạng hiện tại và có thể thêm cảm nhận tích cực."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I don’t like English teachers (Mình không thích giáo viên tiếng Anh) → sai, không trả lời đúng câu hỏi."
+  },
+  {
+   "t": "B. Not yet, but I plan to join soon (Chưa, nhưng mình dự định sẽ tham gia sớm) → đúng, trả lời trực tiếp và hợp lý."
+  },
+  {
+   "t": "C. The classroom is very far away (Lớp học rất xa) → sai, không trả lời đúng câu hỏi."
+  },
+  {
+   "t": "D. Yes, but I hate learning languages (Đã tham gia, nhưng mình ghét học ngôn ngữ) → sai, mâu thuẫn và tiêu cực."
+  },
+  {
+   "t": "=> Chọn B Tạm dịch: Mai: Bạn đã tham gia câu lạc bộ tiếng Anh mới ở trường chưa? An: Chưa, nhưng mình dự định sẽ tham gia sớm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "55. Hien: “Can you help me carry these chairs for the class meeting?” Phuc: “______”"
+  },
+  {
+   "t": "A.\nSure, I’d be happy to.\nB.\nSorry, I’m too lazy to do it.\nC.\nDon’t ask me again.\nD.\nWhy should I help you?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068850]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Hien: “Can you help me carry these chairs for the class meeting?” (Cậu có thể giúp mình bê những cái ghế này cho buổi họp lớp không?)"
+  },
+  {
+   "t": "→ Phuc cần đáp lại đồng ý một cách lịch sự nếu sẵn sàng giúp."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Sure, I’d be happy to (Chắc chắn, tớ rất vui khi giúp) → đúng, phản hồi lịch sự và tự nhiên."
+  },
+  {
+   "t": "B. Sorry, I’m too lazy to do it (Xin lỗi, tớ quá lười để làm) → sai, bất lịch sự."
+  },
+  {
+   "t": "C. Don’t ask me again (Đừng hỏi tớ lần nữa) → sai, thô lỗ."
+  },
+  {
+   "t": "D. Why should I help you? (Tại sao tớ phải giúp cậu?) → sai, thô lỗ."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Hien: Cậu có thể giúp mình bê những cái ghế này cho buổi họp lớp không?"
+  },
+  {
+   "t": "Phuc: Chắc chắn, tớ rất vui khi giúp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "56. Quang: “Are you going to the charity concert this weekend?” Linh: “______ It’s for a really good cause.”"
+  },
+  {
+   "t": "A.\nI never do anything on weekends.\nB.\nNo, I hate music.\nC.\nSorry, but I lost my ticket yesterday.\nD.\nYes, I wouldn’t miss it.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068851]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Quang: “Are you going to the charity concert this weekend?” (Cậu có đi buổi hòa nhạc từ thiện cuối tuần này không?) Linh: \"_______. Nó là một hành động thực sự cao cả.\""
+  },
+  {
+   "t": "→ Linh cần đồng ý nếu sẽ tham gia và thể hiện sự ủng hộ."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I never do anything on weekends (Cuối tuần tớ không bao giờ làm gì) → sai, không phù hợp."
+  },
+  {
+   "t": "B. No, I hate music (Không, tớ ghét nhạc) → sai, trái nghĩa bối cảnh."
+  },
+  {
+   "t": "C. Sorry, but I lost my ticket yesterday (Xin lỗi, tớ mất vé hôm qua) → sai, không phù hợp câu hỏi"
+  },
+  {
+   "t": "D. Yes, I wouldn’t miss it (Vâng, tớ không thể bỏ lỡ) → đúng, tự nhiên và phù hợp."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Quang: Cậu có đi buổi hòa nhạc từ thiện cuối tuần này không?"
+  },
+  {
+   "t": "Linh: Vâng, tớ không thể bỏ lỡ. Nó là một hành động thực sự cao cả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "57. Mai: “Did you watch the neighborhood football match yesterday?” Kien: “Yes! ______”"
+  },
+  {
+   "t": "A.\nOur team plays really well.\nB.\nI was busy cleaning the house.\nC.\nNo, but I hate watching sports.\nD.\nI think it was quite boring.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1068852]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mai: “Did you watch the neighborhood football match yesterday?” (Cậu có xem trận bóng đá trong khu phố hôm qua không?)"
+  },
+  {
+   "t": "Kiên: \"Có! ______\""
+  },
+  {
+   "t": "→ Câu hỏi đang nói về một hành động trong quá khứ. Kien trả lời “Yes!”, tức là đã xem rồi, nên phần bình luận phải liên quan đến trận đấu đã diễn ra, tức là quá khứ."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Our team plays really well (Đội chúng ta chơi rất tốt) → sai, vì “plays” là hiện tại, không đúng thì quá khứ."
+  },
+  {
+   "t": "B. I was busy cleaning the house (Tớ bận dọn nhà) → sai, vì phía trước nói là có xem."
+  },
+  {
+   "t": "C. No, but I hate watching sports (Không, nhưng tớ ghét xem thể thao) → sai, trái ngược với “Yes!”."
+  },
+  {
+   "t": "D. I think it was quite boring (Mình nghĩ trận đó khá chán) → đúng, dùng “was” (quá khứ), hợp với ngữ cảnh đã xem trận đấu."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mai: Cậu có xem trận bóng đá trong khu phố hôm qua không?"
+  },
+  {
+   "t": "Kien: Có! Đội chúng ta chơi rất tốt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "58. Nam: “I’m worried about the exam tomorrow.” Hoa: “Don’t worry! ______”"
+  },
+  {
+   "t": "A.\nYou’ve prepared well, so you’ll do great.\nB.\nI don’t care about your exam.\nC.\nMaybe you should pass it.\nD.\nExams are useless anyway.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068853]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Nam: “I’m worried about the exam tomorrow.” (Tớ lo lắng về kỳ thi ngày mai.)"
+  },
+  {
+   "t": "Hoa: \"Đừng lo lắng! ______\""
+  },
+  {
+   "t": "→ Hoa cần an ủi và động viên Nam."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You’ve prepared well, so you’ll do great (Cậu đã chuẩn bị tốt, nên sẽ làm tốt thôi) → đúng, phản hồi tích cực, thể hiện sự động viên."
+  },
+  {
+   "t": "B. I don’t care about your exam (Tớ không quan tâm) → sai, thô lỗ."
+  },
+  {
+   "t": "C. Maybe you should pass it (Có lẽ cậu nên đậu) → sai, không tự nhiên."
+  },
+  {
+   "t": "D. Exams are useless anyway (Dù sao thì kỳ thi cũng vô ích.) → sai, trái ngược với động viên."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Nam: Tớ lo lắng về kỳ thi ngày mai."
+  },
+  {
+   "t": "Hoa: Đừng lo lắng! Cậu đã chuẩn bị tốt, nên sẽ làm tốt thôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "59. Mai: “Have you read the novel for literature class yet?” Lan: “______”"
+  },
+  {
+   "t": "A.\nYes, and the ending surprised me a lot.\nB.\nNovels are very long to read.\nC.\nI don’t think teachers like novels.\nD.\nI was absent from class yesterday.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068854]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mai: “Have you read the novel for literature class yet?” (Cậu đã đọc cuốn tiểu thuyết cho lớp văn chưa?)"
+  },
+  {
+   "t": "→ Lan cần trả lời trực tiếp về việc đã đọc hay chưa và có thể nhận xét về nội dung."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, and the ending surprised me a lot (Rồi, và kết thúc làm tớ rất bất ngờ) → đúng, trả lời trực tiếp và tự nhiên."
+  },
+  {
+   "t": "B. Novels are very long to read (Tiểu thuyết thì rất dài để đọc) → sai, không trả lời trực tiếp câu hỏi."
+  },
+  {
+   "t": "C. I don’t think teachers like novels (Tớ không nghĩ giáo viên thích tiểu thuyết) → sai, không liên quan."
+  },
+  {
+   "t": "D. I was absent from class yesterday (Hôm qua tớ vắng mặt) → sai, không trả lời câu hỏi."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mai: Cậu đã đọc cuốn tiểu thuyết cho lớp văn chưa?"
+  },
+  {
+   "t": "Lan: Rồi, kết thúc làm tớ rất bất ngờ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "60. Hoa: “Why don’t we organize a charity event this month?” Minh: “______”"
+  },
+  {
+   "t": "A.\nThat’s a brilliant idea!\nB.\nCharities are expensive.\nC.\nI’d love to.\nD.\nThis month is September.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1068855]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Hoa: “Why don’t we organize a charity event this month?” (Tại sao chúng ta không tổ chức một sự kiện từ thiện trong tháng này?)"
+  },
+  {
+   "t": "→ Minh cần phản hồi lại lời gợi ý này."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That’s a brilliant idea! (Đó là ý tưởng tuyệt vời!) → đúng, phản hồi tích cực, tự nhiên cho lời gợi ý."
+  },
+  {
+   "t": "B. Charities are expensive (Các hoạt động từ thiện tốn kém) → sai, không phản hồi trực tiếp ý tưởng."
+  },
+  {
+   "t": "C. I’d love to (Mình rất muốn) → sai, thiếu hoàn chỉnh về phản hồi về lời gợi ý."
+  },
+  {
+   "t": "D. This month is September (Tháng này là tháng 9) → sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Hoa: Tại sao chúng ta không tổ chức một sự kiện từ thiện trong tháng này?"
+  },
+  {
+   "t": "Minh: Đó là ý tưởng tuyệt vời!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "61. Ms. Lan has just helped a foreign tourist find the way to the nearest bus stop. Tourist: “Thank you very much for your help.” Ms. Lan: “________”"
+  },
+  {
+   "t": "A.\nNo problem!\nB.\nYou can say that again.\nC.\nYou’re absolutely right!\nD.\nCertainly!",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1220972]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tourist: “Thank you very much for your help.” (Cảm ơn cô rất nhiều vì đã giúp đỡ.)"
+  },
+  {
+   "t": "-> Lan cần đáp lại lời cảm ơn một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. No problem! (Không có gì đâu!) -> đúng, dùng  để đáp lại lời cảm ơn."
+  },
+  {
+   "t": "B. You can say that again. (Tôi hoàn toàn đồng ý với bạn) -> sai, dùng để thể hiện sự đồng ý mạnh mẽ với một ý kiến nào đó."
+  },
+  {
+   "t": "C. You’re absolutely right! (Bạn hoàn toàn đúng!) -> sai, không phù hợp để đáp lại lời cảm ơn."
+  },
+  {
+   "t": "D. Certainly! (Chắc chắn rồi!) -> sai, dùng để đồng ý thực hiện một yêu cầu."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tourist: Cảm ơn cô rất nhiều vì đã giúp đỡ."
+  },
+  {
+   "t": "Ms. Lan: Không có gì đâu!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "62. Mai and Linh are talking after class. Mai: “I have to give a presentation in English tomorrow morning.” Linh: “________”"
+  },
+  {
+   "t": "A.\nNever mind.\nB.\nGood luck!\nC.\nI’m sorry to hear that.\nD.\nThat’s very kind of you.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1220973]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Mai: “I have to give a presentation in English tomorrow morning.” (Sáng mai tớ phải thuyết trình bằng tiếng Anh.)"
+  },
+  {
+   "t": "-> Linh cần đưa ra một lời chúc phù hợp khi bạn sắp thực hiện một nhiệm vụ quan trọng."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Never mind. (Đừng bận tâm / Không sao đâu) -> sai, dùng để trấn an khi ai đó xin lỗi hoặc gặp sự cố nhỏ."
+  },
+  {
+   "t": "B. Good luck! (Chúc bạn may mắn!) -> đúng, lời chúc phù hợp trước một buổi thuyết trình."
+  },
+  {
+   "t": "C. I’m sorry to hear that. (Tớ rất tiếc khi nghe điều đó) -> sai, dùng khi chia buồn."
+  },
+  {
+   "t": "D. That’s very kind of you. (Bạn thật tốt bụng) -> sai, dùng để đáp lại lời khen hoặc sự giúp đỡ."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Mai: Sáng mai tớ phải thuyết trình bằng tiếng Anh."
+  },
+  {
+   "t": "Linh: Chúc bạn may mắn!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "63. Nam and Phong are talking at breaktime. Nam: “Why don’t we join the school music club this semester?” Phong: “________”"
+  },
+  {
+   "t": "A.\nThat sounds interesting.\nB.\nI don’t think it was.\nC.\nYou’re welcome.\nD.\nCongratulations!",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1220974]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Nam: “Why don’t we join the school music club this semester?” (Tại sao chúng ta không tham gia câu lạc bộ âm nhạc của trường trong học kỳ này nhỉ?)"
+  },
+  {
+   "t": "-> Phong cần phản hồi lại lời đề xuất / gợi ý."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That sounds interesting. (Nghe có vẻ thú vị đấy) -> đúng, đáp lại lời gợi ý một cách tích cực."
+  },
+  {
+   "t": "B. I don’t think it was. (Tớ không nghĩ nó như vậy) -> sai, sai cả ngữ pháp (thì quá khứ) lẫn ngữ cảnh."
+  },
+  {
+   "t": "C. You’re welcome. (Không có gì) -> sai, dùng đáp lại lời cảm ơn."
+  },
+  {
+   "t": "D. Congratulations! (Xin chúc mừng!) -> sai, dùng để chúc mừng thành tựu của ai đó."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Nam: Tại sao chúng ta không tham gia câu lạc bộ âm nhạc của trường trong học kỳ này nhỉ?"
+  },
+  {
+   "t": "Phong: Nghe có vẻ thú vị đấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "64. Hoa and Lan are talking before an exam. Hoa: “I’m really worried about the speaking test this afternoon.” Lan: “________”"
+  },
+  {
+   "t": "A.\nThat’s a good idea.\nB.\nI’m glad you enjoyed it.\nC.\nTake it easy.\nD.\nIt’s my pleasure.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1220975]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Hoa: “I’m really worried about the speaking test this afternoon.” (Tớ thực sự lo lắng về bài thi nói chiều nay.)"
+  },
+  {
+   "t": "-> Lan cần đưa ra lời trấn an tinh thần cho bạn."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. That’s a good idea. (Đó là một ý kiến hay) -> sai, dùng để phản hồi lời gợi ý."
+  },
+  {
+   "t": "B. I’m glad you enjoyed it. (Tớ vui vì bạn đã thích nó) -> sai, không phù hợp ngữ cảnh."
+  },
+  {
+   "t": "C. Take it easy. (Bình tĩnh nào / Đừng lo lắng quá) -> đúng, dùng để động viên, trấn an người đang lo lắng."
+  },
+  {
+   "t": "D. It’s my pleasure. (Đó là niềm vinh hạnh của tớ) -> sai, dùng đáp lại lời cảm ơn."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Hoa: Tớ thực sự lo lắng về bài thi nói chiều nay."
+  },
+  {
+   "t": "Lan: Bình tĩnh nào!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "65. Two friends are discussing what to do at the weekend. Peter: “How about visiting the local museum on Sunday?” Tom: “I’d love to. ________”"
+  },
+  {
+   "t": "A.\nI haven’t been there for months.\nB.\nI’m sorry I made a mistake.\nC.\nThat’s not your fault.\nD.\nYou must be very tired.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1220976]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Peter: “How about visiting the local museum on Sunday?” (Thế còn việc đi thăm bảo tàng địa phương vào Chủ nhật thì sao?)"
+  },
+  {
+   "t": "Tom: “I’d love to. ________” (Tớ rất muốn. ________)"
+  },
+  {
+   "t": "-> Tom đã đồng ý và cần bổ sung thêm một lý do hợp lý cho sự hào hứng của mình."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I haven’t been there for months. (Tớ đã không đến đó vài tháng rồi) -> đúng, bổ sung lý do thích hợp cho việc muốn đi bảo tàng."
+  },
+  {
+   "t": "B. I’m sorry I made a mistake. (Tớ xin lỗi tớ đã mắc lỗi) -> sai, không liên quan."
+  },
+  {
+   "t": "C. That’s not your fault. (Đó không phải lỗi của bạn) -> sai, không liên quan."
+  },
+  {
+   "t": "D. You must be very tired. (Hẳn là bạn đang rất mệt) -> sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Peter: Thế còn việc đi thăm bảo tàng địa phương vào Chủ nhật thì sao?"
+  },
+  {
+   "t": "Tom: Tớ rất muốn. Tớ đã không đến đó vài tháng rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "66. - Peter: \"Do you fancy going to a movie this evening?\" - Frank: \"__________.\""
+  },
+  {
+   "t": "A.\nI'm sorry. I don't know that.\nB.\nNot at all. Go ahead.\nC.\nNot so bad. And you?\nD.\nThat would be nice.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1220977]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tony: \"Do you fancy going to a movie this evening?\" (Bạn có thích đi xem phim tối nay không?)"
+  },
+  {
+   "t": "-> Frank cần phản hồi lời mời đi xem phim."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I'm sorry. I don't know that. (Tớ xin lỗi. Tớ không biết điều đó) ->; sai, không phù hợp ngữ cảnh."
+  },
+  {
+   "t": "B. Not at all. Go ahead. (Không sao cả. Cứ tự nhiên) -> sai, dùng để cho phép ai đó làm gì."
+  },
+  {
+   "t": "C. Not so bad. And you? (Không tệ lắm. Còn bạn thì sao?) -> sai, dùng đáp lại câu hỏi thăm sức khỏe/tình hình."
+  },
+  {
+   "t": "D. That would be nice. (Thế thì tuyệt quá) -> đúng, thể hiện sự đồng ý với lời mời một cách lịch sự."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tony: Bạn có thích đi xem phim tối nay không?"
+  },
+  {
+   "t": "Frank: Thế thì tuyệt quá."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "67. Two students are talking about where to do their project. Nam: “Where should we meet to prepare for our science project?” Lan: “________”"
+  },
+  {
+   "t": "A.\nPreparing a project takes time.\nB.\nThe school library would be a good place.\nC.\nI finished mine yesterday.\nD.\nYou should read more books.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1220978]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Nam: “Where should we meet to prepare for our science project?” (Chúng ta nên gặp nhau ở đâu để chuẩn bị cho dự án khoa học?)"
+  },
+  {
+   "t": "-> Lan cần đưa ra một gợi ý về địa điểm (Where)."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Preparing a project takes time. (Làm dự án mất nhiều thời gian) -> sai, không trả lời cho câu hỏi địa điểm."
+  },
+  {
+   "t": "B. The school library would be a good place. (Thư viện trường sẽ là một địa điểm tốt) -> đúng, chỉ ra địa điểm gặp mặt thích hợp."
+  },
+  {
+   "t": "C. I finished mine yesterday. (Tớ đã hoàn thành bài của tớ hôm qua) -> sai, không liên quan."
+  },
+  {
+   "t": "D. You should read more books. (Bạn nên đọc nhiều sách hơn) -> sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Nam: Chúng ta nên gặp nhau ở đâu để chuẩn bị cho dự án khoa học?"
+  },
+  {
+   "t": "Lan: Thư viện trường sẽ là một địa điểm tốt đấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "68. A waiter is talking to a customer in a restaurant. Waiter: “How would you like your chicken cooked?” Customer: “________”"
+  },
+  {
+   "t": "A.\nI’d like some orange juice.\nB.\nNo, I don’t like cooking.\nC.\nGrilled, please.\nD.\nIt tastes very well.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1220979]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Waiter: “How would you like your chicken cooked?” (Quý khách muốn món gà của mình được chế biến như thế nào?)"
+  },
+  {
+   "t": "-> Khách hàng cần chọn một phương pháp nấu ăn (chế biến) cho món gà."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. I’d like some orange juice. (Tôi muốn một ít nước cam) -> sai, gọi đồ uống thay vì trả lời cách chế biến gà."
+  },
+  {
+   "t": "B. No, I don’t like cooking. (Không, tôi không thích nấu ăn) -> sai, hiểu sai câu hỏi của phục vụ."
+  },
+  {
+   "t": "C. Grilled, please. (Nướng, làm ơn) -> đúng, nêu rõ phương pháp chế biến gà (nướng)."
+  },
+  {
+   "t": "D. It tastes very well. (Nó có vị rất ngon) -> sai, câu này nhận xét về món ăn sau khi dùng."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Waiter: Quý khách muốn món gà của mình được chế biến như thế nào?"
+  },
+  {
+   "t": "Customer: Cho tôi món nướng nhé."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "69. Jack invites Mary to take part in a charity activity. Jack: “Would you like to help us collect books for poor children this Sunday?” Mary: “________”"
+  },
+  {
+   "t": "A.\nYes, I’d be happy to.\nB.\nI don’t think you would.\nC.\nPoor children read books.\nD.\nYou are very helpful.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1220980]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Jack: “Would you like to help us collect books for poor children this Sunday?” (Bạn có muốn giúp chúng tớ gom sách cho trẻ em nghèo vào Chủ nhật này không?)"
+  },
+  {
+   "t": "-> Mary cần phản hồi lời mời tham gia hoạt động thiện nguyện."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, I’d be happy to. (Có chứ, tớ rất sẵn lòng) -> đúng, nhận lời mời một cách nhiệt tình và lịch sự."
+  },
+  {
+   "t": "B. I don’t think you would. (Tớ không nghĩ là bạn sẽ làm) -> sai, không liên quan."
+  },
+  {
+   "t": "C. Poor children read books. (Trẻ em nghèo đọc sách) -> sai, chỉ là một câu mô tả không đúng ngữ cảnh giao tiếp."
+  },
+  {
+   "t": "D. You are very helpful. (Bạn thật tốt bụng) -> sai, không phải câu nhận lời mời."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Jack: Bạn có muốn giúp chúng tớ gom sách cho trẻ em nghèo vào Chủ nhật này không?"
+  },
+  {
+   "t": "Mary: Có chứ, tớ rất sẵn lòng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "70. Helen has just read her friend’s long report. Tom: “You must have felt bored reading my report.” Helen: “________. It was quite interesting.”"
+  },
+  {
+   "t": "A.\nNot at all.\nB.\nAt any time.\nC.\nJust a little.\nD.\nYou’re welcome.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1220981]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tom: “You must have felt bored reading my report.” (Chắc hẳn bạn cảm thấy nhàm chán khi đọc bản báo cáo của tớ.)"
+  },
+  {
+   "t": "Helen: “___________. It was quite interesting.” (Nó khá là thú vị đấy.)"
+  },
+  {
+   "t": "-> Vế sau Helen khen \"Nó khá thú vị\", do đó vế trước cần một cụm từ mang ý phủ định việc bị chán."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Not at all. (Không hề / Không một chút nào) -> đúng, phủ định hoàn toàn việc bị nhàm chán, phù hợp với câu phía sau."
+  },
+  {
+   "t": "B. At any time. (Bất cứ lúc nào) -> sai, không phù hợp ngữ cảnh."
+  },
+  {
+   "t": "C. Just a little. (Chỉ một chút thôi) -> sai, mâu thuẫn với nhận xét \"It was quite interesting\"."
+  },
+  {
+   "t": "D. You’re welcome. (Không có gì) -> sai, dùng đáp lại lời cảm ơn."
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tom: Chắc hẳn bạn cảm thấy nhàm chán khi đọc bản báo cáo của tớ."
+  },
+  {
+   "t": "Helen: Không hề. Nó khá là thú vị đấy chứ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "71. Tony thanks Lisa for showing him the way. Tony: “Thanks a lot for helping me find the bus station.” Lisa: “________”"
+  },
+  {
+   "t": "A.\nWith all my heart.\nB.\nNever remind me.\nC.\nIt’s my pleasure.\nD.\nI’m sorry to say that.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1220982]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tony: “Thanks a lot for helping me find the bus station.” (Cảm ơn bạn rất nhiều vì đã giúp tớ tìm trạm xe buýt.)"
+  },
+  {
+   "t": "-> Lisa cần đáp lại lời cảm ơn một cách lịch sự."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. With all my heart. (Với tất cả chân tình) -> sai, thường dùng đi kèm các lời chúc/ lời hứa (I thank you with all my heart)."
+  },
+  {
+   "t": "B. Never remind me. (Đừng bao giờ nhắc nhở tớ) -> sai, diễn đạt không tự nhiên."
+  },
+  {
+   "t": "C. It’s my pleasure. (Đó là niềm vinh hạnh của tớ / Không có gì) -> đúng, cách đáp lại lời cảm ơn trang trọng và lịch sự."
+  },
+  {
+   "t": "D. I’m sorry to say that. (Tớ rất tiếc phải nói điều đó) -> sai, dùng khi sắp thông báo tin xấu."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tony: Cảm ơn bạn rất nhiều vì đã giúp tớ tìm trạm xe buýt."
+  },
+  {
+   "t": "Lisa: Rất hân hạnh được giúp bạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "72. A tourist is asking a local student about transport. Tourist: “How did you get to the museum?” Student: “________”"
+  },
+  {
+   "t": "A.\nIt opens at eight o’clock.\nB.\nThe museum is very old.\nC.\nI went there yesterday.\nD.\nI got there by underground.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1220983]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tourist: “How did you get to the museum?” (Bạn đã đến bảo tàng bằng phương tiện gì?)"
+  },
+  {
+   "t": "-> Học sinh cần trả lời về phương tiện đi lại (How)."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. It opens at eight o’clock. (Nó mở cửa lúc 8 giờ) -> sai, trả lời cho câu hỏi thời gian (When)."
+  },
+  {
+   "t": "B. The museum is very old. (Bảo tàng rất cổ kính) -> sai, mô tả đặc điểm bảo tàng."
+  },
+  {
+   "t": "C. I went there yesterday. (Tớ đã đến đó vào hôm qua) -> sai, trả lời cho câu hỏi khi nào (When)."
+  },
+  {
+   "t": "D. I got there by underground. (Tớ đến đó bằng tàu điện ngầm) -> đúng, chỉ rõ phương tiện di chuyển (by underground)."
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tourist: Bạn đã đến bảo tàng bằng phương tiện gì?"
+  },
+  {
+   "t": "Student: Tớ đến đó bằng tàu điện ngầm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "73. Liam and Noah are preparing food for a school party. Liam: “Let’s add some cheese to the sandwiches.” Noah: “________”"
+  },
+  {
+   "t": "A.\nWe bought the sandwiches yesterday.\nB.\nThat’s a good idea. It will taste better.\nC.\nI don’t know how cheese is made.\nD.\nThe sandwiches were on the table.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1220984]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Liam: “Let’s add some cheese to the sandwiches.” (Chúng ta hãy thêm ít phô mai vào bánh mì kẹp đi.)"
+  },
+  {
+   "t": "-> Noah cần phản hồi lại lời đề nghị/gợi ý này."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. We bought the sandwiches yesterday. (Chúng ta đã mua bánh mì kẹp từ hôm qua) -> sai, không phản hồi ý kiến thêm phô mai."
+  },
+  {
+   "t": "B. That’s a good idea. It will taste better. (Đó là một ý hay. Nó sẽ ngon hơn đấy) -> đúng, đồng ý với lời gợi ý và đưa ra lý do hợp lý."
+  },
+  {
+   "t": "C. I don’t know how cheese is made. (Tớ không biết phô mai được làm như thế nào) -> sai, lạc đề."
+  },
+  {
+   "t": "D. The sandwiches were on the table. (Bánh mì kẹp đã ở trên bàn) -> sai, không liên quan."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Liam: Chúng ta hãy thêm ít phô mai vào bánh mì kẹp đi."
+  },
+  {
+   "t": "Noah: Đó là một ý hay đấy. Nó sẽ ngon hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "74. - Tony: “Wow! You look terrific in that new dress!” - Natasha: “Thank you. ________”"
+  },
+  {
+   "t": "A.\nWhat a pity!\nB.\nI’m afraid so!\nC.\nI’m glad you think so.\nD.\nWhy dare you say so?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1220985]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "Tony: “Wow! You look terrific in that new dress!” (Chà! Bạn trông tuyệt vời lắm trong bộ chiếc váy mới đó!)"
+  },
+  {
+   "t": "Natasha: “Thank you. ________” (Cảm ơn bạn. ________)"
+  },
+  {
+   "t": "-> Natasha cảm ơn lời khen và cần đưa ra phản hồi lịch sự tiếp theo."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. What a pity! (Thật là tiếc!) -> sai, dùng thể hiện sự nuối tiếc."
+  },
+  {
+   "t": "B. I’m afraid so! (Tớ e là vậy!) -> sai, không dùng đáp lại lời khen."
+  },
+  {
+   "t": "C. I’m glad you think so. (Tớ rất vui vì bạn nghĩ như vậy) -> đúng, câu đáp lại lời khen tự nhiên và lịch sự."
+  },
+  {
+   "t": "D. Why dare you say so? (Sao bạn dám nói vậy?) -> sai, mang tính tức giận/thách thức, không phù hợp."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Tony: Chà! Bạn trông tuyệt vời lắm trong bộ chiếc váy mới đó!"
+  },
+  {
+   "t": "Natasha: Cảm ơn nhé. Tớ rất vui vì bạn nghĩ như vậy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "75. - A: “Would you mind closing the window?” – B: “______.”"
+  },
+  {
+   "t": "A.\nYes, of course. Are you tired?\nB.\nNo, not at all. I'll do it now\nC.\nYes, I do. You can close it.\nD.\nDon't worry. Go ahead!",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1220986]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích ngữ cảnh:"
+  },
+  {
+   "t": "A: “Would you mind closing the window?” (Bạn có phiền đóng cửa sổ lại không?)"
+  },
+  {
+   "t": "-> Cấu trúc \"Would you mind + V-ing...?\" dùng để yêu cầu lịch sự. Để đồng ý giúp đỡ (không thấy phiền), ta dùng câu phủ định như No, not at all / No, of course not."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Yes, of course. Are you tired? (Có, tất nhiên rồi. Bạn mệt à?) -> sai, \"Yes\" đồng nghĩa với \"Có phiền\" (từ chối giúp đỡ)."
+  },
+  {
+   "t": "B. No, not at all. I'll do it now (Không, không phiền chút nào đâu. Tớ sẽ làm ngay đây) -> đúng, thể hiện sự sẵn lòng giúp đỡ."
+  },
+  {
+   "t": "C. Yes, I do. You can close it. (Có, tớ phiền. Bạn có thể tự đóng nó) -> sai, mất lịch sự và sai ngữ pháp (Would you mind đi với No, I wouldn't chứ không dùng I do)."
+  },
+  {
+   "t": "D. Don't worry. Go ahead! (Đừng lo. Cứ tự nhiên đi!) -> sai, dùng khi cho phép người khác làm việc của họ, không hợp ngữ cảnh nhờ vả."
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "A: Bạn có phiền đóng cửa sổ lại không?"
+  },
+  {
+   "t": "B: Không, không phiền chút nào đâu. Tớ sẽ làm ngay đây."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "BÀI TẬP VẬN DỤNG"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. B",
+   "r": "button"
+  },
+  {
+   "t": "7. C",
+   "r": "button"
+  },
+  {
+   "t": "8. A",
+   "r": "button"
+  },
+  {
+   "t": "9. A",
+   "r": "button"
+  },
+  {
+   "t": "10. C",
+   "r": "button"
+  },
+  {
+   "t": "11. A",
+   "r": "button"
+  },
+  {
+   "t": "12. D",
+   "r": "button"
+  },
+  {
+   "t": "13. B",
+   "r": "button"
+  },
+  {
+   "t": "14. C",
+   "r": "button"
+  },
+  {
+   "t": "15. D",
+   "r": "button"
+  },
+  {
+   "t": "16. A",
+   "r": "button"
+  },
+  {
+   "t": "17. C",
+   "r": "button"
+  },
+  {
+   "t": "18. B",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. A",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. D",
+   "r": "button"
+  },
+  {
+   "t": "23. D",
+   "r": "button"
+  },
+  {
+   "t": "24. B",
+   "r": "button"
+  },
+  {
+   "t": "25. C",
+   "r": "button"
+  },
+  {
+   "t": "26. A",
+   "r": "button"
+  },
+  {
+   "t": "27. B",
+   "r": "button"
+  },
+  {
+   "t": "28. A",
+   "r": "button"
+  },
+  {
+   "t": "29. B",
+   "r": "button"
+  },
+  {
+   "t": "30. A",
+   "r": "button"
+  },
+  {
+   "t": "31. A",
+   "r": "button"
+  },
+  {
+   "t": "32. D",
+   "r": "button"
+  },
+  {
+   "t": "33. B",
+   "r": "button"
+  },
+  {
+   "t": "34. C",
+   "r": "button"
+  },
+  {
+   "t": "35. B",
+   "r": "button"
+  },
+  {
+   "t": "36. D",
+   "r": "button"
+  },
+  {
+   "t": "37. B",
+   "r": "button"
+  },
+  {
+   "t": "38. C",
+   "r": "button"
+  },
+  {
+   "t": "39. B",
+   "r": "button"
+  },
+  {
+   "t": "40. C",
+   "r": "button"
+  },
+  {
+   "t": "41. B",
+   "r": "button"
+  },
+  {
+   "t": "42. B",
+   "r": "button"
+  },
+  {
+   "t": "43. D",
+   "r": "button"
+  },
+  {
+   "t": "44. A",
+   "r": "button"
+  },
+  {
+   "t": "45. B",
+   "r": "button"
+  },
+  {
+   "t": "46. B",
+   "r": "button"
+  },
+  {
+   "t": "47. B",
+   "r": "button"
+  },
+  {
+   "t": "48. B",
+   "r": "button"
+  },
+  {
+   "t": "49. B",
+   "r": "button"
+  },
+  {
+   "t": "50. D",
+   "r": "button"
+  },
+  {
+   "t": "51. A",
+   "r": "button"
+  },
+  {
+   "t": "52. A",
+   "r": "button"
+  },
+  {
+   "t": "53. A",
+   "r": "button"
+  },
+  {
+   "t": "54. B",
+   "r": "button"
+  },
+  {
+   "t": "55. A",
+   "r": "button"
+  },
+  {
+   "t": "56. D",
+   "r": "button"
+  },
+  {
+   "t": "57. D",
+   "r": "button"
+  },
+  {
+   "t": "58. A",
+   "r": "button"
+  },
+  {
+   "t": "59. A",
+   "r": "button"
+  },
+  {
+   "t": "60. A",
+   "r": "button"
+  },
+  {
+   "t": "61. A",
+   "r": "button"
+  },
+  {
+   "t": "62. B",
+   "r": "button"
+  },
+  {
+   "t": "63. A",
+   "r": "button"
+  },
+  {
+   "t": "64. C",
+   "r": "button"
+  },
+  {
+   "t": "65. A",
+   "r": "button"
+  },
+  {
+   "t": "66. D",
+   "r": "button"
+  },
+  {
+   "t": "67. B",
+   "r": "button"
+  },
+  {
+   "t": "68. C",
+   "r": "button"
+  },
+  {
+   "t": "69. A",
+   "r": "button"
+  },
+  {
+   "t": "70. A",
+   "r": "button"
+  },
+  {
+   "t": "71. C",
+   "r": "button"
+  },
+  {
+   "t": "72. D",
+   "r": "button"
+  },
+  {
+   "t": "73. B",
+   "r": "button"
+  },
+  {
+   "t": "74. C",
+   "r": "button"
+  },
+  {
+   "t": "75. B",
+   "r": "button"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

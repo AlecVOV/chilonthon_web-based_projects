@@ -1,0 +1,450 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116817,
+ "lesson_name": "[CD11-LT] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114480,
+ "group_name": "CHUYÊN ĐỀ 11: LIÊN TỪ (CONJUNCTIONS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116817",
+ "captured_at": "2026-12-08T12:00:03.842Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Exercise 1. Fill in the blanks with: and, but, or, so, because."
+  },
+  {
+   "t": "1. I want to go to the party, ________ I have too much homework to do."
+  },
+  {
+   "t": "but"
+  },
+  {
+   "t": "Đáp án but"
+  },
+  {
+   "t": "ID [1189303]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy hai mệnh đề mang ý nghĩa trái ngược (Muốn đi tiệc <-> Có quá nhiều bài tập)"
+  },
+  {
+   "t": "=> but"
+  },
+  {
+   "t": "Tạm dịch: Tôi muốn đi dự tiệc, nhưng tôi lại có quá nhiều bài tập về nhà phải làm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. We decided to stay at home ________ it was raining cats and dogs."
+  },
+  {
+   "t": "because"
+  },
+  {
+   "t": "Đáp án because"
+  },
+  {
+   "t": "ID [1189304]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy mệnh đề sau chỉ nguyên nhân cho hành động ở mệnh đề trước (Quyết định ở nhà <-> Trời mưa rất to)"
+  },
+  {
+   "t": "=> because"
+  },
+  {
+   "t": "Tạm dịch: Chúng tôi đã quyết định ở nhà bởi vì trời đang mưa như trút nước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. You can choose to take the bus ________ you can walk to the station."
+  },
+  {
+   "t": "or"
+  },
+  {
+   "t": "Đáp án or"
+  },
+  {
+   "t": "ID [1189305]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy câu đưa ra hai sự lựa chọn (Đi xe buýt <-> Đi bộ)"
+  },
+  {
+   "t": "=> or"
+  },
+  {
+   "t": "Tạm dịch: Bạn có thể chọn đi xe buýt hoặc bạn có thể đi bộ đến nhà ga."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. She studied very hard for the final exam, ________ she got an A+."
+  },
+  {
+   "t": "so"
+  },
+  {
+   "t": "Đáp án so"
+  },
+  {
+   "t": "ID [1189306]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy mệnh đề sau chỉ kết quả của hành động ở mệnh đề trước (Học chăm chỉ <-> Đạt điểm A+)"
+  },
+  {
+   "t": "=> so"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy đã học hành rất chăm chỉ cho kỳ thi cuối kỳ, vì vậy cô ấy đã đạt điểm A+."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. My father likes playing tennis ________ my mother prefers swimming."
+  },
+  {
+   "t": "and"
+  },
+  {
+   "t": "Đáp án and"
+  },
+  {
+   "t": "ID [1189307]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy câu nói về sở thích của hai đối tượng (Bố thích tennis, Mẹ thích bơi)"
+  },
+  {
+   "t": "=> and"
+  },
+  {
+   "t": "Tạm dịch: Bố tôi thích chơi quần vợt và mẹ tôi lại thích bơi lội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. He didn't have enough money for the ticket, ________ he couldn't see the movie."
+  },
+  {
+   "t": "so"
+  },
+  {
+   "t": "Đáp án so"
+  },
+  {
+   "t": "ID [1189308]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy mệnh đề sau là kết quả của mệnh đề trước (Không đủ tiền <-> Không thể xem phim)"
+  },
+  {
+   "t": "=> so"
+  },
+  {
+   "t": "Tạm dịch: Anh ấy không có đủ tiền mua vé, vì vậy anh ấy không thể xem bộ phim đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. I bought some apples, oranges, ________ a watermelon at the market."
+  },
+  {
+   "t": "and"
+  },
+  {
+   "t": "Đáp án and"
+  },
+  {
+   "t": "ID [1189309]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy trong câu liệt kê các danh từ cùng loại tạo thành một danh sách (Táo, cam và dưa hấu)"
+  },
+  {
+   "t": "=> and"
+  },
+  {
+   "t": "Tạm dịch: Tôi đã mua một ít táo, cam và một quả dưa hấu ở chợ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. They canceled the football match ________ the pitch was flooded."
+  },
+  {
+   "t": "because"
+  },
+  {
+   "t": "Đáp án because"
+  },
+  {
+   "t": "ID [1189310]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy mệnh đề sau chỉ nguyên nhân của mệnh đề trước (Hủy trận đấu <-> Sân bị ngập nước)"
+  },
+  {
+   "t": "=> because"
+  },
+  {
+   "t": "Tạm dịch: Họ đã hủy trận đấu bóng đá bởi vì sân thi đấu đã bị ngập nước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Would you like some tea ________ would you prefer a cup of coffee?"
+  },
+  {
+   "t": "or"
+  },
+  {
+   "t": "Đáp án or"
+  },
+  {
+   "t": "ID [1189311]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy câu hỏi đưa ra lựa chọn giữa hai đồ uống (Trà <-> Cà phê)"
+  },
+  {
+   "t": "=> or"
+  },
+  {
+   "t": "Tạm dịch: Bạn có muốn uống chút trà không, hay bạn thích một tách cà phê hơn?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. The water was very cold, ________ we decided not to go for a swim."
+  },
+  {
+   "t": "so"
+  },
+  {
+   "t": "Đáp án so"
+  },
+  {
+   "t": "ID [1189312]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta thấy mệnh đề sau chỉ kết quả của mệnh đề trước (Nước rất lạnh <-> Quyết định không đi bơi)"
+  },
+  {
+   "t": "=> so"
+  },
+  {
+   "t": "Tạm dịch: Nước rất lạnh, vì vậy chúng tôi đã quyết định không đi bơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD11-LT] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 but",
+   "r": "button"
+  },
+  {
+   "t": "2 because",
+   "r": "button"
+  },
+  {
+   "t": "3 or",
+   "r": "button"
+  },
+  {
+   "t": "4 so",
+   "r": "button"
+  },
+  {
+   "t": "5 and",
+   "r": "button"
+  },
+  {
+   "t": "6 so",
+   "r": "button"
+  },
+  {
+   "t": "7 and",
+   "r": "button"
+  },
+  {
+   "t": "8 because",
+   "r": "button"
+  },
+  {
+   "t": "9 or",
+   "r": "button"
+  },
+  {
+   "t": "10 so",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

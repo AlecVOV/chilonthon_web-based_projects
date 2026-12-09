@@ -1,0 +1,1076 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116971,
+ "lesson_name": "[CD14-CTT] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114543,
+ "group_name": "CHUYÊN ĐỀ 14: CẤU TẠO TỪ (WORD FORMATION)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116971",
+ "captured_at": "2026-12-08T12:20:58.291Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 30,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Give the correct form of the words in brackets to complete the following passages."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "development"
+  },
+  {
+   "t": "Đáp án development"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ làm chủ ngữ trong câu (sau mạo từ \"The\")."
+  },
+  {
+   "t": "-> Ta có: development /dɪˈvel.əp.mənt/ (n) sự phát triển"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "completely"
+  },
+  {
+   "t": "Đáp án completely"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một trạng từ để bổ nghĩa cho động từ \"has changed\"."
+  },
+  {
+   "t": "-> Ta có: completely /kəmˈpliːt.li/ (adv) hoàn toàn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "information"
+  },
+  {
+   "t": "Đáp án information"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ làm tân ngữ sau động từ \"find\"."
+  },
+  {
+   "t": "-> Ta có: information /ˌɪn.fəˈmeɪ.ʃən/ (n) thông tin"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "suggestions"
+  },
+  {
+   "t": "Đáp án suggestions"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ số nhiều làm tân ngữ sau giới từ \"for\"."
+  },
+  {
+   "t": "-> Ta có: suggestions /səˈdʒes.tʃənz/ (n) những gợi ý"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "growth"
+  },
+  {
+   "t": "Đáp án growth"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ (sau mạo từ \"the\" và đứng trước giới từ \"of\")."
+  },
+  {
+   "t": "-> Ta có: growth /ɡrəʊθ/ (n) sự tăng trưởng, sự phát triển"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "environmental"
+  },
+  {
+   "t": "Đáp án environmental"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một tính từ để bổ nghĩa cho danh từ \"problems\"."
+  },
+  {
+   "t": "-> Ta có: environmental /ɪnˌvaɪ.rənˈmen.təl/ (adj) thuộc về môi trường"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7."
+  },
+  {
+   "t": "visitors"
+  },
+  {
+   "t": "Đáp án visitors"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ số nhiều chỉ người (sau từ hạn định \"Many\" làm chủ ngữ)."
+  },
+  {
+   "t": "-> Ta có: visitors /ˈvɪz.ɪ.təz/ (n) du khách, khách tham quan"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8."
+  },
+  {
+   "t": "behavior"
+  },
+  {
+   "t": "Đáp án behavior"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ đứng sau tính từ sở hữu \"their\"."
+  },
+  {
+   "t": "-> Ta có: behavior /bɪˈheɪ.vjər/ (n) hành vi, ứng xử"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9."
+  },
+  {
+   "t": "necessary"
+  },
+  {
+   "t": "Đáp án necessary"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một tính từ đứng sau động từ to be \"is\" (cấu trúc giả định: It is + adj + for sb + to V)."
+  },
+  {
+   "t": "-> Ta có: necessary /ˈnes.ə.ser.i/ (adj) cần thiết"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10."
+  },
+  {
+   "t": "responsibly"
+  },
+  {
+   "t": "Đáp án responsibly"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một trạng từ để bổ nghĩa cho động từ \"travel\"."
+  },
+  {
+   "t": "-> Ta có: responsibly /rɪˈspɒn.sə.bli/ (adv) một cách có trách nhiệm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11."
+  },
+  {
+   "t": "celebration"
+  },
+  {
+   "t": "Đáp án celebration"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ đứng sau tính từ \"significant\"."
+  },
+  {
+   "t": "-> Ta có: celebration /ˌsel.əˈbreɪ.ʃən/ (n) lễ kỷ niệm, sự tôn vinh"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12."
+  },
+  {
+   "t": "traditional"
+  },
+  {
+   "t": "Đáp án traditional"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một tính từ để bổ nghĩa cho danh từ \"values\"."
+  },
+  {
+   "t": "-> Ta có: traditional /trəˈdɪʃ.ən.əl/ (adj) truyền thống"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13."
+  },
+  {
+   "t": "preparation"
+  },
+  {
+   "t": "Đáp án preparation"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ đứng sau giới từ \"with\"."
+  },
+  {
+   "t": "-> Ta có: preparation /ˌprep.ərˈeɪ.ʃən/ (n) sự chuẩn bị"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14."
+  },
+  {
+   "t": "Unluckily"
+  },
+  {
+   "t": "Đáp án Unluckily"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí đứng đầu câu trước dấu phẩy cần điền một trạng từ chỉ thái độ/ đánh giá mang nghĩa tiêu cực."
+  },
+  {
+   "t": "-> Ta có: Unluckily /ʌnˈlʌk.əl.i/ (adv) không may thay"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15."
+  },
+  {
+   "t": "impatient"
+  },
+  {
+   "t": "Đáp án impatient"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một tính từ mang nghĩa tiêu cực (cấu trúc so + adj + to V: quá... đến mức)."
+  },
+  {
+   "t": "-> Ta có: impatient /ɪmˈpeɪ.ʃənt/ (adj) nôn nóng, thiếu kiên nhẫn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16."
+  },
+  {
+   "t": "misunderstanding"
+  },
+  {
+   "t": "Đáp án misunderstanding"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ mang nghĩa \"sự hiểu lầm\"."
+  },
+  {
+   "t": "-> Ta có: misunderstanding /ˌmɪs.ʌn.dəˈstæn.dɪŋ/ (n) sự hiểu lầm"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17."
+  },
+  {
+   "t": "kindness"
+  },
+  {
+   "t": "Đáp án kindness"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ làm tân ngữ cho động từ \"show\"."
+  },
+  {
+   "t": "-> Ta có: kindness /ˈkaɪnd.nəs/ (n) sự tốt bụng, lòng tốt"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18."
+  },
+  {
+   "t": "beautifully"
+  },
+  {
+   "t": "Đáp án beautifully"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một trạng từ để bổ nghĩa cho động từ \"decorated\"."
+  },
+  {
+   "t": "-> Ta có: beautifully /ˈbjuː.tɪ.fəl.i/ (adv) một cách đẹp đẽ"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19."
+  },
+  {
+   "t": "variety"
+  },
+  {
+   "t": "Đáp án variety"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ trong cụm cố định \"a wide variety of\"."
+  },
+  {
+   "t": "-> Ta có: variety /vəˈraɪ.ə.ti/ (n) sự đa dạng"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20."
+  },
+  {
+   "t": "unbelievable"
+  },
+  {
+   "t": "Đáp án unbelievable"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một tính từ mang nghĩa phủ định đứng sau động từ to be \"would be\" (mang ý nghĩa \"thật không thể tin nổi nếu những phong tục quý giá này biến mất\")."
+  },
+  {
+   "t": "-> Ta có: unbelievable /ˌʌn.bɪˈliː.və.bəl/ (adj) không thể tin được"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21."
+  },
+  {
+   "t": "significant"
+  },
+  {
+   "t": "Đáp án significant"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một tính từ để bổ nghĩa cho danh từ \"changes\"."
+  },
+  {
+   "t": "-> Ta có: significant /sɪɡˈnɪf.ɪ.kənt/ (adj) quan trọng, đáng kể"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22."
+  },
+  {
+   "t": "unprecedented"
+  },
+  {
+   "t": "Đáp án unprecedented"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một tính từ mang nghĩa \"chưa từng có\" để bổ nghĩa cho danh từ \"speed\"."
+  },
+  {
+   "t": "-> Ta có: unprecedented /ʌnˈpres.ɪ.den.tɪd/ (adj) chưa từng có"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23."
+  },
+  {
+   "t": "outperform"
+  },
+  {
+   "t": "Đáp án outperform"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một động từ mang nghĩa \"vượt trội hơn/ làm tốt hơn\" đứng sau động từ khuyết thiếu \"can\"."
+  },
+  {
+   "t": "-> Ta có: outperform /ˌaʊt.pəˈfɔːm/ (v) làm tốt hơn, vượt trội hơn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24."
+  },
+  {
+   "t": "capabilities"
+  },
+  {
+   "t": "Đáp án capabilities"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ làm chủ ngữ trong câu (sau mạo từ \"the\")."
+  },
+  {
+   "t": "-> Ta có: capabilities /ˌkeɪ.pəˈbɪl.ə.tiz/ (n) năng lực, khả năng"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25."
+  },
+  {
+   "t": "misinformation"
+  },
+  {
+   "t": "Đáp án misinformation"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ mang nghĩa phủ định \"thông tin sai lệch\" làm tân ngữ sau giới từ \"of\"."
+  },
+  {
+   "t": "-> Ta có: misinformation /ˌmɪs.ɪn.fəˈmeɪ.ʃən/ (n) thông tin sai lệch"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26."
+  },
+  {
+   "t": "instability"
+  },
+  {
+   "t": "Đáp án instability"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ mang nghĩa tiêu cực \"sự bất ổn\" đứng sau tính từ \"social\"."
+  },
+  {
+   "t": "-> Ta có: instability /ˌɪn.stəˈbɪl.ə.ti/ (n) sự bất ổn"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27."
+  },
+  {
+   "t": "insecurity"
+  },
+  {
+   "t": "Đáp án insecurity"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ ghép mang nghĩa \"sự bấp bênh/ không an toàn\" tạo thành cụm danh từ \"job insecurity\"."
+  },
+  {
+   "t": "-> Ta có: insecurity /ˌɪn.sɪˈkjʊə.rə.ti/ (n) sự không an toàn, sự bấp bênh"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28."
+  },
+  {
+   "t": "endangering"
+  },
+  {
+   "t": "Đáp án endangering"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một động từ dạng V-ing mang nghĩa \"gây nguy hiểm\" đứng sau giới từ \"from\"."
+  },
+  {
+   "t": "-> Ta có: endangering /ɪnˈdeɪn.dʒər.ɪŋ/ (v) gây nguy hiểm cho"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29."
+  },
+  {
+   "t": "regulations"
+  },
+  {
+   "t": "Đáp án regulations"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một danh từ đứng sau tính từ \"strict\"."
+  },
+  {
+   "t": "-> Ta có: regulations /ˌreɡ.jəˈleɪ.ʃənz/ (n) các quy định"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30."
+  },
+  {
+   "t": "ethically"
+  },
+  {
+   "t": "Đáp án ethically"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền một trạng từ để bổ nghĩa cho động từ \"use\"."
+  },
+  {
+   "t": "-> Ta có: ethically /ˈeθ.ɪ.kəl.i/ (adv) một cách có đạo đức"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD14-CTT] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 developmen...",
+   "r": "button"
+  },
+  {
+   "t": "2 completely",
+   "r": "button"
+  },
+  {
+   "t": "3 informatio...",
+   "r": "button"
+  },
+  {
+   "t": "4 suggestion...",
+   "r": "button"
+  },
+  {
+   "t": "5 growth",
+   "r": "button"
+  },
+  {
+   "t": "6 environmen...",
+   "r": "button"
+  },
+  {
+   "t": "7 visitors",
+   "r": "button"
+  },
+  {
+   "t": "8 behavior",
+   "r": "button"
+  },
+  {
+   "t": "9 necessary",
+   "r": "button"
+  },
+  {
+   "t": "10 responsibl...",
+   "r": "button"
+  },
+  {
+   "t": "Phần 2"
+  },
+  {
+   "t": "11 celebratio...",
+   "r": "button"
+  },
+  {
+   "t": "12 traditiona...",
+   "r": "button"
+  },
+  {
+   "t": "13 preparatio...",
+   "r": "button"
+  },
+  {
+   "t": "14 Unluckily",
+   "r": "button"
+  },
+  {
+   "t": "15 impatient",
+   "r": "button"
+  },
+  {
+   "t": "16 misunderst...",
+   "r": "button"
+  },
+  {
+   "t": "17 kindness",
+   "r": "button"
+  },
+  {
+   "t": "18 beautifull...",
+   "r": "button"
+  },
+  {
+   "t": "19 variety",
+   "r": "button"
+  },
+  {
+   "t": "20 unbelievab...",
+   "r": "button"
+  },
+  {
+   "t": "Phần 3"
+  },
+  {
+   "t": "21 significan...",
+   "r": "button"
+  },
+  {
+   "t": "22 unpreceden...",
+   "r": "button"
+  },
+  {
+   "t": "23 outperform",
+   "r": "button"
+  },
+  {
+   "t": "24 capabiliti...",
+   "r": "button"
+  },
+  {
+   "t": "25 misinforma...",
+   "r": "button"
+  },
+  {
+   "t": "26 instabilit...",
+   "r": "button"
+  },
+  {
+   "t": "27 insecurity",
+   "r": "button"
+  },
+  {
+   "t": "28 endangerin...",
+   "r": "button"
+  },
+  {
+   "t": "29 regulation...",
+   "r": "button"
+  },
+  {
+   "t": "30 ethically",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

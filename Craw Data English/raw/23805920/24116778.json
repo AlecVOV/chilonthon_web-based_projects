@@ -1,0 +1,521 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116778,
+ "lesson_name": "[TOPIC 10-PE] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114447,
+ "group_name": "TOPIC 10: PLANET EARTH",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116778",
+ "captured_at": "2026-12-08T11:58:59.253Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 12,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Fill in each blank with a suitable word."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "relation"
+  },
+  {
+   "t": "Đáp án relation"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ vì đứng sau tính từ \"strong\"."
+  },
+  {
+   "t": "- Ngữ cảnh của câu nói về mối liên hệ giữa các hoạt động của con người và sức khỏe của hành tinh."
+  },
+  {
+   "t": "- Cụm từ cố định: relation between A and B (mối quan hệ giữa A và B)."
+  },
+  {
+   "t": "=> relation"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "reserves"
+  },
+  {
+   "t": "Đáp án reserves"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ số nhiều đi với tính từ \"Natural\" để làm chủ ngữ chính trong câu."
+  },
+  {
+   "t": "- Ngữ cảnh của câu: \"Rừng, đại dương và đồng cỏ\" là các ví dụ cụ thể cho các khu bảo tồn hoặc nguồn dự trữ của tự nhiên."
+  },
+  {
+   "t": "=> reserves"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "essential"
+  },
+  {
+   "t": "Đáp án essential"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền một tính từ để bổ nghĩa cho chủ ngữ trước đó."
+  },
+  {
+   "t": "- Ngữ cảnh của câu: Các khu bảo tồn thiên nhiên này đóng vai trò không thể thiếu trong việc duy trì đa dạng sinh học và cung cấp không khí, nước sạch."
+  },
+  {
+   "t": "=> essential"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "effective"
+  },
+  {
+   "t": "Đáp án effective"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền một tính từ để bổ nghĩa cho danh từ \"measures\"."
+  },
+  {
+   "t": "- Ngữ cảnh của câu: Để giải quyết các vấn đề nghiêm trọng như ô nhiễm và biến đổi khí hậu, các chính phủ phải dùng các biện pháp \"có hiệu quả\"."
+  },
+  {
+   "t": "=> effective"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "persuade"
+  },
+  {
+   "t": "Đáp án persuade"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền động từ dạng nguyên thể vì đứng sau cấu trúc \"help + O + V-ing/V-inf\""
+  },
+  {
+   "t": "- Ngữ cảnh của câu: Giáo dục đóng vai trò làm cho người ta hiểu ra và thay đổi thói quen xấu."
+  },
+  {
+   "t": "=> persuade"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "appealing"
+  },
+  {
+   "t": "Đáp án appealing"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền một tính từ vì đứng trong cấu trúc liệt kê song hành nhằm bổ nghĩa cho danh từ \"place\" (cleaner place, greener place, and more... place)."
+  },
+  {
+   "t": "=> appealing"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7."
+  },
+  {
+   "t": "various"
+  },
+  {
+   "t": "Đáp án various"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền một tính từ để bổ nghĩa cho cụm danh từ phía sau là \"natural methods\"."
+  },
+  {
+   "t": "- Ngữ cảnh của câu: Để thay thế cho việc phụ thuộc vào hóa chất, người nông dân nên áp dụng \"nhiều loại/ đa dạng\" các phương pháp tự nhiên khác nhau."
+  },
+  {
+   "t": "=> various"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8."
+  },
+  {
+   "t": "fertilizer"
+  },
+  {
+   "t": "Đáp án fertilizer"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ví trí cần một danh từ đứng sau tính từ \"chemical\"."
+  },
+  {
+   "t": "- Ngữ cảnh của câu: Trong nông nghiệp, phân bón hóa học có khả năng làm hại đất và ô nhiễm nguồn nước."
+  },
+  {
+   "t": "=> fertilizer"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9."
+  },
+  {
+   "t": "liquid"
+  },
+  {
+   "t": "Đáp án liquid"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ngữ cảnh của câu: Khi phân bón ngấm vào nước, chúng thường hòa lẫn với các loại \"chất thải lỏng\" từ các trang trại nuôi trồng chảy ra."
+  },
+  {
+   "t": "=> liquid"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10."
+  },
+  {
+   "t": "insect"
+  },
+  {
+   "t": "Đáp án insect"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ngữ cảnh của câu: Vế sau đề cập đến \"in pollination\" (trong việc thụ phấn). Loài sinh vật có ích giúp thụ phấn cho hoa chính là \"côn trùng\"."
+  },
+  {
+   "t": "=> insect"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11."
+  },
+  {
+   "t": "vital"
+  },
+  {
+   "t": "Đáp án vital"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Ta có colocation: play a vital/major role in (đóng vai trò quan trọng/sống còn trong việc gì)."
+  },
+  {
+   "t": "=> vital"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12."
+  },
+  {
+   "t": "livestock"
+  },
+  {
+   "t": "Đáp án livestock"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Vị trí cần điền một danh từ đóng vai trò làm tân ngữ đứng sau danh động từ \"raising\"."
+  },
+  {
+   "t": "=> livestock"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 10-PE] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 relation",
+   "r": "button"
+  },
+  {
+   "t": "2 reserves",
+   "r": "button"
+  },
+  {
+   "t": "3 essential",
+   "r": "button"
+  },
+  {
+   "t": "4 effective",
+   "r": "button"
+  },
+  {
+   "t": "5 persuade",
+   "r": "button"
+  },
+  {
+   "t": "6 appealing",
+   "r": "button"
+  },
+  {
+   "t": "Phần 2"
+  },
+  {
+   "t": "7 various",
+   "r": "button"
+  },
+  {
+   "t": "8 fertilizer",
+   "r": "button"
+  },
+  {
+   "t": "9 liquid",
+   "r": "button"
+  },
+  {
+   "t": "10 insect",
+   "r": "button"
+  },
+  {
+   "t": "11 vital",
+   "r": "button"
+  },
+  {
+   "t": "12 livestock",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

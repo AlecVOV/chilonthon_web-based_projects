@@ -1,0 +1,316 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705926,
+ "lesson_name": "Passage 13",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340220,
+ "panel_name": "[Dạng 2] - Passage 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705926",
+ "captured_at": "2026-12-08T10:42:10.890Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "Have you ever wondered why Americans have difficulty managing their weight while the French, who enjoy rich foods like bread, cheese, wine, and heavy sauces, remain slim? A recent report from Cornell University suggests that (1) _____. A study involving nearly 300 participants from France and the U.S. provides insights into how lifestyle choices and eating habits can affect weight. Researchers found that (2) _____ when they feel full. In contrast, Americans tend to stop eating (3) _____ or when they have finished their favorite TV show. Interestingly, American children are often taught to “clean their plates” because (4) _____."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Have you ever wondered why Americans have difficulty managing their weight while the French, who enjoy rich foods like bread, cheese, wine, and heavy sauces, remain slim? A recent report from Cornell University suggests that an answer lies in their eating patterns. A study involving nearly 300 participants from France and the U.S. provides insights into how lifestyle choices and eating habits can affect weight. Researchers found that French people tend to stop eating when they feel full. In contrast, Americans tend to stop eating when their plate is completely empty or when they have finished their favorite TV show. Interestingly, American children are often taught to “clean their plates” because children from poorer countries often go hungry."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bạn đã bao giờ tự hỏi tại sao người Mỹ lại gặp khó khăn trong việc kiểm soát cân nặng, trong khi người Pháp, dù thưởng thức những món ăn giàu năng lượng như bánh mì, phô mai, rượu vang và nước sốt đậm đặc, vẫn giữ được vóc dáng thon gọn? Một báo cáo gần đây từ Đại học Cornell gợi ý rằng câu trả lời nằm ở thói quen ăn uống của họ. Một nghiên cứu với gần 300 người tham gia từ Pháp và Mỹ đã cung cấp những hiểu biết về cách lối sống và thói quen ăn uống có thể ảnh hưởng đến cân nặng. Các nhà nghiên cứu phát hiện rằng người Pháp thường ngừng ăn khi họ cảm thấy no. Ngược lại, người Mỹ có xu hướng ngừng ăn khi đĩa của họ trống hoàn toàn hoặc khi chương trình TV yêu thích của họ kết thúc. Thật thú vị, trẻ em Mỹ thường được dạy rằng phải “ăn sạch đĩa” vì trẻ em ở các quốc gia nghèo hơn thường phải chịu cảnh đói khát."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\na potential reason for this phenomenon\nB.\nanswer could be found in their habits\nC.\nthere are many explanations about\nD.\nan answer lies in their eating patterns",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> Vị trí cần điền là một mệnh đề vì đứng sau \"that\""
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. a potential reason for this phenomenon: một lý do tiềm năng cho hiện tượng này"
+  },
+  {
+   "t": "-> loại vì đây là cụm danh từ, không phải mệnh đề"
+  },
+  {
+   "t": "B. answer could be found in their habits: câu trả lời có thể được tìm thấy trong thói quen của họ"
+  },
+  {
+   "t": "-> loại vì chưa sát nghĩa, câu này cần nhấn mạnh vào thói quen ăn uống"
+  },
+  {
+   "t": "C. there are many explanations about: có nhiều lời giải thích về"
+  },
+  {
+   "t": "-> loại vì chưa đầy đủ một mệnh đề, sau \"about\" cần có thêm thông tin"
+  },
+  {
+   "t": "D. an answer lies in their eating patterns:  câu trả lời nằm ở thói quen ăn uống của họ"
+  },
+  {
+   "t": "-> chọn vì đây là mệnh đề và phù hợp về nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Have you ever wondered why Americans have difficulty managing their weight while the French, who enjoy rich foods like bread, cheese, wine, and heavy sauces, remain slim? A recent report from Cornell University suggests that an answer lies in their eating patterns."
+  },
+  {
+   "t": "(Bạn đã bao giờ tự hỏi tại sao người Mỹ lại gặp khó khăn trong việc kiểm soát cân nặng, trong khi người Pháp, dù thưởng thức những món ăn giàu năng lượng như bánh mì, phô mai, rượu vang và nước sốt đậm đặc, vẫn giữ được vóc dáng thon gọn? Một báo cáo gần đây từ Đại học Cornell gợi ý rằng câu trả lời nằm ở thói quen ăn uống của họ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nthe French stop eating usually\nB.\nthe French often stop to eat\nC.\nFrench people tend to stop eating\nD.\nFrench people have to stop eating",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. the French stop eating usually: người Pháp thường dừng ăn"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, \"usually\" nên được đặt sau động từ \"stop\""
+  },
+  {
+   "t": "B. the French often stop to eat: người Pháp thường dừng lại để ăn"
+  },
+  {
+   "t": "-> loại vì sai nghĩa, \"stop + to V\" là dừng lại một việc khác để ăn, nhưng câu này là dừng lại việc ăn"
+  },
+  {
+   "t": "C. French people tend to stop eating: người Pháp có xu hướng dừng ăn"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa và cấu trúc"
+  },
+  {
+   "t": "D. French people have to stop eating: người Pháp phải dừng ăn"
+  },
+  {
+   "t": "-> loại vì sai về nghĩa, câu này không mang nghĩa bắt buộc phải dừng ăn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "A study involving nearly 300 participants from France and the U.S. provides insights into how lifestyle choices and eating habits can affect weight. Researchers found that French people tend to stop eating when they feel full."
+  },
+  {
+   "t": "(Một nghiên cứu với gần 300 người tham gia từ Pháp và Mỹ đã cung cấp những hiểu biết về cách lối sống và thói quen ăn uống có thể ảnh hưởng đến cân nặng. Các nhà nghiên cứu phát hiện rằng người Pháp thường ngừng ăn khi họ cảm thấy no.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nif their plate is completely empty\nB.\nwhen their plate is completely empty\nC.\nas soon as their plates become empty\nD.\nwhile their plates are fully clean",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. if their plate is completely empty: nếu đĩa của họ hoàn toàn trống"
+  },
+  {
+   "t": "B. when their plate is completely empty: khi đĩa của họ hoàn toàn trống"
+  },
+  {
+   "t": "C. as soon as their plates become empty: ngay khi đĩa của họ trở nên trống"
+  },
+  {
+   "t": "D. while their plates are fully clean: trong khi đĩa của họ hoàn toàn sạch"
+  },
+  {
+   "t": "=> Chọn B vì hợp nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "In contrast, Americans tend to stop eating when their plate is completely empty or when they have finished their favorite TV show."
+  },
+  {
+   "t": "(Ngược lại, người Mỹ có xu hướng ngừng ăn khi đĩa của họ trống hoàn toàn hoặc khi chương trình TV yêu thích của họ kết thúc.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nchildren in poorer countries are going hungry\nB.\npoorer countries have children go hungry\nC.\nchildren from poorer countries often go hungry\nD.\nkids in poorer nations often are going hungry",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. children in poorer countries are going hungry: trẻ em ở các quốc gia nghèo đang đói"
+  },
+  {
+   "t": "-> loại vì không phù hợp thì, câu này cần dùng hiện tại đơn vì nhấn mạnh tình trạng thường xuyên"
+  },
+  {
+   "t": "B. poorer countries have children go hungry: các quốc gia nghèo khiến trẻ em phải chịu đói"
+  },
+  {
+   "t": "-> loại vì không hợp nghĩa"
+  },
+  {
+   "t": "C. children from poorer countries often go hungry: trẻ em từ các quốc gia nghèo hơn thường chịu cảnh bị đói"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa"
+  },
+  {
+   "t": "D. kids in poorer nations often are going hungry: trẻ em ở các quốc gia nghèo thường đang bị đói"
+  },
+  {
+   "t": "-> loại vì không phù hợp thì, câu này cần dùng hiện tại đơn vì nhấn mạnh tình trạng thường xuyên"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Interestingly, American children are often taught to “clean their plates” because children from poorer countries often go hungry."
+  },
+  {
+   "t": "(Thật thú vị, trẻ em Mỹ thường được dạy rằng phải “ăn sạch đĩa” vì trẻ em ở các quốc gia nghèo hơn thường phải chịu cảnh đói.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 13"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

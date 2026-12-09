@@ -1,0 +1,141 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24188782,
+ "lesson_name": "[TOPIC 12-CC] Flash Card - Cấu trúc",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114537,
+ "group_name": "TOPIC 12: CAREER CHOICES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24188782",
+ "captured_at": "2026-12-08T13:10:21.972Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (10)"
+  },
+  {
+   "t": "1. aim + to V\nnhằm làm gì\nVí dụ:\nWe aim to improve our service quality this year.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. apply for sth\nứng tuyển cho\nVí dụ:\nShe decided to apply for the manager position.",
+   "r": "group"
+  },
+  {
+   "t": "3. be in charge of sth/V-ing\nchịu trách nhiệm cho\nVí dụ:\nHe is in charge of organizing the company event.",
+   "r": "group"
+  },
+  {
+   "t": "4. be willing to + V\nsẵn sàng làm\nVí dụ:\nThey are willing to work overtime to meet the deadline.",
+   "r": "group"
+  },
+  {
+   "t": "5. dream of + V-ing\nmơ về\nVí dụ:\nShe dreams of starting her own business one day.",
+   "r": "group"
+  },
+  {
+   "t": "6. hang out with sb\nđi chơi với ai\nVí dụ:\nI often hang out with my colleagues after work.",
+   "r": "group"
+  },
+  {
+   "t": "7. keep an eye on sb/sth\nđể mắt/ trông chừng ai\nVí dụ:\nPlease keep an eye on the baby while I prepare lunch.",
+   "r": "group"
+  },
+  {
+   "t": "8. look after\nphr /lʊk ˈɑːf.tər/\nchăm sóc; trông nom\nVí dụ:\nShe stays at home to look after her elderly parents.",
+   "r": "group"
+  },
+  {
+   "t": "9. think outside the box\nnghĩ sáng tạo, vượt khỏi khuôn khổ\nVí dụ:\nWe should think outside the box to solve this complex problem.",
+   "r": "group"
+  },
+  {
+   "t": "10. worry about\nlo lắng về\nVí dụ:\nWhy worry about things that haven’t even happened yet?",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/6e11c30d-9302-4ba3-b59c-d1a6638b2069.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4e40a884-027d-4c5c-a943-e044642a8601.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/ae046978-3619-4a77-8d5d-8daf301d4fdc.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4c9a59d9-177d-470e-a8f7-0836f012d965.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/c666acac-70e9-4238-a844-2fb7f972ea28.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/b26c38d9-987e-4f36-9064-768f85a2caef.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/b7eaf8ae-f658-4756-a36b-ce8f3c0dec98.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2025/3/8c879ab6-a11c-4f1b-9106-c23be7b3e45f.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/12/4a8db6c1-b6db-4ef8-89a4-495a1db91b26.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/61ad6c66-46de-4de2-93ae-c00d2b5b22ab.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  }
+ ]
+}

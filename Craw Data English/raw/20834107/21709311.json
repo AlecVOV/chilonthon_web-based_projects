@@ -1,0 +1,248 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709311,
+ "lesson_name": "Passage 25",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706576,
+ "panel_name": "Passage 21-25",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709311",
+ "captured_at": "2026-12-08T09:45:18.246Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "The use of computers has meant that students can study language programmes at their own speed and for how long they want and no need (1) _____ the teachers having a favorite or doing yet another boring lesson. What’s more, in the virtual classrooms of the future, the student will put on their headset (2) _____ be transported into an imaginary school, choose their class, take the books they need off the shelf and (3) _____ conversations with other computerized students. They might instead choose to pay a visit to the supermarket or the train station, the bank or the restaurant. At the hit of a button, they would be transported to such realistic settings (4) _____ practice their English, maybe getting a hand from a virtual English companion. All this, perhaps, at the computer, from the comfort of their home: no (5) _________ to catch the bus to college, or a plane to England. Exciting? Certainly, it’s an interesting (6) _____ to traditional classroom lessons. But would it ever replace the classroom?"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nto worry about\nB.\nworrying about\nC.\nworried about\nD.\nworried of",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. The use of computers has meant that students can study language programmes at their own speed and for how long they want and no need (1) to worry about the teachers having a favorite or doing yet another boring lesson. Giải thích:  - need + to V-inf: cần thiết làm gì  - worry about: lo lắng về  Tạm dịch: Việc sử dụng máy tính đồng nghĩa rằng học sinh có thể học các chương trình ngôn ngữ theo tốc độ của riêng mình và trong khoảng thời gian họ muốn, mà không cần lo lắng về việc giáo viên có học sinh yêu thích hay dạy thêm một bài học nhàm chán nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nbut\nB.\nso\nC.\nand\nD.\nfor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. What’s more, in the virtual classrooms of the future, the student will put on their headset (2) and be transported into an imaginary school,.. Xét các đáp án: A. but (conj) /bʌt/: nhưng B. so (conj) /soʊ/: vì vậy C. and (conj) /ænd/: và D. for (conj) /fɔːr/: vì  => Vị trí cần điền là liên từ \"and\" để nối hai hành động liên tiếp  Tạm dịch: Hơn nữa, trong các lớp học ảo của tương lai, học sinh sẽ đeo tai nghe và được đưa vào một ngôi trường tưởng tượng"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\ntake\nB.\ncatch\nC.\ndo\nD.\nhold",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. ..the student will put on their headset (2) and be transported into an imaginary school, choose their class, take the books they need off the shelf and (3) hold conversations with other computerized students.. Giải thích: - hold conversations with: nói chuyện với  Tạm dịch: ..học sinh sẽ đeo tai nghe và được đưa vào một ngôi trường tưởng tượng, chọn lớp học, lấy những cuốn sách cần thiết từ giá sách và thực hiện các cuộc trò chuyện với những học sinh được máy tính hóa khác.."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nthat they do\nB.\nwhich they could\nC.\nwhere they could\nD.\nthat it’s",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. At the hit of a button, they would be transported to such realistic settings (4) where they could practice their English.. Giải thích: - Trạng từ quan hệ \"where\" thay thế cho danh từ chỉ địa điểm (\"realistic settings\") trong mệnh đề quan hệ  Tạm dịch: Chỉ với một nút bấm, họ sẽ được đưa đến những bối cảnh thực tế như vậy nơi họ có thể thực hành tiếng Anh.."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nobligation\nB.\nduty\nC.\noffer\nD.\nneed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. All this, perhaps, at the computer, from the comfort of their home: no (5) need to catch the bus to college, or a plane to England. Giải thích: - no need to + V-inf: không cần phải làm gì  Tạm dịch: Tất cả điều này có thể diễn ra tại máy tính, từ sự thoải mái của chính ngôi nhà của họ: không cần phải bắt xe buýt đến trường, hay máy bay đến Anh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nalternative\nB.\nelimination\nC.\nproblem\nD.\nsituation",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. Certainly, it’s an interesting (6) alternative to traditional classroom lessons. But would it ever replace the classroom? Xét các đáp án: A. alternative (n) /ɔːlˈtɝː.nə.t̬ɪv/: sự thay thế B. elimination (n) /ɪˌlɪm.əˈneɪ.ʃən/: sự loại bỏ C. problem (n) /ˈprɑː.bləm/: vấn đề D. situation (n) /ˌsɪtʃ.uˈeɪ.ʃən/: tình huống => Dựa trên dịch nghĩa, ta chọn đáp án A  Tạm dịch: Chắc chắn rồi, đó là một sự thay thế thú vị cho các bài học trong lớp học truyền thống. Nhưng liệu nó có bao giờ thay thế được lớp học thật hay không? Dịch đoạn văn: The use of computers has meant that students can study language programmes at their own speed and for how long they want and no need (1) to worry about the teachers having a favorite or doing yet another boring lesson. What’s more, in the virtual classrooms of the future, the student will put on their headset (2) and be transported into an imaginary school, choose their class, take the books they need off the shelf and (3) hold conversations with other computerized students. They might instead choose to pay a visit to the supermarket or the train station, the bank or the restaurant. At the hit of a button, they would be transported to such realistic settings (4) where they could practice their English, maybe getting a hand from a virtual English companion. All this, perhaps, at the computer, from the comfort of their home: no (5) need to catch the bus to college, or a plane to England. Exciting? Certainly, it’s an interesting (6) alternative to traditional classroom lessons. But would it ever replace the classroom? Việc sử dụng máy tính đồng nghĩa rằng học sinh có thể học các chương trình ngôn ngữ theo tốc độ của riêng mình và trong khoảng thời gian họ muốn, mà không cần lo lắng về việc giáo viên có học sinh yêu thích hay dạy thêm một bài học nhàm chán nữa. Hơn nữa, trong các lớp học ảo của tương lai, học sinh sẽ đeo tai nghe và được đưa vào một ngôi trường tưởng tượng, chọn lớp học, lấy những cuốn sách cần thiết từ giá sách và thực hiện các cuộc trò chuyện với những học sinh được máy tính hóa khác. Thay vào đó, họ có thể chọn đến siêu thị, ga tàu, ngân hàng hoặc nhà hàng. Chỉ với một nút bấm, họ sẽ được đưa đến những bối cảnh thực tế như vậy nơi họ có thể thực hành tiếng Anh, có thể nhận được sự trợ giúp từ một người bạn đồng hành ảo nói tiếng Anh. Tất cả điều này có thể diễn ra tại máy tính, từ sự thoải mái của chính ngôi nhà của họ: không cần phải bắt xe buýt đến trường, hay máy bay đến Anh. Thật thú vị? Chắc chắn rồi, đó là một sự thay thế thú vị cho các bài học trong lớp học truyền thống. Nhưng liệu nó có bao giờ thay thế được lớp học thật hay không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 25"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/d7432332-bb02-4da4-b777-44c767d0e269.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 62
+  }
+ ]
+}

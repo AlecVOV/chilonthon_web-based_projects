@@ -1,0 +1,231 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710458,
+ "lesson_name": "Passage 37",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709587,
+ "panel_name": "Passage 36-40",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710458",
+ "captured_at": "2026-12-08T10:34:48.344Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Globalization is causing a lot of change in international culture, from the TV shows we watch to the clothes we wear. One major area that has been affected by globalization is food culture. It seems clear that globalization has significantly affected food consumption in most parts of the world, but one country whose food has a long history of being “globalized” is Italy. In Italy, changing trends have affected the preparation of food. Italian families have always taken a lot of pride in preparing food. Until recently, pasta - a basic Italian food - would have been made by people in their local area. People no longer spend so much time preparing their meals. Indeed, frozen or take-out Italian meals have become very popular in Italy. This has added to the convenience of making meals but has diminished cultural tradition. People are traveling more, reading about and seeing foreign ingredients and recipes on the Internet and social media. Immigrants to Italy bring their food traditions with them. Now Italians can eat at restaurants with foreign cuisine and buy foreign food in shops. Indian, Chinese, and Japanese food have all become especially popular. In summary, globalization has had a significant effect on the way that we eat. While some people fear the damage it may cause to Italian traditions, culture, and local businesses; others think that the great popularity of Italian food worldwide will ensure this great cuisine never disappears."
+  },
+  {
+   "t": "Adapted from Prism 3 by Chris Sowton & Alan S. Kennedy"
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Toàn cầu hóa đang gây ra nhiều thay đổi trong văn hóa quốc tế, từ các chương trình truyền hình chúng ta xem đến quần áo chúng ta mặc. Một lĩnh vực quan trọng đã bị ảnh hưởng bởi toàn cầu hóa là văn hóa ẩm thực. Có vẻ như toàn cầu hóa đã tác động đáng kể đến thói quen tiêu thụ thực phẩm ở hầu hết các nơi trên thế giới, nhưng một quốc gia có nền ẩm thực từ lâu đã mang tính \"toàn cầu hóa\" là Ý."
+  },
+  {
+   "t": "Ở Ý, các xu hướng thay đổi đã ảnh hưởng đến cách chế biến thực phẩm. Các gia đình Ý luôn tự hào về việc nấu ăn. Cho đến gần đây, mì ống – một món ăn cơ bản của Ý – thường được làm bởi người dân địa phương. Giờ đây, mọi người không còn dành nhiều thời gian để chuẩn bị bữa ăn như trước. Thực phẩm Ý đông lạnh hoặc đồ ăn mang đi đã trở nên rất phổ biến. Điều này giúp việc nấu ăn trở nên thuận tiện hơn nhưng cũng làm giảm đi truyền thống văn hóa. Mọi người đi du lịch nhiều hơn, đọc về các nguyên liệu và công thức nấu ăn nước ngoài trên Internet và mạng xã hội. Người nhập cư đến Ý cũng mang theo truyền thống ẩm thực của họ. Giờ đây, người Ý có thể ăn tại các nhà hàng phục vụ ẩm thực nước ngoài và mua thực phẩm ngoại nhập trong các cửa hàng. Ẩm thực Ấn Độ, Trung Quốc và Nhật Bản đặc biệt được yêu thích."
+  },
+  {
+   "t": "Tóm lại, toàn cầu hóa đã có tác động đáng kể đến cách chúng ta ăn uống. Trong khi một số người lo ngại về những tổn hại mà nó có thể gây ra đối với truyền thống, văn hóa và các doanh nghiệp địa phương của Ý, những người khác lại tin rằng sự phổ biến rộng rãi của ẩm thực Ý trên toàn thế giới sẽ đảm bảo rằng nền ẩm thực tuyệt vời này không bao giờ biến mất."
+  },
+  {
+   "t": "1. What is the main idea of the passage?"
+  },
+  {
+   "t": "A.\nGlobalization has negatively impacted on Italian food traditions.\nB.\nGlobalization has introduced changes to Italian food culture.\nC.\nItalian cuisine is becoming less popular in Italy due to foreign influences.\nD.\nItalians have stopped preparing traditional foods altogether.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ 1. Nội dung chính của đoạn văn này là gì?"
+  },
+  {
+   "t": "Bài đọc nói về cách toàn cầu hóa đã ảnh hưởng đến thói quen ăn uống ở Ý, bao gồm:"
+  },
+  {
+   "t": "- Thay đổi trong cách chế biến món ăn: Người dân ít tự làm mì ống hơn và thay vào đó sử dụng thực phẩm đông lạnh hoặc mua đồ ăn sẵn \"People no longer spend so much time preparing their meals. Indeed, frozen or take-out Italian meals have become very popular in Italy\" (Giờ đây, mọi người không còn dành nhiều thời gian để chuẩn bị bữa ăn như trước. Thực phẩm Ý đông lạnh hoặc đồ ăn mang đi đã trở nên rất phổ biến)."
+  },
+  {
+   "t": "- Sự xuất hiện của ẩm thực nước ngoài: Người nhập cư mang theo truyền thống ẩm thực của họ, và ngày càng có nhiều nhà hàng nước ngoài ở Ý \"Immigrants to Italy bring their food traditions with them. Now Italians can eat at restaurants with foreign cuisine and buy foreign food in shops\" (Người nhập cư đến Ý cũng mang theo truyền thống ẩm thực của họ. Giờ đây, người Ý có thể ăn tại các nhà hàng phục vụ ẩm thực nước ngoài và mua thực phẩm ngoại nhập trong các cửa hàng). => B. Toàn cầu hóa đã mang đến những thay đổi cho văn hóa ẩm thực của Ý A. Toàn cầu hóa đã tác động tiêu cực đến truyền thống ẩm thực Ý => Sai. Dù có đề cập đến việc các món ăn sẵn làm giảm truyền thống nấu nướng, nhưng bài đọc cũng nhấn mạnh rằng ẩm thực Ý vẫn rất phổ biến trên toàn thế giới. C. Ẩm thực Ý đang trở nên kém phổ biến hơn ở Ý do ảnh hưởng của ẩm thực nước ngoài => Sai. Bài đọc không nói rằng ẩm thực Ý đang mất đi sự phổ biến. Ngược lại, phần cuối bài viết nhấn mạnh rằng ẩm thực Ý vẫn được ưa chuộng trên toàn thế giới và không dễ dàng biến mất. D. Người Ý đã hoàn toàn ngừng chế biến các món ăn truyền thống => Sai. bài đọc chỉ nói rằng người Ý ít dành thời gian làm đồ ăn truyền thống hơn, chứ không phải họ đã ngừng hoàn toàn việc nấu nướng. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The word \"diminished\" in paragraph 2 is closest in meaning to_______."
+  },
+  {
+   "t": "A.\nincreased\nB.\npreserved\nC.\nreduced\nD.\nenhanced",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 2. Từ nào sau đây gần nghĩa nhất với từ \"diminished\" ở đoạn 2? Căn cứ thông tin: \"This has added to the convenience of making meals but has diminished cultural tradition\" (Điều này giúp việc nấu ăn trở nên thuận tiện hơn nhưng cũng làm giảm đi truyền thống văn hóa). A. increased /ɪnˈkriːst/ (v): tăng lên B. preserved /prəˈzɜːvd/ (v): bảo tồn C. reduced /rɪ.ˈduːst/ (v): giảm bớt D. enhanced /ɪnˈhænst/ (v): nâng cao => Chọn C. diminished /dɪˈmɪn.ɪʃt/ (v): làm giảm = reduced /rɪ.ˈduːst/ (v): giảm bớt"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Which of the following best paraphrases the underlined sentence in paragraph 2?"
+  },
+  {
+   "t": "A.\nConvenient meal options have replaced the need for cultural traditions.\nB.\nEasier meal options make cooking simpler but reduce traditional practices.\nC.\nThe convenience of new meal options has improved Italian cultural traditions.\nD.\nMaking meals is easier now, so people are more interested in traditional cooking.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi diễn đạt lại/ 3. Câu nào sau đây diễn đạt lại ý của câu in đậm trong đoạn 2 một cách đúng nhất? Câu in đậm ở đoạn 2: \"This has added to the convenience of making meals but has diminished cultural tradition\" (Điều này giúp việc nấu ăn trở nên thuận tiện hơn nhưng cũng làm giảm đi truyền thống văn hóa). => Sự tiện lợi của đồ ăn sẵn giúp việc nấu nướng dễ dàng hơn, nhưng làm mai một truyền thống ẩm thực Ý. A. Các lựa chọn bữa ăn tiện lợi đã thay thế nhu cầu về truyền thống văn hóa B. Các lựa chọn bữa ăn tiện lợi giúp việc nấu ăn trở nên đơn giản hơn nhưng lại làm giảm đi các tập quán truyền thống C. Sự tiện lợi của các lựa chọn bữa ăn mới đã cải thiện truyền thống văn hóa Ý D. Việc nấu ăn bây giờ dễ dàng hơn, nên mọi người hứng thú hơn với việc nấu ăn truyền thống => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Which of the following statements is NOT TRUE according to the passage?"
+  },
+  {
+   "t": "A.\nItaly has been affected by globalization for a long time.\nB.\nSome people believe the Italian cuisine will never disappear.\nC.\nImmigrants bring foreign food and cuisines to Italy.\nD.\nTake-out food is popular because people don’t want to prepare meals.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 4. Câu nào sau đây KHÔNG ĐÚNG theo bài đọc? A. Ý đã bị ảnh hưởng bởi toàn cầu hóa trong một thời gian dài => Đúng. Căn cứ thông tin: \"It seems clear that globalization has significantly affected food consumption in most parts of the world, but one country whose food has a long history of being “globalized” is Italy\" (Có vẻ như toàn cầu hóa đã tác động đáng kể đến thói quen tiêu thụ thực phẩm ở hầu hết các nơi trên thế giới, nhưng một quốc gia có nền ẩm thực từ lâu đã mang tính \"toàn cầu hóa\" là Ý). B. Một số người tin rằng ẩm thực Ý sẽ không bao giờ biến mất => Đúng. Căn cứ thông tin: \"While some people fear the damage it may cause to Italian traditions, culture, and local businesses; others think that the great popularity of Italian food worldwide will ensure this great cuisine never disappears\" (Trong khi một số người lo ngại về những tổn hại mà nó có thể gây ra đối với truyền thống, văn hóa và các doanh nghiệp địa phương của Ý, những người khác lại tin rằng sự phổ biến rộng rãi của ẩm thực Ý trên toàn thế giới sẽ đảm bảo rằng nền ẩm thực tuyệt vời này không bao giờ biến mất). C. Người nhập cư mang ẩm thực nước ngoài đến Ý => Đúng. Căn cứ thông tin: \"Immigrants to Italy bring their food traditions with them\" (Người nhập cư đến Ý cũng mang theo truyền thống ẩm thực của họ). D. Đồ ăn mang đi phổ biến vì mọi người không muốn nấu ăn => Sai. Bài đọc nói rằng đồ ăn sẵn và đồ ăn mang đi trở nên phổ biến vì chúng giúp việc nấu ăn trở nên thuận tiện hơn, chứ không phải vì mọi người không muốn nấu ăn: \"Indeed, frozen or take-out Italian meals have become very popular in Italy. This has added to the convenience of making meals...\" (Thực phẩm Ý đông lạnh hoặc đồ ăn mang đi đã trở nên rất phổ biến. Điều này giúp việc nấu ăn trở nên thuận tiện hơn...). => Chọn D."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Which of the following best summarises paragraph 3?"
+  },
+  {
+   "t": "A.\nItalian cuisine is at risk because it’s no longer popular worldwide.\nB.\nSome fear globalization harms Italy traditions; others see preservation.\nC.\nForeign foods are replacing Italian cuisine in Italy.\nD.\nItalian food is becoming more popular internationally.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ 5. Nội dung chính của đoạn 3 là gì? Đoạn 3 nói về hai quan điểm trái ngược nhau về tác động của toàn cầu hóa đối với ẩm thực Ý. Một số người lo ngại rằng toàn cầu hóa làm tổn hại đến truyền thống, văn hóa và doanh nghiệp địa phương của Ý. Tuy nhiên, những người khác tin rằng sự phổ biến rộng rãi của ẩm thực Ý trên toàn thế giới sẽ giúp nó không bao giờ biến mất. => B. Một số người lo ngại rằng toàn cầu hóa gây hại cho các truyền thống của Ý; những người khác lại tin rằng chúng sẽ được bảo tồn A. Ẩm thực Ý đang gặp rủi ro vì nó không còn phổ biến trên thế giới nữa => Sai. Ẩm thực Ý vẫn rất phổ biến trên toàn thế giới. C. Ẩm thực nước ngoài đang thay thế ẩm thực Ý ở Ý => Sai. ẩm thực nước ngoài đang trở nên phổ biến, nhưng không nói rằng nó thay thế hoàn toàn ẩm thực Ý. D. Ẩm thực Ý đang trở nên phổ biến hơn trên toàn cầu => Sai. Bài đọc không nói rằng ẩm thực Ý đang trở nên phổ biến hơn mà chỉ đề cập đến việc nó đã rất phổ biến trên toàn thế giới. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 37"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,230 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706051,
+ "lesson_name": "Exercise 20: Yagi storm safety tips",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706026,
+ "panel_name": "Exercise 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706051",
+ "captured_at": "2026-12-08T08:35:18.802Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "YAGI STORM SAFETY TIPS"
+  },
+  {
+   "t": "• Stay indoors to avoid broken windows and doors. • Prepare enough supplies like water, food, and flashlights in (1) _____. • Stay updated! (2) _____ to local news reports. • Don’t walk or drive through water. • Big trees around your house should be (3) _____ before the storm hits."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: YAGI STORM SAFETY TIPS • Stay indoors to avoid broken windows and doors. • Prepare enough supplies like water, food, and flashlights in advance. • Stay updated! Listen to local news reports. • Don’t walk or drive through water. • Big trees around your house should be strengthened before the storm hits. => Tạm dịch: MẸO AN TOÀN KHI BÃO YAGI ĐẾN • Ở trong nhà để tránh cửa sổ và cửa ra vào bị vỡ. • Chuẩn bị trước đủ các nhu yếu phẩm như nước, thực phẩm và đèn pin. • Cập nhật thông tin! Lắng nghe các bản tin địa phương. • Không đi bộ hoặc lái xe qua vùng ngập nước. • Các cây lớn quanh nhà bạn nên được gia cố trước khi bão đến."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\npeace\nB.\nexchange\nC.\nadvance\nD.\nreturn",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. peace /piːs/ (n) hòa bình, yên tĩnh"
+  },
+  {
+   "t": "B. exchange /ɪksˈtʃeɪndʒ/ (n) sự trao đổi"
+  },
+  {
+   "t": "C. advance /ədˈvɑːns/ (n) sự chuẩn bị trước, làm trước"
+  },
+  {
+   "t": "D. return /rɪˈtɜːrn/ (n) sự quay lại, trả lại"
+  },
+  {
+   "t": "=> Ta có cụm từ:"
+  },
+  {
+   "t": "- In advance: trước"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Prepare enough supplies like water, food, and flashlights in advance."
+  },
+  {
+   "t": "(Chuẩn bị đủ đồ dùng như nước, thực phẩm và đèn pin trước.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nwatch\nB.\nwait\nC.\nlisten\nD.\nhear",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. watch /wɒtʃ/ (v) xem, quan sát"
+  },
+  {
+   "t": "B. wait /weɪt/ (v) chờ đợi"
+  },
+  {
+   "t": "C. listen /ˈlɪs.ən/ (v) lắng nghe"
+  },
+  {
+   "t": "D. hear /hɪə(r)/ (v) nghe thấy"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Cụm từ: listen to sb/sth: lắng nghe ai/cái gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Stay updated! Listen to local news reports."
+  },
+  {
+   "t": "(Cập nhật thông tin! Lắng nghe các bản tin địa phương.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nstrong\nB.\nstrength\nC.\nstrengthened\nD.\nstronger",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. strong /strɒŋ/ (adj): mạnh mẽ, chắc chắn"
+  },
+  {
+   "t": "B. strength /strɛŋθ/ (n): sức mạnh, sự bền vững"
+  },
+  {
+   "t": "C. strengthened /ˈstrɛŋθənd/ (v): được củng cố, làm cho mạnh lên (dạng bị động)"
+  },
+  {
+   "t": "D. stronger /ˈstrɒŋɡə(r)/ (adj): mạnh hơn (dạng so sánh hơn)"
+  },
+  {
+   "t": "=> Ta có cấu trúc bị động:"
+  },
+  {
+   "t": "- Should be + P2: nên được làm gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Big trees around your house should be strengthened before the storm hits."
+  },
+  {
+   "t": "(Những cây lớn xung quanh nhà bạn nên được gia cố trước khi cơn bão ập đến.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 20: Yagi storm safety tips"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

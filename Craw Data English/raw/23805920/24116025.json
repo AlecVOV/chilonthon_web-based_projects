@@ -1,0 +1,493 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116025,
+ "lesson_name": "[TOPIC 5-OE] Exercise 6 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114406,
+ "group_name": "TOPIC 5: OUR EXPERIENCES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116025",
+ "captured_at": "2026-12-08T11:26:38.854Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 6. Choose the word that best fits each sentence."
+  },
+  {
+   "t": "1. Before the final exam, students need to ________ their notes carefully to avoid mistakes.(revise / revision)"
+  },
+  {
+   "t": "revise"
+  },
+  {
+   "t": "Đáp án revise"
+  },
+  {
+   "t": "ID [1184157]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc: need + to-V (cần làm gì)"
+  },
+  {
+   "t": "Vị trí cần điền đứng sau \"to\" nên bắt buộc phải điền một động từ nguyên mẫu."
+  },
+  {
+   "t": "+ revise (v): ôn tập, xem lại -> Chọn"
+  },
+  {
+   "t": "+ revision (n): sự ôn tập"
+  },
+  {
+   "t": "Tạm dịch: Trước kỳ thi cuối kỳ, học sinh cần ôn tập lại ghi chép của mình thật cẩn thận để tránh sai sót."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. The young ________ risked his life to explore the deepest part of the cave. (exploration / explorer)"
+  },
+  {
+   "t": "explorer"
+  },
+  {
+   "t": "Đáp án explorer"
+  },
+  {
+   "t": "ID [1184158]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền một danh từ chỉ người đứng sau cụm tính từ \"The young\" (Trẻ tuổi) và đóng vai trò làm Chủ ngữ thực hiện hành động \"risked\" (mạo hiểm) trong câu."
+  },
+  {
+   "t": "+ exploration (n): sự thám hiểm"
+  },
+  {
+   "t": "+ explorer (n): nhà thám hiểm -> Chọn"
+  },
+  {
+   "t": "Tạm dịch: Nhà thám hiểm trẻ tuổi đã mạo hiểm mạng sống của mình để khám phá phần sâu nhất của hang động."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Our class joined an eco-________ that focused on protecting endangered animals. (tour / tourist)"
+  },
+  {
+   "t": "tour"
+  },
+  {
+   "t": "Đáp án tour"
+  },
+  {
+   "t": "ID [1184159]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét ngữ cảnh lớp học cùng tham gia một chuyến đi, vị trí cần điền một danh từ chỉ chuyến đi/ hình thức du lịch."
+  },
+  {
+   "t": "+ tour (n): chuyến du lịch, chuyến đi tham quan -> Chọn"
+  },
+  {
+   "t": "+ tourist (n): khách du lịch (chỉ người)"
+  },
+  {
+   "t": "Tạm dịch: Lớp chúng tôi đã tham gia một chuyến du lịch sinh thái tập trung vào việc bảo vệ các loài động vật đang gặp nguy hiểm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. After taking part in many challenges, she became much more ________ when speaking in public. (confident / confidence)"
+  },
+  {
+   "t": "confident"
+  },
+  {
+   "t": "Đáp án confident"
+  },
+  {
+   "t": "ID [1184160]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần cần điền một tính từ đứng sau trạng từ chỉ mức độ \"much more\"."
+  },
+  {
+   "t": "+ confident (adj): tự tin -> Chọn"
+  },
+  {
+   "t": "+ confidence (n): sự tự tin"
+  },
+  {
+   "t": "Tạm dịch: Sau khi tham gia vào nhiều thử thách, cô ấy đã trở nên tự tin hơn nhiều khi phát biểu trước công chúng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. The school drama club will ________ a short play based on real-life experiences. (perform / performance)"
+  },
+  {
+   "t": "perform"
+  },
+  {
+   "t": "Đáp án perform"
+  },
+  {
+   "t": "ID [1184161]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền một động từ nguyên mẫu đứng sau động từ khuyết thiếu \"will\"."
+  },
+  {
+   "t": "+ perform (v): biểu diễn, thực hiện -> Chọn"
+  },
+  {
+   "t": "+ performance (n): buổi biểu diễn"
+  },
+  {
+   "t": "Tạm dịch: Câu lạc bộ kịch của trường sẽ biểu diễn một vở kịch ngắn dựa trên những trải nghiệm thực tế trong cuộc sống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. It was an ________ moment when the microphone suddenly stopped working during his speech.(embarrassed / embarrassing)"
+  },
+  {
+   "t": "embarrassing"
+  },
+  {
+   "t": "Đáp án embarrassing"
+  },
+  {
+   "t": "ID [1184162]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền đứng trước danh từ \"moment\" (khoảnh khắc) nhằm bổ nghĩa cho danh từ chỉ vật/ sự việc này. Vì vậy, ta cần một tính từ đuôi -ing để mô tả tính chất của sự việc."
+  },
+  {
+   "t": "+ embarrassed (adj): cảm thấy xấu hổ/ngượng ngùng (chỉ cảm xúc người)"
+  },
+  {
+   "t": "+ embarrassing (adj): đáng xấu hổ, gây ngượng ngùng (chỉ tính chất sự vật/sự việc) -> Chọn"
+  },
+  {
+   "t": "Tạm dịch: Đó là một khoảnh khắc ngượng ngùng khi chiếc micrô bỗng nhiên ngừng hoạt động trong bài phát biểu của anh ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. The hospital organized a blood ________ campaign last weekend. (donate / donation)"
+  },
+  {
+   "t": "donation"
+  },
+  {
+   "t": "Đáp án donation"
+  },
+  {
+   "t": "ID [1184163]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cầ điền nằm trong cụm danh từ ghép \"a blood ________ campaign\". Ta cần một danh từ đứng sau \"blood\" để tạo thành một cụm danh từ hoàn chỉnh bổ nghĩa cho \"campaign\"."
+  },
+  {
+   "t": "+ donate (v): hiến tặng, quyên góp"
+  },
+  {
+   "t": "+ donation (n): sự hiến tặng, sự quyên góp -> Chọn"
+  },
+  {
+   "t": "Tạm dịch: Bệnh viện đã tổ chức một chiến dịch hiến máu vào cuối tuần trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. The villagers still keep many ________ customs and traditional ceremonies. (tribe / tribal)"
+  },
+  {
+   "t": "tribal"
+  },
+  {
+   "t": "Đáp án tribal"
+  },
+  {
+   "t": "ID [1184164]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền một tính từ để bổ nghĩa cho danh từ \"customs\" (phong tục)."
+  },
+  {
+   "t": "+ tribe (n): bộ lạc, bộ tộc"
+  },
+  {
+   "t": "+ tribal (adj): thuộc về bộ lạc, mang tính bộ tộc -> Chọn"
+  },
+  {
+   "t": "Tạm dịch: Dân làng vẫn giữ được nhiều phong tục và nghi lễ truyền thống mang tính bộ tộc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Scientists are trying to raise public ________ about environmental pollution. (aware / awareness)"
+  },
+  {
+   "t": "awareness"
+  },
+  {
+   "t": "Đáp án awareness"
+  },
+  {
+   "t": "ID [1184165]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền đứng sau cụm \"raise public...\" đóng vai trò làm tân ngữ cho động từ \"raise\". Do đó ta cần điền một danh từ."
+  },
+  {
+   "t": "+ aware (adj): có nhận thức, biết được"
+  },
+  {
+   "t": "+ awareness (n): sự nhận thức -> Chọn"
+  },
+  {
+   "t": "Tạm dịch: Các nhà khoa học đang cố gắng nâng cao nhận thức của công chúng về ô nhiễm môi trường."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Volunteers provided food and medical supplies for the ________ after the storm.(survive / survivors)"
+  },
+  {
+   "t": "survivors"
+  },
+  {
+   "t": "Đáp án survivors"
+  },
+  {
+   "t": "ID [1184166]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Vị trí cần điền đứng sau mạo từ \"the\" và giới từ \"for\", chỉ đối tượng nhận sự giúp đỡ nên bắt buộc phải là một danh từ chỉ người."
+  },
+  {
+   "t": "+ survive (v): sống sót, tồn tại"
+  },
+  {
+   "t": "+ survivors (n): những người sống sót -> Chọn"
+  },
+  {
+   "t": "Tạm dịch: Các tình nguyện viên đã cung cấp lương thực và vật tư y tế cho những người sống sót sau trận bão."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 5-OE] Exercise 6 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 revise",
+   "r": "button"
+  },
+  {
+   "t": "2 explorer",
+   "r": "button"
+  },
+  {
+   "t": "3 tour",
+   "r": "button"
+  },
+  {
+   "t": "4 confident",
+   "r": "button"
+  },
+  {
+   "t": "5 perform",
+   "r": "button"
+  },
+  {
+   "t": "6 embarrassi...",
+   "r": "button"
+  },
+  {
+   "t": "7 donation",
+   "r": "button"
+  },
+  {
+   "t": "8 tribal",
+   "r": "button"
+  },
+  {
+   "t": "9 awareness",
+   "r": "button"
+  },
+  {
+   "t": "10 survivors",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

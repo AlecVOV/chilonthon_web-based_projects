@@ -1,0 +1,1148 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116294,
+ "lesson_name": "[TOPIC 6-VL] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114410,
+ "group_name": "TOPIC 6: VIETNAMESE LIFESTYLE: THEN AND NOW",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116294",
+ "captured_at": "2026-12-08T11:32:12.988Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 25,
+ "keyCount": 25,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. Many Vietnamese families in the past were ______, with several generations living together."
+  },
+  {
+   "t": "A.\nindependent\nB.\nnuclear\nC.\nextended\nD.\nequal",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184172]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm từ cố định: extended family: gia đình nhiều thế hệ"
+  },
+  {
+   "t": "- Ngữ cảnh câu có \"with several generations living together\" (với nhiều thế hệ sống chung)"
+  },
+  {
+   "t": "Tạm dịch: Nhiều gia đình Việt Nam trong quá khứ là những đại gia đình, với nhiều thế hệ cùng chung sống với nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Traditional values still play an important role in shaping family ______ in Vietnamese society."
+  },
+  {
+   "t": "A.\nrelationships\nB.\nfacilities\nC.\nsources\nD.\naspects",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184173]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm từ: family relationships: các mối quan hệ gia đình."
+  },
+  {
+   "t": "- Ngữ cảnh của câu: việc định hướng của các giá trị truyền thống thường tác động đến cách ứng xử và mối quan hệ giữa các thành viên."
+  },
+  {
+   "t": "Tạm dịch: Các giá trị truyền thống vẫn đóng vai trò quan trọng trong việc định hình các mối quan hệ gia đình trong xã hội Việt Nam."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. In terms of living conditions, life today is much more ______ than it was in the past."
+  },
+  {
+   "t": "A.\nprevious\nB.\nconvenient\nC.\nnatural\nD.\ninequal",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184174]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- convenient: tiện lợi, tiện nghi"
+  },
+  {
+   "t": "- Ngữ cảnh câu: khi xét về điều kiện sống, cuộc sống ngày nay nhờ công nghệ và hạ tầng phát triển nên \"tiện nghi\" hơn nhiều so với quá khứ."
+  },
+  {
+   "t": "Tạm dịch: Về điều kiện sống, cuộc sống ngày nay tiện nghi hơn nhiều so với trước đây."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. Many young people today aim to become ______ in their chosen careers by gaining experience and improving their skills."
+  },
+  {
+   "t": "A.\nprofession\nB.\nprofessionally\nC.\nprofessional\nD.\nprofessor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184175]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Vị trí cần điền đứng sau động từ liên kết \"become\" nên ta cần một tính từ để bổ nghĩa cho chủ ngữ \"Many young people\": professional: chuyên nghiệp."
+  },
+  {
+   "t": "Tạm dịch: Nhiều bạn trẻ ngày nay đặt mục tiêu trở nên chuyên nghiệp trong sự nghiệp đã chọn bằng cách tích lũy kinh nghiệm và nâng cao kỹ năng của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. Unlike older generations, some teenagers don’t ______ flying kites anymore."
+  },
+  {
+   "t": "A.\nmanage\nB.\ndecide\nC.\nexpect\nD.\nfancy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184176]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Vị trí cần điền đứng sau V-ing (flying) -> Cấu trúc: fancy + V-ing (thích làm gì)"
+  },
+  {
+   "t": "- Các đáp án còn lại đi với to-V"
+  },
+  {
+   "t": "Tạm dịch: Không giống như các thế hệ đi trước, một số thanh thiếu niên ngày nay không còn hứng thú với việc thả diều nữa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. One disadvantage of modernization is the growing ______ between generations in values and lifestyles."
+  },
+  {
+   "t": "A.\nrelationship\nB.\nsource\nC.\ngap\nD.\nconflict",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184177]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- gap: khoảng cách."
+  },
+  {
+   "t": "- Ngữ cảnh câu: nói về sự bất lợi của hiện đại hóa dẫn đến khoảng cách giữa các thế hệ."
+  },
+  {
+   "t": "- Cụm từ \"growing gap\" chỉ khoảng cách ngày càng lớn."
+  },
+  {
+   "t": "Tạm dịch: Một điểm bất lợi của hiện đại hóa là khoảng cách ngày càng lớn giữa các thế hệ về mặt giá trị và lối sống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. The government has improved public ______ such as schools and hospitals."
+  },
+  {
+   "t": "A.\nfacilities\nB.\noccasion\nC.\nlivestock\nD.\nmaterials",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184178]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm từ cố định: public facilities: cơ sở vật chất công cộng"
+  },
+  {
+   "t": "- Vế sau đề cập đến trường học (schools), bệnh viện (hospitals)"
+  },
+  {
+   "t": "Tạm dịch: Chính phủ đã cải thiện các cơ sở vật chất công cộng chẳng hạn như trường học và bệnh viện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Both men and women have equal ______ to education and career opportunities in today’s world ."
+  },
+  {
+   "t": "A.\nrights\nB.\nchoices\nC.\ntrends\nD.\nsources",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184179]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm từ cố định: equal rights: quyền bình đẳng."
+  },
+  {
+   "t": "Tạm dịch: Cả nam giới và nữ giới đều có quyền bình đẳng trong giáo dục và các cơ hội nghề nghiệp trong thế giới ngày nay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Nowadays, many teenagers are more interested in ______ devices than folk games."
+  },
+  {
+   "t": "A.\navailable\nB.\nelectricity\nC.\nhi-tech\nD.\nmanual",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184180]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm từ: hi-tech devices: các thiết bị công nghệ cao."
+  },
+  {
+   "t": "- Ngữ cảnh câu mang tính đối lập với \"folk games\"."
+  },
+  {
+   "t": "Tạm dịch: Ngày nay, nhiều thanh thiếu niên hứng thú với các thiết bị công nghệ cao hơn là các trò chơi dân gian."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. Traditional customs are often ______ from one generation to the next."
+  },
+  {
+   "t": "A.\ntaken part in\nB.\npassed down\nC.\ndecided on\nD.\njoined in",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184181]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm động từ: pass down: truyền lại"
+  },
+  {
+   "t": "- Vế sau câu nhắc đến thế hệ -> phong tục truyền thống được truyền cho thế hệ này sang thế hệ khác"
+  },
+  {
+   "t": "Tạm dịch: Các phong tục truyền thống thường được truyền lại từ thế hệ này sang thế hệ khác."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. During traditional ceremonies, Vietnamese people often ______ their respect to their ancestors and elders."
+  },
+  {
+   "t": "A.\nshow\nB.\ngive\nC.\nmake\nD.\ntake",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184182]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm từ cố định: show (one's) respect to somebody: bày tỏ, thể hiện sự kính trọng đối với ai"
+  },
+  {
+   "t": "Tạm dịch: Trong các nghi lễ truyền thống, người Việt Nam thường bày tỏ sự kính trọng đối với tổ tiên và các bậc trưởng bối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. Compared to the past, young people today have more freedom and ______ in choosing their careers."
+  },
+  {
+   "t": "A.\ndependence\nB.\nchoice\nC.\nconflict\nD.\ngap",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184183]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- choice: lựa chọn"
+  },
+  {
+   "t": "- Vế sau đề cập đến việc chọn nghề nghiệp -> vị trí cần điền một danh từ tương ứng với \"freedom\""
+  },
+  {
+   "t": "Tạm dịch: So với quá khứ, giới trẻ ngày nay có nhiều sự tự do và lựa chọn hơn trong việc quyết định nghề nghiệp của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. In modern society, many teenagers prefer indoor activities using ______ rather than playing outdoors."
+  },
+  {
+   "t": "A.\nmarbles\nB.\ntug of war\nC.\nhide-and-seek\nD.\nelectronic devices",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184184]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Ngữ cảnh câu đề cập đến \"indoor activities\" (các hoạt động trong nhà)"
+  },
+  {
+   "t": "- Các đáp án còn lại là các trò chơi dân gian ngoài trời (marbles: bắn bi, tug of war: kéo co, hide-and-seek: trốn tìm)."
+  },
+  {
+   "t": "Tạm dịch: Trong xã hội hiện đại, nhiều thanh thiếu niên thích các hoạt động trong nhà sử dụng thiết bị điện tử hơn là chơi ngoài trời."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. One major difference between past and present lifestyles is the increasing demand for personal ______ everywhere, especially at home."
+  },
+  {
+   "t": "A.\nrelationship\nB.\nprivacy\nC.\nopportunity\nD.\ntrend",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184185]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Ngữ cảnh câu nói về xu hướng sống hiện đại ngày nay thường đi liền với nhu cầu về personal privacy: sự riêng tư cá nhân"
+  },
+  {
+   "t": "Tạm dịch: Một sự khác biệt lớn giữa lối sống xưa và nay là nhu cầu về sự riêng tư cá nhân ngày càng tăng ở mọi nơi, đặc biệt là ở nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. Many young people today are more ______, preferring to make their own decisions."
+  },
+  {
+   "t": "A.\ncreative\nB.\nindependent\nC.\nintelligent\nD.\nactive",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184186]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- independent: độc lập, tự chủ"
+  },
+  {
+   "t": "- Ngữ cảnh câu đề cập đến ơ vế sau \"preferring to make their own decisions\" (thích tự đưa ra quyết định của riêng mình)"
+  },
+  {
+   "t": "Tạm dịch: Nhiều bạn trẻ ngày nay độc lập hơn, họ thích tự đưa ra quyết định của riêng mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. Thanks to modernization, people in rural areas now have better ______ to education and healthcare services."
+  },
+  {
+   "t": "A.\naccess\nB.\nnetwork\nC.\nchance\nD.\nwire",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184187]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cấu trúc: have access to something: tiếp cận được với cái gì"
+  },
+  {
+   "t": "Tạm dịch: Nhờ có hiện đại hóa, người dân ở vùng nông thôn giờ đây đã có sự tiếp cận tốt hơn với các dịch vụ giáo dục và chăm sóc sức khỏe."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. In the past, students often had to ______ long passages from textbooks."
+  },
+  {
+   "t": "A.\nreplace\nB.\npursue\nC.\nmemorize\nD.\ndepend",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184188]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- memorise: ghi nhớ"
+  },
+  {
+   "t": "- Vế sau đề cập tới các đoạn văn dài từ sách giáo khoa"
+  },
+  {
+   "t": "Tạm dịch: Trước đây, học sinh thường phải học thuộc lòng các đoạn văn dài trong sách giáo khoa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. On special occasions, many Vietnamese people wear traditional ______ to celebrate their culture."
+  },
+  {
+   "t": "A.\ncostumes\nB.\nmaterials\nC.\nfacilities\nD.\nappliances",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184189]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm từ: traditional costumes: trang phục truyền thống"
+  },
+  {
+   "t": "Tạm dịch: Vào các dịp đặc biệt, nhiều người Việt Nam mặc trang phục truyền thống để tôn vinh văn hóa của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. People living in the countryside mainly depended on ______ for their income."
+  },
+  {
+   "t": "A.\nindustry\nB.\nagriculture\nC.\ntechnology\nD.\nfacility",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184190]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Ngữ cảnh câu đề cập đến \"People living in the countryside\" (Người dân sống ở nông thôn) -> nguồn thu nhập chính dựa vào agriculture: nông nghiệp"
+  },
+  {
+   "t": "Tạm dịch: Người dân sống ở nông thôn chủ yếu phụ thuộc vào nông nghiệp để có thu nhập."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. In modern families, both men and women have ______ rights and responsibilities."
+  },
+  {
+   "t": "A.\ndependent\nB.\nnatural\nC.\nprevious\nD.\nequal",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184191]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- equal rights and responsibilities (quyền lợi và trách nhiệm bình đẳng)"
+  },
+  {
+   "t": "- Ngữ cảnh câu nói về xu hướng của gia đình hiện đại -> equal: công bằng"
+  },
+  {
+   "t": "Tạm dịch: Trong các gia đình hiện đại, cả đàn ông và phụ nữ đều có quyền lợi và trách nhiệm bình đẳng như nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "21. With more job opportunities today, young people can ______ their ambitions more easily."
+  },
+  {
+   "t": "A.\npursue\nB.\ndepend\nC.\nreduce\nD.\nmonitor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184192]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cụm từ cố định: pursue one's ambitions/ dreams: theo đuổi hoài bão/ ước mơ của ai đó"
+  },
+  {
+   "t": "Tạm dịch: Với nhiều cơ hội việc làm hơn ngày nay, những người trẻ có thể theo đuổi hoài bão của mình một cách dễ dàng hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. Modern lifestyles are more ______, allowing people to work and study in different environments."
+  },
+  {
+   "t": "A.\nflexible\nB.\ncasual\nC.\ndependent\nD.\ntraditional",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184193]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- flexible: linh hoạt"
+  },
+  {
+   "t": "- Vế sau đề cập đến việc mọi người có thể làm việc, học tập ở nhiều môi trường khác nhau"
+  },
+  {
+   "t": "Tạm dịch: Lối sống hiện đại linh hoạt hơn, cho phép mọi người làm việc và học tập trong nhiều môi trường khác nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. Some teenagers are ______ speaking in public because they lack confidence."
+  },
+  {
+   "t": "A.\ninterested in\nB.\nafraid of\nC.\nproud of\nD.\nkeen on",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184194]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- afraid of: lo sợ cái gì"
+  },
+  {
+   "t": "- Vế sau đề cập đến lý do là \"lack confidence\" (thiếu tự tin)"
+  },
+  {
+   "t": "Tạm dịch: Một số thanh thiếu niên sợ phát biểu trước công chúng vì họ thiếu tự tin."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. In modern society, many jobs ______ workers to have advanced skills and professional qualifications."
+  },
+  {
+   "t": "A.\nrequire\nB.\npursue\nC.\ndepend\nD.\nreplace",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184195]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- Cấu trúc: require somebody to do something: yêu cầu/ đòi hỏi ai đó làm gì"
+  },
+  {
+   "t": "Tạm dịch: Trong xã hội hiện đại, nhiều công việc đòi hỏi người lao động phải có kỹ năng nâng cao và trình độ chuyên môn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. Traditional Vietnamese culture is highly ______, as people always put their families first."
+  },
+  {
+   "t": "A.\ntechnology-driven\nB.\ncareer-focused\nC.\nfamily-oriented\nD.\nindividualistic",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1184196]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích:"
+  },
+  {
+   "t": "- family-oriented: hướng về gia đình, coi trọng gia đình"
+  },
+  {
+   "t": "- Vế sau có đề cập \"put their families first\" (luôn đặt gia đình lên hàng đầu)."
+  },
+  {
+   "t": "Tạm dịch: Văn hóa truyền thống của Việt Nam mang tính hướng về gia đình rất cao, vì mọi người luôn đặt gia đình của mình lên vị trí hàng đầu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 6-VL] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. A",
+   "r": "button"
+  },
+  {
+   "t": "8. A",
+   "r": "button"
+  },
+  {
+   "t": "9. C",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "11. A",
+   "r": "button"
+  },
+  {
+   "t": "12. B",
+   "r": "button"
+  },
+  {
+   "t": "13. D",
+   "r": "button"
+  },
+  {
+   "t": "14. B",
+   "r": "button"
+  },
+  {
+   "t": "15. B",
+   "r": "button"
+  },
+  {
+   "t": "16. A",
+   "r": "button"
+  },
+  {
+   "t": "17. C",
+   "r": "button"
+  },
+  {
+   "t": "18. A",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. D",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. A",
+   "r": "button"
+  },
+  {
+   "t": "23. B",
+   "r": "button"
+  },
+  {
+   "t": "24. A",
+   "r": "button"
+  },
+  {
+   "t": "25. C",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

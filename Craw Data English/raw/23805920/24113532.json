@@ -1,0 +1,493 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113532,
+ "lesson_name": "[TOPIC 1-LC] Exercise 7 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094989,
+ "group_name": "TOPIC 1: LOCAL COMMUNITY",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113532",
+ "captured_at": "2026-12-08T10:58:44.198Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 7. Give the correct form of the words given to complete the sentences."
+  },
+  {
+   "t": "1. This village is famous for making handmade ____________ for export. (PRODUCE)"
+  },
+  {
+   "t": "products"
+  },
+  {
+   "t": "Đáp án products"
+  },
+  {
+   "t": "ID [1183861]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền một danh từ vì đứng sau tính từ \"handmade\" và đứng trước cụm động từ \"famous for making\", đóng vai trò làm tân ngữ trực tiếp."
+  },
+  {
+   "t": "+ Vì mang nghĩa bao quát cho sản phẩm xuất khẩu nên phải chia ở dạng số nhiều."
+  },
+  {
+   "t": "-> Ta có: products /ˈprɒd.ʌkts/: sản phẩm"
+  },
+  {
+   "t": "Tạm dịch: Ngôi làng này nổi tiếng với việc làm các sản phẩm thủ công để xuất khẩu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Keeping the streets clean is everyone’s ____________ in the community. (RESPONSIBLE)"
+  },
+  {
+   "t": "responsibility"
+  },
+  {
+   "t": "Đáp án responsibility"
+  },
+  {
+   "t": "ID [1183862]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền đứng sau sở hữu cách \"everyone's\" nên cần một danh từ để tạo thành cụm danh từ làm vị ngữ chính."
+  },
+  {
+   "t": "-> Ta có: responsibility /rɪˌspɒn.sɪˈbɪl.ə.ti/: trách nhiệm, nghĩa vụ"
+  },
+  {
+   "t": "Tạm dịch: Giữ gìn đường phố sạch sẽ là trách nhiệm của mỗi người trong cộng đồng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The garbage ____________ comes early every morning to take the waste away. (COLLECT)"
+  },
+  {
+   "t": "collector"
+  },
+  {
+   "t": "Đáp án collector"
+  },
+  {
+   "t": "ID [1183863]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền đứng sau danh từ \"garbage\" và làm chủ ngữ đứng trước động từ chính \"comes\", dùng để chỉ người làm công việc thu gom rác nên cần một danh từ chỉ người."
+  },
+  {
+   "t": "-> Ta có: collector /kəˈlek.tər/: người thu gom"
+  },
+  {
+   "t": "Tạm dịch: Người thu gom rác đến vào mỗi sáng sớm để mang rác thải đi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. Many tourists visit the town to enjoy its local ____________ and traditional food. (SPECIAL)"
+  },
+  {
+   "t": "specialities"
+  },
+  {
+   "t": "Đáp án specialities"
+  },
+  {
+   "t": "ID [1183864]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cân điền đứng sau tính từ sở hữu \"its\", tính từ \"local\" và đứng trước từ nối \"and\" với cụm \"traditional food\" nên cần một danh từ."
+  },
+  {
+   "t": "-> Ta có: specialities /ˌspeʃ.iˈæl.ə.tiz/: đặc sản, nét đặc trưng"
+  },
+  {
+   "t": "Tạm dịch: Nhiều du khách đến thăm thị trấn để thưởng thức các đặc sản địa phương và món ăn truyền thống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. She is a highly ____________ worker who can repair old wooden furniture. (SKILL)"
+  },
+  {
+   "t": "skilled"
+  },
+  {
+   "t": "Đáp án skilled"
+  },
+  {
+   "t": "ID [1183865]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền đứng sau trạng từ chỉ mức độ \"highly\" và đứng trước danh từ chỉ người \"worker\" nhằm bổ nghĩa cho danh từ đó nên cần một tính từ."
+  },
+  {
+   "t": "-> Ta có: skilled /skɪld/: khéo léo, lành nghề, có kỹ năng cao"
+  },
+  {
+   "t": "Tạm dịch: Cô ấy là một công nhân khéo léo, người có thể sửa chữa đồ nội thất bằng gỗ cũ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. The friendly ____________ help us find a traditional restaurant. (LOCAL)"
+  },
+  {
+   "t": "locals"
+  },
+  {
+   "t": "Đáp án locals"
+  },
+  {
+   "t": "ID [1183866]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền đứng sau tính từ \"friendly\" và đứng trước động từ chính \"help\", giữ vai trò làm danh từ trung tâm trong cụm chủ ngữ nên cần một danh từ chỉ người ở dạng số nhiều."
+  },
+  {
+   "t": "-> Ta có: locals /ˈləʊ.kəlz/: người dân địa phương"
+  },
+  {
+   "t": "Tạm dịch: Những người dân địa phương thân thiện đã giúp chúng tôi tìm một nhà hàng truyền thống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. The restaurant offers free ____________ for customers who order meals online. (DELIVER)"
+  },
+  {
+   "t": "delivery"
+  },
+  {
+   "t": "Đáp án delivery"
+  },
+  {
+   "t": "ID [1183867]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền đứng sau tính từ \"free\" và đứng trước cụm giới từ \"for customers\" làm tân ngữ trực tiếp cho động từ \"offers\" nên cần một danh từ."
+  },
+  {
+   "t": "-> Ta có: delivery /dɪˈlɪv.ər.i/: sự giao hàng, dịch vụ giao hàng"
+  },
+  {
+   "t": "Tạm dịch: Nhà hàng cung cấp dịch vụ giao hàng miễn phí cho những khách hàng đặt món ăn trực tuyến."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. The police are trying to catch the ____________ who robbed the bank last night. (CRIME)"
+  },
+  {
+   "t": "criminal"
+  },
+  {
+   "t": "Đáp án criminal"
+  },
+  {
+   "t": "ID [1183868]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền đứng sau mạo từ \"the\" và đóng vai trò làm tân ngữ cho cụm động từ \"try to catch\", đồng thời làm chủ ngữ cho mệnh đề quan hệ rút gọn phía sau nên cần một danh từ."
+  },
+  {
+   "t": "-> Ta có: criminal /ˈkrɪm.ɪ.nəl/: tên tội phạm, kẻ phạm tội"
+  },
+  {
+   "t": "Tạm dịch: Cảnh sát đang cố gắng bắt giữ tên tội phạm kẻ đã cướp ngân hàng đêm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. The colorful ______ in the classroom made the students excited about the festival.(DECORATE)"
+  },
+  {
+   "t": "decorations"
+  },
+  {
+   "t": "Đáp án decorations"
+  },
+  {
+   "t": "ID [1183869]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền đứng sau tính từ \"colorful\" và đứng trước cụm giới từ \"in the classroom\" làm chủ ngữ chính của câu nên cần một danh từ dạng số nhiều."
+  },
+  {
+   "t": "-> Ta có: decorations /ˌdek.əˈreɪ.ʃənz/: đồ trang trí, sự trang trí"
+  },
+  {
+   "t": "Tạm dịch: Những đồ trang trí đầy màu sắc trong lớp học đã làm cho các học sinh hào hứng về lễ hội."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. The volunteers organized many ______ activities to help poor families in the local community. (USE)"
+  },
+  {
+   "t": "useful"
+  },
+  {
+   "t": "Đáp án useful"
+  },
+  {
+   "t": "ID [1183870]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "- Giải thích:"
+  },
+  {
+   "t": "+ Vị trí cần điền đứng trước danh từ số nhiều \"activities\" để bổ nghĩa cho danh từ đó nên cần một tính từ."
+  },
+  {
+   "t": "-> Ta có: useful /ˈjuːs.fəl/: hữu ích, có ích"
+  },
+  {
+   "t": "Tạm dịch: Các tình nguyện viên đã tổ chức nhiều hoạt động hữu ích để giúp đỡ các gia đình nghèo trong cộng đồng địa phương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 1-LC] Exercise 7 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 products",
+   "r": "button"
+  },
+  {
+   "t": "2 responsibi...",
+   "r": "button"
+  },
+  {
+   "t": "3 collector",
+   "r": "button"
+  },
+  {
+   "t": "4 specialiti...",
+   "r": "button"
+  },
+  {
+   "t": "5 skilled",
+   "r": "button"
+  },
+  {
+   "t": "6 locals",
+   "r": "button"
+  },
+  {
+   "t": "7 delivery",
+   "r": "button"
+  },
+  {
+   "t": "8 criminal",
+   "r": "button"
+  },
+  {
+   "t": "9 decoration...",
+   "r": "button"
+  },
+  {
+   "t": "10 useful",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

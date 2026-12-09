@@ -1,0 +1,325 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705924,
+ "lesson_name": "Passage 12",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340220,
+ "panel_name": "[Dạng 2] - Passage 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705924",
+ "captured_at": "2026-12-08T10:41:55.758Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "Children who argue that pop music does not interfere with their homework may be supported by new findings. Research shows that (1) _____ involves different brain pathways, which can function at the same time without affecting each other. Researchers have found that listening to car stereos does not greatly interfere with driving. Similarly, pop music should not interfere with children’s homework. The (2) _____ on their performance is outweighed by other factors, such as their level of enjoyment. These findings could be useful in designing spaces (3) _____ large amounts of information quickly. For instance, they might (4) _____ the layout of pilot cockpits on aircraft."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh:"
+  },
+  {
+   "t": "Children who argue that pop music does not interfere with their homework may be supported by new findings. Research shows that focusing on visual information and listening to sounds involves different brain pathways, which can function at the same time without affecting each other. Researchers have found that listening to car stereos does not greatly interfere with driving. Similarly, pop music should not interfere with children’s homework. The effect that pop music has on their performance is outweighed by other factors, such as their level of enjoyment. These findings could be useful in designing spaces in which people need to process large amounts of information quickly. For instance, they might be relevant to the layout of pilot cockpits on aircraft."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trẻ em cho rằng nhạc pop không làm ảnh hưởng đến việc làm bài tập về nhà của mình có thể được ủng hộ bởi những phát hiện mới. Nghiên cứu chỉ ra rằng việc tập trung vào thông tin hình ảnh và lắng nghe âm thanh sử dụng các con đường thần kinh khác nhau trong não, và chúng có thể hoạt động đồng thời mà không ảnh hưởng lẫn nhau. Các nhà nghiên cứu đã phát hiện rằng việc nghe nhạc trên hệ thống âm thanh trong xe hơi không gây trở ngại đáng kể cho việc lái xe. Tương tự, nhạc pop không nên làm ảnh hưởng đến việc làm bài tập của trẻ em. Ảnh hưởng của nhạc pop đối với hiệu suất học tập bị lu mờ bởi các yếu tố khác, chẳng hạn như mức độ hứng thú của các em. Những phát hiện này có thể hữu ích trong việc thiết kế các không gian nơi con người cần xử lý lượng thông tin lớn một cách nhanh chóng. Chẳng hạn, chúng có thể liên quan đến việc bố trí buồng lái của phi công trên máy bay."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nlisten and pay attention to visual\nB.\nattention to sounds and seeing things visually\nC.\nfocusing on visual information and listening to sounds\nD.\nattention is given to visual and sound signals",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> Vị trí cần điền là chủ ngữ"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. listen and pay attention to visual: lắng nghe và chú ý đến hình ảnh"
+  },
+  {
+   "t": "-> loại vì động từ làm chủ ngữ phải ở dạng V-ing"
+  },
+  {
+   "t": "B. attention to sounds and seeing things visually: chú ý đến âm thanh và nhìn mọi thứ một cách trực quan"
+  },
+  {
+   "t": "-> loại vì cụm từ \"attention to\" đang thiếu động từ (=> paying attention to)"
+  },
+  {
+   "t": "C. focusing on visual information and listening to sounds: tập trung vào thông tin hình ảnh và lắng nghe âm thanh"
+  },
+  {
+   "t": "-> chọn vì động từ đứng làm chủ ngữ chia ở dạng Ving"
+  },
+  {
+   "t": "D. attention is given to visual and sound signals:  chú ý đến tín hiệu hình ảnh và âm thanh"
+  },
+  {
+   "t": "-> lọai vì đây là một mệnh đề, nhưng ta đang cần chủ ngữ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Children who argue that pop music does not interfere with their homework may be supported by new findings. Research shows that focusing on visual information and listening to sounds involves different brain pathways, which can function at the same time without affecting each other."
+  },
+  {
+   "t": "(Trẻ em cho rằng nhạc pop không làm ảnh hưởng đến việc làm bài tập về nhà của mình có thể được ủng hộ bởi những phát hiện mới. Nghiên cứu chỉ ra rằng việc tập trung vào thông tin hình ảnh và lắng nghe âm thanh sử dụng các con đường thần kinh khác nhau trong não, và chúng có thể hoạt động đồng thời mà không ảnh hưởng lẫn nhau.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\neffect pop music has\nB.\naffect pop music causes\nC.\neffect that pop music has\nD.\naffect that pop music causes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> Vị trí cần điền là một danh từ vì đứng sau mạo từ \"the\""
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. effect pop music have: ảnh hưởng mà nhạc pop có"
+  },
+  {
+   "t": "-> loại vì chủ ngữ \"pop music\" là số ít nên dùng \"has\""
+  },
+  {
+   "t": "B. affect pop music causes:"
+  },
+  {
+   "t": "-> loại vì affect là động từ, không phải danh từ"
+  },
+  {
+   "t": "C. effect that pop music has: ảnh hưởng mà nhạc pop có"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa và cấu trúc, đại từ quan hệ \"that\" thay cho \"effect\""
+  },
+  {
+   "t": "D. affect that pop music causes:"
+  },
+  {
+   "t": "-> loại vì affect là động từ, không phải danh từ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Researchers have found that listening to car stereos does not greatly interfere with driving. Similarly, pop music should not interfere with children’s homework. The effect that pop music has on their performance is outweighed by other factors, such as their level of enjoyment."
+  },
+  {
+   "t": "(Các nhà nghiên cứu đã phát hiện rằng việc nghe nhạc trên hệ thống âm thanh trong xe hơi không gây trở ngại đáng kể cho việc lái xe. Tương tự, nhạc pop không nên làm ảnh hưởng đến việc làm bài tập của trẻ em. Ảnh hưởng của nhạc pop đối với hiệu suất học tập bị lu mờ bởi các yếu tố khác, chẳng hạn như mức độ hứng thú của các em.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nin which people need to process\nB.\nwhere many people must to take in\nC.\nthat people require for taking in\nD.\nfor people who should taking in",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. in which people need to process: nơi mọi người cần xử lý"
+  },
+  {
+   "t": "B. where many people must to take in: nơi mà nhiều người phải tiếp nhận"
+  },
+  {
+   "t": "-> loại vì sau must phải là động từ nguyên thể (to take => take)"
+  },
+  {
+   "t": "C. that people require for taking in: cái mà mọi người yêu cầu cho tiếp nhận"
+  },
+  {
+   "t": "-> loại vì không phù hợp nghĩa"
+  },
+  {
+   "t": "D. for people who should taking in: cho những người mà nên tiếp nhận"
+  },
+  {
+   "t": "-> loại vì sau động từ khuyết thiếu \"should\" là một động từ nguyên thể (taking => take)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "These findings could be useful in designing spaces in which people need to process large amounts of information quickly."
+  },
+  {
+   "t": "(Những phát hiện này có thể hữu ích trong việc thiết kế các không gian nơi mọi người cần xử lý lượng thông tin lớn một cách nhanh chóng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nrelevantly used in\nB.\napply with relevant\nC.\nbe relevance in\nD.\nbe relevant to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. relevantly used in: được sử dụng một cách phù hợp trong"
+  },
+  {
+   "t": "-> loại vì sai cấu trúc, câu này cần dùng bị động \"might be + P2\""
+  },
+  {
+   "t": "B. apply with relevant:"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, sau with cần danh từ \"relevance\""
+  },
+  {
+   "t": "C. be relevance in:"
+  },
+  {
+   "t": "-> loại vì sau động từ to be cần tính từ (be + adj)"
+  },
+  {
+   "t": "D. be relevant to: có liên quan đến"
+  },
+  {
+   "t": "-> chọn vì đúng cấu trúc và nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "For instance, they might be relevant to the layout of pilot cockpits on aircraft."
+  },
+  {
+   "t": "(Chẳng hạn, chúng có thể liên quan đến việc bố trí buồng lái của phi công trên máy bay.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 12"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

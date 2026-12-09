@@ -1,0 +1,333 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709929,
+ "lesson_name": "Passage 14",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709579,
+ "panel_name": "Passage 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709929",
+ "captured_at": "2026-12-08T10:29:25.688Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Kobe is a major commercial port city in Japan. It is situated in the Southwest of Honshu Island, on Osaka Bay, near the city of Osaka. Local agricultural production includes rice and other grains, fruits and vegetables, and tea. Shipbuilding and production of rubber goods are of primary importance to the city. Chemicals, machinery, electrical equipment, textiles, refined sugar, flour and sake are also produced here. Behind the narrow coastal site of the city are the Rokko Mountains, on which there are hot springs and suburban residences and hotels. The city did not become important until the 1860s, when Japan was opened to foreign trade. On January 17, 1995, a terrible earthquake struck Kobe. It was the deadliest earthquake to hit Japan since 1923. The quake caused buildings and bridges to collapse, and fires broke out throughout the city. In all, about 5,000 people were killed and more than 21,000 people were injured. More than 30,000 buildings were damaged by the quake and hundreds of thousands of people were left homeless."
+  },
+  {
+   "t": "Tạm dịch: Kobe là một thành phố cảng thương mại lớn ở Nhật Bản. Thành phố này nằm ở phía Tây Nam của đảo Honshu, bên vịnh Osaka, gần thành phố Osaka. Sản xuất nông nghiệp địa phương bao gồm lúa gạo và các loại ngũ cốc khác, trái cây, rau củ và trà. Đóng tàu và sản xuất các sản phẩm cao su là những ngành công nghiệp quan trọng nhất của thành phố. Ngoài ra, Kobe còn sản xuất hóa chất, máy móc, thiết bị điện, dệt may, đường tinh luyện, bột mì và rượu sake. Phía sau khu vực ven biển hẹp của thành phố là dãy núi Rokko, nơi có các suối nước nóng, khu dân cư ngoại ô và khách sạn. Thành phố này không trở nên quan trọng cho đến những năm 1860, khi Nhật Bản mở cửa giao thương với nước ngoài. Vào ngày 17 tháng 1 năm 1995, một trận động đất kinh hoàng đã tấn công Kobe. Đây là trận động đất gây chết chóc nhất ở Nhật Bản kể từ năm 1923. Trận động đất khiến nhiều tòa nhà và cầu bị sập, và các đám cháy bùng phát khắp thành phố. Tổng cộng, khoảng 5.000 người thiệt mạng và hơn 21.000 người bị thương. Hơn 30.000 tòa nhà bị hư hại do động đất và hàng trăm nghìn người bị mất nhà cửa."
+  },
+  {
+   "t": "1. Which of the following industries is NOT mentioned as important production in Kobe?"
+  },
+  {
+   "t": "A.\nShipbuilding\nB.\nRubber goods\nC.\nElectricity\nD.\nTextiles",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ngành công nghiệp nào sau đây KHÔNG được đề cập là sản xuất quan trọng ở Kobe?"
+  },
+  {
+   "t": "A. Shipbuilding /ˈʃɪpˌbɪl.dɪŋ/ (n) đóng tàu"
+  },
+  {
+   "t": "B. Rubber goods /ˈrʌb.ər ɡʊdz/ (n) sản phẩm cao su"
+  },
+  {
+   "t": "C. Electricity /ɪˌlekˈtrɪs.ə.ti/ (n) điện"
+  },
+  {
+   "t": "D. Textiles /ˈtek.staɪlz/ (n) dệt may"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "\"Shipbuilding and production of rubber goods are of primary importance to the city. Chemicals, machinery, electrical equipment, textiles, refined sugar, flour and sake are also produced here.\""
+  },
+  {
+   "t": "(Đóng tàu và sản xuất các sản phẩm cao su là những ngành công nghiệp quan trọng nhất của thành phố. Ngoài ra, Kobe còn sản xuất hóa chất, máy móc, thiết bị điện, dệt may, đường tinh luyện, bột mì và rượu sake.)"
+  },
+  {
+   "t": "=> Trong câu này, shipbuilding (đóng tàu), rubber goods (sản phẩm cao su) và textiles (dệt may) đều được nhắc đến là những ngành sản xuất quan trọng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. According to the passage, Kobe became a significant commercial city _____"
+  },
+  {
+   "t": "A.\nAfter the 1995 earthquake\nB.\nWhen Japan opened to foreign trade in the 1860s\nC.\nAfter the Rokko Mountains were developed for tourism\nD.\nDue to its agricultural production in the 1700s",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Theo đoạn văn, Kobe trở thành một thành phố thương mại quan trọng _____"
+  },
+  {
+   "t": "A. Sau trận động đất năm 1995"
+  },
+  {
+   "t": "B. Khi Nhật Bản mở cửa thương mại quốc tế vào những năm 1860"
+  },
+  {
+   "t": "C. Sau khi dãy núi Rokko được phát triển để phục vụ du lịch"
+  },
+  {
+   "t": "D. Do sản xuất nông nghiệp vào những năm 1700"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "\"The city did not become important until the 1860s, when Japan was opened to foreign trade.\""
+  },
+  {
+   "t": "(Thành phố không trở nên quan trọng cho đến những năm 1860, khi Nhật Bản mở cửa thương mại quốc tế.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. How many buildings were damaged in the Kobe earthquake?"
+  },
+  {
+   "t": "A.\nHundreds of thousands\nB.\nAbout 21,000\nC.\nOver 30,000\nD.\nAbout 5,000",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Có bao nhiêu tòa nhà bị hư hại trong trận động đất ở Kobe?"
+  },
+  {
+   "t": "A. Hundreds of thousands: hằng trăm nghìn"
+  },
+  {
+   "t": "B. About 21,000: khoảng 21.000"
+  },
+  {
+   "t": "C. Over 30,000: hơn 30.000"
+  },
+  {
+   "t": "D. About 5,000: khoảng 5.000"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "More than 30,000 buildings were damaged by the quake and hundreds of thousands of people were left homeless."
+  },
+  {
+   "t": "(Hơn 30.000 tòa nhà bị hư hại do động đất và hàng trăm nghìn người bị mất nhà cửa.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The word “It” in the second paragraph refers to _____."
+  },
+  {
+   "t": "A.\nKobe\nB.\nThe earthquake\nC.\nJapan\nD.\nJanuary",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"it\" ở đoạn văn 2 ám chỉ tới ____"
+  },
+  {
+   "t": "A. Kobe /ˈkəʊ.bi/ (n) thành phố Kobe"
+  },
+  {
+   "t": "B. The earthquake /ði ˈɜːθ.kweɪk/ (n) trận động đất"
+  },
+  {
+   "t": "C. Japan /dʒəˈpæn/ (n) Nhật Bản"
+  },
+  {
+   "t": "D. January /ˈdʒæn.ju.er.i/ (n) tháng Giêng"
+  },
+  {
+   "t": "=> Chọn B vì \"it\" ở đây ám chỉ \"the earthquake\" (trận động đất)"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "It was the deadliest earthquake to hit Japan since 1923."
+  },
+  {
+   "t": "(Đây là trận động đất gây chết chóc nhất ở Nhật Bản kể từ năm 1923)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. What can be inferred from the passage?"
+  },
+  {
+   "t": "A.\nKobe has been a long-standing port since 16th century\nB.\nRokko Mountains is the most attractive scenery in Kobe\nC.\nThe 1995 earthquake was the deadliest in Japan history\nD.\nThe city's main industries include shipbuilding.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Điều gì có thể ám chỉ từ đoạn văn?"
+  },
+  {
+   "t": "A. Kobe đã là một cảng lâu đời từ thế kỷ 16."
+  },
+  {
+   "t": "B. Dãy núi Rokko là phong cảnh hấp dẫn nhất ở Kobe."
+  },
+  {
+   "t": "C. Trận động đất năm 1995 là trận động đất chết chóc nhất trong lịch sử Nhật Bản."
+  },
+  {
+   "t": "D. Các ngành công nghiệp chính của thành phố bao gồm đóng tàu."
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "Căn cứ thông tin:"
+  },
+  {
+   "t": "\"On January 17, 1995, a terrible earthquake struck Kobe. It was the deadliest earthquake to hit Japan since 1923.\""
+  },
+  {
+   "t": "(Vào ngày 17 tháng 1 năm 1995, một trận động đất khủng khiếp đã tấn công Kobe. Đây là trận động đất chết chóc nhất xảy ra ở Nhật Bản kể từ năm 1923.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 14"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

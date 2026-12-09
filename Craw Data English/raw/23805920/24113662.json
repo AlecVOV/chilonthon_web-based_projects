@@ -1,0 +1,1733 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113662,
+ "lesson_name": "[CD2-Mục III. Đại từ] Exercise 4 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24094992,
+ "group_name": "CHUYÊN ĐỀ 2: MỆNH ĐỀ, CÂU & ĐẠI TỪ (CLAUSES, SENTENCES & PRONOUNS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113662",
+ "captured_at": "2026-12-08T11:01:06.749Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 50,
+ "keyCount": 50,
+ "nodes": [
+  {
+   "t": "Báo lỗi nội dung"
+  },
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. Mary prepared dinner ________."
+  },
+  {
+   "t": "A.\nherself\nB.\nher\nC.\nhers\nD.\nherselves",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572650]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ phản thân  Đại từ phản thân \"herself\" được sử dụng khi chủ ngữ và tân ngữ là cùng một người, ở đây là Mary, nhằm nhấn mạnh rằng cô ấy tự làm việc đó. Tạm dịch: Mary tự chuẩn bị bữa tối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. They painted the room ________."
+  },
+  {
+   "t": "A.\nthemselves\nB.\ntheirself\nC.\ntheir\nD.\nthem",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572651]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ phản thân  \"Themselves\" là đại từ phản thân, được sử dụng khi chủ ngữ (they) và tân ngữ đều chỉ về cùng một nhóm người. Tạm dịch: Họ tự sơn căn phòng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. I saw ________ at the store yesterday."
+  },
+  {
+   "t": "A.\nhe\nB.\nhim\nC.\nhis\nD.\nhimself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572652]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  Vị trí cần điền là một tân ngữ => \"him\" là tân ngữ của \"he\" Tạm dịch: Tôi đã thấy anh ấy ở cửa hàng hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. ________ car broke down on the highway."
+  },
+  {
+   "t": "A.\nTheir\nB.\nThey\nC.\nThem\nD.\nTheirs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572653]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về tính từ sở hữu  - Tính từ sở hữu \"their\" đứng trước danh từ \"car\" để chỉ rằng chiếc xe thuộc về họ Tạm dịch: Xe của họ bị hỏng trên đường cao tốc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. My sister and ________ went shopping yesterday."
+  },
+  {
+   "t": "A.\nme\nB.\nmyself\nC.\nI\nD.\nmine",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572654]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  - \"I\" là đại từ chủ ngữ, \"My sister and I\" là cách đúng để chỉ chủ ngữ kép dùng khi nói về những người cùng thực hiện hành động (trong trường hợp này là đi mua sắm). Tạm dịch: Chị tôi và tôi đã đi mua sắm hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The cat chased ________ tail."
+  },
+  {
+   "t": "A.\nits\nB.\nit\nC.\nitself\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572655]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về tính từ sở hữu  - Tính từ sở hữu \"its\" đứng trước danh từ \"tail\", tương ứng với danh từ \"the cat\" Tạm dịch: Con mèo đuổi theo cái đuôi của nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The children enjoyed ________ at the playground."
+  },
+  {
+   "t": "A.\ntheirselves\nB.\nthemselves\nC.\nthemself\nD.\ntheir",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572656]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ phản thân - Đại từ phản thân \"themselves\" tương ứng với danh từ \"the children\", làm tân ngữ khi chủ ngữ và tân ngữ là cùng một người, đối tượng. Tạm dịch: Những đứa trẻ tự vui chơi ở sân chơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. She left the room without saying ________."
+  },
+  {
+   "t": "A.\neverything\nB.\nsomething\nC.\nanything\nD.\nnothing",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572657]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định A. everything: mọi thứ  B. something: thứ gì đó C. anything: bất kì thứ gì D. nothing: không gì => \"Anything\" thường được sử dụng trong các câu phủ định hoặc câu hỏi.  Tạm dịch: Cô ấy rời khỏi phòng mà không nói gì cả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. The keys aren’t on the table. Did you see ________?"
+  },
+  {
+   "t": "A.\nthey\nB.\nthem\nC.\ntheir\nD.\ntheirs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572658]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  - Đại từ nhân xưng làm tân ngữ \"them\" tương ứng với danh từ \"the keys\" Tạm dịch: Chìa khóa không có trên bàn. Bạn có thấy chúng không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Could you please give ________ a hand with these boxes?"
+  },
+  {
+   "t": "A.\nhe\nB.\nhim\nC.\nhis\nD.\nhimself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572659]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  Vị trí cần điền là một tân ngữ => \"him\" là tân ngữ của \"he\" Tạm dịch: Bạn có thể giúp anh ấy bê những cái hộp này không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. ________ knows the answer to that question."
+  },
+  {
+   "t": "A.\nAnybody\nB.\nAnyone\nC.\nNobody\nD.\nSomething",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572660]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định  A. Anybody: bất kì ai (thường dùng trong câu phủ định, nghi vấn) B. Anyone: bất kì ai (thường dùng trong câu phủ định, nghi vấn) C. Nobody: không ai  D. Something: thứ gì đó  => Dựa trên dịch nghĩa, ta chọn đáp án C.  Tạm dịch: Không ai biết câu trả lời cho câu hỏi đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. Sarah and ________ are best friends."
+  },
+  {
+   "t": "A.\nshe\nB.\nher\nC.\nhers\nD.\nherself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572661]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  - Sau \"and,\" đại từ nhân xưng làm chủ ngữ \"she\" được dùng để chỉ chủ ngữ kết hợp (Sarah and she). Tạm dịch: Sarah và cô ấy là bạn thân."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. ________ bike is blue."
+  },
+  {
+   "t": "A.\nTheir\nB.\nThey\nC.\nThem\nD.\nTheirs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572662]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về tính từ sở hữu  - \"Their\" là tính từ sở hữu chỉ rằng chiếc xe đạp thuộc về họ. Tạm dịch: Xe đạp của họ màu xanh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. Is this coat ________?"
+  },
+  {
+   "t": "A.\nyours\nB.\nyour\nC.\nyou\nD.\nyourself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572663]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ sở hữu  - Đại từ sở hữu \"yours\" (= your coat\") dùng để hỏi xem chiếc áo khoác có phải của bạn không. Tạm dịch: Chiếc áo khoác này có phải của bạn không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. ________ called you while you were out."
+  },
+  {
+   "t": "A.\nAnybody\nB.\nAnyone\nC.\nEveryone\nD.\nSomeone",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [572664]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định  A. Anybody: bất kì ai (thường dùng trong câu phủ định, nghi vấn) B. Anyone: bất kì ai (thường dùng trong câu phủ định, nghi vấn) C. Everyone: mọi người  D. Someone: ai đó  => Dựa trên dịch nghĩa, ta chọn đáp án D Tạm dịch: Ai đó đã gọi cho bạn khi bạn đi vắng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. ________ forgot to turn off the lights before leaving."
+  },
+  {
+   "t": "A.\nSomebody\nB.\nAnyone\nC.\nSomething\nD.\nAnything",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572665]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định  A. Somebody: ai đó  B. Anyone: bất kì ai (thường dùng trong câu phủ định, nghi vấn) C. Something: thứ gì đó  D. Anything: bất kì thứ gì (thường dùng trong câu phủ định, nghi vấn) => Dựa trên dịch nghĩa, ta chọn đáp án A Tạm dịch: Ai đó đã quên tắt đèn trước khi rời đi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. The house on the corner is ________."
+  },
+  {
+   "t": "A.\ntheir\nB.\nthem\nC.\ntheirs\nD.\nthey",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572666]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ sở hữu  - Đại từ sở hữu \"theirs\" (= their house) để chỉ rằng ngôi nhà ở góc là của họ. Tạm dịch: Ngôi nhà ở góc là của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. ________ needs to finish their homework before dinner."
+  },
+  {
+   "t": "A.\nSomebody\nB.\nEveryone\nC.\nNobody\nD.\nAnyone",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572667]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định A. Somebody: ai đó B. Everyone: mọi người  C. Nobody: không ai  D. Anyone: bất kì ai (thường dùng trong câu phủ định, nghi vấn) => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Mọi người cần hoàn thành bài tập trước bữa tối."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. We need to believe in ________."
+  },
+  {
+   "t": "A.\nourselves\nB.\nour\nC.\nus\nD.\nourself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572668]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ phản thân  - Đại từ phản thân \"ourselves\" tương ứng với đại từ nhân xưng làm chủ ngữ \"we\", làm tân ngữ khi chủ ngữ và tân ngữ là cùng một người, đối tượng. Tạm dịch: Chúng ta cần tin vào chính mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. I have never been to ________ more beautiful than Florence."
+  },
+  {
+   "t": "A.\nsomewhere\nB.\nanywhere\nC.\nnowhere\nD.\neverywhere",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572669]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định  A. somewhere: nơi nào đó B. anywhere: bất kì nơi nào (thường dùng trong câu phủ định, nghi vấn) C. nowhere: không nơi nào  D. everywhere: mọi nơi  => Câu phủ định (never) nên sử dụng đại từ \"anywhere\" Tạm dịch: Tôi chưa từng đến bất kỳ nơi nào đẹp hơn Florence. Do đó B là đáp án phù hợp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. ________ always bring snacks to the movie theater."
+  },
+  {
+   "t": "A.\nThey\nB.\nThem\nC.\nTheir\nD.\nTheirs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572670]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  - Vị trí cần điền là đại từ nhân xưng làm chủ ngữ => chọn đáp án A Tạm dịch: Họ luôn mang đồ ăn vặt đến rạp chiếu phim."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. She is going to the concert by ________."
+  },
+  {
+   "t": "A.\nher\nB.\nshe\nC.\nherself\nD.\nhers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572671]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ phản thân  - Đại từ phản thân \"herself\" tương ứng với chủ ngữ \"she\" Tạm dịch: Cô ấy sẽ tự đi đến buổi hòa nhạc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. Could you bring ________ a glass of water, please?"
+  },
+  {
+   "t": "A.\nus\nB.\nwe\nC.\nour\nD.\nours",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572672]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về tân ngữ  - Vị trí cần điền là đại từ nhân xưng làm tân ngữ  Tạm dịch: Bạn có thể mang cho chúng tôi một ly nước được không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. They are planning to take ________ on a trip around the world."
+  },
+  {
+   "t": "A.\nwe\nB.\nus\nC.\nour\nD.\nourselves",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572673]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về tân ngữ  - Vị trí cần điền là một đại từ nhân xưng làm tân ngữ  Tạm dịch: Họ đang lên kế hoạch đưa chúng tôi đi du lịch vòng quanh thế giới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. I think this cake is ________."
+  },
+  {
+   "t": "A.\nmine\nB.\nmy\nC.\nme\nD.\nmyself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572674]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ sở hữu - Đại từ sở hữu \"mine\" tương ứng với chủ ngữ \"I\", để chỉ chiếc bánh này thuộc về người nói. Tạm dịch: Tôi nghĩ cái bánh này là của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. ________ saw ________ at the mall yesterday."
+  },
+  {
+   "t": "A.\nShe / him\nB.\nHe / their\nC.\nThey / his\nD.\nUs / them",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572675]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  - Chỗ trống (1): vị trí cần điền là đại từ nhân xưng làm chủ ngữ \"She\" - Chỗ trống (2): vị trí cần điền là đại từ nhân xưng làm tân ngữ \"him\" Tạm dịch: Cô ấy đã thấy anh ấy ở trung tâm thương mại hôm qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. The decision is ________ to make."
+  },
+  {
+   "t": "A.\nour\nB.\nours\nC.\nus\nD.\nwe",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [572676]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ sở hữu  - Vị trí cần điền là đại từ sở hữu \"ours\" (= our decision). Tạm dịch: Quyết định này là của chúng ta."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. ________ is the best option for ________."
+  },
+  {
+   "t": "A.\nIt / us\nB.\nIts / us\nC.\nIt's / we\nD.\nIts / we",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572677]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  - Chỗ trống (1): vị trí cần điền là đại từ nhân xưng làm chủ ngữ \"It\" - Chỗ trống (2): vị trí cần điền là đại từ nhân xưng làm tân ngữ \"us\" Tạm dịch: Đây là lựa chọn tốt nhất cho chúng ta."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. The cat licked ________ paw."
+  },
+  {
+   "t": "A.\nits\nB.\nit's\nC.\nit\nD.\nitself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [572678]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về tính từ sở hữu  - Tính từ sở hữu \"its\" đứng trước danh từ \"paw\", tương ứng với chủ ngữ \"the cat\" Tạm dịch: Con mèo liếm chân của nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. There's ________ in the drawer - I took everything out."
+  },
+  {
+   "t": "A.\nanything\nB.\neverything\nC.\nnothing\nD.\nsomething",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [572679]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định  A. anything: bất kì thứ gì (thường dùng trong câu phủ định, nghi vấn) B. everything: mọi thứ  C. nothing: không gì  D. something: thứ gì đó  => Dựa trên dịch nghĩa, ta chọn đáp án C. Tạm dịch: Không có gì trong ngăn kéo - tôi đã lấy hết mọi thứ ra rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "31. That bag is not ______. It’s mine."
+  },
+  {
+   "t": "A.\nyour\nB.\nyours\nC.\nyou\nD.\nyourself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035363]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ sở hữu Dựa vào ngữ cảnh, ta thấy câu này cần một đại từ sở hữu để chỉ \"cái túi\" là của ai Xét các đáp án A. your: là tính từ sở hữu, phải đứng trước danh từ => Loại B. yours: là đại từ sở hữu, không cần danh từ theo sau => Đúng C. you: là đại từ nhân xưng => Loại D. yourself: là đại từ phản thân => Loại => Đáp án B Tạm dịch: Cái túi đó không phải là của bạn. Nó là của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "32. We enjoyed ______ at the party last night."
+  },
+  {
+   "t": "A.\nourself\nB.\nourselves\nC.\nus\nD.\nour",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035364]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ phản thân Dựa vào ngữ cảnh, ta thấy câu này cần một đại từ phản thân để chỉ hành động mà chủ thể (chúng ta) thực hiện đối với chính mình Xét các đáp án: A. ourself: thường không dùng \"ourself\" là đại từ phản thân của \"we\", chỉ sử dụng khi muốn nói về mọi người nói chung => Loại B. ourselves: đại từ phản thân đúng cho \"we\" => Đúng C. us: là đại từ tân ngữ, không phù hợp với ngữ cảnh này => Loại D. our: là tính từ sở hữu, không phù hợp với cấu trúc câu => Loại => Đáp án B Tạm dịch: Chúng tôi đã tận hưởng chính mình tại bữa tiệc tối qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "33. They invited ______ to their wedding."
+  },
+  {
+   "t": "A.\nus\nB.\nwe\nC.\nour\nD.\nourselves",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035365]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ tân ngữ Dựa vào ngữ cảnh, ta cần một đại từ tân ngữ chỉ đối tượng mà hành động (mời) tác động tới Xét các đáp án: A. us: là đại từ tân ngữ của \"we\", phù hợp với ngữ cảnh => Đúng B. we: là đại từ chủ ngữ, đứng trước động từ, không phù hợp trong câu này => Loại C. our: là đại từ sở hữu, không phù hợp trong câu này => Loại D. ourselves: là đại từ phản thân, không phù hợp với ngữ cảnh => Loại => Đáp án A Tạm dịch: Họ đã mời chúng tôi đến đám cưới của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "34. I don’t know ______ about that."
+  },
+  {
+   "t": "A.\nnothing\nB.\nsomething\nC.\neverything\nD.\nanything",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035366]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ nghi vấn Dựa vào ngữ cảnh, câu này phủ định một cái gì đó mà người nói không biết Xét các đáp án A. nothing: phủ định nhưng sai ngữ pháp khi đi với \"don't\" => Loại B. something: điều gì đó => không phù hợp với phủ định => Loại C. everything: tất cả mọi thử => không phù hợp với ngữ cảnh => Loại D. anything: bất kì cái gì, đây là từ phủ định và phù hợp ngữ pháp với \"don't know\" => Đúng => Đáp án D Tạm dịch: Tôi không biết gì về chuyện đó"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "35. Look at _______ mountains over there. Aren’t they beautiful?"
+  },
+  {
+   "t": "A.\nthis\nB.\nthese\nC.\nthat\nD.\nthose",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035367]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Dựa vào ngữ cảnh, ta thấy câu này cần một đại từ chỉ định để chỉ những ngọn núi ở xa (\"over there\" - ở đằng kia) Xét các đáp án: A. this: chỉ vật ở gần, không phù hợp ngữ cảnh => Loại B. these: chỉ những vật ở gần, không phù hợp ngữ cảnh => Loại C. that: chỉ vật ở xa, nhưng \"that\" dùng với danh từ số ít. Ở đây danh từ \"mountains\" đang ở số nhiều => Loại D. those: chỉ những vật ở xa, \"those\" thường được dùng với danh từ số nhiều => Đúng => Đáp án D Tạm dịch: Nhìn vào những ngọn núi kia. Chúng thật đẹp phải không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "36. Who is _______ man standing next to John?"
+  },
+  {
+   "t": "A.\nthose\nB.\nthat\nC.\nthis\nD.\nthese",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035368]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Dựa vào ngữ cảnh, ta cần một đại từ chỉ định để chỉ người đàn ông đứng cạnh John Xét các đáp án: A. those: chỉ số nhiều, không phù hợp trong câu này vì chỉ có một người đàn ông => Loại B. that: chỉ vật hoặc người ở xa người nói => Đúng C. this: chỉ vật hoặc người gần với người nói, nhưng trong câu này ta đang chỉ người đứng cạnh John, không phải gần người nói => Loại D. these: chỉ số nhiều, không phù hợp trong câu này vì chỉ có một người đàn ông => Loại => Đáp án B Tạm dịch: Người đàn ông đứng cạnh John là ai?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "37. We went to ______ house for dinner last night."
+  },
+  {
+   "t": "A.\nJack\nB.\nJacks’\nC.\nJacks\nD.\nJack’s",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035369]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về sở hữu Dựa vào ngữ cảnh, ta cần một dạng sở hữu để chỉ nhà của ai đó. Xét các đáp án: A. Jack: đây là danh từ riêng dùng làm chủ ngữ/tân ngữa, không phải là dạng sở hữu => Loại B. Jacks’: sai vì đây là dạng số nhiều sở hữu (nhà của nhiều Jack) => Loại C. Jacks: thiếu dấu ' sở hữu => Loại D. Jack’s: đúng ngữ pháp, thể hiện nhà của Jack => Đúng => Đáp án D Tạm dịch: Chúng tôi đã đến nhà Jack để ăn tối vào tối qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "38. My parents’ house is bigger than ______."
+  },
+  {
+   "t": "A.\nmy\nB.\nmine\nC.\nI\nD.\nmyself",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035370]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ sở hữu Dựa vào ngữ cảnh, ta cần một đại từ sở hữu để so sánh với \"house\" của người nói Xét các đáp án: A. my: là tính từ sở hữu, cần danh từ theo sau, không đúng ngữ pháp trong câu so sánh này => Loại B. mine: đại từ sở hữu của \"I\", dùng trong câu so sánh hơn => Đúng C. I: là đại từ chủ ngữ, không thể dùng trong câu này vì đang so sánh các ngôi nhà chứ không phải so sánh \"tôi\" => Loại D. myself: là đại từ phản thân, không phù hợp với ngữ cảnh => Loại => Đáp án B Tạm dịch: Nhà của bố mẹ tôi lớn hơn của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "39. The children’s toys are in ______ room."
+  },
+  {
+   "t": "A.\nthey\nB.\ntheirs\nC.\ntheir\nD.\nthem",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035371]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về tính từ sở hữu Dựa vào ngữ cảnh, ta cần một tính từ sở hữu trước danh từ \"room\" để chỉ phòng của những đứa trẻ  Xét các đáp án: A. they: là đại từ nhân xưng, không dùng để chỉ sở hữu => Loại B. theirs: đại từ sở hữu của \"they\", không phù hợp ngữ pháp ở đây vì sau chỗ trống có danh từ \"room\" => Đúng C. their: tính từ sở hữu, đúng ngữ pháp => Đúng D. them: đại từ tân ngữ, không phù hợp trong câu này => Loại => Đáp án C Tạm dịch: Đồ chơi của các trẻ em ở trong phòng của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "40. Tom and Anna’s apartment is very big. It means:"
+  },
+  {
+   "t": "A.\nThey have two apartments.\nB.\nThey share one apartment.\nC.\nAnna owns it alone.\nD.\nTom owns it alone.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035372]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về sở hữu cách Ta có \"Tom and Anna's apartment\" ở đây có nghĩa là Tom và Anna có chung 1 căn hộ  => Đáp án B Tạm dịch: Căn hộ của Tom và Anna rất lớn, có nghĩa là họ chia sẻ một căn hộ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "41. There is _______ wrong with my computer. It doesn't work."
+  },
+  {
+   "t": "A.\nanyone\nB.\nanything\nC.\nnothing\nD.\nsomething",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1035373]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định Xét các đáp án: A. anyone: là đại từ nghi vấn chỉ người, không phù hợp trong ngữ cảnh phủ định này => Loại B. anything: là đại từ phủ định, thường dùng trong câu phủ định hoặc nghi vấn nên không phù hợp trong câu này => Loại C. nothing: đại từ phủ định nhưng mang nghĩa \"không có gì,\" không hợp với ngữ cảnh câu => Loại D. something: một cái gì đó, phù hợp với ngữ cảnh phủ định => Đúng => Đáp án D Tạm dịch: Có điều gì đó sai với máy tính của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "42. Each student must bring _______ own pencil."
+  },
+  {
+   "t": "A.\ntheir\nB.\nhis or her\nC.\nhis\nD.\nhers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035374]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về tính từ sở hữu Dựa vào ngữ cảnh, ta cần chọn tính từ sở hữu trước danh từ \"pencil\" để chỉ bút chì của mỗi học sinh Xét các đáp án: A. their: sai vì \"each student\" là chủ ngữ số ít nên dùng tính từ sở hữu số ít => Loại B. his or her: đúng ngữ pháp, phù hợp với đại từ sở hữu số ít và không phân biệt giới tính => Đúng C. his: chỉ dành cho nam giới, không phù hợp khi không biết giới tính => Loại D. hers: là đại từ sở hữu, không đúng ngữ pháp trong câu này => Loại => Đáp án B Tạm dịch: Mỗi học sinh phải mang theo bút chì của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "43. She looked at _______ in the mirror before going out."
+  },
+  {
+   "t": "A.\nher\nB.\nherself\nC.\nhers\nD.\nshe",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035375]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ phản thân Dựa vào ngữ cảnh, ta cần một đại từ phản thân để chỉ hành động mà chủ thể tự thực hiện đối với chính mình. Xét các đáp án: A. her: là tính từ sở hữu, không phù hợp trong ngữ cảnh này => Loại B. herself: đại từ phản thân phù hợp với chủ ngữ \"she\" => Đúng C. hers: là đại từ sở hữu, không phù hợp trong ngữ cảnh này => Loại D. she: là đại từ chủ ngữ, không phù hợp với ngữ pháp câu này => Loại => Đáp án B Tạm dịch: Cô ấy nhìn vào chính mình trong gương trước khi ra ngoài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "44. Take _______ umbrella with you. It might rain."
+  },
+  {
+   "t": "A.\nthis\nB.\nthese\nC.\nthose\nD.\nthey",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035376]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Dựa vào ngữ cảnh, ta cần một đại từ chỉ định để chỉ cây dù cụ thể. Xét các đáp án: A. this: chỉ vật gần người nói, phù hợp với ngữ cảnh câu này => Đúng B. these: chỉ số nhiều, không phù hợp trong câu này vì chỉ có một cây dù => Loại C. those: chỉ số nhiều, không phù hợp trong câu này vì chỉ có một cây dù => Loại D. they: là đại từ nhân xưng, không dùng trong trường hợp này => Loại => Đáp án A Tạm dịch: Mang theo cây dù này nhé. Có thể trời sẽ mưa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "45. Give me that box, not _______ one."
+  },
+  {
+   "t": "A.\nthese\nB.\nthose\nC.\nthis\nD.\nthat",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035377]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Dựa vào ngữ cảnh, ta cần một đại từ chỉ định để chỉ một vật cụ thể, đối lập với cái khác. Xét các đáp án: A. these: chỉ số nhiều, không phù hợp trong câu này vì chỉ có một chiếc hộp => Loại B. those: chỉ số nhiều, không phù hợp trong câu này vì chỉ có một chiếc hộp => Loại C. this: chỉ vật ở gần, phù hợp với ngữ cảnh yêu cầu chỉ vật ở gần người nói (đưa vật kia, không phải vật này) => Đúng D. that: chỉ vật ở xa, không phù hợp với nghĩa của câu này (đưa vật kia, không phải vật kia) => Loại => Đáp án C Tạm dịch: Đưa cho tôi cái hộp kia, không phải cái này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "46. I need a pen. Can I borrow _______ of yours?"
+  },
+  {
+   "t": "A.\none\nB.\nones\nC.\nit\nD.\nthem",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1035378]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ thay thế Xét các đáp án: A. one: đúng, dùng đại từ \"one\" để thay thế cho danh từ \"pen\" mà không cần nhắc lại cụ thể => Đúng B. ones: sai, vì \"ones\" dùng cho danh từ số nhiều, nhưng câu này chỉ đề cập đến một cây bút => Loại C. it: \"It\" là đại từ thay thế cho một vật đã được nhắc đến trước đó. Tuy nhiên, trong câu này, \"pen\" chưa được xác định trước đó, nên không thể sử dụng \"it\" ở đây => Loại D. them: sai, vì \"them\" dùng cho danh từ số nhiều => Loại => Đáp án A Tạm dịch: Tôi cần một cây bút. Tôi có thể mượn cây bút của bạn được không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "47. Peter and Mary’s house is bigger than _______ of their friends."
+  },
+  {
+   "t": "A.\nthis\nB.\nthose\nC.\nthat\nD.\nit",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1035379]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ chỉ định Dựa vào ngữ cảnh, ta cần chọn đại từ chỉ vật để so sánh giữa nhà của Peter và Mary và nhà của bạn bè họ. Xét các đáp án: A. this: chỉ vật thể số ít gần người nói, không phù hợp vì \"friends\" là số nhiều. => Loại B. those: \"those\" dùng cho số nhiều, nếu là houses thì mới dùng those được => Loại C. that: chỉ vật thể số ít, thay thế cho danh từ số ít house đã nhắc trước đó (that of their friends = house of their friends) => Đúng D. it: không đi với of ... (it of their friends là sai cấu trúc) => Loại => Đáp án C Tạm dịch: Nhà của Peter và Mary lớn hơn cái nhà đó của bạn bè họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "48. I hardly know _______ at the party."
+  },
+  {
+   "t": "A.\nsomeone\nB.\nanyone\nC.\nno one\nD.\neveryone",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035380]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ bất định Dựa vào ngữ cảnh, câu này có nghĩa phủ định Xét các đáp án: A. someone: sai, vì \"someone\" mang nghĩa khẳng định, không phù hợp với \"hardly know\" => Loại B. anyone: đúng, vì \"anyone\" mang nghĩa phủ định, phù hợp với câu này => Đúng C. no one: sai, vì \"no one\" đi kèm \"hardly\" sẽ gây lỗi ý nghĩa do trùng phủ định (hardly + no one) => Loại D. everyone: sai, vì \"everyone\" mang nghĩa khẳng định, không phù hợp với \"hardly know\" => Loại => Đáp án B Tạm dịch: Tôi hầu như không biết ai ở bữa tiệc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "49. The team is proud of _______ after the big win."
+  },
+  {
+   "t": "A.\ntheir\nB.\nthemselves\nC.\nthem\nD.\nthey",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035381]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ phản thân Dựa vào ngữ cảnh, ta cần một đại từ phản thân để chỉ hành động mà \"the team\" thực hiện đối với chính mình. Xét các đáp án: A. their: sai, vì \"their\" là tính từ sở hữu, không thể dùng trong ngữ cảnh này => Loại B. themselves: đúng, vì \"themselves\" là đại từ phản thân phù hợp với chủ ngữ \"the team\" => Đúng C. them: sai, vì \"them\" là đại từ tân ngữ, không phù hợp với ngữ cảnh này => Loại D. they: sai, vì \"they\" là đại từ chủ ngữ, không thể dùng trong ngữ cảnh này => Loại => Đáp án B Tạm dịch: Đội bóng tự hào về chính mình sau chiến thắng lớn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "50. I want to buy a new phone. This one is old, but _______ is cheaper."
+  },
+  {
+   "t": "A.\nthese\nB.\nthat\nC.\nthose\nD.\nones",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1035382]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về đại từ  Dựa vào ngữ cảnh, ta cần một đại từ thay thế cho \"phone\" trong câu này. Xét các đáp án: A. these: sai, vì \"these\" chỉ vật số nhiều, nhưng câu chỉ đề cập đến một chiếc điện thoại => Loại B. that: đúng, vì \"that\" dùng để chỉ một vật ở xa, phù hợp ngữ cảnh câu này => Đúng C. those: sai, vì \"those\" chỉ số nhiều, nhưng câu chỉ đề cập đến một chiếc điện thoại => Loại D. ones: sai, vì \"ones\" có thể dùng để thay thế cho danh từ số nhiều, nhưng câu chỉ đề cập đến một chiếc điện thoại => Loại => Đáp án B Tạm dịch: Tôi muốn mua một chiếc điện thoại mới. Cái này thì cũ, nhưng cái kia thì rẻ hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD2-Mục III. Đại từ] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. A",
+   "r": "button"
+  },
+  {
+   "t": "13. A",
+   "r": "button"
+  },
+  {
+   "t": "14. A",
+   "r": "button"
+  },
+  {
+   "t": "15. D",
+   "r": "button"
+  },
+  {
+   "t": "16. A",
+   "r": "button"
+  },
+  {
+   "t": "17. C",
+   "r": "button"
+  },
+  {
+   "t": "18. B",
+   "r": "button"
+  },
+  {
+   "t": "19. A",
+   "r": "button"
+  },
+  {
+   "t": "20. B",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. C",
+   "r": "button"
+  },
+  {
+   "t": "23. A",
+   "r": "button"
+  },
+  {
+   "t": "24. B",
+   "r": "button"
+  },
+  {
+   "t": "25. A",
+   "r": "button"
+  },
+  {
+   "t": "26. A",
+   "r": "button"
+  },
+  {
+   "t": "27. B",
+   "r": "button"
+  },
+  {
+   "t": "28. A",
+   "r": "button"
+  },
+  {
+   "t": "29. A",
+   "r": "button"
+  },
+  {
+   "t": "30. C",
+   "r": "button"
+  },
+  {
+   "t": "31. B",
+   "r": "button"
+  },
+  {
+   "t": "32. B",
+   "r": "button"
+  },
+  {
+   "t": "33. A",
+   "r": "button"
+  },
+  {
+   "t": "34. D",
+   "r": "button"
+  },
+  {
+   "t": "35. D",
+   "r": "button"
+  },
+  {
+   "t": "36. B",
+   "r": "button"
+  },
+  {
+   "t": "37. D",
+   "r": "button"
+  },
+  {
+   "t": "38. B",
+   "r": "button"
+  },
+  {
+   "t": "39. C",
+   "r": "button"
+  },
+  {
+   "t": "40. B",
+   "r": "button"
+  },
+  {
+   "t": "41. D",
+   "r": "button"
+  },
+  {
+   "t": "42. B",
+   "r": "button"
+  },
+  {
+   "t": "43. B",
+   "r": "button"
+  },
+  {
+   "t": "44. A",
+   "r": "button"
+  },
+  {
+   "t": "45. C",
+   "r": "button"
+  },
+  {
+   "t": "46. A",
+   "r": "button"
+  },
+  {
+   "t": "47. C",
+   "r": "button"
+  },
+  {
+   "t": "48. B",
+   "r": "button"
+  },
+  {
+   "t": "49. B",
+   "r": "button"
+  },
+  {
+   "t": "50. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

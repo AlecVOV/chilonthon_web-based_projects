@@ -1,0 +1,463 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24115946,
+ "lesson_name": "[TOPIC 5-OE] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114406,
+ "group_name": "TOPIC 5: OUR EXPERIENCES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24115946",
+ "captured_at": "2026-12-08T11:25:22.812Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Read the sentence and write True or False."
+  },
+  {
+   "t": "1. A confident student often feels shy when speaking in class. _____"
+  },
+  {
+   "t": "ID [1184117]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- confident (adj): tự tin"
+  },
+  {
+   "t": "- shy (adj): rụt rè, bẽn lẽn, xấu hổ"
+  },
+  {
+   "t": "-> Một học sinh \"tự tin\" thì không thể \"thường cảm thấy rụt rè\" khi nói trước lớp. Hai tính từ này mang nghĩa trái ngược nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Cyberbullying is a form of online bullying that can hurt people. _____"
+  },
+  {
+   "t": "ID [1184118]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- cyberbullying (n): bắt nạt trên mạng"
+  },
+  {
+   "t": "- online bullying (n): bắt nạt trực tuyến"
+  },
+  {
+   "t": "-> Bắt nạt trên mạng là một hình thức bắt nạt qua internet."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Coral reefs are part of the mountain range ecosystem. _____"
+  },
+  {
+   "t": "False"
+  },
+  {
+   "t": "Đáp án False"
+  },
+  {
+   "t": "ID [1184119]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- coral reefs (n): các rạn san hô"
+  },
+  {
+   "t": "- mountain ecosystem (n): hệ sinh thái núi"
+  },
+  {
+   "t": "-> Rạn san hô thuộc về hệ sinh thái biển (marine ecosystem), không thể là một phần của hệ sinh thái vùng núi (mountain ecosystem)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. A coach is a type of transport used for long-distance travel. _____"
+  },
+  {
+   "t": "True"
+  },
+  {
+   "t": "Đáp án True"
+  },
+  {
+   "t": "ID [1184120]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- coach (n): xe khách đường dài, xe đò"
+  },
+  {
+   "t": "- long-distance travel (n): chuyến đi đường dài"
+  },
+  {
+   "t": "-> \"coach\" là loại xe buýt lớn, chất lượng cao chuyên chở khách đường dài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. An excursion usually refers to a long and dangerous journey alone. _____"
+  },
+  {
+   "t": "excursion"
+  },
+  {
+   "t": "Đáp án excursion"
+  },
+  {
+   "t": "ID [1184121]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- excursion (n): chuyến tham quan, dã ngoại ngắn ngày (thường đi theo nhóm để giải trí)"
+  },
+  {
+   "t": "-> \"excursion\" là chuyến đi chơi ngắn, vui vẻ của một tập thể."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. Feeling embarrassed means you feel comfortable in public. _____"
+  },
+  {
+   "t": "False"
+  },
+  {
+   "t": "Đáp án False"
+  },
+  {
+   "t": "ID [1184122]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- embarrassed (adj): xấu hổ, ngượng ngùng"
+  },
+  {
+   "t": "- comfortable (adj): thoải mái, tự nhiên"
+  },
+  {
+   "t": "-> Khi cảm thấy xấu hổ, người ta sẽ thấy bứt rứt, lo lắng trước đám đông chứ không thể thoải mái được."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. A strict instructor usually lets students do whatever they want. _____"
+  },
+  {
+   "t": "False"
+  },
+  {
+   "t": "Đáp án False"
+  },
+  {
+   "t": "ID [1184123]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- strict (adj): nghiêm khắc, khắt khe"
+  },
+  {
+   "t": "- instructor (n): người hướng dẫn"
+  },
+  {
+   "t": "-> Một người hướng dẫn nghiêm khắc sẽ không bao giờ để học sinh muốn làm gì thì làm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. A memorable experience is something people can easily forget after a short time. _____"
+  },
+  {
+   "t": "ID [1184124]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- memorable (adj): đáng nhớ, không thể nào quên"
+  },
+  {
+   "t": "- easily forget (v): dễ dàng quên đi"
+  },
+  {
+   "t": "-> Một trải nghiệm \"đáng nhớ\" sẽ khiến con người sẽ lưu giữ nó rất lâu trong tâm trí, không thể dễ dàng quên đi sau một thời gian ngắn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. A touching story usually makes people feel emotional. _____"
+  },
+  {
+   "t": "ID [1184125]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- touching (adj): cảm động, xúc động"
+  },
+  {
+   "t": "- emotional (adj): dễ cảm động, dạt dào cảm xúc"
+  },
+  {
+   "t": "-> Một câu chuyện \"cảm động\" sẽ khiến người nghe/ người đọc xúc động."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. When people argue, they always agree with each other politely. _____"
+  },
+  {
+   "t": "False"
+  },
+  {
+   "t": "Đáp án False"
+  },
+  {
+   "t": "ID [1184126]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích nghĩa:"
+  },
+  {
+   "t": "- argue (v): tranh cãi, tranh luận"
+  },
+  {
+   "t": "- agree (v): đồng ý, đồng tình"
+  },
+  {
+   "t": "-> Khi mọi người \"tranh cãi\", tức là họ đang có sự bất đồng ý kiến, xung đột quan điểm, chứ không phải họ đang đồng tình với nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 5-OE] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 -",
+   "r": "button"
+  },
+  {
+   "t": "2 -",
+   "r": "button"
+  },
+  {
+   "t": "3 False",
+   "r": "button"
+  },
+  {
+   "t": "4 True",
+   "r": "button"
+  },
+  {
+   "t": "5 excursion",
+   "r": "button"
+  },
+  {
+   "t": "6 False",
+   "r": "button"
+  },
+  {
+   "t": "7 False",
+   "r": "button"
+  },
+  {
+   "t": "8 -",
+   "r": "button"
+  },
+  {
+   "t": "9 -",
+   "r": "button"
+  },
+  {
+   "t": "10 False",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

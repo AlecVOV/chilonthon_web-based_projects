@@ -1,0 +1,207 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709602,
+ "lesson_name": "Passage 2",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709576,
+ "panel_name": "Passage 1-5",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709602",
+ "captured_at": "2026-12-08T10:26:49.178Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Solar energy is a long-lasting source of energy which can be used almost anywhere. To generate solar energy, we only need solar cells and the sun! Solar cells can easily be installed on house roofs, so no new space is needed, and each user can quietly generate their own energy. Compared to other renewable sources, they also possess many advantages. Wind and water rely on turbines which are noisy, expensive and easy to break down. Solar cells are totally silent and non-polluting. As they have no moving parts, they require little maintenance and have a long lifetime. However, solar energy also has some disadvantages. We can only generate solar energy during daytime because the system depends on sunlight. Besides, as a panel can generate a certain amount of energy, solar cells require large areas to work effectively. The main disadvantage of solar energy is that it costs about twice as much as traditional sources such as coal, oil, and gas. This is because solar cells are expensive. Scientists are hoping that the costs of solar cells will reduce as more and more people see the advantages of this environmentally friendly source of energy."
+  },
+  {
+   "t": "Dịch đoạn văn: Năng lượng mặt trời là một nguồn năng lượng lâu dài có thể được sử dụng gần như ở bất kỳ đâu. Để tạo ra năng lượng mặt trời, chúng ta chỉ cần các tấm pin mặt trời và ánh nắng! Các tấm pin mặt trời có thể dễ dàng lắp đặt trên mái nhà, nên không cần không gian mới, và mỗi người dùng có thể tự tạo năng lượng một cách yên tĩnh. So với các nguồn năng lượng tái tạo khác, chúng cũng có nhiều ưu điểm. Gió và nước phụ thuộc vào tua-bin, vốn gây tiếng ồn, đắt đỏ và dễ hỏng hóc. Trong khi đó, các tấm pin mặt trời hoàn toàn yên tĩnh và không gây ô nhiễm. Vì không có bộ phận chuyển động, chúng yêu cầu ít bảo trì và có tuổi thọ cao. Tuy nhiên, năng lượng mặt trời cũng có một số nhược điểm. Chúng ta chỉ có thể tạo ra năng lượng mặt trời vào ban ngày vì hệ thống phụ thuộc vào ánh sáng mặt trời. Ngoài ra, vì mỗi tấm pin chỉ có thể tạo ra một lượng năng lượng nhất định, nên các tấm pin mặt trời cần diện tích lớn để hoạt động hiệu quả. Nhược điểm chính của năng lượng mặt trời là chi phí của nó cao gấp khoảng hai lần so với các nguồn năng lượng truyền thống như than đá, dầu mỏ và khí đốt. Điều này là do các tấm pin mặt trời rất đắt. Các nhà khoa học hy vọng rằng chi phí của pin mặt trời sẽ giảm khi ngày càng có nhiều người nhận ra lợi ích của nguồn năng lượng thân thiện với môi trường này."
+  },
+  {
+   "t": "1. What does the passage primarily discuss?"
+  },
+  {
+   "t": "A.\nBenefits and drawbacks of solar energy.\nB.\nSolar energy’s advantages over other sources of energy.\nC.\nThe cost of solar energy.\nD.\nSolar energy as an alternative for fossil fuels.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Đoạn văn chủ yếu thảo luận về điều gì? A. Lợi ích và hạn chế của năng lượng mặt trời. B. Ưu điểm của năng lượng mặt trời so với các nguồn năng lượng khác. => chưa đủ ý, đoạn văn đề cập đến cả hạn chế của năng lượng mặt trời  C. Chi phí của năng lượng mặt trời. => chi phí chỉ là một trong vấn đề được đề cập đến trong đoạn văn (không mang tính bao quát) D. Năng lượng mặt trời như một sự thay thế cho nhiên liệu hóa thạch. => chỉ là một phần nhỏ của nội dung đoạn văn  Nội dung chính của đoạn văn: Đoạn văn nêu rõ cả lợi ích (bền vững, không gây ô nhiễm, dễ lắp đặt) và hạn chế (phụ thuộc vào ánh sáng mặt trời, chi phí cao) của năng lượng mặt trời."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The word installed in paragraph 1 is CLOSET in meaning to __________."
+  },
+  {
+   "t": "A.\ncarried\nB.\nstored\nC.\nsettled\nD.\ncontaminated",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"installed\" trong đoạn 1 gần nghĩa nhất với __________. A. được mang, vận chuyển B. được lưu trữ  C. được bố trí  D. bị ô nhiễm Thông tin trong bài: \"Solar cells can easily be installedon house roofs, so no new space is needed, and each user can quietly generate their own energy\" (Các tấm pin mặt trời có thể được lắp đặt dễ dàng trên mái nhà, nên không cần không gian mới, và mỗi người dùng có thể tự tạo năng lượng một cách yên tĩnh.) => Do đó: installed: được lắp đặt, thiết lập ~ settled"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. What is NOT mentioned as an advantage of solar cells?"
+  },
+  {
+   "t": "A.\nThey require little maintenance.\nB.\nThey are non-polluting.\nC.\nThey cost little to produce.\nD.\nThey operate quietly.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Điều nào KHÔNG được đề cập như là một lợi ích của pin mặt trời? A. Chúng yêu cầu ít bảo trì. => được đề cập trong đoạn văn: \"As they have no moving parts, they require little maintenance and have a long lifetime.\" (Vì không có bộ phận chuyển động, chúng yêu cầu ít bảo trì và có tuổi thọ cao.) B. Chúng không gây ô nhiễm. => được đề cập trong đoạn văn: \"Solar cells are totally silent and non-polluting.\" (Trong khi đó, các tấm pin mặt trời hoàn toàn yên tĩnh và không gây ô nhiễm.) C. Chúng có chi phí sản xuất thấp. => sai với thông tin trong bài \"the main disadvantage of solar energy is that it costs about twice as much as traditional sources\" (nhược điểm chính của năng lượng mặt trời là chi phí của nó cao gấp khoảng hai lần so với các nguồn năng lượng truyền thống) D. Chúng hoạt động yên tĩnh. => được đề cập trong đoạn văn: \"Solar cells are totally silent and non-polluting.\" (Trong khi đó, các tấm pin mặt trời hoàn toàn yên tĩnh và không gây ô nhiễm.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. What does the writer use to explain the disadvantages of solar cells?"
+  },
+  {
+   "t": "A.\nexamples\nB.\nreasons\nC.\ntips\nD.\nnumbers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Tác giả dùng cái gì để giải thích các nhược điểm của pin mặt trời? A. các ví dụ  B. các lí do  C. các mẹo D. các số liệu  => Trong đoạn văn, tác giả giải thích nhược điểm của năng lượng mặt trời bằng cách đưa ra lý do chính, cụ thể: hệ thống phụ thuộc vào ánh sáng mặt trời (vì chỉ hoạt động vào ban ngày), các tấm pin mặt trời cần diện tích lớn để làm việc hiệu quả (do mỗi tấm chỉ tạo ra một lượng năng lượng nhất định), chi phí cao gấp đôi so với các nguồn năng lượng truyền thống (bởi vì pin mặt trời rất đắt)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The word effectively in paragraph 1 is OPPOSITE in meaning to __________."
+  },
+  {
+   "t": "A.\nproductively\nB.\nfruitfully\nC.\nunsuccesfully\nD.\ninvaluably",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Từ \"effectively\" trong đoạn 1 trái nghĩa với __________. A. một cách hiệu quả B. có kết quả, hiệu quả C. không thành công D. vô giá trị, không đo đếm được Thông tin trong bài đọc: \"Besides, as a panel can generate acertain amount of energy, solar cells require large areas to work effectively.\" (Ngoài ra, vì mỗi tấm pin chỉ có thể tạo ra một lượng năng lượng nhất định, nên các tấm pin mặt trời cần diện tích lớn để hoạt động hiệu quả.) => Do đó: effectively: một cách hiệu quả >< không thành công"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 2"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

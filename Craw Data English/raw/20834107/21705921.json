@@ -1,0 +1,322 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705921,
+ "lesson_name": "Passage 11",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340220,
+ "panel_name": "[Dạng 2] - Passage 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705921",
+ "captured_at": "2026-12-08T12:37:54.007Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "In developed countries, many people cannot imagine going without a shower when they want one or a drink of water when thirsty, even at a time when global warming and water supply issues are frequently discussed. Although we are often warned about climate change and possible water shortages, it seems that (1) _____ or choose to ignore it. As the world population grows, water demand will continue to rise. With economic growth in developing countries, people have more spending power, which leads to (2) _____. As a result, there is more water used for gardens, washing machines, and even car washing. Yet, for people in many poorer regions, water is not a matter of turning on a tap. In some places, especially for women, getting water means a long walk to a river or well (3) _____. Young girls often have to help their mothers with this, so (4) _____ or none at all. Without education, positive change cannot happen."
+  },
+  {
+   "t": "Adapted from Succeed PET"
+  },
+  {
+   "t": "Ta có bài hoàn chỉnh:"
+  },
+  {
+   "t": "In developed countries, many people cannot imagine going without a shower when they want one or a drink of water when thirsty, even at a time when global warming and water supply issues are frequently discussed. Although we are often warned about climate change and possible water shortages, it seems that we haven’t understood what is going on or we ignore the facts or choose to ignore it."
+  },
+  {
+   "t": "As the world population grows, water demand will continue to rise. With economic growth in developing countries, people have more spending power, which leads to a growing demand in water for these daily comforts. As a result, there is more water used for gardens, washing machines, and even car washing. Yet, for people in many poorer regions, water is not a matter of turning on a tap. In some places, especially for women, getting water means a long walk to a river or well which could be some kilometres from their home. Young girls often have to help their mothers with this, so schooling takes second place or none at all. Without education, positive change cannot happen."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Ở các nước phát triển, nhiều người không thể tưởng tượng việc không có nước để tắm khi họ muốn hoặc không có nước để uống khi khát, ngay cả khi biến đổi khí hậu và vấn đề cung cấp nước đang được thảo luận thường xuyên. Mặc dù chúng ta thường được cảnh báo về biến đổi khí hậu và khả năng thiếu nước, dường như chúng ta vẫn chưa hiểu rõ vấn đề hoặc phớt lờ các sự thật, hoặc chọn cách bỏ qua chúng."
+  },
+  {
+   "t": "Khi dân số thế giới ngày càng tăng, nhu cầu về nước sẽ tiếp tục gia tăng. Với sự phát triển kinh tế ở các nước đang phát triển, người dân có nhiều khả năng chi tiêu hơn, dẫn đến nhu cầu ngày càng tăng về nước cho các tiện nghi hàng ngày. Kết quả là, nước được sử dụng nhiều hơn cho vườn tược, máy giặt, và thậm chí rửa xe. Tuy nhiên, đối với nhiều người ở các khu vực nghèo hơn, nước không phải chỉ là vấn đề mở vòi. Ở một số nơi, đặc biệt là đối với phụ nữ, việc lấy nước đồng nghĩa với một cuộc đi bộ dài đến sông hoặc giếng, cách nhà vài km. Các bé gái thường phải giúp mẹ trong việc này, khiến việc đến trường trở nên không quan trọng hoặc thậm chí không được thực hiện. Không có giáo dục, sự thay đổi tích cực không thể xảy ra."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwe may not fully understood what happens around us\nB.\nwe haven’t understood what is going on or we ignore the facts\nC.\nwe choose ignoring the problem and not knowing its effects\nD.\nwe haven’t really noticed or we decide to overlook them",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. we may not fully understood what happens around us: chúng ta có thể chưa hoàn toàn hiểu những gì đang diễn ra xung quanh mình"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, sau động từ khuyết thiếu \"may\" cần một động từ thường (understood => understand)"
+  },
+  {
+   "t": "B. we haven’t understood what is going on or we ignore the facts: chúng ta chưa hiểu điều gì đang xảy ra hoặc chúng ta phớt lờ các sự thật"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa và cấu trúc"
+  },
+  {
+   "t": "C. we choose ignoring the problem and not knowing its effects: chúng ta chọn cách phớt lờ vấn đề và không nhận thức được tác động của nó"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, sau \"choose\" phải cộng với \"to V\""
+  },
+  {
+   "t": "D. we haven’t really noticed or we decide to overlook them: chúng ta chưa thực sự để ý hoặc quyết định bỏ qua chúng"
+  },
+  {
+   "t": "-> loại vì \"overlook them\" bị trùng lặp ý với \"ignore it\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "In developed countries, many people cannot imagine going without a shower when they want one or a drink of water when thirsty, even at a time when global warming and water supply issues are frequently discussed. Although we are often warned about climate change and possible water shortages, it seems that we haven’t understood what is going on or we ignore the facts or choose to ignore it."
+  },
+  {
+   "t": "(Ở các nước phát triển, nhiều người không thể tưởng tượng việc không có nước để tắm khi họ muốn hoặc không có nước để uống khi khát, ngay cả khi biến đổi khí hậu và vấn đề cung cấp nước đang được thảo luận thường xuyên. Mặc dù chúng ta thường được cảnh báo về biến đổi khí hậu và khả năng thiếu nước, dường như chúng ta vẫn chưa hiểu rõ vấn đề hoặc phớt lờ các sự thật, hoặc chọn cách bỏ qua chúng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nthe increase of water for convenience needs\nB.\ndemand that has been created through consumer activities\nC.\ndemands which will use more water resources\nD.\na growing demand in water for these daily comforts",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. the increase of water for convenience needs: sự gia tăng lượng nước cho các nhu cầu tiện ích"
+  },
+  {
+   "t": "B. demand that has been created through consumer activities: nhu cầu đã được tạo ra thông qua các hoạt động tiêu dùng"
+  },
+  {
+   "t": "C. demands which will use more water resources: những nhu cầu sẽ sử dụng nhiều tài nguyên nước hơn"
+  },
+  {
+   "t": "D. a growing demand in water for these daily comforts: nhu cầu ngày càng tăng về nước cho những tiện nghi hàng ngày này"
+  },
+  {
+   "t": "=> Chọn D vì nhấn mạnh về nhu cầu sử dụng nước ngày càng tăng cho các hoạt động hằng ngày như \"gardens, washing machines and even car washing\" ở câu sau"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "As the world population grows, water demand will continue to rise. With economic growth in developing countries, people have more spending power, which leads to a growing demand in water for these daily comforts. As a result, there is more water used for gardens, washing machines, and even car washing."
+  },
+  {
+   "t": "(Khi dân số thế giới ngày càng tăng, nhu cầu về nước sẽ tiếp tục gia tăng. Với sự phát triển kinh tế ở các nước đang phát triển, người dân có nhiều khả năng chi tiêu hơn, dẫn đến nhu cầu ngày càng tăng về nước cho các tiện nghi hàng ngày. Kết quả là, nước được sử dụng nhiều hơn cho vườn tược, máy giặt, và thậm chí rửa xe.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nwhich could be some kilometres from their home\nB.\nand it being located several kilometres away\nC.\nwhich may lie far from they are living\nD.\nthat can be taken a long distance to reach",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. which could be some kilometres from their home: mà có thể cách nhà họ vài km"
+  },
+  {
+   "t": "-> chọn vì phù hợp về cấu trúc và nghĩa, which thay cho chủ ngữ \"well\""
+  },
+  {
+   "t": "B. and it being located several kilometres away: và nơi đó nằm cách xa vài km"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, không dùng \"being\" sau chủ ngữ \"it\""
+  },
+  {
+   "t": "C. which may lie far from they are living: mà có thể nằm xa nơi họ đang sống"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, \"they are living\" là một mệnh đề nên cần thêm đại từ quan hệ \"where\" (where they are living)"
+  },
+  {
+   "t": "D. that can be taken a long distance to reach: mà có thể phải đi một quãng đường dài để đến"
+  },
+  {
+   "t": "-> loại vì không dùng cấu trúc bị động mà phải dùng chủ động (can take a long distance)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "In some places, especially for women, getting water means a long walk to a river or well which could be some kilometres from their home."
+  },
+  {
+   "t": "(Ở một số nơi, đặc biệt là đối với phụ nữ, việc lấy nước đồng nghĩa với một cuộc đi bộ dài đến sông hoặc giếng, cái mà cách nhà vài km.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\ngoing to school comes in first priority\nB.\nschooling takes second place\nC.\ngirls’ education has taken the second place\nD.\nlearning is often a necessary mission",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. going to school comes in first priority: việc đến trường được ưu tiên hàng đầu"
+  },
+  {
+   "t": "-> loại vì sai về nghĩa, việc học không được ưu tiên mà chỉ xếp sau"
+  },
+  {
+   "t": "B. schooling takes second place: việc đi học đứng ở vị trí thứ hai, không quan trọng"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa"
+  },
+  {
+   "t": "C. girls’ education has taken the second place: giáo dục của các bé gái đã đứng ở vị trí thứ hai"
+  },
+  {
+   "t": "-> loại vì câu này không nhấn mạnh hành động đã xảy ra mà diễn tả tình trạng phổ biến mang tính lặp lại nên dùng hiện tại đơn"
+  },
+  {
+   "t": "D. learning is often a necessary mission: việc học thường là một nhiệm vụ cần thiết"
+  },
+  {
+   "t": "-> loại vì không phù hợp nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Young girls often have to help their mothers with this, so schooling takes second place or none at all. Without education, positive change cannot happen."
+  },
+  {
+   "t": "(Các bé gái thường phải giúp mẹ trong việc này, khiến việc đến trường trở nên không quan trọng hoặc thậm chí không được thực hiện. Không có giáo dục, sự thay đổi tích cực không thể xảy ra.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 11"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,403 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24114014,
+ "lesson_name": "[CD3-DT&LT] Exercise 6 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24113876,
+ "group_name": "CHUYÊN ĐỀ 3: DANH TỪ & LƯỢNG TỪ (NOUNS AND QUANTIFIERS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24114014",
+ "captured_at": "2026-12-08T11:07:48.171Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 6. Fill in the blanks with \"few / a few / little / a little\""
+  },
+  {
+   "t": "1. We have __________ milk left, so I can make a small cake for you."
+  },
+  {
+   "t": "a little"
+  },
+  {
+   "t": "Đáp án a little"
+  },
+  {
+   "t": "ID [1189293]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “milk” là danh từ không đếm được. Ngữ cảnh vế sau mang tính khẳng định “can make a small cake”, tức là lượng sữa tuy ít nhưng đủ lượng để làm gì. Do đó, từ cần điền là a little. → We have a little milk left, so I can make a small cake for you. Tạm dịch: Chúng tôi còn một ít sữa, vì vậy tôi có thể làm một chiếc bánh nhỏ cho bạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. I’m new in this city, so I have __________ friends. I feel quite lonely."
+  },
+  {
+   "t": "few"
+  },
+  {
+   "t": "Đáp án few"
+  },
+  {
+   "t": "ID [1189294]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “friends” là danh từ số nhiều. Ngữ cảnh vế sau mang tính phủ định/ tiêu cực “feel quite lonely”, tức là số lượng bạn bè quá ít. Do đó, từ cần điền là few. → I’m new in this city, so I have few friends. I feel quite lonely. Tạm dịch: Tôi là người mới ở thành phố này, vì vậy tôi có rất ít bạn bè. Tôi cảm thấy khá cô đơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Don't worry, I have __________ experience in fixing computers. I can help you."
+  },
+  {
+   "t": "a little"
+  },
+  {
+   "t": "Đáp án a little"
+  },
+  {
+   "t": "ID [1189295]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “experience” là danh từ không đếm được. Ngữ cảnh câu mang tính khẳng định “Don't worry... I can help you”, tức là kinh nghiệm tuy ít nhưng đủ để giúp đỡ. Do đó, từ cần điền là a little. → Don't worry, I have a little experience in fixing computers. I can help you. Tạm dịch: Đừng lo lắng, tôi có một chút kinh nghiệm trong việc sửa chữa máy tính. Tôi có thể giúp bạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. There is __________ hope of finding the lost cat after a week. No one called."
+  },
+  {
+   "t": "little"
+  },
+  {
+   "t": "Đáp án little"
+  },
+  {
+   "t": "ID [1189296]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “hope” là danh từ không đếm được. Ngữ cảnh vế sau mang tính phủ định/ tiêu cực “No one called”, tức là hy vọng còn lại rất ít. Do đó, từ cần điền là little. → There is little hope of finding the lost cat after a week. No one called. Tạm dịch: Có rất ít hy vọng tìm thấy chú mèo bị lạc sau một tuần. Không có một ai gọi điện cả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. I need __________ more minutes to get ready. Please wait for me!"
+  },
+  {
+   "t": "a few"
+  },
+  {
+   "t": "Đáp án a few"
+  },
+  {
+   "t": "ID [1189297]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “minutes” là danh từ số nhiều. Ngữ cảnh mang tính khẳng định cần thêm một vài phút nữa để chuẩn bị xong. Do đó, từ cần điền là a few. → I need a few more minutes to get ready. Please wait for me! Tạm dịch: Tôi cần thêm một vài phút nữa để chuẩn bị sẵn sàng. Làm ơn hãy đợi tôi nhé!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. He spoke __________ English, so we could hardly understand what he said."
+  },
+  {
+   "t": "little"
+  },
+  {
+   "t": "Đáp án little"
+  },
+  {
+   "t": "ID [1189298]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “English” là danh từ không đếm được. Ngữ cảnh vế sau chứa từ \"hardly understand\", mang tính chất phủ định, do vốn tiếng Anh quá ít, không đủ để giao tiếp. Do đó, từ cần điền là little. → He spoke little English, so we could hardly understand what he said. Tạm dịch: Anh ấy nói được rất ít tiếng Anh, vì vậy chúng tôi hầu như không thể hiểu những gì anh ấy đã nói."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. There are only __________ people at the meeting, so we might have to cancel it."
+  },
+  {
+   "t": "a few"
+  },
+  {
+   "t": "Đáp án a few"
+  },
+  {
+   "t": "ID [1189299]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “people” là danh từ số nhiều. Vị trí này đứng sau trạng từ giới hạn “only”, bổ ngữ cho một số lượng ít mang tính khẳng định thực tế nhưng lại dẫn đến hệ quả tiêu cực ở vế sau là “might have to cancel it”. Theo quy tắc kết hợp từ, cụm \"only a few\" được dùng trước danh từ số nhiều để chỉ một số lượng ít ỏi có mặt, do đó vị trí này điền a few. → There are only a few people at the meeting, so we might have to cancel it. Tạm dịch: Chỉ có một vài người tại cuộc họp, vì vậy chúng ta có thể phải hủy bỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. We have __________ days off next week. Let’s go to the beach!"
+  },
+  {
+   "t": "a few"
+  },
+  {
+   "t": "Đáp án a few"
+  },
+  {
+   "t": "ID [1189300]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “days off” là danh từ số nhiều. Ngữ cảnh vế sau mang tính khẳng định đầy hào hứng “Let’s go to the beach!”, chứng tỏ số ngày nghỉ này tuy ít nhưng đủ lượng để thực hiện một chuyến đi. Do đó, từ cần điền là a few. → We have a few days off next week. Let’s go to the beach! Tạm dịch: Chúng tôi có một vài ngày nghỉ vào tuần tới. Hãy đi biển thôi nào!"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. I have __________ money left, so I can only afford a cheap sandwich."
+  },
+  {
+   "t": "little"
+  },
+  {
+   "t": "Đáp án little"
+  },
+  {
+   "t": "ID [1189301]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “money” là danh từ không đếm được. Ngữ cảnh vế sau “can only afford a cheap sandwich”, tức là số tiền còn lại cực kỳ ít, mang tính phủ định/ giới hạn khả năng chi tiêu. Do đó, từ cần điền là little. → I have little money left, so I can only afford a cheap sandwich. Tạm dịch: Tôi còn rất ít tiền, vì vậy tôi chỉ có thể mua nổi một chiếc bánh mì kẹp giá rẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. The teacher gave us __________ advice on how to pass the exam"
+  },
+  {
+   "t": "a little"
+  },
+  {
+   "t": "Đáp án a little"
+  },
+  {
+   "t": "ID [1189302]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Danh từ “advice” là danh từ không đếm được. Câu này mang sắc thái khẳng định kể về việc giáo viên cho học sinh một vài lời khuyên bổ ích để vượt qua kỳ thi. Do đó, từ cần điền là a little. → The teacher gave us a little advice on how to pass the exam. Tạm dịch: Giáo viên đã cho chúng tôi một vài lời khuyên về làm thế nào để vượt qua kỳ thi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD3-DT&LT] Exercise 6 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 a little",
+   "r": "button"
+  },
+  {
+   "t": "2 few",
+   "r": "button"
+  },
+  {
+   "t": "3 a little",
+   "r": "button"
+  },
+  {
+   "t": "4 little",
+   "r": "button"
+  },
+  {
+   "t": "5 a few",
+   "r": "button"
+  },
+  {
+   "t": "6 little",
+   "r": "button"
+  },
+  {
+   "t": "7 a few",
+   "r": "button"
+  },
+  {
+   "t": "8 a few",
+   "r": "button"
+  },
+  {
+   "t": "9 little",
+   "r": "button"
+  },
+  {
+   "t": "10 a little",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

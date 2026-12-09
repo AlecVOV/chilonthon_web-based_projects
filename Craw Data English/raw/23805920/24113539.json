@@ -1,0 +1,458 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113539,
+ "lesson_name": "[TOPIC 1-LC] Exercise 8 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094989,
+ "group_name": "TOPIC 1: LOCAL COMMUNITY",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113539",
+ "captured_at": "2026-12-08T10:58:59.342Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 8. Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful paragraph/letter for the following questions."
+  },
+  {
+   "t": "1. Dear Nam,"
+  },
+  {
+   "t": "a. I’m writing to tell you about my new neighborhood."
+  },
+  {
+   "t": "b. Everyone here is friendly and helpful."
+  },
+  {
+   "t": "c. They also show me around and give me a hand with my luggage."
+  },
+  {
+   "t": "d. I hope you can visit me soon."
+  },
+  {
+   "t": "e. They give me some specialities as welcome gifts."
+  },
+  {
+   "t": "Best wishes,"
+  },
+  {
+   "t": "Quang"
+  },
+  {
+   "t": "A.\nc – a – b – d – e\nB.\na – c – b – d – e\nC.\nb – a – d – c – e\nD.\na – b – e – c – d",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1183871]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Nội dung: Bức thư của Quang viết cho Nam để kể về nơi Quang mới chuyển đến."
+  },
+  {
+   "t": "Phân tích từng câu:"
+  },
+  {
+   "t": "a. (Mở đầu): \"I’m writing to tell you...\" dùng để nêu mục đích chính của bức thư."
+  },
+  {
+   "t": "b. (Phát triển ý 1): nhận xét tổng quan đầu tiên về con người nơi đây (\"Everyone here is friendly...\")."
+  },
+  {
+   "t": "e. (Phát triển ý 2): nêu cụ thể hành động thân thiện của họ (\"They give me some specialities...\")."
+  },
+  {
+   "t": "c. (Phát triển ý 3): liệt kê thêm các hành động giúp đỡ khác từ hàng xóm (\"They also show me around...\")."
+  },
+  {
+   "t": "d. (Kết thúc): \"I hope you can visit me soon\" là lời nhắn nhủ, hẹn gặp ở cuối thư."
+  },
+  {
+   "t": "-> Trình tự đúng: a – b – e – c – d"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "Chào Nam,"
+  },
+  {
+   "t": "a. Mình viết thư này để kể cho bạn nghe về khu dân cư mới của mình."
+  },
+  {
+   "t": "b. Mọi người ở đây đều rất thân thiện và hay giúp đỡ."
+  },
+  {
+   "t": "e. Họ tặng cho mình một vài món đặc sản làm quà chào mừng."
+  },
+  {
+   "t": "c. Họ cũng dẫn mình đi tham quan xung quanh và giúp mình với đống hành lý."
+  },
+  {
+   "t": "d. Mình hy vọng bạn có thể sớm đến thăm mình."
+  },
+  {
+   "t": "Chúc bạn mọi điều tốt lành,"
+  },
+  {
+   "t": "Quang"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. a. Then, we sorted the rubbish into different bags. b. Last Sunday, our class joined a clean-up day in my local community. c. Everyone felt happy after the activity. d. First, we picked up trash in the park and the lake. e. Finally, we planted some flowers and trees near the gate."
+  },
+  {
+   "t": "A.\nb – d – a – e – c\nB.\nd – b – a – c – e\nC.\nb – a – d – e – c\nD.\na – b – d – c – e",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183872]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Nội dung: Kể về các hoạt động tình nguyện và bảo vệ môi trường của một lớp học."
+  },
+  {
+   "t": "Phân tích từng câu:"
+  },
+  {
+   "t": "b. (Mở đoạn): Câu giới thiệu mốc thời gian và sự kiện tổng quát (\"Last Sunday, our class joined a clean-up day...\")."
+  },
+  {
+   "t": "d. (Hành động 1): \"First\" (Đầu tiên, chúng tôi nhặt rác...)."
+  },
+  {
+   "t": "a. (Hành động 2): từ nối \"Then\" (Sau đó, chúng tôi phân loại rác...)."
+  },
+  {
+   "t": "e. (Hành động 3): từ nối \"Finally\" (Cuối cùng, chúng tôi trồng hoa và cây...)."
+  },
+  {
+   "t": "c. (Kết đoạn): Đưa ra cảm xúc, nhận xét chung sau khi toàn bộ hoạt động đã hoàn thành (\"Everyone felt happy after the activity\")."
+  },
+  {
+   "t": "-> Trình tự đúng: b – d – a – e – c"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "b. Chủ nhật tuần trước, lớp chúng tôi đã tham gia một ngày hội dọn dẹp tại cộng đồng địa phương."
+  },
+  {
+   "t": "d. Đầu tiên, chúng tôi nhặt rác ở trong công viên và khu vực bờ hồ."
+  },
+  {
+   "t": "a. Sau đó, chúng tôi phân loại rác vào các túi khác nhau."
+  },
+  {
+   "t": "e. Cuối cùng, chúng tôi trồng một số cây và hoa ở gần cổng."
+  },
+  {
+   "t": "c. Mọi người đều cảm thấy hạnh phúc sau hoạt động này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. a. Lan: That sounds interesting. What can visitors do there? b. Lan: I hope I can be there one day. c. Lan: Have you ever visited Van Phuc Silk Village, Nam? d. Nam: Yes, I have. It is one of the most well-known traditional villages in Vietnam. e. Nam: They can watch workers make silk, buy scarves, and learn about its history."
+  },
+  {
+   "t": "A.\nc – d – a – b – e\nB.\nc – d – a – e – b\nC.\na – c – d – b  – e\nD.\nc – a – d – b – e",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183873]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Nội dung: Cuộc trò chuyện giữa Lan và Nam về chuyến đi thực tế."
+  },
+  {
+   "t": "*Note: Đối với các câu hội thoại giữa 2 nhân vật, các lượt lời sẽ chia đều cho nhau (1 nhân vật không thể nói 2 lượt lời liên tiếp)*"
+  },
+  {
+   "t": "Phân tích từng câu:"
+  },
+  {
+   "t": "c. Câu hỏi bắt đầu cuộc hội thoại: \"Have you ever visited...?\"."
+  },
+  {
+   "t": "d. Câu trả lời cho câu hỏi của Lan, kết hợp giới thiệu thông tin về ngôi làng."
+  },
+  {
+   "t": "a. Lan phản hồi lại thông tin (\"That sounds interesting.\") và hỏi sâu hơn về các hoạt động du lịch."
+  },
+  {
+   "t": "e. Nam liệt kê cụ thể các trải nghiệm cho khách du lịch (\"They can watch workers make silk...\")."
+  },
+  {
+   "t": "b. Lan bày tỏ mong muốn cá nhân: (\"I hope I can be there one day.\")"
+  },
+  {
+   "t": "-> Trình tự đúng: c – d – a – e – b"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "c. Bạn đã đến thăm Làng lụa Vạn Phúc bao giờ chưa, Nam?"
+  },
+  {
+   "t": "d. Rồi, mình đến đó rồi. Đó là một trong những ngôi làng truyền thống nổi tiếng nhất ở Việt Nam."
+  },
+  {
+   "t": "a. Nghe có vẻ thú vị quá. Khách du lịch có thể làm gì ở đó vậy?"
+  },
+  {
+   "t": "e. Họ có thể xem các công nhân dệt lụa, mua khăn quàng cổ và tìm hiểu về lịch sử của ngôi làng."
+  },
+  {
+   "t": "b. Mình hy vọng có thể đến đó vào một ngày nào đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. As a result, many visitors come there to experience the peaceful lifestyle and buy handmade products. b. Besides its natural beauty, the village is also well-known for traditional crafts passed down for generations. c. In my opinion, preserving such villages is important because they reflect our cultural identity. d. My local village, located near a small river, is one of the most charming places in the area. e. It is surrounded by rice fields and fruit gardens, which create a fresh and relaxing atmosphere."
+  },
+  {
+   "t": "A.\nd – e – b – a – c\nB.\nd – b – e – a – c\nC.\nb – d – e – a – c\nD.\nd – e – a – b – c",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1183874]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Nội dung: Giới thiệu vị trí, cảnh quan của một ngôi làng nghề và tầm quan trọng của việc bảo tồn nơi đây."
+  },
+  {
+   "t": "Phân tích từng câu:"
+  },
+  {
+   "t": "d. (Mở đoạn): Câu chủ đề: \"My local village...\"."
+  },
+  {
+   "t": "e. (Phát triển ý 1): Miêu tả chi tiết về cảnh quan xung quanh ngôi làng (\"It is surrounded by...\")."
+  },
+  {
+   "t": "b. (Phát triển ý 2): Sử dụng từ nối \"Besides...\" (Bên cạnh...) để mở rộng thêm một đặc điểm nổi bật khác là nghề truyền thống lâu đời."
+  },
+  {
+   "t": "a. (Hệ quả): Từ nối chỉ kết quả \"As a result...\" giải thích lý do vì sao nơi đây thu hút nhiều khách du lịch đến trải nghiệm."
+  },
+  {
+   "t": "c. (Kết đoạn): Đưa ra quan điểm cá nhân kết luận đoạn văn (\"In my opinion...\") nhấn mạnh tầm quan trọng của việc giữ gìn bản sắc văn hóa thông qua bảo tồn làng nghề."
+  },
+  {
+   "t": "-> Trình tự đúng: d – e – b – a – c"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "d. Ngôi làng ở địa phương của tôi, nằm gần một con sông nhỏ, là một trong những nơi đẹp nhất."
+  },
+  {
+   "t": "e. Nó được bao quanh bởi những cánh đồng lúa và vườn cây ăn quả, tạo nên một bầu không khí trong lành và thư giãn."
+  },
+  {
+   "t": "b. Bên cạnh vẻ đẹp tự nhiên, ngôi làng còn nổi tiếng với các nghề truyền thống được truyền lại qua nhiều thế hệ."
+  },
+  {
+   "t": "a. Kết quả là, nhiều du khách đã đến đây để trải nghiệm lối sống bình yên và mua các sản phẩm thủ công."
+  },
+  {
+   "t": "c. Theo quan điểm của tôi, việc bảo tồn những ngôi làng như vậy là rất quan trọng vì chúng phản ánh bản sắc văn hóa của chúng ta."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. a. As a result, many skilled workers have left their jobs and moved to big cities. b. In recent years, some traditional crafts in my village have been seriously damaged by modern changes. c. If this situation continues, valuable cultural traditions may disappear in the future. d. Cheap machine-made products have reduced the demand for handmade items. e. Therefore, local people should work together to protect and develop these crafts."
+  },
+  {
+   "t": "A.\nd – b – a – e – c\nB.\nb – d – a – c – e\nC.\nb – a – d – c – e\nD.\na – d – b – c – e",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1183875]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Nội dung: Những thách thức, thực trạng mà các làng nghề truyền thống đang phải đối mặt trước sự thay đổi hiện đại và lời kêu gọi hành động bảo vệ."
+  },
+  {
+   "t": "Phân tích từng câu:"
+  },
+  {
+   "t": "b. (Mở đoạn): Câu chủ đề nêu thực trạng chung: (\"In recent years, some traditional crafts... have been seriously damaged...\")."
+  },
+  {
+   "t": "d. (Nguyên nhân): Chỉ ra nguyên nhân trực tiếp dẫn tới thực trạng trên."
+  },
+  {
+   "t": "a. (Hệ quả): Liên từ kết quả \"As a result...\"chỉ ra hậu quả từ việc giảm nhu cầu việc làm."
+  },
+  {
+   "t": "c. (Cảnh báo tương lai): Đưa ra giả định (\"If this situation continues...\")."
+  },
+  {
+   "t": "e. (Giải pháp): Liên từ mang tính kết luận \"Therefore...\" (Vì vậy...) để đưa ra lời kêu gọi."
+  },
+  {
+   "t": "-> Trình tự đúng: b – d – a – c – e"
+  },
+  {
+   "t": "Tạm dịch:"
+  },
+  {
+   "t": "b. Những năm gần đây, một số nghề thủ công truyền thống ở làng tôi đã bị ảnh hưởng nghiêm trọng bởi những thay đổi hiện đại."
+  },
+  {
+   "t": "d. Các sản phẩm làm bằng máy giá rẻ đã làm giảm nhu cầu đối với các mặt hàng thủ công làm bằng tay."
+  },
+  {
+   "t": "a. Kết quả là, nhiều thợ thủ công lành nghề đã bỏ việc và chuyển đến các thành phố lớn."
+  },
+  {
+   "t": "c. Nếu tình trạng này tiếp tục diễn ra, những truyền thống văn hóa quý giá có thể sẽ biến mất trong tương lai."
+  },
+  {
+   "t": "e. Vì vậy, người dân địa phương nên cùng nhau hành động để bảo vệ và phát triển những ngành nghề thủ công này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 1-LC] Exercise 8 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

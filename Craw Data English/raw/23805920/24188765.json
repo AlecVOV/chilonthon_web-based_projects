@@ -1,0 +1,145 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24188765,
+ "lesson_name": "[TOPIC 5-OE] Flash Card - Cấu trúc",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114406,
+ "group_name": "TOPIC 5: OUR EXPERIENCES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24188765",
+ "captured_at": "2026-12-08T12:58:47.301Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 11,
+ "keyCount": 11,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (11)"
+  },
+  {
+   "t": "1. (mind) go blank\nđầu óc trống rỗng (quên)\nVí dụ:\nI tried to remember her phone number, but my mind went completely blank.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. break a promise\nthất hứa\nVí dụ:\nHe broke his promise to call her yesterday.",
+   "r": "group"
+  },
+  {
+   "t": "3. burst into tears\nphr /bɜːrst ˈɪntuː tɪrz/\nbật khóc, òa khóc\nVí dụ:\nAs soon as she heard the news of the accident, she burst into tears.",
+   "r": "group"
+  },
+  {
+   "t": "4. by chance\ntình cờ, vô tình, ngẫu nhiên, không chủ ý\nVí dụ:\nThey had met by chance at university and finished up getting married. ",
+   "r": "group"
+  },
+  {
+   "t": "5. deal with sth\nđối mặt, giải quyết vấn đề\nVí dụ:\nThe government must now deal with the problem of high unemployment.",
+   "r": "group"
+  },
+  {
+   "t": "6. learn by heart\nphr /lɜːn baɪ hɑːt/\nhọc thuộc lòng",
+   "r": "button"
+  },
+  {
+   "t": "7. learn by rote\nhọc vẹt\nVí dụ:\nShe learned the poem by rote so she didn't understand its deeper meaning.",
+   "r": "group"
+  },
+  {
+   "t": "8. make a plan\nlập kế hoạch\nVí dụ:\nWe need to make a plan for the upcoming marketing campaign. ",
+   "r": "group"
+  },
+  {
+   "t": "9. on purpose\ncố ý\nVí dụ:\nHe broke the vase on purpose, not by accident.",
+   "r": "group"
+  },
+  {
+   "t": "10. put up tent\ndựng lều\nVí dụ:\nWe are putting up a tent in the forest.",
+   "r": "group"
+  },
+  {
+   "t": "11. take an excursion\ntham gia một chuyến tham quan\nVí dụ:\nWe often take an excursion to the countryside on weekends.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/51a7546f-5bfc-4187-af88-7e8cadd5e44e.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/9ecc79d1-a3a2-4bd7-9ac2-101ce77e8435.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/bc2cac78-aaec-4251-9565-a57d6ec950d0.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/db05ecad-3ab3-4866-bc4d-93e81af7d8ee.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/12/61648313-5849-4633-b2af-69089b4b644a.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/0a373309-9af2-4bbf-b899-c14603625903.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/66857dd4-8173-4196-8297-0b4203e2047b.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/0aa7d3ca-11f6-4ca3-b0f5-977f6651298e.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/12efcb24-a4f5-403f-b3ed-d40e3164b0c1.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/262b4360-a90e-4227-9b0c-29297dcaaa6f.jpg",
+   "visibleQ": null,
+   "afterNode": 19
+  }
+ ]
+}

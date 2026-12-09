@@ -1,0 +1,234 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24920709,
+ "lesson_name": "[TOPIC 8-TOURISM] Flash Card - Từ vựng bảng 1.2",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114424,
+ "group_name": "TOPIC 8: TOURISM",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24920709",
+ "captured_at": "2026-12-08T13:02:04.023Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 27,
+ "keyCount": 27,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (27)"
+  },
+  {
+   "t": "1. ancient\n(adj) /ˈeɪnʃənt/\ncổ đại",
+   "r": "button"
+  },
+  {
+   "t": "2. backpacker\nn /ˈbækpækə(r)/\nkhách du lịch ba lô\nHọ từ:\nbackpacker, backpack",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "3. bay\nnoun /beɪ/\nvịnh\nVí dụ:\nThe birds fly over the bay.",
+   "r": "group"
+  },
+  {
+   "t": "4. capital\nn /ˈkæpɪtl/\nthủ đô; vốn\nVí dụ:\nCairo is the capital of Egypt.",
+   "r": "group"
+  },
+  {
+   "t": "5. cruise\nn /kruːz/\ndu thuyền; chuyến du ngoạn bằng tàu\nVí dụ:\nWe took a luxury cruise around the Mediterranean Sea last summer.",
+   "r": "group"
+  },
+  {
+   "t": "6. cuisine\nn /kwɪˈziːn/\nẩm thực\nHọ từ:\ncuisine, cuisine, local cuisine, cuisines",
+   "r": "group"
+  },
+  {
+   "t": "7. delicious\na /dɪˈlɪʃəs/\nngon\nVí dụ:\nDelicious food and comic books make me happy.",
+   "r": "group"
+  },
+  {
+   "t": "8. floating market\nnp /ˈfləʊtɪŋ ˈmɑːrkɪt/\nchợ nổi\nVí dụ:\nAt the floating market, tourists watched sellers pass fruit, noodles, and coffee from one boat to another.",
+   "r": "group"
+  },
+  {
+   "t": "9. hop-on hop-off bus\nnp /hɒp ɒn hɒp ɒf/\nxe buýt lên xuống nhiều địa điểm\nVí dụ:\nTaking a hop-on hop-off bus is an easy way to see all city attractions.",
+   "r": "group"
+  },
+  {
+   "t": "10. ideal\nadj /aɪˈdiːəl/\nlý tưởng",
+   "r": "button"
+  },
+  {
+   "t": "11. knowledge\n(n) /ˈnɒlɪdʒ/\nkiến thức\nHọ từ:\nknowledge, knowingly, know, knowledgeable",
+   "r": "group"
+  },
+  {
+   "t": "12. landmark\n(n) /ˈlændmɑːk/\nđịa danh; cột mốc",
+   "r": "button"
+  },
+  {
+   "t": "13. luxury\nn /ˈlʌkʃəri/\nsự xa xỉ; đồ xa xỉ",
+   "r": "button"
+  },
+  {
+   "t": "14. luxurious\nadj /lʌɡˈʒʊəriəs/\nsang trọng, xa hoa\nVí dụ:\nThe awards ceremony was held in a luxurious hotel with crystal lights and a red carpet entrance.",
+   "r": "group"
+  },
+  {
+   "t": "15. map\nn /mæp/\nbản đồ\nVí dụ:\nUsing a map, I explored the hidden gems of my hometown in Vietnam.",
+   "r": "group"
+  },
+  {
+   "t": "16. mysterious\nadj /mɪˈstɪəriəs/\nbí ẩn\nVí dụ:\nThe forest had a mysterious atmosphere that intrigued visitors.",
+   "r": "group"
+  },
+  {
+   "t": "17. perfect\na /ˈpɜːfɪkt/\nhoàn hảo; hoàn thiện\nVí dụ:\nThis is the perfect place to study because it is quiet.",
+   "r": "group"
+  },
+  {
+   "t": "18. reference\nn /ˈrefrəns/\ntham khảo",
+   "r": "button"
+  },
+  {
+   "t": "19. ruinous\n(adj) /ˈruːɪnəs/\nđổ nát; hư hỏng nặng",
+   "r": "button"
+  },
+  {
+   "t": "20. safari\nn /səˈfɑːri/\nchuyến đi ngắm động vật hoang dã",
+   "r": "button"
+  },
+  {
+   "t": "21. sightseeing\nn /ˈsaɪtsiːɪŋ/\nhoạt động tham quan; ngắm cảnh\nVí dụ:\nDid you have a chance to do any sightseeing?",
+   "r": "group"
+  },
+  {
+   "t": "22. smooth\nadj /smuːð/\nsuôn sẻ; không gặp trở ngại",
+   "r": "button"
+  },
+  {
+   "t": "23. tan\nadj /tæn/\nrám nắng\nVí dụ:\nShe got a nice tan after spending a week in Nha Trang.",
+   "r": "group"
+  },
+  {
+   "t": "24. terraced field\nn /ˈter.əst fiːld/\nruộng bậc thang\nVí dụ:\nThe terraced fields in Sapa are stunningly beautiful, especially during harvest season when the rice turns golden.",
+   "r": "group"
+  },
+  {
+   "t": "25. trouble\nn /ˈtrʌbl/\nrắc rối; vấn đề",
+   "r": "button"
+  },
+  {
+   "t": "26. tunnel\nnoun /ˈtʌn.əl/\nđường hầm\nVí dụ:\nThey drove through the tunnel.",
+   "r": "group"
+  },
+  {
+   "t": "27. street vendor\nnp /ˈstriːt vendər/\nngười bán hàng rong\nVí dụ:\nI bought a traditional souvenir from a friendly street vendor.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/0e084764-7ac0-4de3-b466-07183f79ac9e.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/4c90291b-402e-49aa-a00f-848804bb31cf.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/3bda3ede-bd43-4941-80dc-d384887093ad.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/677510ae-600a-48a1-b810-25f9e184387b.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/79ab7bc4-5923-4e91-9f9c-52999e935f8c.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/d8294bff-f5dc-4c72-82c0-3e99ad8ee71d.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/d44d88fa-713e-4272-a8d3-808a51bba5fc.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/b76b2450-0908-4321-803d-a3f51ba1824b.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/653f9e87-265c-4207-b6e7-529a3e0cf02b.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/bc717ede-0505-4d22-b0e1-e3b64cef9afe.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2024/8/beebfbe0-d9e4-40e0-ad6e-a6fd057a6fca.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/0fd28e84-0e18-4db2-8d6c-56208b500e7c.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2023/fc7b2c21-715d-4da1-8f0e-29fa8f4a1787.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/11/3e6613f9-b6e8-43f3-a16f-407eea5eb965.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/12/3b1b6aac-1abd-42e2-ab6c-375068624e56.jpg",
+   "visibleQ": null,
+   "afterNode": 35
+  }
+ ]
+}

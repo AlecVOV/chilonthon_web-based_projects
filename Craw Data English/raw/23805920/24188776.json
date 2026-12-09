@@ -1,0 +1,141 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24188776,
+ "lesson_name": "[TOPIC 10-PE] Flash Card - Cấu trúc",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114447,
+ "group_name": "TOPIC 10: PLANET EARTH",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24188776",
+ "captured_at": "2026-12-08T13:06:29.053Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (10)"
+  },
+  {
+   "t": "1. avoid + V-ing\ntránh làm gì\nVí dụ:\nWe should avoid wasting water during the dry season.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. be responsible for sth/V-ing = take responsibility for sth/V-ing\ncó trách nhiệm về việc gì\nVí dụ:\nHumans are responsible for protecting the environment.",
+   "r": "group"
+  },
+  {
+   "t": "3. concern about sth\nquan ngại về gì\nVí dụ:\nScientists express deep concern about rising sea levels.",
+   "r": "group"
+  },
+  {
+   "t": "4. contribute to sth/V-ing = make a contribution to sth/V-ing\nđóng góp vào việc gì\nVí dụ:\nPlanting more trees contributes to reducing air pollution.",
+   "r": "group"
+  },
+  {
+   "t": "5. look forward to sth/V-ing\nmong đợi cái gì/làm gì\nVí dụ:\nStudents look forward to visiting the national park next weekend.",
+   "r": "group"
+  },
+  {
+   "t": "6. prevent sb from V-ing\nngăn chặn ai làm gì\nVí dụ:\nStrict laws prevent people from hunting wild animals in the reserve.",
+   "r": "group"
+  },
+  {
+   "t": "7. provide sb with sth\nphr /prəˈvaɪd/\ncung cấp cho ai cái gì\nVí dụ:\nForests provide us with clean air and timber.",
+   "r": "group"
+  },
+  {
+   "t": "8. raise sb’s awareness of/about sth\nnâng cao nhận thức của ai về gì\nVí dụ:\nThe campaign aims to raise people's awareness of plastic pollution.",
+   "r": "group"
+  },
+  {
+   "t": "9. rely on sth\ndựa vào cái gì; phụ thuộc vào cái gì\nVí dụ:\nMany desert plants rely on rare rainfalls to grow.",
+   "r": "group"
+  },
+  {
+   "t": "10. similar to sth\ngiống với cái gì\nVí dụ:\nThe climate of this region is similar to a tropical savanna climate.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/85069210-f63d-4116-b390-b472bfd936b2.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/9b6d104f-26dd-4cc6-9ff4-071a99a73a82.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/aca3930b-0081-4f09-98fc-3a5680696aa1.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/1c3332e4-f5bf-4f2e-9c02-d2c284b27a1c.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/81005089-9a13-4eea-8646-d1a37161adf5.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/f304e4f3-b602-45d1-966a-4a7e8353964c.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/fe6d869a-e674-4dad-97f0-03d5c985556a.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/1e16075f-d429-486b-903d-85bc251569d8.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/6c12360c-0f3c-41ed-a710-3d0aba820262.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/11/543650cd-dfad-4b48-9dfe-96ea998c143c.jpg",
+   "visibleQ": null,
+   "afterNode": 18
+  }
+ ]
+}

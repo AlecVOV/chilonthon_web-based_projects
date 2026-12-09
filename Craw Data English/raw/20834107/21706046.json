@@ -1,0 +1,262 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706046,
+ "lesson_name": "Exercise 18: The kids museum",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706026,
+ "panel_name": "Exercise 16-20",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706046",
+ "captured_at": "2026-12-08T09:11:01.889Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "THE KIDS MUSEUM"
+  },
+  {
+   "t": "Explore, create and learn! Great exhibition for children Be part of a fantastic experience and learn about nature and (1) _____ to survive when you are in (2) _____ . You (3) _____ bring your ID card in (4) _____ to get in the museum. 350 Sky Valley Street Open from Tuesday to Sunday 10 a.m to 6 p.m"
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Explore, create and learn! Great exhibition for children Be part of a fantastic experience and learn about nature and how to survive when you are in danger. You have to bring your ID card in order to get in the museum. 350 Sky Valley Street Open from Tuesday to Sunday 10 a.m to 6 p.m => Tạm dịch: Khám phá, sáng tạo và học hỏi! Triển lãm tuyệt vời dành cho trẻ em Hãy tham gia trải nghiệm tuyệt vời này và tìm hiểu về thiên nhiên cũng như cách sinh tồn khi gặp nguy hiểm. Bạn cần mang theo thẻ căn cước để vào bảo tàng. 350 Sky Valley Street Mở cửa từ Thứ Ba đến Chủ Nhật, từ 10 giờ sáng đến 6 giờ tối."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nwhy\nB.\nwho\nC.\nhow\nD.\nwhich",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- how to + Vo: cách để làm gì"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Be part of a fantastic experience and learn about nature and how to survive"
+  },
+  {
+   "t": "(Hãy tham gia một trải nghiệm tuyệt vời và học về thiên nhiên cũng như cách để sinh tồn)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ndangerous\nB.\ndanger\nC.\ndangerously\nD.\nendanger",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. dangerous /ˈdeɪndʒərəs/ (adj): nguy hiểm"
+  },
+  {
+   "t": "B. danger /ˈdeɪndʒər/ (n): nguy hiểm"
+  },
+  {
+   "t": "C. dangerously /ˈdeɪndʒərəsli/ (adv): một cách nguy hiểm"
+  },
+  {
+   "t": "D. endanger /ɪnˈdeɪndʒər/ (v): gây nguy hiểm"
+  },
+  {
+   "t": "=> Vị trí cần điền là một danh từ:"
+  },
+  {
+   "t": "- In danger: gặp nguy hiểm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Be part of a fantastic experience and learn about nature and how to survive when you are in danger."
+  },
+  {
+   "t": "(Hãy tham gia một trải nghiệm tuyệt vời và học về thiên nhiên cũng như cách sinh tồn khi bạn gặp nguy hiểm.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nshould\nB.\nhave to\nC.\ncan\nD.\nought to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. should /ʃʊd/: nên"
+  },
+  {
+   "t": "B. have to /hæv tuː/: phải"
+  },
+  {
+   "t": "C. can /kæn/: có thể"
+  },
+  {
+   "t": "D. ought to /ɔːt tuː/: nên  (giống \"should\", nhưng mang tính trang trọng hơn)"
+  },
+  {
+   "t": "=> Chọn B vì mang nghĩa yêu cầu, bắt buộc"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "You have to bring your ID card"
+  },
+  {
+   "t": "(Bạn phải mang theo căn cước công dân của mình)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nstead\nB.\nfront\nC.\npair\nD.\norder",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- in order to + Vo: để làm gì"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "You have to bring your ID card in order to get in the museum."
+  },
+  {
+   "t": "(Bạn phải mang theo căn cước công dân để vào bảo tàng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 18: The kids museum"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

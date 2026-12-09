@@ -1,0 +1,279 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710770,
+ "lesson_name": "Passage 69",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709598,
+ "panel_name": "Passage 66-70",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710770",
+ "captured_at": "2026-12-08T10:43:24.272Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Due to natural disasters or man-made damages during the war, a great deal of historical sites and artifacts have been damaged. It is difficult to repair these sites, as it may take a lot of time, cost, and there is a lack of the information on how the original work actually looked. Rebuilding cultural heritage sites and artifacts is similar to solving a big jigsaw puzzle without knowing what it should look like - everything starts from the beginning and guesses. One project has been run by a group of scientists to help with the time-consuming restoration of the heritage sites. The technologies in the project are robotics, 3-D scanning, modern machines and artificial intelligence. These artifact pieces are scanned by high-tech computers to predict their original architecture. Throughout the process, the computer system is guided by humans to ensure that the pieces are accurately rebuilt. The computer software collects all pieces and connects them together to draw a picture of what the original heritage site looked like. The second component brings robots into the workplace. The robot should be able to scan those pieces of a heritage site on its own, and connects them together as a complete one. The robot looks like an average person to save a large amount of time and human resources when gathering the information about the heritage sites."
+  },
+  {
+   "t": "(Adapted from https://amt-lab.org/blog)"
+  },
+  {
+   "t": "Bài dịch tham khảo: Do thiên tai hoặc tác động của con người trong chiến tranh, nhiều di tích lịch sử và hiện vật đã bị hư hại. Việc phục hồi những di tích này rất khó khăn vì có thể tốn nhiều thời gian, chi phí và thiếu thông tin về hình dáng ban đầu của chúng. Việc tái tạo lại các di sản văn hóa và hiện vật giống như giải một trò chơi ghép hình lớn mà không biết hình dạng ban đầu của nó – mọi thứ đều phải bắt đầu lại từ đầu và dựa trên phỏng đoán. Một dự án đã được thực hiện bởi một nhóm nhà khoa học để hỗ trợ quá trình phục hồi di sản kéo dài này. Các công nghệ trong dự án bao gồm robot, quét 3D, máy móc hiện đại và trí tuệ nhân tạo. Các mảnh hiện vật được quét bằng máy tính công nghệ cao để dự đoán kiến trúc ban đầu của chúng. Trong suốt quá trình này, hệ thống máy tính được con người hướng dẫn để đảm bảo các mảnh ghép được tái tạo chính xác. Phần mềm máy tính thu thập tất cả các mảnh và kết nối chúng lại với nhau để vẽ nên bức tranh về diện mạo ban đầu của di sản. Thành phần thứ hai của dự án là đưa robot vào quá trình làm việc. Robot có thể tự quét các mảnh của một di tích và ghép chúng lại thành một khối hoàn chỉnh. Robot này có hình dạng giống con người để giúp tiết kiệm đáng kể thời gian và nguồn nhân lực khi thu thập thông tin về các di tích lịch sử."
+  },
+  {
+   "t": "1. Which best serves as the title for the passage?"
+  },
+  {
+   "t": "A.\nWhy we restore cultural heritage sites\nB.\nHow technology helps restore heritage sites\nC.\nHow we promote our world heritage sites\nD.\nWhy robots replace human beings",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ Tiêu đề nào phù hợp nhất với đoạn văn?"
+  },
+  {
+   "t": "A. Tại sao chúng ta phục hồi các di sản văn hóa"
+  },
+  {
+   "t": "B. Công nghệ giúp phục hồi các di sản như thế nào"
+  },
+  {
+   "t": "C. Cách chúng ta quảng bá các di sản thế giới"
+  },
+  {
+   "t": "D. Tại sao robot thay thế con người Bài đọc tập trung vào cách công nghệ hiện đại giúp phục hồi các di sản bị hư hại, sử dụng robot, quét 3D, trí tuệ nhân tạo để tái tạo các di tích lịch sử. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The word run can be best replaced by ________."
+  },
+  {
+   "t": "A.\nmoved quickly\nB.\nchosen\nC.\nset up\nD.\ncarried",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ Từ \"run\" có thể được thay thế tốt nhất bằng từ nào?"
+  },
+  {
+   "t": "A. moved quickly /muːvd ˈkwɪk.li/ (phrs): di chuyển nhanh"
+  },
+  {
+   "t": "B. chosen /ˈtʃoʊzən̩/ (v): được chọn"
+  },
+  {
+   "t": "C. set up /set ʌp/ (phrs): thiết lập, thực hiện"
+  },
+  {
+   "t": "D. carried /ˈker.id/ (v): mang, vác, chở (carry out: thực hiện) Căn cứ thông tin: \"One project has been run by a group of scientists to help with the time-consuming restoration of the heritage sites\" (Một dự án đã được thực hiện bởi một nhóm nhà khoa học để hỗ trợ quá trình phục hồi di sản kéo dài này). => Chọn C. run /rʌn/ (v): tiến hành, thực hiện ~ set up /set ʌp/ (phrs): thiết lập, thực hiện."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. Which of the following statements about high-tech computers is true?"
+  },
+  {
+   "t": "A.\nIt is impossible to predict the heritage's original shape.\nB.\nIt works automatically without people's control.\nC.\nIt can show us how heritage sites looked like.\nD.\nThe computer system cannot work properly.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ Câu nào sau đây đúng về máy tính công nghệ cao?"
+  },
+  {
+   "t": "A. Không thể dự đoán hình dạng ban đầu của di sản. => Sai. Căn cứ thông tin: \"These artifact pieces are scanned by high-tech computers to predict their original architecture\" (Các mảnh hiện vật này được quét bởi máy tính công nghệ cao để dự đoán kiến trúc ban đầu của chúng)."
+  },
+  {
+   "t": "B. Nó hoạt động tự động mà không cần sự kiểm soát của con người. => Sai. Căn cứ thông tin: \"Throughout the process, the computer system is guided by humans to ensure that the pieces are accurately rebuilt\" (Trong suốt quá trình, hệ thống máy tính được con người hướng dẫn để đảm bảo rằng các mảnh được tái tạo chính xác)."
+  },
+  {
+   "t": "C. Nó có thể cho chúng ta thấy các di sản trông như thế nào. => Đúng. Căn cứ thông tin: \"These artifact pieces are scanned by high-tech computers to predict their original architecture. [...] The computer software collects all pieces and connects them together to draw a picture of what the original heritage site looked like\" (Các mảnh hiện vật được quét bằng máy tính công nghệ cao để dự đoán kiến trúc ban đầu của chúng. [...] Phần mềm máy tính thu thập tất cả các mảnh và kết nối chúng lại với nhau để vẽ nên bức tranh về diện mạo ban đầu của di sản)."
+  },
+  {
+   "t": "D. Hệ thống máy tính không thể hoạt động bình thường. => Sai. Không có thông tin nào trong đoạn văn nói rằng hệ thống máy tính bị lỗi hoặc không hoạt động tốt. Ngược lại, nó đang được sử dụng để giúp tái tạo di sản một cách hiệu quả. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The word one can be best replaced by ________."
+  },
+  {
+   "t": "A.\nheritage site\nB.\nrobot\nC.\nworkplace\nD.\nperson",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về đại từ/"
+  },
+  {
+   "t": "Từ \"one\" có thể được thay thế tốt nhất bằng từ nào?"
+  },
+  {
+   "t": "A. heritage site – địa điểm di sản"
+  },
+  {
+   "t": "B. robot – người máy"
+  },
+  {
+   "t": "C. workplace – nơi làm việc"
+  },
+  {
+   "t": "D. person – người"
+  },
+  {
+   "t": "Căn cứ thông tin: \"The robot should be able to scan those pieces of a heritage site on its own, and connects them together as a complete one\" (Robot có thể tự quét các mảnh của một di tích và ghép chúng lại thành một khối hoàn chỉnh). => Trong câu này, robot quét các mảnh của một địa điểm di sản và kết nối chúng lại thành một cái gì đó hoàn chỉnh. Từ thích hợp nhất để thay thế \"one\" là \"heritage site\" (địa điểm di sản), vì câu nói về việc ghép các mảnh lại thành một địa điểm di sản hoàn chỉnh. => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Which of the following is NOT mentioned as the use of robots?"
+  },
+  {
+   "t": "A.\nRobots do not waste our natural resources.\nB.\nRobots can help us collect the information about heritage sites.\nC.\nIf we use robots, the time spent on gathering information about heritage sites can be reduced.\nD.\nRobots can connect all pieces of a world heritage site to make a complete one.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ Điều nào sau đây KHÔNG được đề cập là công dụng của robot?"
+  },
+  {
+   "t": "A. Robot không lãng phí tài nguyên thiên nhiên của chúng ta. => Đúng. Bài viết chỉ nói về công dụng của robot trong việc khôi phục di sản, không đề cập đến việc tiết kiệm tài nguyên thiên nhiên."
+  },
+  {
+   "t": "B. Robot có thể giúp chúng ta thu thập thông tin về các địa điểm di sản. => Sai. Căn cứ thông tin: \"The robot should be able to scan those pieces of a heritage site on its own, and connects them together as a complete one\" (Robot có thể tự quét các mảnh của một di tích và ghép chúng lại thành một khối hoàn chỉnh)."
+  },
+  {
+   "t": "C. Nếu sử dụng robot, thời gian thu thập thông tin về các địa điểm di sản có thể được rút ngắn. => Sai. Căn cứ thông tin: \"The robot looks like an average person to save a large amount of time and human resources when gathering the information about the heritage sites\" (Robot này có hình dạng giống con người để giúp tiết kiệm đáng kể thời gian và nguồn nhân lực khi thu thập thông tin về các di tích lịch sử)."
+  },
+  {
+   "t": "D. Robot có thể kết nối tất cả các mảnh của một địa điểm di sản thế giới để tạo thành một cái hoàn chỉnh. => Sai. Căn cứ thông tin: \"The robot should be able to scan those pieces of a heritage site on its own, and connects them together as a complete one\" (Robot có thể tự quét các mảnh của một di tích và ghép chúng lại thành một khối hoàn chỉnh). => Chọn A."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 69"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,357 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116435,
+ "lesson_name": "[CD7-CTT] Exercise 5 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114414,
+ "group_name": "CHUYÊN ĐỀ 7: CÂU TƯỜNG THUẬT (REPORTED SPEECH)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116435",
+ "captured_at": "2026-12-08T11:34:50.941Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Rewrite these sentences into reported speech with suitable reported verbs."
+  },
+  {
+   "t": "1. “If I were you, I would turn down that job.” She said to me (ADVISED) → _______________________________________________________."
+  },
+  {
+   "t": "She advised me to turn down that job"
+  },
+  {
+   "t": "Đáp án She advised me to turn down that job"
+  },
+  {
+   "t": "ID [573124]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → She advised me to turn down that job. Giải thích: - Cấu trúc: advise sb + to V-inf: khuyên ai làm gì Tạm dịch: Cô ấy đã khuyên tôi từ chối công việc đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. “I’ll water the flowers before you come” George told me (PROMISED) → _______________________________________________________."
+  },
+  {
+   "t": "George promised to water the flowers before I came"
+  },
+  {
+   "t": "Đáp án George promised to water the flowers before I came"
+  },
+  {
+   "t": "ID [573125]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → George promised to water the flowers before I came. Giải thích: - Cấu trúc: promise + to V: hứa làm gì - Đổi đại từ chủ ngữ (you → I) Tạm dịch: George đã hứa sẽ tưới hoa trước khi tôi đến."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. “Would you like to have dinner with me on Tuesday?” He said to me. (INVITED) → _______________________________________________________."
+  },
+  {
+   "t": "He invited me to have dinner with him on Tuesday."
+  },
+  {
+   "t": "Đáp án He invited me to have dinner with him on Tuesday."
+  },
+  {
+   "t": "ID [573126]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → He invited me to have dinner with him on Tuesday. Giải thích:  - Cấu trúc: invite sb + to V: mời ai làm gì - Đổi đại từ tân ngữ (me → him) Tạm dịch: Anh ấy đã mời tôi đi ăn tối với anh ấy vào thứ Ba."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. “Why don’t you go by train? It’s much less tiring than driving, “I said. (SUGGESTED) → _______________________________________________________."
+  },
+  {
+   "t": "I suggested going by train because it was much less tiring than driving"
+  },
+  {
+   "t": "Đáp án I suggested going by train because it was much less tiring than driving"
+  },
+  {
+   "t": "ID [573127]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → I suggested going by train because it was much less tiring than driving. Giải thích: - Cấu trúc: suggest + V-ing: gợi ý/ đề nghị làm gì  Tạm dịch: Tôi đề nghị đi bằng tàu vì nó ít mệt mỏi hơn lái xe."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. “Don’t step on the grass.” the guard said. (WARNED) → _______________________________________________________."
+  },
+  {
+   "t": "The guard warned me not to step on the grass"
+  },
+  {
+   "t": "Đáp án The guard warned me not to step on the grass"
+  },
+  {
+   "t": "ID [573128]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → The guard warned me not to step on the grass. Giải thích: - Cấu trúc: warn + sb + not to V-inf: cảnh báo không nên làm gì Tạm dịch: Người bảo vệ cảnh báo tôi không được dẫm lên cỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. “You’d better drink enough 2 liters of water a day.” The doctor told him (ADVISED) → _______________________________________________________."
+  },
+  {
+   "t": "The doctor advised him to drink enough 2 liters of water a day."
+  },
+  {
+   "t": "Đáp án The doctor advised him to drink enough 2 liters of water a day."
+  },
+  {
+   "t": "ID [573129]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → The doctor advised him to drink enough 2 liters of water a day."
+  },
+  {
+   "t": "Giải thích: - Cấu trúc: advise sb + to V-inf: khuyên ai làm gì Tạm dịch: Bác sĩ khuyên anh ấy uống đủ 2 lít nước mỗi ngày."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. “You broke the vase!” Kevin said to Lily (ACCUSED) → _______________________________________________________."
+  },
+  {
+   "t": "Kevin accused Lily of breaking the vase."
+  },
+  {
+   "t": "Đáp án Kevin accused Lily of breaking the vase."
+  },
+  {
+   "t": "ID [573130]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → Kevin accused Lily of breaking the vase. Giải thích:  - Cấu trúc: accuse sb of + V-ing: buộc tội ai vì làm gì Tạm dịch: Kevin buộc tội Lily đã làm vỡ chiếc bình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. “Try your best!” my teacher said to me (ENCOURAGED) → _______________________________________________________."
+  },
+  {
+   "t": "My teacher encouraged me to try my best"
+  },
+  {
+   "t": "Đáp án My teacher encouraged me to try my best"
+  },
+  {
+   "t": "ID [573131]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → My teacher encouraged me to try my best. Giải thích:  - Cấu trúc: encourage sb + to V: khuyến khích ai làm gì Tạm dịch: Giáo viên của tôi động viên tôi cố gắng hết sức."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. “I’m sorry. I forgot my assignments at home.” He said  (ADMIT) → _______________________________________________________."
+  },
+  {
+   "t": "He admitted forgetting his assignments at home"
+  },
+  {
+   "t": "Đáp án He admitted forgetting his assignments at home"
+  },
+  {
+   "t": "ID [573132]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → He admitted forgetting his assignments at home. Giải thích:  - Cấu trúc: admit + V-ing: thừa nhận làm gì - Đổi tính từ sở hữu (my → his) Tạm dịch: Anh ấy thừa nhận đã quên bài tập ở nhà."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. “No, we didn’t make noise last night” said the children (DENIED) → _______________________________________________________."
+  },
+  {
+   "t": "The children denied making noise the previous night"
+  },
+  {
+   "t": "Đáp án The children denied making noise the previous night"
+  },
+  {
+   "t": "ID [573133]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → The children denied making noise the previous night. Giải thích: - Cấu trúc: deny + V-ing: phủ nhận làm gì - Đổi trạng từ chỉ thời gian (last night → the previous night) Tạm dịch: Bọn trẻ đã phủ nhận việc gây ồn vào đêm trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD7-CTT] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 She advise...",
+   "r": "button"
+  },
+  {
+   "t": "2 George pro...",
+   "r": "button"
+  },
+  {
+   "t": "3 He invited...",
+   "r": "button"
+  },
+  {
+   "t": "4 I suggeste...",
+   "r": "button"
+  },
+  {
+   "t": "5 The guard ...",
+   "r": "button"
+  },
+  {
+   "t": "6 The doctor...",
+   "r": "button"
+  },
+  {
+   "t": "7 Kevin accu...",
+   "r": "button"
+  },
+  {
+   "t": "8 My teacher...",
+   "r": "button"
+  },
+  {
+   "t": "9 He admitte...",
+   "r": "button"
+  },
+  {
+   "t": "10 The childr...",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,255 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21710577,
+ "lesson_name": "Passage 59",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21709571,
+ "group_name": "CHƯƠNG VI: ĐỌC HIỂU ĐOẠN VĂN",
+ "panel_id": 21709596,
+ "panel_name": "Passage 56-60",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21710577",
+ "captured_at": "2026-12-08T10:39:56.128Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Rivers are beautiful and important parts of the landscape. Over five billion people need them to survive, as well as thousands of animals. But water supplies in countries all over the world are decreasing and river pollution is increasing. Today, even the world's great rivers like the Nile, Yangtze and Ganges are in danger, with 30 out of 47 of the largest rivers showing water pollution. Some of the most polluted rivers are in Europe and the United States. There isn't much clean water left and the cleanest rivers are a long way from humans, in the Arctic or Siberia. The situation in the Middle East is a good example of how we are using water too much. In the 1970s. Saudi Arabia wanted to produce food for its people. To do this, they needed water. But how much water does the country have? In a year, it only has 100 mm of rain. To get water, engineers drilled down into the rock. How many years did they have before the water ran out? It took just 20 years to use all the underground water."
+  },
+  {
+   "t": "Bài dịch tham khảo:"
+  },
+  {
+   "t": "Sông ngòi là những phần quan trọng và tuyệt đẹp của cảnh quan. Hơn năm tỷ người cần đến chúng để tồn tại, cùng với hàng nghìn loài động vật. Tuy nhiên, nguồn nước ở các quốc gia trên thế giới đang ngày càng giảm, trong khi ô nhiễm sông ngòi ngày càng gia tăng."
+  },
+  {
+   "t": "Hiện nay, ngay cả những con sông vĩ đại nhất thế giới như sông Nile, sông Dương Tử và sông Hằng cũng đang gặp nguy hiểm, với 30 trong số 47 con sông lớn nhất bị ô nhiễm. Một số con sông bị ô nhiễm nặng nhất nằm ở châu Âu và Hoa Kỳ. Nguồn nước sạch còn lại rất ít, và những con sông sạch nhất thường ở những nơi xa con người, như vùng Bắc Cực hoặc Siberia."
+  },
+  {
+   "t": "Tình hình ở Trung Đông là một ví dụ điển hình về việc con người đang sử dụng nước quá mức. Vào những năm 1970, Ả Rập Xê Út muốn sản xuất lương thực cho người dân của họ. Để làm được điều này, họ cần nước. Nhưng đất nước này có bao nhiêu nước? Mỗi năm, họ chỉ nhận được 100 mm lượng mưa. Để có nước, các kỹ sư đã khoan sâu vào lớp đá. Họ có bao nhiêu năm trước khi nguồn nước cạn kiệt? Chỉ mất 20 năm để sử dụng hết nguồn nước ngầm."
+  },
+  {
+   "t": "1. What is the primary purpose of rivers as described in the passage?"
+  },
+  {
+   "t": "A.\nTo provide a means of transportation\nB.\nTo serve as tourist attractions\nC.\nTo supply water for humans and animals\nD.\nTo generate electricity",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về nội dung chính/ 1. Mục đích chính của các con sông được mô tả trong đoạn văn là gì?"
+  },
+  {
+   "t": "A. Cung cấp phương tiện giao thông"
+  },
+  {
+   "t": "B. Làm điểm thu hút khách du lịch"
+  },
+  {
+   "t": "C. Cung cấp nước cho con người và động vật"
+  },
+  {
+   "t": "D. Tạo ra điện Đoạn văn nhấn mạnh tầm quan trọng của sông ngòi trong việc cung cấp nước cho hơn 5 tỷ người và hàng nghìn loài động vật \"Over five billion people need them to survive, as well as thousands of animals\". => Mục đích chính của các con sông là cung cấp nước cho sự sống. => Chọn C."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. What action did Saudi Arabia take to solve its water shortage problem?"
+  },
+  {
+   "t": "A.\nThey built large reservoirs.\nB.\nThey drilled into the rock for underground water.\nC.\nThey imported water from other countries.\nD.\nThey implemented strict water usage laws.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về thông tin chi tiết/ 2. Ả Rập Xê Út đã thực hiện hành động nào để giải quyết vấn đề thiếu nước?"
+  },
+  {
+   "t": "A. Họ xây dựng các hồ chứa lớn."
+  },
+  {
+   "t": "B. Họ khoan vào đá để lấy nước ngầm."
+  },
+  {
+   "t": "C. Họ nhập khẩu nước từ các quốc gia khác."
+  },
+  {
+   "t": "D. Họ thực hiện các luật nghiêm ngặt về sử dụng nước. Căn cứ thông tin: \"To get water, engineers drilled down into the rock\" (Để có nước, các kỹ sư đã khoan sâu vào lớp đá). => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. In the passage, the word “survive” is closest in meaning to ______."
+  },
+  {
+   "t": "A.\nexist\nB.\nadapt\nC.\nimprove\nD.\nescape",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về từ vựng đồng nghĩa/ 3. Từ \"survive\" trong đoạn văn gần nghĩa nhất với từ nào sau đây? A. exist /ɪɡˈzɪst/ (v): tồn tại B. adapt /əˈdæpt/ (v): thích ứng C. improve /ɪmˈpruːv/ (v): cải thiện, tiến bộ D. escape /ɪˈskeɪp/ (v): trốn thoát Căn cứ thông tin: \"Rivers are beautiful and important parts of the landscape. Over five billion people need them to survive, as well as thousands of animals\" (Sông ngòi là những phần quan trọng và tuyệt đẹp của cảnh quan. Hơn năm tỷ người cần đến chúng để tồn tại, cùng với hàng nghìn loài động vật). => Chọn A. survive /sɚˈvaɪv/ (v): sống sót, tồn tại ~ exist /ɪɡˈzɪst/ (v): tồn tại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The word \"it\" in bold in paragraph 3 refers to _____."
+  },
+  {
+   "t": "A.\nyear\nB.\nwater\nC.\nrain\nD.\nSaudi Arabia",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi về đại từ/ 4. Đại từ \"it\" được in đậm ở đoạn 3 ám chỉ điều gì? A. năm B. nước C. mưa D. Ả Rập Xê Út Căn cứ thông tin: \"In the 1970s. Saudi Arabia wanted to produce food for its people. To do this, they needed water. But how much water does the country have? In a year, it only has 100 mm of rain\" (Vào những năm 1970, Ả Rập Xê Út muốn sản xuất lương thực cho người dân của họ. Để làm được điều này, họ cần nước. Nhưng đất nước này có bao nhiêu nước? Mỗi năm, họ chỉ nhận được 100 mm lượng mưa). => Vì câu trước đó đang nói về lượng nước của Ả Rập Xê Út, đại từ \"it\" ám chỉ quốc gia này. => Chọn D."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. What can be inferred from the passage about the state of rivers worldwide?"
+  },
+  {
+   "t": "A.\nRivers will continue to provide ample clean water in the future.\nB.\nOveruse and pollution of rivers could lead to water shortages.\nC.\nAll countries are equally affected by river pollution.\nD.\nTechnological advances will resolve the issue of river pollution quickly.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "/Câu hỏi suy luận/ 5. Có thể suy ra điều gì từ đoạn văn về tình trạng của các con sông trên thế giới?"
+  },
+  {
+   "t": "A. Các con sông sẽ tiếp tục cung cấp đủ nước sạch trong tương lai. => Sai. Đoạn văn nhấn mạnh rằng nước sạch đang dần cạn kiệt \"water supplies in countries all over the world are decreasing and river pollution is increasing\"."
+  },
+  {
+   "t": "B. Việc sử dụng quá mức và ô nhiễm sông ngòi có thể dẫn đến tình trạng thiếu nước. => Đúng. Căn cứ thông tin: - \"But water supplies in countries all over the world are decreasing and river pollution is increasing\" (Tuy nhiên, nguồn nước ở các quốc gia trên thế giới đang ngày càng giảm, trong khi ô nhiễm sông ngòi ngày càng gia tăng). - \"Today, even the world's great rivers like the Nile, Yangtze and Ganges are in danger, with 30 out of 47 of the largest rivers showing water pollution\" (Hiện nay, ngay cả những con sông vĩ đại nhất thế giới như sông Nile, sông Dương Tử và sông Hằng cũng đang gặp nguy hiểm, với 30 trong số 47 con sông lớn nhất bị ô nhiễm)."
+  },
+  {
+   "t": "C. Tất cả các quốc gia đều bị ảnh hưởng như nhau bởi ô nhiễm sông ngòi. => Sai. Đoạn văn chỉ ra rằng một số khu vực như châu Âu và Mỹ \"Some of the most polluted rivers are in Europe and the United States\", có những con sông ô nhiễm nhất, trong khi những con sông sạch nhất lại ở Bắc Cực hoặc Siberia \"the cleanest rivers are a long way from humans, in the Arctic or Siberia\", chứng tỏ mức độ ô nhiễm không đồng đều."
+  },
+  {
+   "t": "D. Tiến bộ công nghệ sẽ nhanh chóng giải quyết vấn đề ô nhiễm sông ngòi. => Sai. Không có thông tin nào trong bài đề cập đến việc công nghệ có thể nhanh chóng giải quyết vấn đề ô nhiễm sông ngòi. => Chọn B."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 59"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

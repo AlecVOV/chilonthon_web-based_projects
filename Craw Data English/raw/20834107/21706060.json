@@ -1,0 +1,265 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706060,
+ "lesson_name": "Exercise 21: Security information",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706058,
+ "panel_name": "Exercise 21-25",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706060",
+ "captured_at": "2026-12-08T08:35:32.018Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "SECURITY INFORMATION"
+  },
+  {
+   "t": "Before you go through security, please: • Remove (1) _____ coats and jackets, shoes and belts and place in a tray • Place metallic items (mobiles, coins, keys, etc.) from your pockets in a tray (2) _____ prohibited items will be taken by security. At security: • Walk through the metal detector. You (3) _____ also be scanned by a handheld detector. • Collect your items from (4) _____ security officers."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: SECURITY INFORMATION Before you go through security, please: • Remove all coats and jackets, shoes and belts and place in a tray • Place metallic items (mobiles, coins, keys, etc.) from your pockets in a tray Any prohibited items will be taken by security. At security: • Walk through the metal detector. You may also be scanned by a handheld detector. • Collect your items from security officers. => Tạm dịch: THÔNG TIN AN NINH Trước khi qua cổng an ninh, vui lòng: • Tháo tất cả áo khoác, giày và thắt lưng và đặt vào khay. • Đặt các vật dụng kim loại (điện thoại, tiền xu, chìa khóa, v.v.) từ túi của bạn vào khay. Mọi vật dụng bị cấm sẽ bị an ninh thu giữ. Tại cổng an ninh: • Đi qua máy dò kim loại. Bạn cũng có thể được quét bằng thiết bị dò cầm tay. • Lấy lại đồ của bạn từ nhân viên an ninh."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nevery\nB.\nall\nC.\neach\nD.\nother",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. every /ˈɛvri/ (adj): mỗi, từng (đi với danh từ số ít)"
+  },
+  {
+   "t": "B. all /ɔːl/ (adj): tất cả (đi với danh từ số nhiều)"
+  },
+  {
+   "t": "C. each /iːtʃ/ (adj): mỗi, từng (đi với danh từ số ít)"
+  },
+  {
+   "t": "D. other /ˈʌðə(r)/ (adj): khác (đi với danh từ số nhiều hoặc danh từ không đếm được)"
+  },
+  {
+   "t": "=> Chọn B vì \"coats and jackets, shoes and belts là danh từ số nhiều\" và phù hợp nghĩa \"tất cả\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Remove all coats and jackets, shoes and belts and place in a tray."
+  },
+  {
+   "t": "(Hãy tháo tất cả áo khoác, giày và thắt lưng và đặt vào khay.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nSome\nB.\nAny\nC.\nNo\nD.\nFew",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Some /sʌm/: một vài"
+  },
+  {
+   "t": "B. Any /ˈeni/: bất kỳ"
+  },
+  {
+   "t": "C. No /nəʊ/: không có"
+  },
+  {
+   "t": "D. Few /fjuː/: ít (đi với danh từ đếm được số nhiều)"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Any prohibited items will be taken by security."
+  },
+  {
+   "t": "(Bất kỳ vật dụng bị cấm nào sẽ bị nhân viên an ninh thu giữ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nare\nB.\nhave\nC.\nmay\nD.\nhad",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Cấu trúc câu bị động:"
+  },
+  {
+   "t": "- May + be + P2: có thể bị làm gì"
+  },
+  {
+   "t": "=> Chọn C vì phù hợp cấu trúc"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Walk through the metal detector. You may also be scanned by a handheld detector."
+  },
+  {
+   "t": "(Đi qua máy dò kim loại. Bạn cũng có thể được quét bằng máy dò cầm tay.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- A: đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "- An: đi với danh từ số ít bắt đầu bằng nguyên âm"
+  },
+  {
+   "t": "- The: đi với các danh từ đã xác định, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "=> Chọn D vì danh từ phía sau chưa xác định"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Collect your items from security officers."
+  },
+  {
+   "t": "(Lấy lại đồ của bạn từ những nhân viên an ninh đó.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 21: Security information"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

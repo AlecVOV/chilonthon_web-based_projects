@@ -1,0 +1,1001 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116440,
+ "lesson_name": "[CD7-CTT] Exercise 6 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114414,
+ "group_name": "CHUYÊN ĐỀ 7: CÂU TƯỜNG THUẬT (REPORTED SPEECH)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116440",
+ "captured_at": "2026-12-08T11:35:18.108Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 30,
+ "keyCount": 30,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. He asked me _______ swim."
+  },
+  {
+   "t": "A.\nthat I can\nB.\nif I can\nC.\nthat I could\nD.\nif I could",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573134]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc câu tường thuật của câu hỏi Yes/No: S + V- tường thuật + (O) + (that) + if/whether + S + V - Động từ khuyết thiếu \"can\" ở thì hiện tại → \"could\" trong câu tường thuật. Tạm dịch: Anh ấy hỏi liệu tôi có biết bơi không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. Sarah said that she __________ to the concert the previous night."
+  },
+  {
+   "t": "A.\nwill go\nB.\ngoes\nC.\nwent\nD.\nhad gone",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573135]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Trạng từ chỉ thời gian ở câu tường thuật (the previous night) → trạng từ chỉ thời gian ở câu trực tiếp (last night) _ thì quá khứ đơn  - Câu trực tiếp ở thì quá khứ đơn → câu tường thuật chia ở thì quá khứ hoàn thành (had gone) Tạm dịch: Sarah nói rằng cô ấy đã đi đến buổi hòa nhạc tối hôm trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. They said that they __________ the project by Friday."
+  },
+  {
+   "t": "A.\nwould finish\nB.\nfinished\nC.\nwould have finished\nD.\nfinish",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573136]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - \"by Friday\" => dấu hiệu nhận biết thì tương lai hoàn thành (hành động hoàn thành trước một thời điểm cụ thể trong tương lai) - Câu trực tiếp ở thì tương lai hoàn thành → câu tường thuật lùi thì (would have finished) Tạm dịch: Họ nói rằng họ sẽ hoàn thành dự án trước thứ Sáu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The guest told the host that _______."
+  },
+  {
+   "t": "A.\nI must go now\nB.\nhe must go then\nC.\nhe had to go now\nD.\nhe had to go then",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573137]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Động từ khuyết thiếu \"must\" (câu trực tiếp) → \"had to\" (câu tường thuật) - Trạng từ chỉ thời gian \"now\" (câu trực tiếp) → \"then\" (câu tường thuật) Tạm dịch: Vị khách nói với chủ nhà rằng anh ấy phải đi ngay lúc đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. The students asked if Ms. Yuuki was going to teach them literature_________."
+  },
+  {
+   "t": "A.\nthe next day\nB.\nthe previous day\nC.\nthe before day\nD.\nthe day following",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573138]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Câu tường thuật (was going to) → câu trực tiếp ở thì tương lai gần  => đổi trạng từ chỉ thời gian (tomorrow → the next day/ the following day) Tạm dịch: Các học sinh hỏi liệu cô Yuuki có dạy văn cho họ vào ngày hôm sau không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. Michael said that if he ________ you, he _________ daisy in the garden."
+  },
+  {
+   "t": "A.\nis/will grow\nB.\nwere/would grow\nC.\nhad been/would have grown\nD.\nwas/will grow",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573139]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Câu điều kiện loại 2 khi chuyển từ câu trực tiếp sang câu gián tiếp không lùi thì - Cấu trúc câu điều kiện loại 2: If + S + V (quá khứ đơn), S + would/could/might + V(inf) - Câu khẳng định thì quá khứ đơn với động từ \"tobe\": S + was/were  Tạm dịch: Michael nói rằng nếu anh ấy là bạn, anh ấy sẽ trồng hoa cúc trong vườn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. He asked _______ him some money."
+  },
+  {
+   "t": "A.\nher to lend\nB.\nshe to lend\nC.\nif she has lent\nD.\nshe lends",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573140]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc: ask sb + to V-inf: yêu cầu ai làm gì  Tạm dịch: Anh ấy yêu cầu cô ấy cho anh ấy vay một ít tiền."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. Peter wonders why they___________ durian that much."
+  },
+  {
+   "t": "A.\nliked\nB.\nlike\nC.\nhave liked\nD.\nlikes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573141]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Động từ tường thuật \"wonders\" chia ở thì hiện tại đơn => không cần lùi thì trong mệnh đề tường thuật  Tạm dịch: Peter thắc mắc tại sao họ lại thích sầu riêng nhiều như vậy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. Chris wanted to know where his bike _________ the week before."
+  },
+  {
+   "t": "A.\nis\nB.\nwill be\nC.\nwas\nD.\nhad been",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573142]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - \"the week before\" => câu trực tiếp ở thì quá khứ đơn (last week) - Câu trực tiếp ở thì quá khứ đơn → câu tường thuật ở thì quá khứ hoàn thành (had + V3/V-ed) Tạm dịch: Chris muốn biết chiếc xe đạp của anh ấy đã ở đâu vào tuần trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. Jack asked me _______ in English."
+  },
+  {
+   "t": "A.\nwhat does this word mean\nB.\nwhat that word means\nC.\nwhat did this word mean\nD.\nwhat that word meant",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573143]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O) + (that) + Wh- + S + V - Câu hỏi \"what does this word mean\" (câu trực tiếp) → \"what that word meant\" (câu gián tiếp) Tạm dịch: Jack hỏi tôi từ này nghĩa là gì trong tiếng Anh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. The waitress asked Peter _______ tea or coffee."
+  },
+  {
+   "t": "A.\nwhether he preferred\nB.\nthat he preferred\nC.\ndid he prefer\nD.\nif he prefers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573144]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc câu tường thuật của câu hỏi Yes/No: S + V- tường thuật + (O) + (that) + if/whether + S + V - Câu trực tiếp ở thì hiện tại đơn (prefer) → câu tường thuật chia ở thì quá khứ đơn (preferred) Tạm dịch: Nữ phục vụ hỏi Peter rằng anh ấy thích trà hay cà phê."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. He said the sun _______ in the West."
+  },
+  {
+   "t": "A.\nis setting\nB.\nset\nC.\nsets\nD.\nhad set",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573145]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật - Câu nói trực tiếp là một chân lí, sự thật hiển nhiên (mặt trời lặn ở hướng Tây) => khi chuyển sang câu gián tiếp không lùi thì  Tạm dịch: Anh ấy nói rằng mặt trời lặn ở hướng Tây."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. The teacher asked her pupils _________too much noise in the class."
+  },
+  {
+   "t": "A.\nnot to make\nB.\nnot making\nC.\ndidn’t make\nD.\ndon’t make",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573146]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc: ask sb not to V-inf: yêu cầu ai không làm gì  Tạm dịch: Giáo viên yêu cầu các học sinh không gây ra quá nhiều tiếng ồn trong lớp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. Jennie told me that she _______ her homework for the exam the _______."
+  },
+  {
+   "t": "A.\nhad done/following day\nB.\nwill do/previous day\nC.\nwould do/following day\nD.\nwas going/previous day",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573147]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - \"The following day\" (câu tường thuật) => câu trực tiếp ở thì tương lai đơn  - Câu trực tiếp ở thì tương lai đơn (will + V-inf) → câu tường thuật (would + V-inf) Tạm dịch: Jennie nói với tôi rằng cô ấy đã làm xong bài tập chuẩn bị cho kỳ thi vào ngày hôm sau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. Most students said that the English test_______ the most difficult."
+  },
+  {
+   "t": "A.\nis\nB.\nwas\nC.\nwill be\nD.\nhave been",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573148]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Động từ \"said\" ở quá khứ nên khi chuyển từ câu trực tiếp sang câu gián tiếp phải lùi thì. (is →  was) Tạm dịch: Hầu hết học sinh nói rằng bài kiểm tra tiếng Anh là khó nhất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. They apologized _______ so late."
+  },
+  {
+   "t": "A.\nfor picking me up\nB.\nto pick me up\nC.\non picking me up\nD.\nto me of picking up",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573149]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc: apologize for + V-ing: xin lỗi vì đã làm gì  Tạm dịch: Họ xin lỗi vì đã đón tôi quá muộn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. Giselle reminded me “____________”."
+  },
+  {
+   "t": "A.\nDon’t forget to bring an umbrella.\nB.\nI remember to bring an umbrella.\nC.\nI don’t forget bringing the umbrella.\nD.\nIf I were you, I would bring an umbrella.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573150]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  Xét các đáp án  A, Don’t forget to bring an umbrella => lời nhắc nhở trực tiếp, phù hợp với việc sử dụng reminded trong câu tường thuật. B. I remember to bring an umbrella => câu khẳng định của người nói về chính bản thân mình, không phải lời nhắc nhở. C. I don’t forget bringing the umbrella => sai ngữ pháp (don't forget + to V-inf) D. If I were you, I would bring an umbrella => lời khuyên giả định, không phải là lời nhắc nhở trực tiếp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. Stephen ______ me that he needed 4 oranges."
+  },
+  {
+   "t": "A.\ntold to\nB.\nsaid\nC.\ntold\nD.\nspoke",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573151]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  Xét các đáp án: A. SAI ngữ pháp: tell + O B. SAI ngữ pháp: say + to O C. Stephen nói với tôi rằng anh ấy cần 4 quả cam. D. SAI ngữ pháp: speak + to O"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. The woman asked the girls ___________."
+  },
+  {
+   "t": "A.\nwhy are they fighting then\nB.\nwhy were they fighting now\nC.\nwhy they were fighting now\nD.\nwhy they were fighting then",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573152]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O) + (that) + Wh- + S + V - Câu trực tiếp ở thì hiện tại tiếp diễn (am/is/are + V-ing) → câu tường thuật chia ở thì quá khứ tiếp diễn (was/were + V-ing) - Trạng từ chỉ thời gian \"now\" (câu trực tiếp) → \"then\" (câu tường thuật) Tạm dịch: Người phụ nữ hỏi các cô gái tại sao họ lại đánh nhau lúc đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. Lucy asked Tom __________."
+  },
+  {
+   "t": "A.\nif he likes hiking\nB.\nwhether does he like hiking\nC.\nwhether did he like hiking\nD.\nif he liked hiking",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573153]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật - Cấu trúc câu tường thuật của câu hỏi Yes/No: S + V- tường thuật + (O) + (that) + if/whether + S + V - Câu trực tiếp ở thì hiện tại đơn → câu tường thuật chia ở thì quá khứ đơn (S + V-ed/V2) Tạm dịch: Lucy hỏi Tom có thích đi bộ đường dài không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. Loren said she had launched the campaign since _______."
+  },
+  {
+   "t": "A.\nyesterday\nB.\ntwo days ago\nC.\nthe day before\nD.\nthe next day",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573154]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Câu tường thuật ở thì quá khứ hoàn thành (had launched) → câu trực tiếp ở thì quá khứ đơn  - Sau since -> trạng từ chỉ thời gian không cần thay đổi -> \"yesterday\"  Tạm dịch: Loren nói rằng cô ấy đã khởi động chiến dịch vào ngày hôm trước."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "22. They said they ____________ for 5 years."
+  },
+  {
+   "t": "A.\nhave worked\nB.\nhad been working\nC.\nworked\nD.\nwould work",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573155]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Câu trực tiếp ở thì hiện tại hoàn thành tiếp diễn → câu tường thuật chia ở thì quá khứ hoàn thành tiếp diễn (had been + V-ing) Tạm dịch: Họ nói rằng họ đã làm việc được 5 năm."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "23. “I cheated in my exam” Max _______."
+  },
+  {
+   "t": "A.\naccused\nB.\nadvised\nC.\nadmitted\nD.\nblamed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [573156]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  Xét các đáp án A. accused - accuse /əˈkjuːz/: buộc tội  B. advised - advise /ədˈvaɪz/: khuyên bảo C. admitted - admit /ədˈmɪt/: thừa nhận D. blamed - blame /bleɪm/: đổ lỗi => Dựa trên dịch nghĩa, ta chọn đáp án C Tạm dịch: Max thừa nhận rằng anh ấy đã gian lận trong kỳ thi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "24. I asked them __________."
+  },
+  {
+   "t": "A.\nwho came to meet them at the airport\nB.\nwho had came to meet them at the airport\nC.\nwho came to met them at the airport\nD.\nwho had come to met them at the airport",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573157]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  Xét các đáp án  A. Tôi hỏi họ ai đã đến gặp họ ở sân bay.  B. Sai. \"had came\" là sai ngữ pháp; đúng phải là \"had come\". C. Sai. Sau \"to\" phải là động từ nguyên thể (to + V-inf: để làm gì) D. Sai. Sau \"to\" phải là động từ nguyên thể (to + V-inf: để làm gì)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "25. She said that while she was watching TV, a mouse ________ across."
+  },
+  {
+   "t": "A.\nrun\nB.\nran\nC.\nhad run\nD.\nruns",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573158]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Câu trực tiếp ở thì hiện tại đơn (hành động cắt ngang hành động khác đang diễn ra) → câu tường thuật chia ở thì quá khứ đơn (S + V-ed/V2) Tạm dịch: Cô ấy nói rằng khi cô ấy đang xem TV, một con chuột đã chạy qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "26. He says if he ________ the train now, he _______ the next one."
+  },
+  {
+   "t": "A.\nmisses/would catch\nB.\nmissed/would catch\nC.\nhad missed/would have caught\nD.\nmissed/caught",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573159]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Câu điều kiện loại 2 (tình huống giả định ở hiện tại) khi chuyển từ câu trực tiếp sang câu gián tiếp không lùi thì  - Cấu trúc câu điều kiện loại 2:  If + S + V (quá khứ đơn), S + would/could/might + V(inf) Tạm dịch: Anh ấy nói nếu lỡ chuyến tàu bây giờ, anh ấy sẽ bắt chuyến tiếp theo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "27. The guard warned them ___________ on the grass."
+  },
+  {
+   "t": "A.\ndidn’t step\nB.\nnot step\nC.\nto not step\nD.\nnot to step",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [573160]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc: warn sb + not to V-inf: cảnh báo ai đừng làm gì  Tạm dịch: Người bảo vệ cảnh báo họ không được dẫm lên cỏ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "28. She said she ________ her room the following month."
+  },
+  {
+   "t": "A.\nhave to decorate\nB.\nwould have to decorate\nC.\nhad to decorate\nD.\nwould had to decorate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573161]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Trạng từ chỉ thời gian \"the following month\" (câu gián tiếp) → \"next month\" (câu trực tiếp)  - Câu trực tiếp ở thì tương lai đơn (will have to) => câu gián tiếp (would have to) Tạm dịch: Cô ấy nói rằng cô sẽ phải trang trí lại phòng của mình vào tháng sau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "29. John asked me how long I _______ a musician."
+  },
+  {
+   "t": "A.\nwas\nB.\nhad been\nC.\nwould be\nD.\nam",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [573162]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Câu trực tiếp ở thì hiện tại hoàn thành → câu tường thuật ở thì quá khứ hoàn thành (had + V3/V-ed) Tạm dịch: John hỏi tôi đã làm nhạc sĩ bao lâu rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "30. The detective asked us __________________ the accident."
+  },
+  {
+   "t": "A.\nwhether any of us had witnessed\nB.\nif any of we witnessed\nC.\nwhether any of us witness\nD.\nif any of us would witness",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [573163]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  - Cấu trúc câu tường thuật của câu hỏi Yes/No: S + V- tường thuật + (O) + (that) + if/whether + S + V - Câu trực tiếp ở thì quá khứ đơn → câu tường thuật ở thì quá khứ hoàn thành (had + V-ed/V3) Tạm dịch: Thám tử hỏi chúng tôi có ai trong chúng tôi đã chứng kiến vụ tai nạn không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD7-CTT] Exercise 6 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. B",
+   "r": "button"
+  },
+  {
+   "t": "7. A",
+   "r": "button"
+  },
+  {
+   "t": "8. B",
+   "r": "button"
+  },
+  {
+   "t": "9. D",
+   "r": "button"
+  },
+  {
+   "t": "10. D",
+   "r": "button"
+  },
+  {
+   "t": "11. A",
+   "r": "button"
+  },
+  {
+   "t": "12. C",
+   "r": "button"
+  },
+  {
+   "t": "13. A",
+   "r": "button"
+  },
+  {
+   "t": "14. C",
+   "r": "button"
+  },
+  {
+   "t": "15. B",
+   "r": "button"
+  },
+  {
+   "t": "16. A",
+   "r": "button"
+  },
+  {
+   "t": "17. A",
+   "r": "button"
+  },
+  {
+   "t": "18. C",
+   "r": "button"
+  },
+  {
+   "t": "19. D",
+   "r": "button"
+  },
+  {
+   "t": "20. D",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. B",
+   "r": "button"
+  },
+  {
+   "t": "23. C",
+   "r": "button"
+  },
+  {
+   "t": "24. A",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. B",
+   "r": "button"
+  },
+  {
+   "t": "27. D",
+   "r": "button"
+  },
+  {
+   "t": "28. B",
+   "r": "button"
+  },
+  {
+   "t": "29. B",
+   "r": "button"
+  },
+  {
+   "t": "30. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

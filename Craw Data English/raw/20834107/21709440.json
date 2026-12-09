@@ -1,0 +1,248 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709440,
+ "lesson_name": "Passage 30",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706578,
+ "panel_name": "Passage 26-30",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709440",
+ "captured_at": "2026-12-08T09:46:25.361Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "In many Western countries, people (1) _______ Halloween on October 31 st . The word Halloween (2) ________ from “All Hallows’ Eve”. It is the night before All Saints’ Day, a religious holiday in some parts of the world. On this night, children dress up in special costumes, put (3) ________ masks, and go door to door saying “trick-or-treat” to get candy. Many people decorate their homes with paper ghosts, black cats or witches to give their houses a (4) _______ look. People also decorate their homes with jack-o-lanterns. They (5) _____ scary faces on pumpkins, and light candles inside the pumpkins. In some places, both children and adults can make (6) ______ of haunted houses. They all seem very excited about the festival."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ncelebrate\nB.\ntake place\nC.\ncommemorate\nD.\nregret",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [746450]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. In many Western countries, people (1) celebrate Halloween on October 31st. Xét các đáp án: A. celebrate /ˈselɪbreɪt/: tổ chức, kỷ niệm  B. take place: diễn ra => không phù hợp về nghĩa  C. commemorate /kəˈmeməreɪt/: tưởng nhớ => không phù hợp về nghĩa D. regret /rɪˈɡret/: hối tiếc => không phù hợp về nghĩa  Tạm dịch: Ở nhiều nước phương Tây, mọi người tổ chức lễ Halloween vào ngày 31 tháng 10."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\ngets\nB.\ngoes\nC.\nstems\nD.\nreaches",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [746451]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. The word Halloween (2) stems from “All Hallows’ Eve”. Giải thích: - stem from: bắt nguồn từ  Tạm dịch: Từ \"Halloween\" bắt nguồn từ “All Hallows’ Eve."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nin\nB.\noff\nC.\nout\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [746454]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. On this night, children dress up in special costumes, put (3) on masks, and go door to door saying “trick-or-treat” to get candy. Xét các đáp án: A. put in: cài đặt, thiết lập B. put off: trì hoãn  C. put out: dập tắt  D. put on: mặc, đội, đeo  => Dựa trên dịch nghĩa, ta chọn đáp án D  Tạm dịch: Vào đêm này, trẻ em hóa trang trong những bộ trang phục đặc biệt, đeo mặt nạ và đi từ nhà này sang nhà khác nói \"trick-or-treat\" để xin kẹo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nscared\nB.\nworry\nC.\nworried\nD.\nscary",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [746455]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Many people decorate their homes with paper ghosts, black cats or witches to give their houses a (4) scary look. Xét các đáp án: A. scared /skeəd/ (adj): sợ hãi (thể hiện cảm xúc của một người về điều xảy ra) => không phù hợp ngữ cảnh  B. worry /ˈwʌr.i/ (v): lo lắng => không phù hợp ngữ cảnh  C. worried /ˈwʌrɪd/ (adj): lo lắng (thể hiện cảm xúc của một người về điều xảy ra) => không phù hợp ngữ cảnh   D. scary /ˈskeəri/ (adj): đáng sợ  Tạm dịch: Nhiều người trang trí nhà cửa bằng ma giấy, mèo đen hoặc phù thủy để làm cho ngôi nhà của họ trông đáng sợ hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\ncut\nB.\ncarve\nC.\nbring\nD.\ncast",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [746460]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. They (5) carve scary faces on pumpkins, and light candles inside the pumpkins. Xét các đáp án: A. cut (v) /kʌt/: cắt, chặt B. carve (v) /kɑːrv/: khắc, tạc C. bring (v) /brɪŋ/: mang, đưa đến D. cast (v) /kæst/: đúc => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Họ khắc các khuôn mặt đáng sợ lên quả bí ngô và thắp nến bên trong."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nparts\nB.\ntours\nC.\nturns\nD.\nprizes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [746461]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. In some places, both children and adults can make (6) tours of haunted houses. Xét các đáp án: A. parts (n) /pɑːrts/: các phần, bộ phận B. tours (n): /tʊrz/: chuyến tham quan C. turns (n) /tɜːrnz/: lượt D. prizes (n) /praɪzɪz/: giải thưởng => Dựa trên dịch nghĩa, ta chọn đáp án B Tạm dịch: Ở một số nơi, cả trẻ em và người lớn đều có thể tham gia các chuyến tham quan nhà ma. Dịch đoạn văn: In many Western countries, people (1) celebrate Halloween on October 31st. The word Halloween (2) stems from “All Hallows’ Eve”. It is the night before All Saints’ Day, a religious holiday in some parts of the world. On this night, children dress up in special costumes, put (3) on masks, and go door to door saying “trick-or-treat” to get candy. Many people decorate their homes with paper ghosts, black cats or witches to give their houses a (4) scary look. People also decorate their homes with jack-o-lanterns. They (5) carve scary faces on pumpkins, and light candles inside the pumpkins. In some places, both children and adults can make (6) tours of haunted houses. They all seem very excited about the festival. Ở nhiều nước phương Tây, mọi người tổ chức lễ Halloween vào ngày 31 tháng 10. Từ \"Halloween\" bắt nguồn từ “All Hallows’ Eve.” Đây là đêm trước Ngày Lễ Các Thánh, một ngày lễ tôn giáo ở một số nơi trên thế giới. Vào đêm này, trẻ em hóa trang trong những bộ trang phục đặc biệt, đeo mặt nạ và đi từ nhà này sang nhà khác nói \"trick-or-treat\" để xin kẹo. Nhiều người trang trí nhà cửa bằng ma giấy, mèo đen hoặc phù thủy để làm cho ngôi nhà của họ trông đáng sợ hơn. Họ cũng trang trí nhà cửa bằng đèn lồng bí ngô. Họ khắc các khuôn mặt đáng sợ lên quả bí ngô và thắp nến bên trong. Ở một số nơi, cả trẻ em và người lớn đều có thể tham gia các chuyến tham quan nhà ma. Tất cả họ dường như rất hào hứng với lễ hội này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 30"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. B",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/a6839486-5a92-4450-9990-10e83aa33460.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 62
+  }
+ ]
+}

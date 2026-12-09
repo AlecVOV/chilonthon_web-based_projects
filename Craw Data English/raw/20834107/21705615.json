@@ -1,0 +1,215 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705615,
+ "lesson_name": "Exercise 8: School announcement",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340198,
+ "panel_name": "Exercise 6-10",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705615",
+ "captured_at": "2026-12-08T08:51:08.455Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "School Announcement School Parent – Teacher Meeting"
+  },
+  {
+   "t": "There will be a school Parent – Teacher meeting in the school hall on Monday, January 22nd at 9:00 AM. The meeting will (1) _____ important topics for the upcoming semester: • Our annual Science Fair will (2) _____ on Friday, February 16th. Students are encouraged to start preparing their projects. • As always, we remind everyone to follow health and safety guidelines. (3) _____ you are ill, contact your class monitor or your homeroom teacher immediately."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: There will be a school Parent–teacher meeting in the school hall on Monday, January 22nd at 9:00 AM. The meeting will cover important topics for the upcoming semester: • Our annual Science Fair will be held on Friday, February 16th. Students are encouraged to start preparing their projects. • As always, we remind everyone to follow health and safety guidelines. If you are ill, contact your class monitor or your homeroom teacher immediately. => Tạm dịch: Sẽ có một buổi họp phụ huynh - giáo viên tại hội trường trường học vào Thứ Hai, ngày 22 tháng 1 lúc 9:00 sáng. Cuộc họp sẽ đề cập đến các chủ đề quan trọng cho học kỳ sắp tới: • Hội chợ Khoa học thường niên của chúng tôi sẽ được tổ chức vào Thứ Sáu, ngày 16 tháng 2. Khuyến khích học sinh bắt đầu chuẩn bị cho các dự án của mình. • Như mọi khi, chúng tôi nhắc nhở mọi người tuân thủ các hướng dẫn về sức khỏe và an toàn. Nếu bạn bị ốm, hãy liên hệ ngay với lớp trưởng hoặc giáo viên chủ nhiệm của bạn."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nmake\nB.\ntalk\nC.\ncover\nD.\nargue",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. make /meɪk/ (v): tạo ra"
+  },
+  {
+   "t": "B. talk /tɔːk/ (v): nói chuyện"
+  },
+  {
+   "t": "C. cover /ˈkʌvə/ (v): bao gồm, đề cập đến"
+  },
+  {
+   "t": "D. argue /ˈɑːɡjuː/ (v): tranh luận"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The meeting will cover important topics for the upcoming semester."
+  },
+  {
+   "t": "(Cuộc họp sẽ đề cập đến các chủ đề quan trọng cho học kỳ sắp tới.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nhold\nB.\nheld\nC.\nbe held\nD.\nholding",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "Đây là câu bị động vì chủ ngữ là vật \"Our annual Science Fair\""
+  },
+  {
+   "t": "=> Cấu trúc bị động với thì tương lai đơn:"
+  },
+  {
+   "t": "will be + P2"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Our annual Science Fair will be held on Friday, February 16th."
+  },
+  {
+   "t": "(Hội chợ Khoa học thường niên của chúng tôi sẽ được tổ chức vào thứ Sáu, ngày 16 tháng 2.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nUnless\nB.\nIf\nC.\nWhile\nD.\nBecause",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Unless /ənˈlɛs/: trừ khi"
+  },
+  {
+   "t": "B. If /ɪf/: nếu"
+  },
+  {
+   "t": "C. While /waɪl/: trong khi"
+  },
+  {
+   "t": "D. Because /bɪˈkəz/: bởi vì"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "If you are ill, contact your class monitor or your homeroom teacher immediately."
+  },
+  {
+   "t": "(Nếu bạn bị ốm, hãy liên hệ với lớp trưởng hoặc giáo viên chủ nhiệm ngay lập tức.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 8: School announcement"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

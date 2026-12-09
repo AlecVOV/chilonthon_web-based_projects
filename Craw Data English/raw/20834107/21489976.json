@@ -1,0 +1,3970 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21489976,
+ "lesson_name": "Dạng 1: What does the sign say?",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 21413688,
+ "group_name": "Chương I: ĐỌC HIỂU BIỂN BÁO, THÔNG BÁO VÀ ĐỌC ĐIỀN ENTRY TỪ ĐIỂN",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21489976",
+ "captured_at": "2026-12-08T13:21:46.541Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 65,
+ "keyCount": 65,
+ "nodes": [
+  {
+   "t": "Bài liên quan",
+   "r": "button"
+  },
+  {
+   "t": "Quay lại",
+   "r": "button"
+  },
+  {
+   "t": "Dạng 1: What does the sign say?"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11 Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Tra ID",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou can step fast here\nB.\nYou cannot go this way\nC.\nYou should step carefully\nD.\nYou should step while watching something",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683932]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- watch your step /wɒtʃ jɔːr stɛp/: cẩn trọng bước đi"
+  },
+  {
+   "t": "- caution /ˈkɔːʃən/ (n) : chú ý, cẩn thận"
+  },
+  {
+   "t": "=> Đây là biển cảnh báo cẩn thận khi bước đi"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You can step fast here: bạn có thể bước nhanh ở đây (=> sai vì biển báo không nói đến việc bước nhanh hay chậm)"
+  },
+  {
+   "t": "B. You cannot go this way: bạn không thể đi theo lối này"
+  },
+  {
+   "t": "(=> sai vì biển báo không chỉ dẫn đi lối nào cả)"
+  },
+  {
+   "t": "C. You should step carefully: bạn nên bước đi cẩn thận"
+  },
+  {
+   "t": "(=> đúng vì biển báo cẩn thận khi bước đi)"
+  },
+  {
+   "t": "D. You should step while watching something: bạn nên bước đi trong khi nhìn vào cái gì đó (=> sai vì không đề cập đến nhìn vào cái gì)"
+  },
+  {
+   "t": "=> Chọn đáp án C"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nDon't bring pets with you\nB.\nPets are dangerous\nC.\nBring a cat, don't bring a dog\nD.\nPets are allowed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683933]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là loại biển báo cấm mang chó mèo"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Don't bring pets with you: bạn đừng mang thú cưng theo với bạn  (=> đúng vì biển báo cấm mang chó mèo)"
+  },
+  {
+   "t": "B. Pets are dangerous: thú cưng rất nguy hiểm"
+  },
+  {
+   "t": "(=> sai vì biển báo không đề cập đến thú cưng nguy hiểm hay không)"
+  },
+  {
+   "t": "C. Bring a cat, don't bring a dog: mang một con mèo, đừng mang một con chó"
+  },
+  {
+   "t": "(=> sai vì biển báo cấm không được mang cả chó và mèo)"
+  },
+  {
+   "t": "D. Pets are allowed: thú cưng được phép mang vào  (=> sai vì không được phép mang vào)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Note:"
+  },
+  {
+   "t": "be allowed /əˈlaʊd/ (v) được cho phép"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nGas station is closed\nB.\nYou can get gasoline here\nC.\nYou cannot get the fuel here\nD.\nGas station is yellow",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683934]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Gas /ɡæs/ (n) xăng"
+  },
+  {
+   "t": "=> Đây là loại biển báo chỉ dẫn => chỉ ra đây là trạm đổ xăng"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Gas station is closed: trạm xăng đóng cửa"
+  },
+  {
+   "t": "(=> sai vì không đề cập đến trạm đổ xăng đóng hay mở cửa)"
+  },
+  {
+   "t": "B. You can get gasoline here: bạn có thể đổ xăng ở đây  (=> đúng vì biển báo hiệu đây là chạm đổ xăng)"
+  },
+  {
+   "t": "C. You cannot get the fuel here: bạn không thể lấy nhiên liệu ở đây"
+  },
+  {
+   "t": "(=> sai vì xăng cũng là một loại nhiên liệu nên có thể lấy ở trạm đổ xăng)"
+  },
+  {
+   "t": "D. Gas station is yellow: trạm xăng màu vàng (=> sai vì biển báo không đề cập đến màu sắc của trạm đổ xăng)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nPay attention when being on fire here\nB.\nExtinguish fire inside\nC.\nDon’t play with fire here\nD.\nExit in the event of a fire",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [683935]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo chỉ dẫn => chỉ dẫn lối thoát khỏi ngọn lửa (có mũi tên chỉ dẫn hướng đi)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Pay attention when being on fire here: chú ý khi bị cháy ở đây (=> sai vì biển báo không nhắc nhở chú ý khi có cháy)"
+  },
+  {
+   "t": "B. Extinguish fire inside: dập tắt lửa bên trong"
+  },
+  {
+   "t": "(=> sai vì không nói đến việc dập lửa)"
+  },
+  {
+   "t": "C. Don’t play with fire here: đừng chơi với lửa ở đây"
+  },
+  {
+   "t": "(=> sai vì biển báo không cảnh báo chơi với lửa)"
+  },
+  {
+   "t": "D. Exit in the event of a fire: thoát ra trong trường hợp có cháy"
+  },
+  {
+   "t": "(=> đúng vì biển chỉ ra lối thoái khi bị cháy)"
+  },
+  {
+   "t": "=> Đáp án D đúng"
+  },
+  {
+   "t": "Notes:"
+  },
+  {
+   "t": "- Extinguish /ɪkˈstɪŋɡwɪʃ/ (v) dập tắt"
+  },
+  {
+   "t": "- Pay attention /peɪ əˈtɛnʃən/ (v) chú ý"
+  },
+  {
+   "t": "- In the event of /ɪn ði ɪˈvɛnt ʌv/ (idiom) trong trường hợp,"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nHonk your horn\nB.\nNo horn allowed\nC.\nNo sound allowed\nD.\nHorn whenever you want",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683936]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là loại biển báo cấm => Cấm sử dụng hoặc bấm còi"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Honk your horn: bấm còi xe của bạn  (=> sai vì biển báo cấm không được bấm còi)"
+  },
+  {
+   "t": "B. No horn allowed: không được bấm còi (=> đúng vì cấm bấm còi)"
+  },
+  {
+   "t": "C. No sound allowed: không được phát ra âm thanh (=> sai vì ở đây làm cấm còi chứ không phải cấm âm thanh)"
+  },
+  {
+   "t": "D. Horn whenever you want: bấm còi bất cứ khi nào bạn muốn (=> sai vì biển báo cấm bấm còi)"
+  },
+  {
+   "t": "=> Đáp án B  đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nRoad work ahead\nB.\nThere are workers ahead\nC.\nLook out for working children\nD.\nWorkers are not allowed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683937]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu công trường đang thi công"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Road work ahead: công trình sửa chữa đường phía trước (=> đúng vì biển báo hiệu công trường đang thi công)"
+  },
+  {
+   "t": "B. There are workers ahead: có công nhân phía trước (=> sai vì biển báo không cảnh báo có công nhân)"
+  },
+  {
+   "t": "C. Look out for working children: chú ý đến trẻ em đang làm việc (=> sai vì không đề cập đến trẻ em)"
+  },
+  {
+   "t": "D. Workers are not allowed: công nhân không được cho phép (=> sai vì không nhắc đến được cho phép hay không)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nDon’t play on the street\nB.\nParking is free\nC.\nParking lot is here\nD.\nNo pedestrian traffic",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683938]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo chỉ dẫn => Xe ô tô được đỗ ở đây"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Don’t play on the street: đừng chơi trên đường phố  (=> sai vì biển báo không đề cập đến việc được chơi hay không)"
+  },
+  {
+   "t": "B. Parking is free: đỗ xe miễn phí (=> sai vì không nói đến việc trả phí hay miễn phí khi đỗ xe)"
+  },
+  {
+   "t": "C. Parking lot is here: bãi đậu xe ở đây  (=> đúng vì biển báo chỉ ra chỗ đỗ xe)"
+  },
+  {
+   "t": "D. No pedestrian traffic: không có giao thông đi bộ  (=> sai vì không nói đến có người đi bộ hay không)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou can drive as fast as you can\nB.\nBe aware of careless drivers\nC.\nSlippery road is ahead\nD.\nYou cannot drive on this road",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683939]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cảnh báo đường trơn trượt"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You can drive as fast as you can: bạn có thể lái xe nhanh nhất có thể (=> sai vì đường trơn thì không được lái xe nhanh)"
+  },
+  {
+   "t": "B. Be aware of careless drivers: chú ý những tài xế lái xe cẩu thả (=> sai vì biển báo không đề cập đến tài xế lái xe cẩu thả)"
+  },
+  {
+   "t": "C. Slippery road is ahead: đường trơn phía trước"
+  },
+  {
+   "t": "(=> đúng vì biển cảnh báo đường trơn)"
+  },
+  {
+   "t": "D. You cannot drive on this road: bạn không được phép lái xe trên con đường này  (=> sai vì biển báo không cấm lái xe trên đường này)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nNo car allowed\nB.\nNo overtaking allowed\nC.\nGo behind all cars\nD.\nGo faster than other cars",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683940]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm vượt xe khác"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. No car allowed: không cho phép xe ô tô (=> sai vì ô tô vẫn được đi)"
+  },
+  {
+   "t": "B. No overtaking allowed: không được phép vượt xe  (=> đúng vì đây là biển cấm vượt)"
+  },
+  {
+   "t": "C. Go behind all cars: đi sau tất cả các xe  (=> sai vì có thể đi trước xe khác chứ không nhất thiết phải đi sau tất cả các xe)"
+  },
+  {
+   "t": "D. Go faster than other cars: lái xe nhanh hơn các xe khác (=> sai vì không được vượt cũng có nghĩa là không được lái nhanh hơn)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Note:"
+  },
+  {
+   "t": "- overtake /ˌəʊ.vəˈteɪk/ (v) vượt"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nUsing a hammer is harmful here.\nB.\nCutting down a tree is allowed.\nC.\nCutting down the wood is prohibited.\nD.\nHaving trees here is luxurious.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683941]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo"
+  },
+  {
+   "t": "=> Đây là biển cấm chặt cây"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Using a hammer is harmful here: sử dụng búa ở đây có hại (=> sai vì không đề cặp đến việc có hại hay không)"
+  },
+  {
+   "t": "B. Cutting down a tree is allowed: chặt cây là được phép (=> sai vì cấm chặt cây)"
+  },
+  {
+   "t": "C. Cutting down the wood is prohibited: cấm chặt gỗ (=> đúng vì cấm chặt cây)"
+  },
+  {
+   "t": "D. Having trees here is luxurious: có cây ở đây là điều xa xỉ  (=> sai vì không nhắc đến việc có cây là xa xỉ)"
+  },
+  {
+   "t": "=> Đáp án C đúng Note:"
+  },
+  {
+   "t": "- allow /əˈlaʊ/ (v) cho phép"
+  },
+  {
+   "t": "- prohibit /prəˈhɪbɪt/ (v) cấm"
+  },
+  {
+   "t": "- luxurious /lʌɡˈʒʊəriəs/ (adj) xa xỉ"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou don’t need to wear a hard hat in this area\nB.\nThere is a hard hat in this area\nC.\nThis area provides hard hat\nD.\nYou must wear a hard hat here",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [683942]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo"
+  },
+  {
+   "t": "- hard hat /ˈhɑːrd hæt/ (n) mũ cứng (mũ ở công trường)"
+  },
+  {
+   "t": "- area /ˈɛə.ri.ə/ (n) khu vực"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu phải đội mũ bảo hộ khi ở khu vực công trường đang xây dựng"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You don’t need to wear a hard hat in this area: bạn không cần phải đội mũ bảo hộ trong khu vực này (=> sai vì ở đây phải đội mũ bảo hộ)"
+  },
+  {
+   "t": "B. There is a hard hat in this area: có mũ bảo hộ trong khu vực này (=> sai vì không chỉ có một cái mà có thể có nhiều người khác  cũng đội)"
+  },
+  {
+   "t": "C. This area provides hard hat: khu vực này cung cấp mũ bảo hộ (=> sai vì không nói đến việc khu vực này cung cấp hay không)"
+  },
+  {
+   "t": "D. You must wear a hard hat here: bạn phải đội mũ bảo hộ ở đây (=> đúng vì phải đội mũ bảo hộ)"
+  },
+  {
+   "t": "=> Đáp án D đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nAnimal bones are stored\nB.\nToxic or poisonous chemicals\nC.\nThis is the burial ground\nD.\nYou should wash your head",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683943]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo"
+  },
+  {
+   "t": "=> Đây là biển cảnh báo có nguy hiểm, độc hại"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Animal bones are stored: xương động vật được lưu trữ (=> sai vì không đề cập đến việc lưu trữ xương động vật)"
+  },
+  {
+   "t": "B. Toxic or poisonous chemicals: hóa chất độc hại hoặc độc (=> đúng vì ở đây cảnh báo nguy hiểm độc hại)"
+  },
+  {
+   "t": "C. This is the burial ground: đây là nghĩa trang  (=> sai vì đây không phải nghĩa trang)"
+  },
+  {
+   "t": "D. You should wash your head: bạn nên gội đầu (=> sai vì không biển báo không gợi ý đi gội đầu)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nElectricity is in higher place\nB.\nBe careful! High–tech devices!\nC.\nSerious injury or death may occur\nD.\nVoltage is not high enough",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683944]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo"
+  },
+  {
+   "t": "-  Danger /ˈdeɪndʒər/ (n) nguy hiểm"
+  },
+  {
+   "t": "- High voltage (n-phr) điện áo cao"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu nguy hiểm do có điện  áp cao"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Electricity is in higher place: điện ở vị trí cao (=> sai vì không nói đến vị trí của điện)"
+  },
+  {
+   "t": "B. Be careful! High–tech devices!: cẩn thận! Thiết bị công nghệ cao! (=> sai vì không nói đến thiết bị công nghệ cao)"
+  },
+  {
+   "t": "C. Serious injury or death may occur: có thể xảy ra chấn thương nghiêm trọng hoặc tử vong (=> đúng vì điện áp cao có thể dẫn đến tử vong hoặc chấn thương nghiêm trọng)"
+  },
+  {
+   "t": "D. Voltage is not high enough: điện áp không đủ cao (=> sai vì biển báo cho biết điện áp cao)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nThere is a nearby medical center\nB.\nWe should take patients to the hospital\nC.\nHospitals are permitted to build here\nD.\nThe Red Cross is available",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683945]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu có giường cho bệnh nhân"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. There is a nearby medical center: có trung tâm y tế gần đây (=> đúng vì đây là biển chỉ dẫn có trung tâm ý tế ở gần)"
+  },
+  {
+   "t": "B. We should take patients to the hospital: chúng ta nên đưa bệnh nhân đến bệnh viện (=> sai vì không nói đến bệnh nhân nên  được đưa đến bệnh viện)"
+  },
+  {
+   "t": "C. Hospitals are permitted to build here: bệnh viện được phép xây dựng ở đây (=> sai vì không nói đến việc bệnh viện được cho phép xây dựng hay không)"
+  },
+  {
+   "t": "D. The Red Cross is available: Hội Chữ thập đỏ sẵn sàng (=> sai vì không liên quan đến Hội Chữ thập đỏ)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nLow noise area\nB.\nPersonal headphones are prohibited\nC.\nHearing protection must be worn\nD.\nMaking noise can be accepted",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683946]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Caution /ˈkɔːʃən/ (n) cẩn trọng, cẩn thận"
+  },
+  {
+   "t": "=> Đây là biển cảnh báo cần chú ý bảo vệ tai"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Low noise area: khu vực ít tiếng ồn"
+  },
+  {
+   "t": "(=> sai vì không nói khu vực tiếng ồn ít hay nhiều)"
+  },
+  {
+   "t": "B. Personal headphones are prohibited: cấm sử dụng tai nghe cá nhân (=> sai vì đây không phải biển cấm)"
+  },
+  {
+   "t": "C. Hearing protection must be worn: phải đeo bảo vệ tai (=> đúng vì biển báo cảnh báo cần bảo vệ tai)"
+  },
+  {
+   "t": "D. Making noise can be accepted: việc gây ồn có thể chấp nhận (=> sai vì không đề cập đến việc gây tiếng ồn được cho phép hay là bị cấm)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nAlcohol is allowed\nB.\nThere is not good wine here\nC.\nAlcohol is not on the list\nD.\nYou can’t drink beer here",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [683947]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm uống rượu bia"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Alcohol is allowed: rượu được cho phép uống (=> sai vì không được uống)"
+  },
+  {
+   "t": "B. There is not good wine here: không có rượu vang ngon ở đây (=> sai vì không nói có rượu vang hay không)"
+  },
+  {
+   "t": "C. Alcohol is not on the list: rượu không có trong danh sách (=> sai vì không nói đến rượu có trong danh sách hay không)"
+  },
+  {
+   "t": "D. You can’t drink beer here: bạn không thể uống bia ở đây"
+  },
+  {
+   "t": "(=> đúng vì biển báo cấm uống rượu bia)"
+  },
+  {
+   "t": "=> Đáp án D đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nMaximum 60 vehicles are allowed on this road\nB.\nYou shouldn’t move below this speed\nC.\nYou shouldn’t exceed this speed\nD.\nThe road is 60 meter wide",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683948]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Biển báo cho biết tốc độ tối đa là 60km/h"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Maximum 60 vehicles are allowed on this road: Tối đa 60 phương tiện được cho phép trên tuyến đường"
+  },
+  {
+   "t": "(=> sai vì biển báo nói về giới hạn tốc độ, không phải số lượng phương tiện)"
+  },
+  {
+   "t": "B. You shouldn’t move below this speed: Bạn không nên di chuyển dưới tốc độ này"
+  },
+  {
+   "t": "(=> sai vì tốc độ tối đa là 60 nên cần phải di chuyển dưới tốc độ này)"
+  },
+  {
+   "t": "C. You shouldn’t exceed this speed: Bạn không nên vượt quá tốc độ này"
+  },
+  {
+   "t": "(=> đúng vì đây là tốc độ tối đa nên không được vượt quá)"
+  },
+  {
+   "t": "D. The road is 60 meter wide: Con đường rộng 60m"
+  },
+  {
+   "t": "(=> sai vì không nói về độ rộng của con đường)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou cannot turn left\nB.\nOnly vehicles on the left can move\nC.\nVehicles on the left should be careful\nD.\nYou cannot go straight on",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [683949]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu chỉ được rẽ trái"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You cannot turn left: bạn không thể rẽ trái  (=> sai vì phải rẽ trái)"
+  },
+  {
+   "t": "B. Only vehicles on the left can move: chỉ có các phương tiện ở bên trái mới được di chuyển (=> sai vì biển không nói đến những xe đi bên trái mà đang chỉ tất cả phương tiện nói chung)"
+  },
+  {
+   "t": "C. Vehicles on the left should be careful: các phương tiện bên trái cần phải cẩn thận (sai vì không phải biển cánh báo các phương tiện bên trái cần  cẩn thận)"
+  },
+  {
+   "t": "D. You cannot go straight on: bạn không thể đi thẳng  (=> Đúng vì xe chỉ được rẽ trái tức không thể đi thẳng được)"
+  },
+  {
+   "t": "=> Đáp án D đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nThis area sells wheelchair\nB.\nFor the handicapped only\nC.\nYou must sit down\nD.\nHospital ahead",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683950]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu chỉ dành cho người khuyết tật"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. This area sells wheelchair: khu vực này bán xe lăn"
+  },
+  {
+   "t": "(=> sai vì đây không phải dịch vụ buôn bán xe lăn)"
+  },
+  {
+   "t": "B. For the handicapped only: chỉ dành cho người khuyết tật (=> đúng vì nó thể hiện rõ ràng rằng khu vực hoặc dịch vụ này chỉ dành riêng cho người khuyết tật)"
+  },
+  {
+   "t": "C. You must sit down: bạn phải ngồi xuống (=> sai vì biển báo không yêu cầu ai phải ngồi xuống)"
+  },
+  {
+   "t": "D. Hospital ahead: bệnh viện phía trước (=> sai vì đây là biển báo chỉ hướng đi tới bệnh viện, không liên quan đến thông điệp về người khuyết tật)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou must ring the bell to ask for help\nB.\nThe bell will ring when you come in\nC.\nThe bell will ring when you go out\nD.\nThe staff will ring the bell for you",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683951]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển thông báo"
+  },
+  {
+   "t": "- ring bell for service: rung chuông khi cần sử dụng dịch vụ"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You must ring the bell to ask for help: bạn phải rung chuông để yêu cầu giúp đỡ (=> đúng vì nó phù hợp với ý nghĩa của biển báo, yêu cầu người dùng rung chuông để yêu cầu dịch vụ hoặc sự trợ giúp)"
+  },
+  {
+   "t": "B. The bell will ring when you come in: chuông sẽ reo khi bạn vào"
+  },
+  {
+   "t": "(=> sai vì biển báo không nói gì về việc chuông tự động reo khi bạn vào)"
+  },
+  {
+   "t": "C. The bell will ring when you go out: chuông sẽ reo khi bạn ra ngoài"
+  },
+  {
+   "t": "(=> sai vì không liên quan đến biển báo yêu cầu người dùng tự rung chuông khi cần dịch vụ)"
+  },
+  {
+   "t": "D. The staff will ring the bell for you: nhân viên sẽ rung chuông cho bạn"
+  },
+  {
+   "t": "(=> sai vì biển báo không nói về việc nhân viên sẽ làm thay bạn. Người dùng phải tự rung chuông)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nPlease keep noise at minimum\nB.\nPeople are allowed to make noise\nC.\nPlease keep noise at maximum\nD.\nMuted people allowed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683952]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm phát ra tiếng ồn, có nghĩa là yêu cầu giảm hoặc ngừng tạo ra tiếng ồn."
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Please keep noise at minimum: vui lòng giữ tiếng ồn ở mức tối thiểu (=> đúng vì biển báo yêu cầu giảm thiểu tiếng ồn, giúp không gian yên tĩnh)"
+  },
+  {
+   "t": "B. People are allowed to make noise: mọi người được phép tạo ra tiếng ồn"
+  },
+  {
+   "t": "( => sai vì biển báo cấm tiếng ồn, không phải cho phép tạo ra tiếng ồn)"
+  },
+  {
+   "t": "C. Please keep noise at maximum: vui lòng giữ tiếng ồn ở mức tối đa"
+  },
+  {
+   "t": "(=> sai vì trái ngược hoàn toàn với ý nghĩa của biển báo yêu cầu giảm tiếng ồn)"
+  },
+  {
+   "t": "D. Muted people allowed: chỉ những người im lặng được phép"
+  },
+  {
+   "t": "(=> sai vì biển báo không nói về việc chỉ có những người \"im lặng\" mới được phép vào, mà chỉ yêu cầu giảm hoặc ngừng tiếng ồn)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou can enter the room\nB.\nYou can come another time\nC.\nThere is no one on the room\nD.\nKnock hard on the door",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683953]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Please do not disturb: làm ơn đừng làm phiền"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu không làm phiền"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You can enter the room: bạn có thể vào phòng (=> sai vì biển báo yêu cầu không làm phiền)"
+  },
+  {
+   "t": "B. You can come another time: bạn có thể đến vào lúc khác  (=> đúng vì bạn nên đến vào lúc khác) C. There is no one in the room: không có ai trong phòng"
+  },
+  {
+   "t": "(=> sai vì biển báo không liên quan đến việc có người trong phòng hay không)"
+  },
+  {
+   "t": "D. Knock hard on the door: gõ cửa mạnh"
+  },
+  {
+   "t": "(=> sai vì biển báo yêu cầu không làm phiền, không gõ cửa mạnh.)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nLittering is permitted here.\nB.\nWe must not use recycle bins.\nC.\nWe must put waste paper into the bin.\nD.\nDust bins can be found everywhere.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683954]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu phải vứt rác vào thùng"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Littering is permitted here: vứt rác ở đây là được phép (=> Sai vì hình ảnh yêu cầu phải vứt rác vào thùng rác, không phải vứt rác bừa bãi)"
+  },
+  {
+   "t": "B. We must not use recycle bins: chúng ta không được sử dụng thùng tái chế"
+  },
+  {
+   "t": "(=> Sai vì biển báo không liên quan đến việc cấm sử dụng thùng tái chế, mà chỉ yêu cầu vứt rác vào thùng.)"
+  },
+  {
+   "t": "C. We must put waste paper into the bin: chúng ta phải bỏ giấy vụn vào thùng rác"
+  },
+  {
+   "t": "(=> Đúng, vì biển báo yêu cầu bỏ rác vào thùng, bao gồm giấy vụn)"
+  },
+  {
+   "t": "D. Dust bins can be found everywhere: thùng rác có thể tìm thấy ở mọi nơi (=> Sai, vì câu này chỉ thông báo về sự có mặt của thùng rác, nhưng không nhấn mạnh yêu cầu vứt rác vào thùng.)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nnot to start the engine with a cellphone\nB.\nnot to stop and buy a cellphone on the way\nC.\nnot to use cellphones when driving\nD.\nnot to talk with friends when driving",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683955]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm dùng điện thoại khi lái xe"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Not to start the engine with a cellphone: không khởi động động cơ bằng điện thoại di động (=> sai, vì biển báo không nói về việc sử dụng điện thoại để khởi động xe.)"
+  },
+  {
+   "t": "B. Not to stop and buy a cellphone on the way: không dừng lại và mua điện thoại di động trên đường (=> sai, vì biển báo không liên quan đến việc mua điện thoại)"
+  },
+  {
+   "t": "C. Not to use cellphones when driving: không sử dụng điện thoại di động khi lái xe (=> đúng, vì biển báo cấm sử dụng điện thoại khi lái xe để đảm bảo an toàn)"
+  },
+  {
+   "t": "D. Not to talk with friends when driving: không nói chuyện với bạn bè khi lái xe (=> sai, vì biển báo chỉ cấm sử dụng điện thoại khi lái xe, không phải cấm nói chuyện với bạn bè.)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nLeave your suitcase here and go this way\nB.\nGo this way to get your suitcase\nC.\nLuggage is not allowed here\nD.\nCheck your luggage before going downstairs",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683956]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Baggage claim /ˈbæɡɪdʒ kleɪm/ (n) khu nhận hành lý"
+  },
+  {
+   "t": "=> Biển báo cho biết đây là khu vực hành khách có thể lấy hành lý ký gửi sau khi đến sân bay"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Leave your suitcase here and go this way: để vali của bạn ở đây và đi theo hướng này (=> sai vì biển báo không yêu cầu hành khách để lại hành lý ở đó, mà chỉ thông báo khu vực nhận hành lý)"
+  },
+  {
+   "t": "B. Go this way to get your suitcase: đi theo hướng này để lấy vali của bạn"
+  },
+  {
+   "t": "(=> đúng, vì đây là chỉ dẫn hành khách đến khu vực nhận hành lý sau khi họ đã xuống máy bay)"
+  },
+  {
+   "t": "C. Luggage is not allowed here: không được mang hành lý vào đây"
+  },
+  {
+   "t": "(=> sai vì không cấm mang hành lý vào mà chỉ định khu vực nhận hành lý)"
+  },
+  {
+   "t": "D. Check your luggage before going downstairs: kiểm tra hành lý của bạn trước khi xuống cầu thang (=> sai vì không yêu cầu kiểm tra hành lý, mà chỉ hướng dẫn nơi nhận hành lý)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nThis gate is for buying tickets\nB.\nYou wait for the flight here\nC.\nPassengers' flights come out\nD.\nThis area where passengers will leave",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [683957]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu nơi khởi hành"
+  },
+  {
+   "t": "- Departures /dɪˈpɑːrtʃərz/ (n) nơi khởi hành"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. This gate is for buying tickets: cổng này để mua vé"
+  },
+  {
+   "t": "(=> sai vì không liên quan đến việc mua vé mà là khu vực cho hành khách khởi hành)"
+  },
+  {
+   "t": "B. You wait for the flight here: bạn chờ chuyến bay ở đây"
+  },
+  {
+   "t": "(=> sai vì không chỉ rõ hành khách chờ chuyến bay mà là khu vực nơi các chuyến bay khởi hành)"
+  },
+  {
+   "t": "C. Passengers' flights come out: các chuyến bay của hành khách sẽ xuất phát"
+  },
+  {
+   "t": "(=> sai vì biển báo này chỉ định khu vực hành khách khởi hành, không phải nơi chuyến bay \"xuất phát\")"
+  },
+  {
+   "t": "D. This area is where passengers will leave: khu vực này là nơi hành khách sẽ rời đi"
+  },
+  {
+   "t": "(=> đúng, vì \"Departures\" chỉ khu vực nơi hành khách rời đi (khởi hành), thông báo về các chuyến bay sắp xuất phát)"
+  },
+  {
+   "t": "=> Đáp án D đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nThe zebra is crossing the road\nB.\nPedestrians running ahead\nC.\nPedestrians crossing the roads\nD.\nStop the car and take a walk",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683958]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu có người đi bộ băng qua đường"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The zebra is crossing the road: con ngựa vằn đang băng qua đường"
+  },
+  {
+   "t": "(=> sai vì con ngựa vằn không liên quan đến người đi bộ)"
+  },
+  {
+   "t": "B. Pedestrians running ahead: người đi bộ đang chạy phía trước"
+  },
+  {
+   "t": "(=> sai vì biển báo không nói người đi bộ đang chạy)"
+  },
+  {
+   "t": "C. Pedestrians crossing the roads: người đi bộ đang băng qua đường"
+  },
+  {
+   "t": "(=> đúng vì biển báo cảnh báo người đi bộ đang băng qua đường)"
+  },
+  {
+   "t": "D. Stop the car and take a walk: dừng xe và đi bộ"
+  },
+  {
+   "t": "(=> sai vì không liên quan đến việc dừng xe và đi bộ)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nGo around the road\nB.\nFollow the roundabout\nC.\nVehicles arranged in a circle\nD.\nReturn to the roundabout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683959]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu đường vòng xuyến"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Go around the road: đi vòng quanh con đường"
+  },
+  {
+   "t": "(=> sai vì không chỉ rõ vòng xuyến)"
+  },
+  {
+   "t": "B. Follow the roundabout: đi theo vòng xuyến"
+  },
+  {
+   "t": "(=> đúng vì yêu cầu đi theo vòng xuyến)"
+  },
+  {
+   "t": "C. Vehicles arranged in a circle: các phương tiện được sắp xếp theo hình tròn"
+  },
+  {
+   "t": "(=> sai vì đây không phải là ý nghĩa của biển báo, mà là mô tả về vòng xuyến)"
+  },
+  {
+   "t": "D. Return to the roundabout: quay lại vòng xuyến (=> Sai vì biển báo không yêu cầu quay lại mà chỉ báo hiệu có vòng xuyến)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou should put plastic bags here\nB.\nThis area provides recyclable waste\nC.\nThis bin is for unused cardboard\nD.\nBring back the waste to your bin",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683960]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cho biết các rác thải có thể tái chế"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You should put plastic bags here: bạn nên đặt túi nilon ở đây"
+  },
+  {
+   "t": "(=> sai vì nilon không phải là loại rác thải có thể tái chế)"
+  },
+  {
+   "t": "B. This area provides recyclable waste: khu vực này dành cho rác thải có thể tái chế"
+  },
+  {
+   "t": "(=> đúng vì nói về rác có thể tái chế)"
+  },
+  {
+   "t": "C. This bin is for unused cardboard: thùng rác này dành cho bìa các-tông chưa sử dụng"
+  },
+  {
+   "t": "(=> sai vì không liên quan đến tái chế)"
+  },
+  {
+   "t": "D. Bring back the waste to your bin: mang rác trở lại thùng của bạn"
+  },
+  {
+   "t": "(=> sai vì chỉ nói về rác mà không liên quan đến rác thải có thể tái chế)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nSteep incline ahead for vehicles\nB.\nVehicles must stop immediately\nC.\nSteep downhill road ahead\nD.\nThe road ends ahead soon",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683961]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu xuống dốc"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Steep incline ahead for vehicles: đường lên dốc phía trước dành cho phương tiện"
+  },
+  {
+   "t": "(=> sai vì \"steep incline\" (dốc lên) không phải là dốc xuống)"
+  },
+  {
+   "t": "B. Vehicles must stop immediately: các phương tiện phải dừng lại ngay lập tức (=> sai vì biển báo không yêu cầu phương tiện phải dừng lại ngay)"
+  },
+  {
+   "t": "C. Steep downhill road ahead: đường xuống dốc phía trước"
+  },
+  {
+   "t": "(=> đúng vì \"steep downhill road\" là đường xuống dốc)"
+  },
+  {
+   "t": "D. The road ends ahead soon: con đường sắp kết thúc phía trước"
+  },
+  {
+   "t": "(=> sai vì biển báo không nói về việc con đường kết thúc)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nAnimal crossing zone ahead\nB.\nDeer are prohibited from crossing\nC.\nWatch out for wildlife crossing\nD.\nHunting allowed in this area",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683962]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cảnh báo có động vật băng qua đường"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Animal crossing zone ahead: khu vực băng qua của động vật phía trước (=> sai vì \"Animal crossing zone\" chỉ là khu vực động vật có thể qua, nhưng không phải là một cảnh báo cụ thể)"
+  },
+  {
+   "t": "B. Deer are prohibited from crossing: cấm hươu qua đường"
+  },
+  {
+   "t": "(=> sai vì biển báo không cấm động vật qua đường mà chỉ cảnh báo sự xuất hiện của chúng)"
+  },
+  {
+   "t": "C. Watch out for wildlife crossing: chú ý động vật hoang dã qua đường"
+  },
+  {
+   "t": "(=> đúng vì là cảnh báo động vật hoang dã có thể băng qua đường)"
+  },
+  {
+   "t": "D. Hunting allowed in this area: săn bắn được phép trong khu vực này"
+  },
+  {
+   "t": "(=> sai vì biển báo không liên quan đến việc săn bắn)"
+  },
+  {
+   "t": "=> Đáp án C đúng vì đây là biển cảnh báo"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nSafety boots are mandatory here\nB.\nFoot protection is optional today\nC.\nWorkers should remove footwear\nD.\nFoot protection is not required",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683963]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Safety shoes required /ˈseɪfti ʃuːz rɪˈkwaɪəd/: yêu cầu mang giày bảo hộ"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Safety boots are mandatory here: giày bảo hộ là bắt buộc ở đây"
+  },
+  {
+   "t": "(=> đúng vì giày bảo hộ là bắt buộc ở đây, phù hợp với yêu cầu của biển báo)"
+  },
+  {
+   "t": "B. Foot protection is optional today: bảo vệ chân là tùy chọn hôm nay"
+  },
+  {
+   "t": "(=> sai vì biển báo không nói bảo vệ chân là tùy chọn mà là yêu cầu bắt buộc)"
+  },
+  {
+   "t": "C. Workers should remove footwear: công nhân nên tháo giày dép"
+  },
+  {
+   "t": "(=> sai vì biển báo yêu cầu mang giày bảo hộ, không phải tháo giày dép)"
+  },
+  {
+   "t": "D. Foot protection is not required: không yêu cầu bảo vệ chân"
+  },
+  {
+   "t": "(=> sai vì biển báo yêu cầu bảo vệ chân, không phải là không yêu cầu)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nGoggles must be worn in this area\nB.\nEye protection is not needed here\nC.\nEye protection is optional during work\nD.\nRegular glasses are allowed as protection",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683964]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển chỉ dẫn phải đeo kính bảo hộ"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Goggles must be worn in this area: kính bảo hộ phải được đeo ở khu vực này"
+  },
+  {
+   "t": "(=> đúng, vì đây là yêu cầu đeo kính bảo hộ trong khu vực đó)"
+  },
+  {
+   "t": "B. Eye protection is not needed here: không cần bảo vệ mắt ở đây"
+  },
+  {
+   "t": "(=> Sai, vì biển báo yêu cầu đeo kính bảo hộ, không phải không cần bảo vệ mắt)"
+  },
+  {
+   "t": "C. Eye protection is optional during work: bảo vệ mắt là tùy chọn khi làm việc"
+  },
+  {
+   "t": "(=> Sai, vì biển báo yêu cầu bắt buộc đeo kính bảo hộ)"
+  },
+  {
+   "t": "D. Regular glasses are allowed as protection: kính thường được phép sử dụng làm bảo vệ"
+  },
+  {
+   "t": "(=> Sai, biển báo không nói đến kính thông thường mà chỉ yêu cầu kính bảo hộ)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nThis is a reserved parking space only\nB.\nParking is prohibited in this area\nC.\nParking is available in the direction\nD.\nNo parking beyond this point",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683965]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "-  \"Parking\" /ˈpɑːrkɪŋ/ (n) đậu xe"
+  },
+  {
+   "t": "=> Mũi tên chỉ hướng cho biết phương hướng mà các phương tiện có thể đậu xe tại đây"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. This is a reserved parking space only: đây là khu vực đỗ xe dành riêng"
+  },
+  {
+   "t": "(=> Sai, biển báo không nói đây là khu vực đỗ xe dành riêng, chỉ là khu vực có thể đậu xe mà thôi)"
+  },
+  {
+   "t": "B. Parking is prohibited in this area: cấm đỗ xe trong khu vực này"
+  },
+  {
+   "t": "(=> Sai, biển báo không cấm đậu xe mà chỉ hướng dẫn nơi có thể đậu xe)"
+  },
+  {
+   "t": "C. Parking is available in the direction: có thể đỗ xe theo hướng này"
+  },
+  {
+   "t": "(=> Đúng, vì mũi tên chỉ hướng cho biết phương hướng mà các phương tiện có thể đậu xe)"
+  },
+  {
+   "t": "D. No parking beyond this point: không đỗ xe qua điểm này"
+  },
+  {
+   "t": "(=> Sai, biển báo không nói về việc cấm đậu xe sau một điểm nhất định)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nSlow down and be cautious\nB.\nIncrease speed to avoid the danger\nC.\nTurn around, the road is closed\nD.\nContinue driving without stopping",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683966]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cảnh báo có nguy hiểm trên đường nên người lái xe cần giảm tốc độ và cận thận di chuyển"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Slow down and be cautious: giảm tốc độ và cẩn thận"
+  },
+  {
+   "t": "(=> Đúng, đây là ý nghĩa phù hợp với biển báo cảnh báo nguy hiểm)"
+  },
+  {
+   "t": "B. Increase speed to avoid the danger: tăng tốc để tránh nguy hiểm"
+  },
+  {
+   "t": "(=> Sai, vì biển báo yêu cầu giảm tốc, không phải tăng tốc)"
+  },
+  {
+   "t": "C. Turn around, the road is closed: quay lại, con đường bị đóng"
+  },
+  {
+   "t": "(=> Sai, vì biển báo không nói về việc đường bị đóng)"
+  },
+  {
+   "t": "D. Continue driving without stopping: tiếp tục lái xe mà không dừng lại"
+  },
+  {
+   "t": "(=> Sai, biển báo yêu cầu giảm tốc và cẩn thận, không phải lái xe mà không dừng lại)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nThe elderly can sit in front of the disabled\nB.\nPlease offer the seat for these individuals\nC.\nOnly pregnant woman can sit here\nD.\nThese seats are available for every passenger",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683967]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Priority seat /praɪˈɔːrɪti siːt/: ghế ưu tiên"
+  },
+  {
+   "t": "=> Báo hiệu ghế dành cho người ưu tiên (VD: người khuyết tật, người già, phụ nữ mang thai,..)"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The elderly can sit in front of the disabled: người cao tuổi có thể ngồi phía trước người khuyết tật (=> sai vì không liên quan đến vị trí ngồi) B. Please offer the seat for these individuals: xin vui lòng nhường chỗ cho những người này (=> đúng vì yêu cầu nhường ghế cho người ưu tiên) C. Only pregnant women can sit here: chỉ phụ nữ mang thai mới có thể ngồi ở đây  (=> sai vì có cả những người khác nữa, không chỉ dành cho phụ nữ mang thai)"
+  },
+  {
+   "t": "D. These seats are available for every passenger: những ghế này dành cho tất cả hành khách (=> sai vì ghế không dành cho tất cả hành khách) => Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nNo loud music or noise allowed in this area\nB.\nHeadphones are required when listening to music\nC.\nMusic is encouraged in this area\nD.\nUse of speakers is allowed at low volume only",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683968]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm phát ra tiếng ồn"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. No loud music or noise allowed in this area: cấm nhạc to và tiếng ồn trong khu vực này  (=> Đúng, đây là biển báo cấm tiếng ồn và nhạc lớn)"
+  },
+  {
+   "t": "B. Headphones are required when listening to music: phải sử dụng tai nghe khi nghe nhạc (=> Sai, biển báo không yêu cầu sử dụng tai nghe mà chỉ cấm tiếng ồn)"
+  },
+  {
+   "t": "C. Music is encouraged in this area: khuyến khích nghe nhạc trong khu vực này (=> Sai, biển báo không khuyến khích âm thanh lớn)"
+  },
+  {
+   "t": "D. Use of speakers is allowed at low volume only: chỉ được sử dụng loa với âm lượng thấp (=> Sai, biển báo cấm tiếng ồn chứ không cho phép loa với âm lượng thấp)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nAnyone can enter if they look official\nB.\nOnly those with permission can enter\nC.\nIt’s okay to enter if you’re in a hurry\nD.\nEntry is allowed during office hours",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683969]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Restricted area: khu vực hạn chế"
+  },
+  {
+   "t": "- Authorized personnel only: chỉ những người có thẩm quyền"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu chỉ cho phép những người có thẩm quyền mới được vào"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Anyone can enter if they look official: Ai cũng có thể vào nếu trông có vẻ chính thức (=> Sai, biển báo không cho phép ai chỉ vì trông có vẻ chính thức)"
+  },
+  {
+   "t": "B. Only those with permission can enter: Chỉ những người có sự cho phép mới được vào (=> Đúng, đây là ý nghĩa chính xác của biển báo, yêu cầu chỉ người có thẩm quyền hoặc sự cho phép mới được vào)"
+  },
+  {
+   "t": "C. It’s okay to enter if you’re in a hurry: Có thể vào nếu bạn vội (=> Sai, biển báo không liên quan đến tình huống vội vã)"
+  },
+  {
+   "t": "D. Entry is allowed during office hours: Vào cửa được phép trong giờ hành chính (=> Sai, biển báo không nói gì về giờ hành chính)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nLittering is acceptable if no one is watching\nB.\nYou may litter as long as you pay the fine\nC.\nDispose of trash properly to avoid fines\nD.\nFines are imposed for large amounts of litter",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683970]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Don't drop litter, you will be fined: Đừng vứt rác, bạn sẽ bị phạt"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Littering is acceptable if no one is watching: Vứt rác là chấp nhận được nếu không ai nhìn thấy (=> Sai, biển báo cấm vứt rác mà không phụ thuộc vào việc có ai nhìn hay không)"
+  },
+  {
+   "t": "B. You may litter as long as you pay the fine: Bạn có thể vứt rác miễn là trả tiền phạt (=> Sai, vì biển báo không cho phép vứt rác)"
+  },
+  {
+   "t": "C. Dispose of trash properly to avoid fines: Vứt rác đúng cách để tránh bị phạt (=> Đúng, đây là ý nghĩa chính xác, yêu cầu vứt rác đúng nơi quy định để tránh bị phạt)"
+  },
+  {
+   "t": "D. Fines are imposed for large amounts of litter: Phạt tiền sẽ được áp dụng đối với lượng rác lớn  (=> Sai vì đã vứt rác thì sẽ bị phạt dù lượng rác lớn hay nhỏ)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou can use as much water as you wish\nB.\nYou should save water for future generations\nC.\nYou should turn off the tap to protect children\nD.\nYou shouldn’t use water for any purposes",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683971]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Please don't waste water: làm ơn đừng lãng phí nước"
+  },
+  {
+   "t": "- Protect the environment for our children: bảo vệ môi trường vì con em chúng ta"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You can use as much water as you wish: Bạn có thể sử dụng bao nhiêu nước tùy thích (=> Sai, biển báo khuyến khích tiết kiệm nước, không phải sử dụng tùy ý)"
+  },
+  {
+   "t": "B. You should save water for future generations: Bạn nên tiết kiệm nước cho các thế hệ tương lai (=> Đúng, đây là thông điệp chính xác của biển báo, nhấn mạnh việc tiết kiệm nước vì lợi ích của các thế hệ tương lai)"
+  },
+  {
+   "t": "C. You should turn off the tap to protect children: Bạn nên tắt vòi nước để bảo vệ trẻ em (=> Sai, mặc dù tắt vòi nước là một hành động tiết kiệm nước, nhưng biển báo không chỉ nói về việc bảo vệ trẻ em mà còn là về bảo vệ môi trường chung)"
+  },
+  {
+   "t": "D. You shouldn’t use water for any purposes: Bạn không nên sử dụng nước cho bất kỳ mục đích nào (=> Sai, biển báo không cấm sử dụng nước mà chỉ khuyến khích tiết kiệm)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nTouch lightly to check the temperature\nB.\nWait until it cools down before touching\nC.\nAvoid touching only if you have sensitive skin\nD.\nIt’s safe to touch if you’re wearing gloves",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683972]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Hot surface /hɒt ˈsɜːfɪs/ (n): Bề mặt nóng"
+  },
+  {
+   "t": "- Do not touch /duː nɒt tʌtʃ/: Đừng chạm vào"
+  },
+  {
+   "t": "=> Đây là biển cảnh báo không được chạm vào bề mặt nóng"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Touch lightly to check the temperature: Chạm nhẹ để kiểm tra nhiệt độ (=> Sai, biển báo yêu cầu không chạm vào bề mặt nóng, không khuyến khích kiểm tra nhiệt độ)"
+  },
+  {
+   "t": "B. Wait until it cools down before touching: Chờ cho đến khi nguội rồi mới chạm (=> Đúng, đây là hành động an toàn và phù hợp với cảnh báo không chạm vào bề mặt nóng)"
+  },
+  {
+   "t": "C. Avoid touching only if you have sensitive skin: Tránh chạm chỉ khi bạn có làn da nhạy cảm (=> Sai, biển báo cấm chạm vào bề mặt nóng cho tất cả mọi người, không chỉ riêng người có làn da nhạy cảm)"
+  },
+  {
+   "t": "D. It’s safe to touch if you’re wearing gloves: An toàn để chạm nếu bạn đang đeo găng tay (=> Sai, biển báo không nói về việc đeo găng tay mà chỉ cảnh báo không được chạm vào)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nBe careful only if it’s dark outside\nB.\nProceed carefully as the ground may be uneven\nC.\nIt’s safe to ignore if you’re familiar with the area\nD.\nYou can walk normally unless you trip",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683973]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- uneven surface /ʌnˈiːvən ˈsɜːfɪs/: bề mặt không bằng phẳng - caution /ˈkɔːʃən/ (n) cảnh báo, chú ý"
+  },
+  {
+   "t": "=> Đây là biển cảnh báo cẩn thận vì bề  mặt không bằng phẳng"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Be careful only if it’s dark outside: Cẩn thận chỉ khi ngoài trời tối (=> Sai, biển báo không liên quan đến ánh sáng)"
+  },
+  {
+   "t": "B. Proceed carefully as the ground may be uneven: Di chuyển cẩn thận vì mặt đất có thể không bằng phẳng (=> Đúng, đây là ý nghĩa chính xác của biển báo, yêu cầu di chuyển cẩn thận vì mặt đất không bằng phẳng)"
+  },
+  {
+   "t": "C. It’s safe to ignore if you’re familiar with the area: Có thể bỏ qua nếu bạn quen thuộc với khu vực này (=> Sai, biển báo khuyến cáo cẩn thận dù bạn có quen thuộc với khu vực hay không)"
+  },
+  {
+   "t": "D. You can walk normally unless you trip: Bạn có thể đi bình thường trừ khi vấp chân (=> Sai, biển báo không cho phép đi bình thường mà cảnh báo phải cẩn thận vì bề mặt không đều.)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nSwimming is allowed only in deep areas\nB.\nDeep water is unsafe if you can swim\nC.\nDo not swim here for safety reasons\nD.\nYou can swim in the deepest part",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683974]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- No swimming /nəʊ ˈswɪmɪŋ/: không được bơi"
+  },
+  {
+   "t": "- Deep water /diːp ˈwɔːtə(r)/: nước sâu"
+  },
+  {
+   "t": "=> Đây là biển cấm bơi vì nước sâu"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Swimming is allowed only in deep areas: Chỉ được bơi ở những khu vực sâu (Sai, biển báo không cho phép bơi ở khu vực sâu mà cảnh báo không được bơi)"
+  },
+  {
+   "t": "B. Deep water is unsafe if you can swim: Nước sâu không an toàn ngay cả khi bạn biết bơi (=> Sai, biển báo không nói rằng nước sâu không an toàn đối với người biết bơi)"
+  },
+  {
+   "t": "C. Do not swim here for safety reasons: Không được bơi ở đây vì lý do an toàn (=> Đúng, đây là thông điệp chính xác của biển báo, cảnh báo không bơi vì nước sâu có thể nguy hiểm)"
+  },
+  {
+   "t": "D. You can swim in the deepest part: Bạn có thể bơi ở khu vực sâu nhất (=> Sai, vì biển báo cấm bơi ở khu vực này)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou can do anything since it's just a warning\nB.\nYour actions may be monitored for security\nC.\nCameras only record in emergencies\nD.\nIt’s safe to behave dangerously without concern",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683975]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Notice /ˈnəʊtɪs/ (n) thông báo, chú ý"
+  },
+  {
+   "t": "- This area is under 24 hours video surveillance: khu vực này được giám sát video 24 giờ"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu có camera giám sát"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You can do anything since it's just a warning: Bạn có thể làm bất cứ điều gì vì đây chỉ là cảnh báo (=> Sai, biển báo không chỉ là cảnh báo, mà nhấn mạnh có giám sát video 24 giờ)"
+  },
+  {
+   "t": "B. Your actions may be monitored for security: Hành động của bạn có thể bị giám sát vì lý do an ninh (=> Đúng, đây là ý nghĩa chính xác của biển báo)"
+  },
+  {
+   "t": "C. Cameras only record in emergencies: Camera chỉ ghi lại trong trường hợp khẩn cấp (=> Sai, biển báo ghi rõ là giám sát suốt 24 giờ, không chỉ trong trường hợp khẩn cấp)"
+  },
+  {
+   "t": "D. It’s safe to behave dangerously without concern: Bạn có thể hành xử mạo hiểm mà không cần lo lắng (=> Sai, biển báo cảnh báo có giám sát, không phải để khuyến khích hành vi mạo hiểm)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nIt’s okay to be loud as long as babies have fun\nB.\nKeep noise to a minimum so the baby won’t wake up\nC.\nBabies can sleep despite the noise\nD.\nYou can talk quietly with the baby",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683976]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Baby sleeping, quiet please: em bé đang ngủ, làm ơn yên lặng"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. It’s okay to be loud as long as babies have fun: Cứ thoải mái ồn ào miễn là em bé vui vẻ"
+  },
+  {
+   "t": "(=> Sai, biển báo yêu cầu yên lặng, không phải là khuyến khích ồn ào)"
+  },
+  {
+   "t": "B. Keep noise to a minimum so the baby won’t wake up: Giữ tiếng ồn ở mức thấp để em bé không tỉnh giấc (=> Đúng, đây là thông điệp chính xác của biển báo, yêu cầu hạn chế tiếng ồn để em bé không thức dậy)"
+  },
+  {
+   "t": "C. Babies can sleep despite the noise: Em bé có thể ngủ dù có tiếng ồn (=> Sai, biển báo không cho phép tiếng ồn mà yêu cầu yên tĩnh)"
+  },
+  {
+   "t": "D. You can talk quietly with the baby: Bạn có thể nói chuyện nhẹ nhàng với em bé (=> Sai, biển báo yêu cầu giữ yên lặng, không phải nói chuyện nhẹ nhàng)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nTwo-year-old babies can play with this toy\nB.\nKids should play with this toy for 3 hours\nC.\nKids over 3 years old can play with this toy\nD.\nThis toy is for toddlers under three years old",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683977]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm trẻ em từ 0-3 tuổi"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Two-year-old babies can play with this toy: Trẻ hai tuổi có thể chơi với món đồ chơi này (=> Sai, biển báo không cho phép trẻ dưới 3 tuổi chơi đồ chơi này)"
+  },
+  {
+   "t": "B. Kids should play with this toy for 3 hours: Trẻ em nên chơi với món đồ chơi này trong 3 giờ"
+  },
+  {
+   "t": "(=> Sai, biển báo không nói về thời gian chơi mà chỉ cấm trẻ dưới 3 tuổi)"
+  },
+  {
+   "t": "C. Kids over 3 years old can play with this toy: Trẻ em trên 3 tuổi có thể chơi với món đồ chơi này (=> Đúng, biển báo cho phép trẻ trên 3 tuổi chơi với đồ chơi)"
+  },
+  {
+   "t": "D. This toy is for toddlers under three years old: Món đồ chơi này dành cho trẻ em dưới ba tuổi (=> Sai, biển báo cấm trẻ em từ 0-3 tuổi)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nUse your phone secretly\nB.\nSilence your phone but keep using it\nC.\nAvoid using phones to focus on your work\nD.\nOnly put your phone away during meetings",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683978]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- No cell phones during work hours: không dùng điện thoại trong giờ làm việc"
+  },
+  {
+   "t": "=> Đây là biển cấm dùng điện thoại trong giờ làm việc"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Use your phone secretly: Sử dụng điện thoại một cách bí mật (=> Sai, biển báo cấm sử dụng điện thoại chứ không khuyến khích sử dụng một cách bí mật)"
+  },
+  {
+   "t": "B. Silence your phone but keep using it: Bật chế độ im lặng cho điện thoại nhưng vẫn tiếp tục sử dụng (=> Sai, biển báo yêu cầu không sử dụng điện thoại, không phải chỉ là bật im lặng)"
+  },
+  {
+   "t": "C. Avoid using phones to focus on your work: Tránh sử dụng điện thoại để tập trung vào công việc (=> Đúng, đây là ý nghĩa đúng của biển báo, khuyến khích tập trung vào công việc bằng cách không sử dụng điện thoại.)"
+  },
+  {
+   "t": "D. Only put your phone away during meetings: Chỉ cất điện thoại đi trong các cuộc họp (=> Sai, biển báo cấm sử dụng điện thoại trong tất cả giờ làm việc, không chỉ trong các cuộc họp)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou can stand closer if you know the person\nB.\nMaintain a distance of at least 2 meters from others\nC.\nStanding less than 2 meter away is enough\nD.\nYou can ignore this sign if it’s not crowded",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683979]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Please keep your distance: làm ơn giữ khoảng cách"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You can stand closer if you know the person: Bạn có thể đứng gần hơn nếu bạn biết người đó (=> Sai, biển báo yêu cầu giữ khoảng cách, không phải dựa vào việc có quen biết hay không)"
+  },
+  {
+   "t": "B. Maintain a distance of at least 2 meters from others: Duy trì khoảng cách ít nhất 2 mét với người khác (=> Đúng, đây là thông điệp hợp lý và thường thấy trong các biển báo yêu cầu giữ khoảng cách)"
+  },
+  {
+   "t": "C. Standing less than 2 meters away is enough: Đứng cách nhau dưới 2 mét là đủ (=> Sai, biển báo yêu cầu giữ khoảng cách, và không nói rằng 2 mét là đủ)"
+  },
+  {
+   "t": "D. You can ignore this sign if it’s not crowded: Bạn có thể bỏ qua biển báo này nếu không đông người (=> Sai, biển báo yêu cầu giữ khoảng cách, không phải là tùy vào tình trạng đông người)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou can leave the lights on if you're home\nB.\nTurn off all lights and electrical devices for 60 minutes\nC.\nSwitch off only if you want to save energy\nD.\nIt’s duty to participate in Earth Hour",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683980]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Earth Hour /ɜːrθ aʊər/ (n): giờ trái đất"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu tắt điện trong 60 phút vì là giờ trái đất"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You can leave the lights on if you're home: Bạn có thể để đèn sáng nếu bạn ở nhà (=> Sai, biển báo kêu gọi tắt đèn, không phải để đèn sáng)"
+  },
+  {
+   "t": "B. Turn off all lights and electrical devices for 60 minutes: Tắt tất cả đèn và thiết bị điện trong 60 phút (=> Đúng, đây là thông điệp chính xác của Giờ Trái Đất, yêu cầu tắt đèn và thiết bị điện trong một giờ)"
+  },
+  {
+   "t": "C. Switch off only if you want to save energy: Tắt thiết bị chỉ nếu bạn muốn tiết kiệm năng lượng (=> Sai, Giờ Trái Đất không chỉ vì tiết kiệm năng lượng mà là một chiến dịch toàn cầu nhằm bảo vệ môi trường)"
+  },
+  {
+   "t": "D. It’s a duty to participate in Earth Hour: Tham gia Giờ Trái Đất là nghĩa vụ (=> Sai, biển báo không phải là yêu cầu nghĩa vụ mà là lời kêu gọi tham gia)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nFlushing is optional if no one is around\nB.\nAlways flush after using the toilet\nC.\nFlush only if someone else is waiting\nD.\nYou can skip flushing if it looks clean",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683981]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Please flush after using: làm ơn xả nước sau khi sử dụng"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Flushing is optional if no one is around: Xả nước là tùy chọn nếu không có ai xung quanh (=> Sai, biển báo yêu cầu xả nước sau khi sử dụng, không phụ thuộc vào việc có ai xung quanh hay không)"
+  },
+  {
+   "t": "B. Always flush after using the toilet: Luôn luôn xả nước sau khi sử dụng toilet (=> Đúng, đây là ý nghĩa chính xác của biển báo, yêu cầu mọi người xả nước sau khi sử dụng toilet)"
+  },
+  {
+   "t": "C. Flush only if someone else is waiting: Xả nước chỉ khi có người khác đang đợi (=> Sai, biển báo yêu cầu xả nước sau khi sử dụng, không phụ thuộc vào việc có người khác đợi hay không)"
+  },
+  {
+   "t": "D. You can skip flushing if it looks clean: Bạn có thể bỏ qua việc xả nước nếu nó trông sạch sẽ (=> Sai, biển báo không cho phép bỏ qua việc xả nước, dù toilet có sạch hay không)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nIgnore bullying unless it's serious\nB.\nStand up against bullying and speak out\nC.\nStop bullying only if you're directly involved\nD.\nSpeak about bullying to students",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683982]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Stop bullying, stand up, speak out: Dừng lại việc bắt nạt, đứng lên và lên tiếng"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Ignore bullying unless it's serious: Phớt lờ sự bắt nạt trừ khi nó nghiêm trọng (=> Sai, biển báo không khuyến khích phớt lờ mà kêu gọi mọi người hành động)"
+  },
+  {
+   "t": "B. Stand up against bullying and speak out: Đứng lên chống lại bắt nạt và lên tiếng (=> Đúng, đây là thông điệp chính xác của biển báo, khuyến khích mọi người đứng lên chống lại bắt nạt và lên tiếng)"
+  },
+  {
+   "t": "C. Stop bullying only if you're directly involved: Ngừng bắt nạt chỉ khi bạn liên quan trực tiếp (=> Sai, biển báo kêu gọi mọi người hành động dù không phải trực tiếp liên quan)"
+  },
+  {
+   "t": "D. Speak about bullying to students: Nói về vấn đề bắt nạt với học sinh (=> Sai, biển báo không chỉ nói về việc giáo dục mà là khuyến khích hành động trực tiếp)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nParking is okay if you're quick\nB.\nOnly stop briefly without parking\nC.\nYou can park but not leave the car\nD.\nParking is allowed when no one is around",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683983]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Drop-off /drɒp ɒf/ (n) dừng xe"
+  },
+  {
+   "t": "- No parking /nəʊ ˈpɑːkɪŋ/: cấm đỗ xe"
+  },
+  {
+   "t": "=> Đây là biển báo cho biết được dừng xe nhưng không được đỗ xe"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Parking is okay if you're quick: Đỗ xe là được nếu bạn nhanh chóng (=> Sai, biển báo cấm đỗ xe, không cho phép đỗ xe dù bạn nhanh chóng hay không)"
+  },
+  {
+   "t": "B. Only stop briefly without parking: Chỉ dừng lại một lúc mà không đỗ xe (=> Đúng, đây là ý nghĩa chính xác của biển báo, yêu cầu chỉ dừng xe một lúc mà không đỗ lại)"
+  },
+  {
+   "t": "C. You can park but not leave the car: Bạn có thể đỗ xe nhưng không được rời khỏi xe (=> Sai, biển báo cấm đỗ xe, chứ không chỉ là không rời khỏi xe)"
+  },
+  {
+   "t": "D. Parking is allowed when no one is around: Đỗ xe được phép khi không có ai xung quanh (=> Sai, biển báo cấm đỗ xe trong mọi tình huống)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nSeatbelts are suggested but not necessary\nB.\nYou should fasten your seatbelt for safety\nC.\nIt's fine to leave your seatbelt unfastened\nD.\nFastening your seatbelt is only important for the driver",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683984]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Please fasten your seat belt: Làm ơn cài dây an toàn - Caution /ˈkɔːʃən/ (n) cảnh báo"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Seatbelts are suggested but not necessary: Dây an toàn được khuyến nghị nhưng không bắt buộc (=> Sai, biển báo yêu cầu cài dây an toàn, không chỉ khuyến nghị)"
+  },
+  {
+   "t": "B. You should fasten your seatbelt for safety: Bạn nên cài dây an toàn để đảm bảo an toàn (=> Đúng, đây là thông điệp chính xác của biển báo)"
+  },
+  {
+   "t": "C. It's fine to leave your seatbelt unfastened: Bạn có thể để dây an toàn không cài (=> Sai, biển báo yêu cầu cài dây an toàn, không phải bỏ qua)"
+  },
+  {
+   "t": "D. Fastening your seatbelt is only important for the driver: Cài dây an toàn chỉ quan trọng đối với tài xế (=> Sai, việc cài dây an toàn quan trọng cho tất cả hành khách, không chỉ tài xế)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nBe careful, it’s easy to catch fire.\nB.\nBurning something is not allowed.\nC.\nNo picnicking allowed.\nD.\nKeep away from the fire.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683985]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- flammable /ˈflæm.ə.bəl/ (adj) dễ cháy"
+  },
+  {
+   "t": "=> Biển cảnh báo dễ cháy nên cần cẩn thận"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Be careful, it’s easy to catch fire: Cẩn thận, dễ bắt lửa (=> Đúng, đáp án này phản ánh chính xác ý nghĩa của biển báo, yêu cầu mọi người cẩn thận vì vật liệu dễ cháy)"
+  },
+  {
+   "t": "B. Burning something is not allowed: Cấm đốt cháy đồ vật (=> Sai, biển báo không cấm đốt cháy đồ vật, mà cảnh báo về tính dễ cháy của vật liệu)"
+  },
+  {
+   "t": "C. No picnicking allowed: Cấm dã ngoại (=> Sai, vì không liên quan đến dã ngoại ở đây)"
+  },
+  {
+   "t": "D. Keep away from the fire: Tránh xa lửa (=> Sai, biển báo không chỉ định tránh xa lửa mà chỉ cảnh báo về tính dễ cháy)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nWe should stop and park 2.5-ton trucks here.\nB.\nWe should be careful with trucks crossing the road.\nC.\nWe should look for another way to travel if your truck is over 2.5 tons.\nD.\nWe should ask for help from a bigger truck.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683986]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo cấm xe 2.5 tấn"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. We should stop and park 2.5-ton trucks here: Chúng ta nên dừng lại và đỗ các xe tải 2.5 tấn ở đây"
+  },
+  {
+   "t": "(=> Sai, biển báo không cho phép xe tải 2.5 tấn đỗ lại ở đây, mà là cấm tất cả xe tải có trọng lượng vượt quá 2.5 tấn)"
+  },
+  {
+   "t": "B. We should be careful with trucks crossing the road: Chúng ta nên cẩn thận khi xe tải băng qua đường (=> Sai, biển báo không liên quan đến việc cẩn thận khi xe tải băng qua)"
+  },
+  {
+   "t": "C. We should look for another way to travel if your truck is over 2.5 tons: Chúng ta nên tìm cách di chuyển khác nếu xe tải của bạn nặng hơn 2.5 tấn (=> Đúng, đây là ý nghĩa chính xác của biển báo, yêu cầu các xe tải nặng hơn 2.5 tấn phải tìm lộ trình khác)"
+  },
+  {
+   "t": "D. We should ask for help from a bigger truck: Chúng ta nên yêu cầu giúp đỡ từ một xe tải lớn hơn (=> Sai, biển báo không liên quan đến việc yêu cầu giúp đỡ từ xe tải lớn hơn)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nOnly use this entrance in an emergency.\nB.\nDo not park in front of this entrance.\nC.\nAlways keep this door open.\nD.\nPermission is needed to park here.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683987]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Keep site entrance clear: giữ lối vào khu vực thông thoáng => Câu này có ý nghĩa là phải đảm bảo lối vào không bị chướng ngại vật, để dễ dàng di chuyển"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Only use this entrance in an emergency: Chỉ sử dụng lối vào này trong trường hợp khẩn cấp (=> Sai, biển báo không nói về việc sử dụng lối vào trong tình huống khẩn cấp )"
+  },
+  {
+   "t": "B. Do not park in front of this entrance: Không đỗ xe trước lối vào này (=> Đúng, đây là ý nghĩa chính xác của biển báo)"
+  },
+  {
+   "t": "C. Always keep this door open: Luôn giữ cửa này mở (=> Sai, biển báo không yêu cầu cửa phải luôn mở, mà chỉ yêu cầu không có vật cản ở lối vào)"
+  },
+  {
+   "t": "D. Permission is needed to park here: Cần có sự cho phép để đỗ xe ở đây (Sai, biển báo không nói về việc cần sự cho phép để đỗ xe)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nWe should stop driving cars.\nB.\nCars must not be turned left.\nC.\nCars must be turned right.\nD.\nCars must be parked here.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683988]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm rẽ trái"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. We should stop driving cars: Chúng ta nên ngừng lái xe (=> Sai, biển báo không yêu cầu dừng lại, mà chỉ cấm rẽ trái)"
+  },
+  {
+   "t": "B. Cars must not be turned left: Xe không được phép rẽ trái"
+  },
+  {
+   "t": "(=> Đúng, đây là ý nghĩa chính xác của biển báo cấm rẽ trái)"
+  },
+  {
+   "t": "C. Cars must be turned right: Xe phải rẽ phải (=> Sai vì không được rẽ trái thì người lái xe có thể đi thẳng hoặc rẽ phải)"
+  },
+  {
+   "t": "D. Cars must be parked here: Xe phải đỗ ở đây (=> Sai, biển báo không liên quan đến việc đỗ xe mà chỉ cấm rẽ trái)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nThe package is waterproof.\nB.\nThe item inside is easily broken and should be handled with care.\nC.\nThe item should be exposed to sunlight.\nD.\nThe package is heavy and needs special equipment for lifting.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683989]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- fragile /ˈfrædʒ.aɪl (adj) dễ vỡ"
+  },
+  {
+   "t": "- handle with care /ˈhændl wɪð keər/: xử lý cẩn thận"
+  },
+  {
+   "t": "=> Món đồ dễ vỡ nên cần cẩn thận"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The package is waterproof: Gói hàng này chống nước (=> Sai, biển báo không đề cập đến tính năng chống nước)"
+  },
+  {
+   "t": "B. The item inside is easily broken and should be handled with care: Món đồ bên trong dễ vỡ và cần được xử lý cẩn thận (=> Đúng, đây là ý nghĩa chính xác của biển báo)"
+  },
+  {
+   "t": "C. The item should be exposed to sunlight: Món đồ này không nên tiếp xúc với ánh sáng mặt trời (=> Sai, biển báo không đề cập đến ánh sáng mặt trời)"
+  },
+  {
+   "t": "D. The package is heavy and needs special equipment for lifting: Gói hàng này nặng và cần thiết bị đặc biệt để nâng lên (=> Sai, biển báo không đề cập đến trọng lượng của gói hàng)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nThe area has a high risk of falling objects\nB.\nFall protection is optional in this area\nC.\nWear protection to avoid falling from heights\nD.\nOnly trained personnel are allowed to use protection",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683990]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- fall protection required in this area: cần có thiết bị bảo vệ khi rơi trong khu vực này  - danger /ˈdeɪn.dʒər/ (n) nguy hiểm"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. The area has a high risk of falling objects: Khu vực này có nguy cơ cao rơi đồ vật"
+  },
+  {
+   "t": "(=> Sai, vì biển báo này không nói về nguy cơ đồ vật rơi, mà là bảo vệ người khỏi bị rơi)"
+  },
+  {
+   "t": "B. Fall protection is optional in this area: Bảo vệ khỏi bị rơi là tùy chọn trong khu vực này (=> Sai vì biển báo yêu cầu phải sử dụng thiết bị bảo vệ, không phải tùy chọn)"
+  },
+  {
+   "t": "C. Wear protection to avoid falling from heights: Mặc đồ bảo vệ để tránh rơi từ độ cao"
+  },
+  {
+   "t": "(=> Đúng vì biển báo yêu cầu sử dụng thiết bị bảo vệ để tránh nguy cơ rơi từ độ cao)"
+  },
+  {
+   "t": "D. Only trained personnel are allowed to use protection: Chỉ nhân viên đã được đào tạo mới được phép sử dụng thiết bị bảo vệ (=> Sai vì biển báo không chỉ ra yêu cầu về đào tạo)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nOnly children are allowed in this area without supervision.\nB.\nAdults must supervise and hold the hands of children in this area.\nC.\nChildren are prohibited from entering this area.\nD.\nThis is a pedestrian zone where running is encouraged.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683991]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cho biết trẻ em cần có sự giám sát của người lớn"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Only children are allowed in this area without supervision: Chỉ trẻ em được phép vào khu vực này mà không cần giám sát (=> Sai vì biển báo không nói rằng trẻ em được phép vào mà không có giám sát, mà là cần có người lớn giám sát)"
+  },
+  {
+   "t": "B. Adults must supervise and hold the hands of children in this area: Người lớn phải giám sát và nắm tay trẻ em trong khu vực này (=> Đúng vì biển báo yêu cầu người lớn phải giám sát và hỗ trợ trẻ em)"
+  },
+  {
+   "t": "C. Children are prohibited from entering this area: Trẻ em bị cấm vào khu vực này (=> Sai vì biển báo không cấm trẻ em vào khu vực này)"
+  },
+  {
+   "t": "D. This is a pedestrian zone where running is encouraged: Đây là khu vực dành cho người đi bộ, nơi khuyến khích chạy (=> Sai vì biển báo không liên quan đến việc khuyến khích chạy mà là yêu cầu giám sát trẻ em)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou must push someone into the pool.\nB.\nWatch your steps when pushing people.\nC.\nPushing people is dangerous here.\nD.\nIt’s unsafe to play in the pool.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [683992]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm xô đẩy"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You must push someone into the pool: Bạn phải đẩy ai đó xuống hồ bơi"
+  },
+  {
+   "t": "(=> Sai vì biển báo không yêu cầu đẩy người xuống hồ bơi, mà cấm hành động xô đẩy)"
+  },
+  {
+   "t": "B. Watch your steps when pushing people: Cẩn thận bước chân khi đẩy người (=> Sai vì biển báo không khuyến khích hành động đẩy người, mà là cấm đẩy)"
+  },
+  {
+   "t": "C. Pushing people is dangerous here: Đẩy người là nguy hiểm ở đây (=> Đúng vì biển báo nhấn mạnh rằng đẩy người là hành động nguy hiểm ở khu vực này)"
+  },
+  {
+   "t": "D. It’s unsafe to play in the pool: Chơi đùa trong hồ bơi là không an toàn (=> Sai vì biển báo không nói về việc chơi đùa trong hồ bơi mà chỉ liên quan đến hành động xô đẩy)"
+  },
+  {
+   "t": "=> Đáp án C đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nOnly heavy materials can be placed here\nB.\nNo stacking blocks allowed\nC.\nBlocks must be stacked neatly\nD.\nUsing these blocks is prohibited",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683993]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "- Do not stack: không xếp chồng lên nhau"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Only heavy materials can be placed here: Chỉ vật liệu nặng mới được đặt ở đây"
+  },
+  {
+   "t": "(=> Sai vì biển báo không liên quan đến việc chỉ cho phép vật liệu nặng)"
+  },
+  {
+   "t": "B. No stacking blocks allowed: Không được xếp chồng các khối"
+  },
+  {
+   "t": "(=> Đúng vì biển báo cấm xếp chồng các khối)"
+  },
+  {
+   "t": "C. Blocks must be stacked neatly: Các khối phải được xếp chồng gọn gàng"
+  },
+  {
+   "t": "(=> Sai vì biển báo cấm xếp chồng các khối)"
+  },
+  {
+   "t": "D. Using these blocks is prohibited: việc sử dụng các khối này bị cấm"
+  },
+  {
+   "t": "(=> Sai vì biển báo không cấm sử dụng các khối, mà cấm không được xếp chồng lên nhau)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou may pick up some small flowers\nB.\nDon’t bring flowers along\nC.\nThere are flowers around here\nD.\nDo not damage the flowers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [683994]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển cấm hái hoa hoặc làm hỏng hoa"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You may pick up some small flowers: Bạn có thể hái một vài bông hoa nhỏ (=> Sai vì biển báo không cho phép hái hoa, mà là cấm hành động này)"
+  },
+  {
+   "t": "B. Don’t bring flowers along: Đừng mang hoa theo (=> Sai vì biển báo không nói về việc mang hoa theo)"
+  },
+  {
+   "t": "C. There are flowers around here: Có hoa xung quanh đây (=> Sai vì biển báo không chỉ ra chỉ có hoa ở đây)"
+  },
+  {
+   "t": "D. Do not damage the flowers: Không làm hỏng hoa (=> Đúng vì biển báo yêu cầu không làm hỏng hoa, đúng với thông điệp của biển báo)"
+  },
+  {
+   "t": "=> Đáp án D đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nOnly three people or less allowed in the elevator at a time.\nB.\nThree passengers must stay apart in the elevator.\nC.\nThree passengers can use the elevator.\nD.\nStanding closer is required in the elevator.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [683995]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo: - elevator advisory  /ˈɛlɪˌveɪtə(r) ædˈvaɪzəri/ (n) khuyến cáo thang máy"
+  },
+  {
+   "t": "- Maximum 3 passengers /ˈmæk.sɪ.məm θriː ˈpæs.ɪn.dʒərz/: tối đa ba hành khách  => Biển báo cho biết tối đa 3 hành khách được sử dụng thang máy"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Only three people or less allowed in the elevator at a time: Chỉ được phép có ba người hoặc ít hơn trong thang máy cùng một lúc (=> Đúng vì biển báo yêu cầu số lượng hành khách tối đa là ba người)"
+  },
+  {
+   "t": "B. Three passengers must stay apart in the elevator: Ba hành khách phải giữ khoảng cách trong thang máy (=> Sai vì biển báo không yêu cầu giữ khoảng cách mà chỉ giới hạn số lượng hành khách)"
+  },
+  {
+   "t": "C. Three passengers can use the elevator: Ba hành khách có thể sử dụng thang máy"
+  },
+  {
+   "t": "(=> Sai vì tối đa là ba hành khách nên có thể 1 hoặc 2 hành khách đều được)"
+  },
+  {
+   "t": "D. Standing closer is required in the elevator: Cần đứng gần nhau trong thang máy (=> Sai vì biển báo không yêu cầu đứng gần nhau mà chỉ quy định số lượng hành khách tối đa)"
+  },
+  {
+   "t": "=> Đáp án A đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "A.\nYou should watch and stop the train.\nB.\nRailway ahead; proceed with caution.\nC.\nTrain station is near here.\nD.\nYou can cross the railways.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [683996]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ý nghĩa của biển báo:"
+  },
+  {
+   "t": "=> Đây là biển báo hiệu có tàu hỏa phía trước"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. You should watch and stop the train: Bạn nên quan sát và dừng tàu (=> Sai vì biển báo không yêu cầu dừng tàu mà chỉ cảnh báo có đường sắt phía trước)"
+  },
+  {
+   "t": "B. Railway ahead; proceed with caution: Có đường sắt phía trước; đi cẩn thận (=> Đúng vì biển báo thông báo có đường sắt phía trước và yêu cầu di chuyển cẩn thận)"
+  },
+  {
+   "t": "C. Train station is near here: Ga tàu ở gần đây"
+  },
+  {
+   "t": "(=> Sai vì biển báo không nói về ga tàu mà chỉ cảnh báo có đường sắt phía trước)"
+  },
+  {
+   "t": "D. You can cross the railways: Bạn có thể băng qua đường ray (=> Sai vì biển báo không cho phép vượt qua đường ray mà chỉ yêu cầu chú ý khi tiếp cận)"
+  },
+  {
+   "t": "=> Đáp án B đúng"
+  },
+  {
+   "t": "Lưu",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. A",
+   "r": "button"
+  },
+  {
+   "t": "7. C",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. C",
+   "r": "button"
+  },
+  {
+   "t": "11. D",
+   "r": "button"
+  },
+  {
+   "t": "12. B",
+   "r": "button"
+  },
+  {
+   "t": "13. C",
+   "r": "button"
+  },
+  {
+   "t": "14. A",
+   "r": "button"
+  },
+  {
+   "t": "15. C",
+   "r": "button"
+  },
+  {
+   "t": "16. D",
+   "r": "button"
+  },
+  {
+   "t": "17. C",
+   "r": "button"
+  },
+  {
+   "t": "18. D",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. A",
+   "r": "button"
+  },
+  {
+   "t": "21. A",
+   "r": "button"
+  },
+  {
+   "t": "22. B",
+   "r": "button"
+  },
+  {
+   "t": "23. C",
+   "r": "button"
+  },
+  {
+   "t": "24. C",
+   "r": "button"
+  },
+  {
+   "t": "25. B",
+   "r": "button"
+  },
+  {
+   "t": "26. D",
+   "r": "button"
+  },
+  {
+   "t": "27. C",
+   "r": "button"
+  },
+  {
+   "t": "28. B",
+   "r": "button"
+  },
+  {
+   "t": "29. B",
+   "r": "button"
+  },
+  {
+   "t": "30. C",
+   "r": "button"
+  },
+  {
+   "t": "31. C",
+   "r": "button"
+  },
+  {
+   "t": "32. A",
+   "r": "button"
+  },
+  {
+   "t": "33. A",
+   "r": "button"
+  },
+  {
+   "t": "34. C",
+   "r": "button"
+  },
+  {
+   "t": "35. A",
+   "r": "button"
+  },
+  {
+   "t": "36. B",
+   "r": "button"
+  },
+  {
+   "t": "37. A",
+   "r": "button"
+  },
+  {
+   "t": "38. B",
+   "r": "button"
+  },
+  {
+   "t": "39. C",
+   "r": "button"
+  },
+  {
+   "t": "40. B",
+   "r": "button"
+  },
+  {
+   "t": "41. B",
+   "r": "button"
+  },
+  {
+   "t": "42. B",
+   "r": "button"
+  },
+  {
+   "t": "43. C",
+   "r": "button"
+  },
+  {
+   "t": "44. B",
+   "r": "button"
+  },
+  {
+   "t": "45. B",
+   "r": "button"
+  },
+  {
+   "t": "46. C",
+   "r": "button"
+  },
+  {
+   "t": "47. C",
+   "r": "button"
+  },
+  {
+   "t": "48. B",
+   "r": "button"
+  },
+  {
+   "t": "49. B",
+   "r": "button"
+  },
+  {
+   "t": "50. B",
+   "r": "button"
+  },
+  {
+   "t": "51. B",
+   "r": "button"
+  },
+  {
+   "t": "52. B",
+   "r": "button"
+  },
+  {
+   "t": "53. B",
+   "r": "button"
+  },
+  {
+   "t": "54. A",
+   "r": "button"
+  },
+  {
+   "t": "55. C",
+   "r": "button"
+  },
+  {
+   "t": "56. B",
+   "r": "button"
+  },
+  {
+   "t": "57. B",
+   "r": "button"
+  },
+  {
+   "t": "58. B",
+   "r": "button"
+  },
+  {
+   "t": "59. C",
+   "r": "button"
+  },
+  {
+   "t": "60. B",
+   "r": "button"
+  },
+  {
+   "t": "61. C",
+   "r": "button"
+  },
+  {
+   "t": "62. B",
+   "r": "button"
+  },
+  {
+   "t": "63. D",
+   "r": "button"
+  },
+  {
+   "t": "64. A",
+   "r": "button"
+  },
+  {
+   "t": "65. B",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/c6789c1b-041b-40a8-a2c2-f8ab5027e778.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/f4251ec0-40a3-4f06-ac47-18407c6e760c.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/074370aa-cfc7-4cc5-87af-a7f46a3f2125.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/c1bcf172-ba63-442a-a6fa-0c23b1e1b2f7.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/8efafad7-7db2-462f-a327-878f7f7a9af6.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/c951ca87-d473-42ea-97f5-1318ac52ecb3.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/82d6a9de-88a6-4e87-a4cc-2b68a8e40923.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/4fb6e291-28f4-48ec-815c-bcc92e3eb696.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/cef72e9a-882c-432b-b6d7-e9f44fb30874.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/eab51638-b2ac-4a51-b6f1-8f9c2fda1a79.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/1a49a83d-f293-48ea-8d6d-03a869158e63.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/da5e4c68-40f3-48ed-b2f8-5c97a8fcfe1d.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/c00fe51b-d943-4845-8026-7149cb0a4634.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/9df3ba60-8200-4b56-83d6-85b387fc64ea.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/d6e05051-9070-4cf7-aa9e-21e975c720d4.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/50bb2908-545f-4a26-9c34-8ea84b8a336c.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/bc9d1053-45c1-4295-b6b4-6cf1044f14f0.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/70b84f69-0984-43a9-9bb3-7507f74c8e87.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/8ad6fd5b-3b48-435c-a234-3064b8f7f600.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/8b8368f7-5c9d-4377-830a-32126bc0cce4.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/5d599653-aa68-47a0-a536-1bb3cae98193.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/d78f0ce9-c544-4af2-9bb4-93cc4513776d.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/e8948ea6-7142-40d5-a25b-3e7fc2da2d23.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/02a384ae-61e8-454a-819b-9a1b5f51ef79.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/9e330d4d-ee68-46cc-a98a-b51dbb09f1cd.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/9bc23704-b44a-4ebf-9a0d-d2e9b076a719.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/3dd7551c-a821-48c9-8a53-e2523446b1c9.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/f20eccae-cbd5-4620-af64-367f7da8e75b.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/4e87d5d7-8493-44ad-b27a-acab93ddbb1d.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/a011024f-05de-410d-9488-156bcb187b35.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/25c7aed5-1457-4222-be32-bd9c3cd7e490.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/3665b930-c107-4950-b13f-7bd67ff16430.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/d472024c-5dee-461f-bb64-7a23fba23c35.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/fd715848-c79d-4cc0-919f-ccaaebdd48e3.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/3d4cf698-1c4c-40d2-b922-febe4fae75bf.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/67f15a93-c65c-4e98-b232-46e2e327687c.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/b53026d7-fbf9-4649-9655-f06d1a90f500.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/aa6e53b5-c835-4855-94dc-0483e7d31b77.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/28c225a9-cffe-47dc-9955-e0d23509227e.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/192d0378-4f1c-499e-a79e-b4d24979323a.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/5a341cc7-5a0e-426c-8f4f-3459e3413b64.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/bb7a559b-9d99-453c-83d9-4158a632e8e1.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/853716f2-062a-4fa0-a39d-f897096c7deb.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/a1c7b073-7723-4688-93ae-5ce721930c0a.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/c1fd8f4e-7f39-4a90-95fa-83383790ef13.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/824b5d36-a450-4cb8-95d3-a2e72978d5c7.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/2dfc1a3c-b326-4a98-92ea-f75d2e05b6c1.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/3d7ec7a9-b997-430b-b85a-590449e0e7b3.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/bdd18911-f1fd-4326-9336-18bd7237774c.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/0ca29f32-1eec-449a-9866-df1365e895c2.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/56595ff0-47b2-47e9-ad44-868c6ca5765b.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/6581d42e-1502-4415-ab49-3631f59afc08.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/a148c6b5-9cfe-481c-8ab3-ebe93156ee50.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/9d810cfe-15bf-4b23-bf6e-5f4d3501b3e1.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/313345c4-0f96-418d-ba97-0baf309ef027.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/d22ae1ab-e605-40d7-821f-fe72f6650fd9.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/ccad0da1-87e6-4ef3-a6e5-e8aeaeb10f9d.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/8800613f-a080-43ab-975a-f59b533f933b.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/e7ee46a7-c6c8-474b-8a59-41314bb04c7d.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/f40e03f1-55df-4bcc-9bc6-20a070f3af8d.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/2288104d-f8ba-4918-a54e-5416cf938eab.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/fa607d2e-30bc-4a16-840f-4e4696569ea3.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/dabfe402-82e8-4620-9689-163d7c720da1.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/b4e628a3-7052-4f4c-b5c5-bb02111292ae.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/c2b2c83a-5d37-4c7a-8ae1-93b6d4580ddd.jpg",
+   "visibleQ": null,
+   "afterNode": 1098
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709506,
+ "lesson_name": "Passage 47",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706585,
+ "panel_name": "Passage 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709506",
+ "captured_at": "2026-12-08T10:22:53.089Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "THE END OF MONEY?"
+  },
+  {
+   "t": "In 1661, Sweden became the first European country to use bank notes. Now it could be one of the first countries to stop (1) _____ cash. In most Swedish cities, buses don't take any cash. (2) _____, you pay for your ticket by card or mobile phone before you get on. Some businesses only take cards and there are banks (3) _____ any notes or coins. However, not all Swedes like the idea. Elderly people, who may need some help with the technology, say their lives are now harder. Small businesses are also unhappy because they have to pay a little money to the bank each time somebody pays them using a card. It's not just richer countries that are becoming cashless. Many countries in the developing world have found that mobile phones are perfect for (4) _____ money. For example, in Kenya, only a few people (under 20%) have a bank account. On the other hand, lots of Kenyans (over 95% ) have a mobile phone. Now, with a mobile banking system called M-Pesa, people can use credit on their phones (5) _____ in shops, pay their bills and their children's school fees, and receive their salary."
+  },
+  {
+   "t": "Adapted from Navigate"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nto use\nB.\nuse\nC.\nuseful\nD.\nusing",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. In 1661, Sweden became the first European country to use banknotes. Now it could be one of the first countries to stop (1) using cash. Giải thích: - stop + V-ing: dừng lại (việc đang làm) - stop + to V-inf: dừng lại để làm gì  => Dựa trên dịch nghĩa, ta chọn đáp án D (stop using cash: dừng việc sử dụng tiền mặt) Tạm dịch: Năm 1661, Thụy Điển trở thành quốc gia châu Âu đầu tiên sử dụng tiền giấy. Hiện tại, nước này có thể trở thành một trong những quốc gia đầu tiên ngừng sử dụng tiền mặt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nAdditionally\nB.\nInstead\nC.\nTherefore\nD.\nHowever",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "In most Swedish cities, buses don't take any cash. (2) Instead, you pay for your ticket by card or mobile phone before you get on. Xét các đáp án: A. Additionally (adv) /əˈdɪʃənəli/: thêm vào đó (dùng để bổ sung thông tin) B. Instead (adv) /ɪnˈstɛd/: thay vào đó (dùng để diễn đạt sự thay thế) C. Therefore (adv) /ˈðɛərfɔːr/: do đó (dùng để chỉ mối quan hệ nguyên nhân - kết quả) D. However (adv) /haʊˈɛvər/: tuy nhiên (dùng để chỉ sự đối lập) Tạm dịch: Tại hầu hết các thành phố của Thụy Điển, xe buýt không chấp nhận tiền mặt. Thay vào đó, bạn thanh toán vé bằng thẻ hoặc điện thoại di động trước khi lên xe."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nwhich don't deal with\nB.\nwhere don’t deal with\nC.\nwhich don’t deal to\nD.\nwhere don’t deal to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. Some businesses only take cards and there are banks (3) which don't deal with any notes or coins. Giải thích: - Đại từ quan hệ \"which\" thay thế cho danh từ chỉ vật (\"banks\") trong mệnh đề quan hệ  - deal with: giải quyết, xử lý  Tạm dịch: Một số doanh nghiệp chỉ chấp nhận thanh toán bằng thẻ và có những ngân hàng không xử lý tiền mặt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\ntranslating\nB.\ntransmitting\nC.\ntransferring\nD.\nreducing",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Many countries in the developing world have found that mobile phones are perfect for (4) transferring money. Xét các đáp án: A. translating (v) /trænsˈleɪtɪŋ/: dịch thuật B. transmitting (v) /trænsˈmɪtɪŋ/: truyền tải C. transferring (v) /trænsˈfɜːrɪŋ/: chuyển giao D. reducing (v) /rɪˈdjuːsɪŋ/: giảm bớt => Câu nói về việc sử dụng điện thoại di động để chuyển tiền. \"Transferring money\" (chuyển tiền) là cụm từ phù hợp nhất để diễn tả hành động liên quan đến giao dịch tài chính. Tạm dịch: Nhiều quốc gia ở các nước đang phát triển nhận thấy điện thoại di động rất phù hợp để chuyển tiền."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nto pay for things\nB.\npaying with things\nC.\npaying of things\nD.\nto pay to things",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. Now, with a mobile banking system called M-Pesa, people can usecredit on their phones (5) to pay for things in shops, pay their bills and their children's school fees, andreceive their salary. Giải thích: - \"Pay for\": cụm động từ dùng để nói về việc trả tiền cho một cái gì đó - \"To\": thể hiện mục đích, liên kết với động từ nguyên mẫu (to pay) - Câu đề cập đến việc sử dụng điện thoại di động để thực hiện thanh toán trong các cửa hàng. \"To pay for things\" mang nghĩa \"để trả tiền cho các món đồ,\" phù hợp với ngữ cảnh sử dụng hệ thống ngân hàng di động. Xét các đáp án khác: B. paying with things: trả bằng các món đồ => không đúng ngữ cảnh vì đang nói về việc trả tiền, không phải dùng đồ để trao đổi C. paying of things: không có cụm \"pay of\" D. to pay to things: không có cụm \"pay to\" Tạm dịch: Hiện nay, với hệ thống ngân hàng di động gọi là M-Pesa, mọi người có thể sử dụng tín dụng trên điện thoại để trả tiền trong cửa hàng, thanh toán hóa đơn và học phí của con cái, cũng như nhận lương. Dịch đoạn văn: In 1661, Sweden became the first European country to use banknotes. Now it could be one of the first countries to stop (1) using cash. In most Swedish cities, buses don't take any cash. (2) Instead, you pay for your ticket by card or mobile phone before you get on. Some businesses only take cards and there are banks (3) which don't deal with any notes or coins. However, not all Swedes like the idea. Elderly people, who may need some help with the technology, say their lives are now harder. Small businesses are also unhappy because they have to pay a little money to the bank each time somebody pays them using a card. It's not just richer countries that are becoming cashless. Many countries in the developing world have found that mobile phones are perfect for (4) transferring money. For example, in Kenya, only a few people (under 20%) have a bank account. On the other hand, lots of Kenyans (over 95% ) have a mobile phone. Now, with a mobile banking system called M-Pesa, people can use credit on their phones (5) to pay for things in shops, pay their bills and their children's school fees, and receive their salary. Năm 1661, Thụy Điển trở thành quốc gia châu Âu đầu tiên sử dụng tiền giấy. Hiện tại, nước này có thể trở thành một trong những quốc gia đầu tiên ngừng sử dụng tiền mặt. Tại hầu hết các thành phố của Thụy Điển, xe buýt không chấp nhận tiền mặt. Thay vào đó, bạn thanh toán vé bằng thẻ hoặc điện thoại di động trước khi lên xe. Một số doanh nghiệp chỉ chấp nhận thanh toán bằng thẻ và có những ngân hàng không xử lý tiền mặt. Tuy nhiên, không phải tất cả người Thụy Điển đều thích ý tưởng này. Người cao tuổi, những người có thể cần trợ giúp với công nghệ, cho rằng cuộc sống của họ trở nên khó khăn hơn. Các doanh nghiệp nhỏ cũng không hài lòng vì họ phải trả một khoản phí nhỏ cho ngân hàng mỗi khi có ai đó thanh toán bằng thẻ. Không chỉ các quốc gia giàu có đang dần trở thành xã hội không tiền mặt. Nhiều quốc gia ở thế giới đang phát triển nhận thấy điện thoại di động rất phù hợp để chuyển tiền. Ví dụ, ở Kenya, chỉ một số ít người (dưới 20%) có tài khoản ngân hàng. Mặt khác, có đến hơn 95% người Kenya sở hữu điện thoại di động. Hiện nay, với hệ thống ngân hàng di động gọi là M-Pesa, mọi người có thể sử dụng tín dụng trên điện thoại để trả tiền trong cửa hàng, thanh toán hóa đơn và học phí của con cái, cũng như nhận lương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 47"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/7a910474-77f3-4fc3-b9dc-574d4ab84527.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 55
+  }
+ ]
+}

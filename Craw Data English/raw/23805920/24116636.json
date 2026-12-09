@@ -1,0 +1,310 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116636,
+ "lesson_name": "[TOPIC 9-WE] Flash Card - Từ vựng bảng 1.1",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114429,
+ "group_name": "TOPIC 9: WORLD ENGLISHES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/24116636",
+ "captured_at": "2026-12-08T11:48:27.693Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 36,
+ "keyCount": 36,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (36)"
+  },
+  {
+   "t": "1. accent\nnoun /ˈæksənt/\ngiọng\nVí dụ:\nDo you like the American accent?",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. common\nadj /ˈkɑːmən/\nphổ biến, chung",
+   "r": "button"
+  },
+  {
+   "t": "3. communicate\nv /kəˈmjuːnɪkeɪt/\ngiao tiếp\nVí dụ:\nParents should communicate with their children every day, even when everyone is busy.",
+   "r": "group"
+  },
+  {
+   "t": "4. communication\nn /kəˌmjuːnɪˈkeɪʃn/\nsự giao tiếp; liên lạc\nVí dụ:\nEffective communication can prevent misunderstandings between passengers and airport staff.",
+   "r": "group"
+  },
+  {
+   "t": "5. concentric\nadj /kənˈsentrɪk/\nđồng tâm\nVí dụ:\nBraj Kachru described the spread of English using three concentric circles.",
+   "r": "group"
+  },
+  {
+   "t": "6. context\nn /ˈkɒntekst/\nngữ cảnh\nVí dụ:\nWithout enough context, it is difficult to understand why the customer was unhappy with the new service.\nHọ từ:\ncontext, contextualize, contextual, contextualization, out of context\nCụm từ liên quan:\nin a professional context, put sth in context, workplace context, social context\nĐồng nghĩa / Trái nghĩa:\nsetting / isolation",
+   "r": "group"
+  },
+  {
+   "t": "7. definition\nn /ˌdefɪˈnɪʃn/\nđịnh nghĩa\nVí dụ:\nThe contests' definition of beauty is very old-fashioned and heavily gender stereotyped. ",
+   "r": "group"
+  },
+  {
+   "t": "8. dialect\nn /ˈdaɪəlekt/\nphương ngữ",
+   "r": "button"
+  },
+  {
+   "t": "9. dictionary\nn /ˈdɪkʃənri/\ntừ điển\nVí dụ:\nI always look up new words in an online dictionary to check their pronunciation.\nHọ từ:\ndictionary\nCụm từ liên quan:\nEnglish dictionary, online dictionary, in a dictionary, use a dictionary\nĐồng nghĩa:\nlexicon",
+   "r": "group"
+  },
+  {
+   "t": "10. first language\nn /ˌfɜːst ˈlæŋ.ɡwɪdʒ/\nngôn ngữ đầu tiên\nVí dụ:\nAlthough her first language is Japanese, she speaks fluent English.",
+   "r": "group"
+  },
+  {
+   "t": "11. mother tongue\nn /ˌmʌðə ˈtʌŋ/\ntiếng mẹ đẻ\nVí dụ:\nVietnamese is my mother tongue, but I use English every day at work.",
+   "r": "group"
+  },
+  {
+   "t": "12. foreign\nadj /ˈfɔːrən/\ntừ nước ngoài",
+   "r": "button"
+  },
+  {
+   "t": "13. foreigner\nn /ˈfɒrənə(r)/\nngười nước ngoài",
+   "r": "button"
+  },
+  {
+   "t": "14. foreign language\nn /ˈfɔːrən/\nngôn ngữ nước ngoài\nVí dụ:\nI started learning a foreign language when I was in high school.",
+   "r": "group"
+  },
+  {
+   "t": "15. global\na /ˈɡləʊbl/\ntoàn cầu\nHọ từ:\nglobal, globalize, globe, globally",
+   "r": "group"
+  },
+  {
+   "t": "16. identity\nn /aɪˈdentəti/\nbản sắc\nVí dụ:\nLanguage is an important part of a nation's cultural identity.",
+   "r": "group"
+  },
+  {
+   "t": "17. lingual\nadj /ˈlɪŋɡwəl/\nthuộc ngôn ngữ\nVí dụ:\nThe university offers advanced lingual training programs.",
+   "r": "group"
+  },
+  {
+   "t": "18. bilingual\nadj /ˌbaɪˈlɪŋɡwəl/\ndùng được 2 ngôn ngữ\nVí dụ:\nGrowing up in Canada, she became fully bilingual in English and French.",
+   "r": "group"
+  },
+  {
+   "t": "19. multilingual\nadj /ˌmʌltiˈlɪŋɡwəl/\ndùng được nhiều ngôn ngữ\nVí dụ:\nBeing multilingual gives you a great advantage in the global job market. ",
+   "r": "group"
+  },
+  {
+   "t": "20. linguistics\nn /lɪŋˈɡwɪstɪks/\nngôn ngữ học\nVí dụ:\nLinguistics is the scientific study of language and its structure.",
+   "r": "group"
+  },
+  {
+   "t": "21. linguist\n(n) /ˈlɪŋɡwɪst/\nnhà ngôn ngữ học",
+   "r": "button"
+  },
+  {
+   "t": "22. lyric\n/ˈlɪrɪk/ n\nlời bài hát\nVí dụ:\nSinging along with the lyrics is a fun way to improve your English.",
+   "r": "group"
+  },
+  {
+   "t": "23. mean\nverb /miːn/\ncó nghĩa là\nVí dụ:\nThat means about 160 people fly to Atlanta every minute.",
+   "r": "group"
+  },
+  {
+   "t": "24. meaning\nn /ˈmiːnɪŋ/\ný nghĩa",
+   "r": "button"
+  },
+  {
+   "t": "25. NATIVE SPEAKER\nnp /ˌneɪtɪv ˈspiːkə(r)/\nngười bản ngữ\nVí dụ:\nAll our teachers are native speakers of English.\nCụm từ liên quan:\nnative speaker pronunciation, English native speaker, with a native speaker, talk to a native speaker",
+   "r": "group"
+  },
+  {
+   "t": "26. official language\nnp\t /əˈfɪʃl ˈlæŋɡwɪdʒ/\nngôn ngữ chính thức\nVí dụ:\nEnglish is the official language of more than 50 countries around the world.",
+   "r": "group"
+  },
+  {
+   "t": "27. present\n(v) /prɪˈzent/\ntrình bày; trao tặng",
+   "r": "button"
+  },
+  {
+   "t": "28. presentation\n(n) /ˌpreznˈteɪʃn/\nbài thuyết trình; sự trình bày",
+   "r": "button"
+  },
+  {
+   "t": "29. pronunciation\nn /prəˌnʌnsiˈeɪʃn/\ncách phát âm, sự phát âm\nVí dụ:\nHis pronunciation is clear.\nHọ từ:\npronounce, pronunciation, pronounceable, pronounced\nCụm từ liên quan:\nEnglish pronunciation, pronunciation practice, in pronunciation class, improve pronunciation",
+   "r": "group"
+  },
+  {
+   "t": "30. region\nn /ˈriːdʒən/\nvùng",
+   "r": "button"
+  },
+  {
+   "t": "31. regional\nadj /ˈriːdʒənl/\nthuộc khu vực",
+   "r": "button"
+  },
+  {
+   "t": "32. standard\nn /ˈstændəd/\ntiêu chuẩn",
+   "r": "button"
+  },
+  {
+   "t": "33. subtitle\nn subtitle\nphụ đề\nVí dụ:\nI prefer watching English movies with subtitles to practice listening.",
+   "r": "group"
+  },
+  {
+   "t": "34. translate\nv /trænzˈleɪt/\ndịch\nVí dụ:\nShe can translate documents from English into Vietnamese fluently.",
+   "r": "group"
+  },
+  {
+   "t": "35. translation\nn / trænsˈleɪʃən/\nsự dịch thuật\nVí dụ:\nAccurate translation is essential for effective communication between different cultures.",
+   "r": "group"
+  },
+  {
+   "t": "36. vocabulary\nn\t \t/vəˈkæbjələri/\ntừ vựng\nVí dụ:\nYou need to learn more English vocabulary.",
+   "r": "group"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/bf511653-faa2-4f80-95e0-0d05737e120a.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/3814a1d2-d6c5-4059-a168-af28da6a2e03.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/d74fc711-577e-49fa-a8f6-b1f97824b8cc.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/1411e8d3-a4f3-4cde-ac65-558868d53acc.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/97120f25-18f4-458f-8402-f79039ad4aac.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/a901835f-c78e-4564-99fb-547b41d599ed.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/27b1e46d-8aa8-481f-af42-32e5148c8fdf.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/676aeab8-d8cd-42be-b920-f923360839aa.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/0a3496c1-cdf7-4e7b-b4b0-0c79ae135284.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/90c300d2-e03c-452b-a805-3f7ae1092dd3.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/6f701055-a043-46ef-ad5e-a5027510ae00.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/f3e5f67d-864c-43da-aba1-5f1ebb67b6b1.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2025/5/e9351c5a-cada-4b52-b230-223b34dea518.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/dd62c34f-5a65-45f1-abd0-543479ab93cc.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/5c8d8ceb-6d70-4409-a367-c0a3562c34e7.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/2bbb1a26-807a-4f38-ab4c-7efe9de734d8.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/61e52294-8e27-4034-abbc-040c9d467942.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/2685ae27-b486-4fac-b2b5-dfc33f0bfe5d.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/10/d65d540d-3bad-42e8-b406-c8f47dfe0ea2.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/724db1fb-f552-4bb6-a02b-accb29451117.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/0f88af10-a580-4911-846f-169bbf5eb48f.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/20d28c40-c275-4eaf-928f-89123da48d84.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/f929f212-dc0f-4085-9a9b-85854513a5c6.jpg",
+   "visibleQ": null,
+   "afterNode": 44
+  }
+ ]
+}

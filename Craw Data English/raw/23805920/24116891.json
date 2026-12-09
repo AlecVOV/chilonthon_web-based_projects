@@ -1,0 +1,530 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116891,
+ "lesson_name": "[CD12-ĐTKT] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114534,
+ "group_name": "CHUYÊN ĐỀ 12: ĐỘNG TỪ KHUYẾT THIẾU (MODAL VERBS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116891",
+ "captured_at": "2026-12-08T12:08:02.662Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 10,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 3. Circle the letter A, B, C or D to indicate the sentence that is closest in meaning to the original sentence in each of the following questions."
+  },
+  {
+   "t": "1. It is not necessary for you to finish the project today."
+  },
+  {
+   "t": "A.\nYou mustn’t finish the project today.\nB.\nYou couldn’t finish the project today.\nC.\nYou needn’t finish the project today.\nD.\nYou shouldn’t finish the project today.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187401]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- It is not necessary for sb to do sth: ai đó không cần thiết phải làm gì"
+  },
+  {
+   "t": "- needn't + V-inf / don't have to + V-inf: không cần thiết phải làm gì"
+  },
+  {
+   "t": "Tạm dịch: Bạn không cần phải hoàn thành dự án vào hôm nay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. You are not allowed to step on the grass in the park."
+  },
+  {
+   "t": "A.\nYou don't have to step on the grass in the park.\nB.\nYou mustn't step on the grass in the park.\nC.\nYou couldn't step on the grass in the park.\nD.\nYou needn't step on the grass in the park.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187406]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- be not allowed to do sth: không được phép làm gì"
+  },
+  {
+   "t": "- mustn't + V-inf: không được phép làm gì (chỉ sự cấm đoán)"
+  },
+  {
+   "t": "Tạm dịch: Bạn không được phép giẫm lên cỏ trong công viên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. I am sure that he is very tired after a long day."
+  },
+  {
+   "t": "A.\nHe might be very tired after a long day.\nB.\nHe must be very tired after a long day.\nC.\nHe should be very tired after a long day.\nD.\nHe can be very tired after a long day.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187407]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc \"I am sure that...\" (Tôi chắc chắn rằng...) thể hiện sự suy đoán mang độ tin cậy cao ở hiện tại."
+  },
+  {
+   "t": "- must + V-inf: chắc hẳn là (suy đoán chắc chắn ở hiện tại dựa trên căn cứ rõ ràng)."
+  },
+  {
+   "t": "Tạm dịch: Chắc hẳn anh ấy rất mệt sau một ngày dài."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. Perhaps they will travel to Da Lat this summer."
+  },
+  {
+   "t": "A.\nThey must travel to Da Lat this summer.\nB.\nThey should travel to Da Lat this summer.\nC.\nThey may travel to Da Lat this summer.\nD.\nThey have to travel to Da Lat this summer.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187408]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Trạng từ \"Perhaps\" (Có lẽ) thể hiện khả năng chưa chắc chắn"
+  },
+  {
+   "t": "- may / might + V-inf: có lẽ, có thể (chỉ khả năng không chắc chắn ở hiện tại hoặc tương lai)"
+  },
+  {
+   "t": "Tạm dịch: Có lẽ họ sẽ đi du lịch Đà Lạt vào mùa hè này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. It is a good idea for you to study harder for the final exam."
+  },
+  {
+   "t": "A.\nYou can study harder for the final exam.\nB.\nYou should study harder for the final exam.\nC.\nYou must study harder for the final exam.\nD.\nYou may study harder for the final exam.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187409]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc \"It is a good idea for sb to do sth\" (Ai đó làm gì thì là một ý hay) dùng để đưa ra lời khuyên"
+  },
+  {
+   "t": "- should / ought to + V-inf: nên làm gì (đưa ra lời khuyên)."
+  },
+  {
+   "t": "Tạm dịch: Bạn nên học hành chăm chỉ hơn cho kỳ thi cuối kỳ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. It is mandatory for all visitors to present their ID cards at the gate."
+  },
+  {
+   "t": "A.\nAll visitors can present their ID cards at the gate.\nB.\nAll visitors may present their ID cards at the gate.\nC.\nAll visitors must present their ID cards at the gate.\nD.\nAll visitors ought to present their ID cards at the gate.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187410]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc \"It is mandatory for sb to do sth\" (Bắt buộc ai đó phải làm gì)"
+  },
+  {
+   "t": "- must + V-inf: phải làm gì (bắt buộc/quy định)"
+  },
+  {
+   "t": "Tạm dịch: Tất cả khách tham quan phải xuất trình thẻ căn cước tại cổng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. There’s no need for you to bring your own laptop."
+  },
+  {
+   "t": "A.\nYou mustn't bring your own laptop.\nB.\nYou can't bring your own laptop.\nC.\nYou shouldn't bring your own laptop.\nD.\nYou don't have to bring your own laptop.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1187411]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc There's no need for sb to do sth: Không cần thiết ai đó phải làm gì"
+  },
+  {
+   "t": "- don't have to / needn't + V-inf: không cần thiết phải làm gì"
+  },
+  {
+   "t": "Tạm dịch: Bạn không cần phải mang theo máy tính xách tay cá nhân."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Is it possible for me to borrow your laptop for a while?"
+  },
+  {
+   "t": "A.\nMust I borrow your laptop for a while?\nB.\nShould I borrow your laptop for a while?\nC.\nMay I borrow your laptop for a while?\nD.\nDo I have to borrow your laptop for a while?",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [1187412]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc \"Is it possible for me to do sth?\" (Liệu có thể để tôi làm gì không?) dùng để xin phép"
+  },
+  {
+   "t": "- May I + V-inf...? / Can I + V-inf...?: Tôi có thể làm gì không? (xin phép lịch sự)."
+  },
+  {
+   "t": "Tạm dịch: Tôi có thể mượn máy tính xách tay của bạn một lúc được không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. It was necessary for him to call the police immediately."
+  },
+  {
+   "t": "A.\nHe must call the police immediately.\nB.\nHe had to call the police immediately.\nC.\nHe should call the police immediately.\nD.\nHe could call the police immediately.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187413]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc \"It was necessary for sb to do sth\" (Rất cần thiết để ai đó làm gì)"
+  },
+  {
+   "t": "- had to + V-inf: đã phải làm gì (sự bắt buộc/ cần thiết trong quá khứ)"
+  },
+  {
+   "t": "Tạm dịch: Anh ấy đã phải gọi cho cảnh sát ngay lập tức."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. It is against the law for any person to drive without a valid license."
+  },
+  {
+   "t": "A.\nYou don't have to drive without a valid license.\nB.\nYou mustn't drive without a valid license.\nC.\nYou shouldn't drive without a valid license.\nD.\nYou needn't drive without a valid license.",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1187414]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về động từ khuyết thiếu"
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc \"It is against the law for sb to do sth\" (Vi phạm pháp luật khi ai đó làm gì)"
+  },
+  {
+   "t": "- mustn't + V-inf: tuyệt đối không được làm gì (chỉ sự cấm đoán/ phạm luật)"
+  },
+  {
+   "t": "Tạm dịch: Bạn không được phép lái xe mà không có bằng lái hợp lệ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD12-ĐTKT] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "6. C",
+   "r": "button"
+  },
+  {
+   "t": "7. D",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. B",
+   "r": "button"
+  },
+  {
+   "t": "10. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

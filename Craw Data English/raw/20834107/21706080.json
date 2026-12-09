@@ -1,0 +1,217 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706080,
+ "lesson_name": "Exercise 26: Great days out",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706078,
+ "panel_name": "Excercise 26-30",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706080",
+ "captured_at": "2026-12-08T08:36:35.109Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "26. GREAT DAYS OUT"
+  },
+  {
+   "t": "(1) _____ amazing places less than three hours (2) _____ London Visit Blenheim Palace or Windsor Castle or go to the old universities of Oxford or Cambridge. Travel by a (3) _____ equipped coach with pick-ups from the language school. For details of date or prices, please call 0283 057 224."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Explore amazing places less than three hours from London Visit Blenheim Palace or Windsor Castle or go to the old universities of Oxford or Cambridge. Travel by a fully equipped coach with pick-ups from the language school. For details of date or prices, please call 0283 057 224. => Tạm dịch: Khám phá những địa điểm tuyệt vời cách London chưa đầy ba giờ Tham quan Cung điện Blenheim hoặc Lâu đài Windsor, hoặc ghé thăm các trường đại học cổ kính ở Oxford hoặc Cambridge. Du lịch bằng một chiếc xe buýt được trang bị đầy đủ với các điểm đón từ trường ngôn ngữ. Để biết thêm chi tiết về ngày hoặc giá cả, vui lòng gọi: 0283 057 224."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nExplore\nB.\nDiscover\nC.\nAdventure\nD.\nFind",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. Explore /ɪkˈsplɔːr/ (v): khám phá"
+  },
+  {
+   "t": "B. Discover /dɪsˈkʌvər/ (v): phát hiện"
+  },
+  {
+   "t": "C. Adventure /ədˈvɛntʃər/ (n): cuộc phiêu lưu"
+  },
+  {
+   "t": "D. Find /faɪnd/ (v): tìm thấy"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Explore amazing places less than three hours from London."
+  },
+  {
+   "t": "(Khám phá những nơi tuyệt vời cách London chưa đầy ba giờ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nin\nB.\nto\nC.\nat\nD.\nfrom",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. in: ở (chỉ ra sự ở trong một nơi cụ thể)"
+  },
+  {
+   "t": "B. to: tới"
+  },
+  {
+   "t": "C. at: ở (thường dùng để chỉ một điểm cụ thể)"
+  },
+  {
+   "t": "D. from: từ (dùng để chỉ điểm xuất phát)"
+  },
+  {
+   "t": "=> Chọn D vì chỉ khoảng cách từ London tới các địa điểm khác"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Explore amazing places less than three hours from London."
+  },
+  {
+   "t": "(Khám phá những nơi tuyệt vời cách London chưa đầy ba giờ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nfull\nB.\nfully\nC.\nfuller\nD.\nunfull",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. full /fʊl/ (adj): đầy, đầy đủ"
+  },
+  {
+   "t": "B. fully /ˈfʊli/ (adv): hoàn toàn, đầy đủ"
+  },
+  {
+   "t": "C. fuller /ˈfʊlər/ (adj): đầy hơn, đầy đặn hơn (dạng so sánh hơn)"
+  },
+  {
+   "t": "D.  unfull: không tồn tại từ này"
+  },
+  {
+   "t": "=> Chọn B vì cần một trạng từ bổ sung ý nghĩa cho động từ \"equipped\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Travel by a fully equipped coach with pick-ups from the language school."
+  },
+  {
+   "t": "(Du lịch bằng một chiếc xe buýt được trang bị đầy đủ với các điểm đón từ trường ngôn ngữ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 26: Great days out"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

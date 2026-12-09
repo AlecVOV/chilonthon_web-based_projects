@@ -1,0 +1,277 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706120,
+ "lesson_name": "Exercise 36: Basic first aid instructions",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706108,
+ "panel_name": "Exercise 36-40",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706120",
+ "captured_at": "2026-12-08T09:13:11.854Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "BASIC FIRST AID INSTRUCTIONS"
+  },
+  {
+   "t": "• Stay calm and assess the situation. • If someone is unconscious, (1) ____ for help immediately. • If the person is bleeding, apply direct (2) ____ to the wound with your hands to stop it. • If the person is having difficulty breathing, place them in a comfortable (3) _____ and reassure them. • Always keep a first aid kit (4) _____ and ready for emergencies."
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: BASIC FIRST AID INSTRUCTIONS • Stay calm and assess the situation. • If someone is unconscious, call for help immediately. • If the person is bleeding, apply direct force to the wound with your hands to stop it. • If the person is having difficulty breathing, place them in a comfortable position and reassure them. • Always keep a first aid kit open and ready for emergencies. => Tạm dịch: HƯỚNG DẪN SƠ CỨU CƠ BẢN • Giữ bình tĩnh và đánh giá tình huống. • Nếu có người bất tỉnh, hãy gọi giúp đỡ ngay lập tức. • Nếu người đó bị chảy máu, dùng tay ép trực tiếp lên vết thương để cầm máu. • Nếu người đó khó thở, đặt họ vào tư thế thoải mái và trấn an họ. • Luôn giữ hộp sơ cứu mở sẵn và sẵn sàng cho các trường hợp khẩn cấp."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\ncall\nB.\nshout\nC.\nwave\nD.\nsend",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. call /kɔːl/ (v): gọi, yêu cầu sự giúp đỡ"
+  },
+  {
+   "t": "B. shout /ʃaʊt/ (v): la hét"
+  },
+  {
+   "t": "C. wave /weɪv/ (v): vẫy tay"
+  },
+  {
+   "t": "D. send /send/ (v): gửi đi"
+  },
+  {
+   "t": "=> Chọn A vì phù hợp khi cần gọi ai đó để giúp đỡ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "If someone is unconscious, call for help immediately."
+  },
+  {
+   "t": "(Nếu ai đó bất tỉnh, hãy gọi giúp đỡ ngay lập tức.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nbreath\nB.\nforce\nC.\nheat\nD.\nice",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. breath /brɛθ/ (n): hơi thở"
+  },
+  {
+   "t": "B. force /fɔːrs/ (n): lực, sức mạnh"
+  },
+  {
+   "t": "C. heat /hiːt/ (n): nhiệt, sức nóng"
+  },
+  {
+   "t": "D. ice /aɪs/ (n): đá"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "If the person is bleeding, apply direct force to the wound with your hands to stop it."
+  },
+  {
+   "t": "(Nếu người đó bị chảy máu, hãy dùng tay ép lực trực tiếp lên vết thương để cầm máu.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nposition\nB.\ndestination\nC.\nplace\nD.\nstyle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. position /pəˈzɪʃən/ (n): vị trí, chỗ đứng, tư thế"
+  },
+  {
+   "t": "B. destination /ˌdɛstɪˈneɪʃən/ (n): điểm đến"
+  },
+  {
+   "t": "C. place /pleɪs/ (n): nơi, chỗ"
+  },
+  {
+   "t": "D. style /staɪl/ (n): phong cách"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "If the person is having difficulty breathing, place them in a comfortable position and reassure them."
+  },
+  {
+   "t": "(Nếu người đó bị khó thở, hãy đặt họ vào một tư thế thoải mái và trấn an họ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nclosed\nB.\nopen\nC.\nnext\nD.\nfar",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. closed /kləʊzd/ (adj): đóng, khép kín"
+  },
+  {
+   "t": "B. open /ˈəʊpən/ (adj): mở"
+  },
+  {
+   "t": "C. next /nɛkst/ (adj): tiếp theo, kế tiếp"
+  },
+  {
+   "t": "D. far /fɑːr/ (adj): xa"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Always keep a first aid kit open and ready for emergencies."
+  },
+  {
+   "t": "(Luôn giữ một bộ sơ cứu mở sẵn và sẵn sàng cho các trường hợp khẩn cấp.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 36: Basic first aid instructions"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

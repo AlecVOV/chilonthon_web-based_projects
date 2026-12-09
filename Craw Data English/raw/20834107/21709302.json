@@ -1,0 +1,248 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709302,
+ "lesson_name": "Passage 22",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706576,
+ "panel_name": "Passage 21-25",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709302",
+ "captured_at": "2026-12-08T09:44:37.205Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Many people consider doing well at school to be an important part of having a successful career. However, that wasn’t true in Steven Spielberg’s (1) _____. As a child, Steven showed (2) _____ interest in his studies. But he was interested in film and began using his father’s movie camera to record family (3) _____. By the age of 12, he’d made his first movie. Steven’s poor grades in high school stopped him (4) _____ entering the University of Southern California’s film programme. However, he was accepted at California State University but didn’t complete the course. (5) _____, he worked at the world-famous Universal Studios and soon became one of Hollywood’s best-known directors. Over 34 years after leaving college, Steven finally attended his university graduation (6) _____. He’d decided to complete his studies because his children kept asking why they should go to college when he hadn’t. Steven says, ‘I thought I’d better get that degree and get it fast, so I did.”"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nfact\nB.\ncondition\nC.\ncase\nD.\nposition",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. Many people consider doing well at school to be an important part of having a successful career. However, that wasn’t true in Steven Spielberg’s (1) case. Xét các đáp án: A. fact (n) /fækt/ sự thật => KHÔNG phù hợp vì câu không nói về sự thật khách quan mà nói về hoàn cảnh cá nhân của Steven Spielberg B. condition (n) /kənˈdɪʃ.ən/ điều kiện => dùng để mô tả trạng thái thể chất, môi trường, hoặc tình hình, KHÔNG phù hợp trong ngữ cảnh nói về một trường hợp cụ thể C. case (n) /keɪs/ trường hợp => dùng để ám chỉ một tình huống hoặc hoàn cảnh cụ thể liên quan đến một người, một sự việc, hoặc một vấn đề  D. position (n) /pəˈzɪʃ.ən/ vị trí => thường chỉ địa điểm, cấp bậc, hoặc quan điểm, KHÔNG phù hợp với ý muốn nói về trường hợp cá nhân Tạm dịch: Nhiều người cho rằng học giỏi ở trường là một phần quan trọng để có sự nghiệp thành công. Tuy nhiên, điều đó không đúng trong trường hợp của Steven Spielberg."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nfew\nB.\nsmall\nC.\nshort\nD.\nlittle",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. As a child, Steven showed (2) little interest in his studies. Xét các đáp án: A. few (adj) /fjuː/: ít, không đủ lượng để làm gì (dùng cho danh từ đếm được) => không phù hợp vì \"interest\" là danh từ không đếm được  B. small (adj) /smɔːl/: nhỏ (kích thước) => không phù hợp ngữ cảnh  C. short (adj) /ʃɔːrt/: ngắn => không phù hợp ngữ cảnh  D. little (adj) /ˈlɪt.əl/: ít, không đủ lượng để làm gì (dùng cho danh từ không đếm được) Tạm dịch: Khi còn nhỏ, Steven thể hiện rất ít sự quan tâm đến việc học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nsituations\nB.\ndevelopments\nC.\nacting\nD.\nevents",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "But he was interested in film and began using his father’s movie camera to record family (3) events. Xét các đáp án: A. situations (n) /ˌsɪtʃ.uˈeɪ.ʃənz/: tình huống => không phù hợp ngữ cảnh  B. developments (n) /dɪˈvel.əp.mənts/: sự phát triển => không phù hợp ngữ cảnh C. acting (n) /ˈæk.tɪŋ/: diễn xuất => không phù hợp ngữ cảnh  D. events (n) /ɪˈvents/: sự kiện  Tạm dịch: Nhưng anh ấy lại quan tâm đến điện ảnh và bắt đầu sử dụng máy quay phim của bố để ghi lại các sự kiện gia đình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nto\nB.\nfrom\nC.\nwith\nD.\nabout",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Steven’s poor grades in high school stopped him (4) from entering the University of Southern California’s film programme. Giải thích: - Cấu trúc: stop someone from doing something: ngăn cản ai làm gì  Tạm dịch: Điểm kém của Steven ở trường trung học đã ngăn cản anh ấy khỏi việc vào học tại Đại học Southern California."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nInstead\nB.\nIn fact\nC.\nHowever\nD.\nTherefore",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "However, he was accepted at California State University but didn’t complete the course. (5) Instead, he worked at the world-famous Universal Studios and soon became one of Hollywood’s best-known directors. Xét các đáp án: A. Instead (adv) /ɪnˈsted/: thay vào đó => được sử dụng để chỉ rằng một hành động hoặc lựa chọn khác đã được thực hiện thay vì điều đã được đề cập trước đó B. In fact (adv) /ɪn fækt/: thực tế => KHÔNG phù hợp vì được dùng để bổ sung thông tin hoặc nhấn mạnh một sự thật, nhưng không thể hiện ý thay thế giữa hai lựa chọn C. However (adv) /haʊˈev.ɚ/ tuy nhiên => KHÔNG phù hợp vì dùng để chỉ sự đối lập hoặc mâu thuẫn giữa 2 ý  D. Therefore (adv) /ˈðer.fɔːr/ vì vậy => KHÔNG phù hợp vì dùng để chỉ kết quả của một hành động hoặc lý do Tạm dịch: Tuy nhiên, ông được nhận vào Đại học California State nhưng không hoàn thành khóa học. Thay vào đó, ông làm việc tại Universal Studios nổi tiếng thế giới và nhanh chóng trở thành một trong những đạo diễn nổi tiếng nhất Hollywood."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\ncustom\nB.\noccasion\nC.\nanniversary\nD.\nceremony",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Over 34 years after leaving college, Steven finally attended his university graduation (6) ceremony. Xét các đáp án: A. custom (n) /ˈkʌs.təm/: phong tục => không phù hợp ngữ cảnh  B. occasion (n) /əˈkeɪ.ʒən/: dịp => không phù hợp ngữ cảnh C. anniversary (n) /ˌæn.ɪˈvɝː.sɚ.i/: kỷ niệm => không phù hợp ngữ cảnh D. ceremony (n) /ˈser.ə.mə.ni/: buổi lễ  => graduation ceremony: buổi lễ tốt nghiệp  Tạm dịch: Hơn 34 năm sau khi rời trường, Steven cuối cùng đã tham dự lễ tốt nghiệp đại học của mình. Dịch đoạn văn: Many people consider doing well at school to be an important part of having a successful career. However, that wasn’t true in Steven Spielberg’s (1) case. As a child, Steven showed (2) little interest in his studies. But he was interested in film and began using his father’s movie camera to record family (3) events. By the age of 12, he’d made his first movie. Steven’s poor grades in high school stopped him (4) from entering the University of Southern California’s film programme. However, he was accepted at California State University but didn’t complete the course. (5) Instead, he worked at the world-famous Universal Studios and soon became one of Hollywood’s best-known directors. Over 34 years after leaving college, Steven finally attended his university graduation (6) ceremony. He’d decided to complete his studies because his children kept asking why they should go to college when he hadn’t. Steven says, ‘I thought I’d better get that degree and get it fast, so I did.’ Nhiều người cho rằng học giỏi ở trường là một phần quan trọng để có được sự nghiệp thành công. Tuy nhiên, điều đó không đúng trong trường hợp của Steven Spielberg. Khi còn nhỏ, Steven thể hiện rất ít sự quan tâm đến việc học. Nhưng ông lại hứng thú với điện ảnh và bắt đầu sử dụng máy quay phim của bố mình để ghi lại các sự kiện gia đình. Đến năm 12 tuổi, ông đã làm xong bộ phim đầu tiên của mình. Điểm kém ở trường trung học đã ngăn cản Steven khỏi việc vào học chương trình điện ảnh của Đại học Southern California. Tuy nhiên, ông được nhận vào Đại học California State nhưng không hoàn thành khóa học. Thay vào đó, ông làm việc tại Universal Studios nổi tiếng thế giới và nhanh chóng trở thành một trong những đạo diễn nổi tiếng nhất Hollywood. Hơn 34 năm sau khi rời trường đại học, Steven cuối cùng đã tham dự lễ tốt nghiệp của mình. Ông quyết định hoàn thành việc học vì các con ông liên tục hỏi tại sao chúng phải học đại học trong khi ông thì không. Steven nói: “Tôi nghĩ mình nên lấy tấm bằng đó và lấy nó thật nhanh, vì vậy tôi đã làm được.”"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 22"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. A",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/f43bcc81-4b9b-447f-8473-4f0fe39919f0.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 62
+  }
+ ]
+}

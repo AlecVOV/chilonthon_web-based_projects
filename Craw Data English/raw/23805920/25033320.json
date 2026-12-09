@@ -1,0 +1,418 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 25033320,
+ "lesson_name": "[TOPIC 10-PE] Flash Card - Từ vựng bảng 1.2",
+ "lesson_module": "vocabulary",
+ "lesson_view": "vocabulary",
+ "group_id": 24114447,
+ "group_name": "TOPIC 10: PLANET EARTH",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/tu-vung/25033320",
+ "captured_at": "2026-12-08T13:05:23.294Z",
+ "capture_method": "semantics-own-scroll",
+ "status": "ok",
+ "qCount": 53,
+ "keyCount": 53,
+ "nodes": [
+  {
+   "t": "Thẻ ghi nhớ",
+   "r": "button"
+  },
+  {
+   "t": "Bảng từ",
+   "r": "button"
+  },
+  {
+   "t": "Kiểm tra",
+   "r": "button"
+  },
+  {
+   "t": "Đang học (53)"
+  },
+  {
+   "t": "1. adjust\nv /əˈdʒʌst/\nđiều chỉnh; thích nghi\nVí dụ:\nI am reaching out to discuss the possibility of adjusting the production timeline for our upcoming order of electronic components.",
+   "r": "group"
+  },
+  {
+   "t": "Chi tiết >",
+   "r": "button"
+  },
+  {
+   "t": "2. affect\nv /əˈfekt/\nảnh hưởng",
+   "r": "button"
+  },
+  {
+   "t": "3. effect\nn /ɪˈfekt/\nhiệu quả; ảnh hưởng\nVí dụ:\nThe new law had a positive effect on the community.",
+   "r": "group"
+  },
+  {
+   "t": "4. effective\nadj /ɪˈfektɪv/\nhiệu quả\nHọ từ:\neffect, effective, effectively, ineffective, effectiveness",
+   "r": "group"
+  },
+  {
+   "t": "5. appealing\nadj /əˈpiːlɪŋ/\ncuốn hút\nVí dụ:\nThe idea of not having to get up early every morning is rather appealing to me.",
+   "r": "group"
+  },
+  {
+   "t": "6. appreciate\nv /əˈpriːʃieɪt/\ntrân trọng, đánh giá cao\nVí dụ:\nMany visitors appreciate the quiet beauty of the valley more than the crowded attractions in the city.",
+   "r": "group"
+  },
+  {
+   "t": "7. balance\nn /ˈbæləns/\nsự cân bằng",
+   "r": "button"
+  },
+  {
+   "t": "8. biodiversity\nn /ˌbaɪəʊdaɪˈvɜːsəti/\nđa dạng sinh học\nVí dụ:\nPollution and deforestation are major threats to global biodiversity.",
+   "r": "group"
+  },
+  {
+   "t": "9. canyon\nn /ˈkænjən/\nhẻm núi\nVí dụ:\nThe guided tour takes visitors through a dramatic canyon carved by ancient rivers.",
+   "r": "group"
+  },
+  {
+   "t": "10. charity\nn /ˈtʃærəti/\ntổ chức từ thiện; hoạt động từ thiện\nVí dụ:\nHe has been volunteering for a charity that provides education for disadvantaged children.",
+   "r": "group"
+  },
+  {
+   "t": "11. crucial\na /ˈkruːʃl/\ncực kỳ quan trọng\nVí dụ:\nEstablishing a good social network is crucial to success at university.",
+   "r": "group"
+  },
+  {
+   "t": "12. danger\nn /ˈdeɪndʒə(r)/\nsự nguy hiểm",
+   "r": "button"
+  },
+  {
+   "t": "13. dangerous\na /ˈdeɪndʒərəs/\nnguy hiểm\nVí dụ:\nWildfires put forests in danger; it is a dangerous situation for endangered species.",
+   "r": "group"
+  },
+  {
+   "t": "14. endangered\na /ɪnˈdeɪndʒərd/\nbị đe dọa, có nguy cơ tuyệt chủng\nVí dụ:\nThe sea turtle is an endangered species.",
+   "r": "group"
+  },
+  {
+   "t": "15. desert\nn /dˈɛsət/\nsa mạc\nVí dụ:\nA growing desert can swallow farmland when drought and poor land use continue for years.",
+   "r": "group"
+  },
+  {
+   "t": "16. dune\nn\t /duːn/\ncồn cát, đụn cát\nVí dụ:\nDo not walk on the sand dunes to protect the plants.",
+   "r": "group"
+  },
+  {
+   "t": "17. ecology\nn /iˈkɒlədʒi/\nsinh thái học; hệ sinh thái\nHọ từ:\necology, ecological, ecologist",
+   "r": "group"
+  },
+  {
+   "t": "18. ecological\nadj /ˌiːkəˈlɒdʒɪkl/\nthuộc về sinh thái\nVí dụ:\nThe forest has great ecological value because it supports many rare plants and animals.",
+   "r": "group"
+  },
+  {
+   "t": "19. ecologist\nn /iˈkɒlədʒɪst/\nnhà sinh thái học",
+   "r": "button"
+  },
+  {
+   "t": "20. ecosystem\nn /ˈiːkəʊsɪstəm/\nhệ sinh thái\nVí dụ:\nA healthy ecosystem needs clean water, rich soil and a natural balance between plants and animals.",
+   "r": "group"
+  },
+  {
+   "t": "21. essential = vital\nadj /ɪˈsenʃl/\nthiết yếu, quan trọng\nVí dụ:\nProtecting the ozone layer is essential for life on Earth.",
+   "r": "group"
+  },
+  {
+   "t": "22. food chain\nnp /ˈfuːd tʃeɪn/\nchuỗi thức ăn\nVí dụ:\nEvery species plays an important role in the food chain of the ecosystem.",
+   "r": "group"
+  },
+  {
+   "t": "23. geologist\nn /dʒiˈɒlədʒɪst/\nnhà địa chất học",
+   "r": "button"
+  },
+  {
+   "t": "24. giant\nadj /ˈdʒaɪənt/\nkhổng lồ\nVí dụ:\neBay was the giant dominating global e-commerce.",
+   "r": "group"
+  },
+  {
+   "t": "25. glacier\nn /ˈɡleɪʃər/\ntảng băng\nVí dụ:\nDue to global warming, many glaciers are melting at an alarming rate.",
+   "r": "group"
+  },
+  {
+   "t": "26. gorgeous\nadj /ˈɡɔːrdʒəs/\nlộng lẫy\nVí dụ:\nThe Northern Lights create a gorgeous display of colors in the night sky.",
+   "r": "group"
+  },
+  {
+   "t": "27. harm\nn /hɑːm/\ngây hại",
+   "r": "button"
+  },
+  {
+   "t": "28. harmful\nadj /ˈhɑːmfl/\ncó hại",
+   "r": "button"
+  },
+  {
+   "t": "29. harmless\nadj /ˈhɑːmləs/\nvô hại\nHọ từ:\nharmless, harm, harmlessly, harmlessness, harmful",
+   "r": "group"
+  },
+  {
+   "t": "30. unharmed\nadj /ʌnˈhɑːmd/\nkhông bị tổn hại\nVí dụ:\nWild animals should be released unharmed after researchers finish monitoring their health and movement.",
+   "r": "group"
+  },
+  {
+   "t": "31. hill\nn /hɪl/\nngọn đồi",
+   "r": "button"
+  },
+  {
+   "t": "32. HUNT\nv /hʌnt/\nsăn bắt\nVí dụ:\nCats like to hunt mice and birds.\nHọ từ:\nhunting, hunt, hunter\nCụm từ liên quan:\nhunt wild animals, hunt illegally, hunt endangered spp., hunt for food\nĐồng nghĩa / Trái nghĩa:\nchase / protect",
+   "r": "group"
+  },
+  {
+   "t": "33. hunter\nn /ˈhʌntə(r)/\nthợ săn",
+   "r": "button"
+  },
+  {
+   "t": "34. identical\na /aɪˈdentɪkl/\ngiống hệt nhau\nVí dụ:\nThe two traditional houses looked almost identical, but one had older wooden windows and a smaller courtyard.",
+   "r": "group"
+  },
+  {
+   "t": "35. landform\nn /ˈlændfɔːrm/\nđịa hình, địa mạo\nVí dụ:\nMountains and valleys are common landforms.",
+   "r": "group"
+  },
+  {
+   "t": "36. loss\nn /lɔːs/\nsự mất đi",
+   "r": "button"
+  },
+  {
+   "t": "37. lung\nn /lʌŋ/\nlá phổi\nVí dụ:\nHer father died of lung cancer.",
+   "r": "group"
+  },
+  {
+   "t": "38. maintain\nv /meɪnˈteɪn/\nduy trì\nVí dụ:\nLocal people work hard to maintain the cleanliness of the beach during the busy tourist season.",
+   "r": "group"
+  },
+  {
+   "t": "39. nature reserve\nnp /ˈneɪtʃər rɪzɜːrv/\nkhu bảo tồn thiên nhiên",
+   "r": "button"
+  },
+  {
+   "t": "40. persuade\nv /pəˈsweɪd/\nthuyết phục",
+   "r": "button"
+  },
+  {
+   "t": "41. convince\nv /kənˈvɪns/\nthuyết phục\nVí dụ:\nHe managed to convince the police of his innocence.",
+   "r": "group"
+  },
+  {
+   "t": "42. plain\na /pleɪn/\nrõ ràng; dễ hiểu\nVí dụ:\nThe animals spread across the wide plain where there was enough grass and water to support large populations.\n",
+   "r": "group"
+  },
+  {
+   "t": "43. plateau\nn /ˈplætəʊ/\ncao nguyên",
+   "r": "button"
+  },
+  {
+   "t": "44. relation\nn /rɪˈleɪʃn/\nmối quan hệ; sự liên quan",
+   "r": "button"
+  },
+  {
+   "t": "45. role\nn /rəʊl/\nvai trò",
+   "r": "button"
+  },
+  {
+   "t": "46. play a role\nphr.v /pleɪ ə rəʊl/\nđóng vai trò\nVí dụ:\nForests play a key role in absorbing carbon dioxide from the atmosphere.",
+   "r": "group"
+  },
+  {
+   "t": "47. specific\nadj /spəˈsɪfɪk/\ncụ thể\nHọ từ:\nspecifically, specify, specify, specific, specifically, specify, specific, specifically, specification, specific",
+   "r": "group"
+  },
+  {
+   "t": "48. threat\nn\t /θret/\nsự đe doạ\nVí dụ:\nPollution poses a serious threat to oceans.",
+   "r": "group"
+  },
+  {
+   "t": "49. threaten\nv /ˈθretn/\nđe dọa",
+   "r": "button"
+  },
+  {
+   "t": "50. valley\nn /ˈvæli/\nthung lũng\nVí dụ:\nThe peaceful valley attracts visitors who want to relax among green hills and clear streams.",
+   "r": "group"
+  },
+  {
+   "t": "51. vary\nv /ˈveəri/\nthay đổi; khác nhau\nVí dụ:\nThe weather can vary from day to day.",
+   "r": "group"
+  },
+  {
+   "t": "52. various\na /ˈveəriəs/\nnhiều; đa dạng; khác nhau\nVí dụ:\nThere are various options to choose from.",
+   "r": "group"
+  },
+  {
+   "t": "53. variety\nn /vəˈraɪəti\nsự đa dạng",
+   "r": "button"
+  },
+  {
+   "t": "Hỗ trợ",
+   "r": "group"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/0b6b683b-57ea-41de-83d1-e933728e5732.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/e937f0bb-994b-4a7b-ac56-2b105d8e2ebc.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/5/8efb9d3b-1c0e-4872-9ca6-d9f025c0fc26.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/ac82619a-6dd6-4457-9db7-b97d481fc134.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/63c7927a-5e39-4f33-b377-95722f5f0317.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/a5734a51-6629-49bb-830c-e03794d0f1d3.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/d9d4125f-1c5f-4324-b5b2-cfcf709845e8.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/99971c7f-0d6e-4358-b2b5-2a05bd25ccd3.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/56b9c4a0-f9e6-4e90-9265-d75fcba3b572.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/74431e3d-daec-426b-bca1-4eeb199c72e6.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/22f909b6-2ab2-430c-ad70-cfcfa710813c.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/0f548096-2363-4603-9373-383faeb374a0.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/8bc50f33-6f4b-4f48-8d59-2c87c86664ff.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/be3703a9-b046-4346-89fb-f9f9bc37e18e.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/6f7cbd4e-e29c-440a-a32e-faa4939466ad.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/6/1fe624ed-257f-4a3e-9c9d-709d2b3d5b19.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/b413df96-4a8b-49c7-966a-a06849e4126e.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/550f45c0-85dd-4254-a823-f0b20ac528c5.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/7f9496e8-fe78-4fca-8bda-0f783e82488f.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/d393c63e-3e9a-4be1-90dc-abe784d31696.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/23275c34-f07c-439b-bbdf-38c4d4047b64.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2024/9/eb201da8-2c2a-4cef-8bad-f5fbafb58bf1.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2026/2/5c3095b2-e905-4ff8-a3bd-ae20a3601d43.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/9/ca324eac-60a6-4b13-aaa5-acf5bb34b35a.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/15dd444f-f9f1-482d-a97c-0013ba59774d.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/f64ad6a1-807e-49e4-b6f1-73160536b6e7.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/8/ed1ac51e-5c30-4ff9-9a62-72260711df1d.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2024/10/ede1ca19-13cf-4cba-93b7-78fe54163fe3.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/big/2023/dbc308e3-fa19-401c-9d79-e9a5ddac9b21.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/e7441238-e7a4-41cc-8714-bc7257951ca8.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  },
+  {
+   "url": "https://asset.moon.vn/img/flipcard/medium/2026/7/47b412d7-c23e-4c18-9be7-a7a00f524d76.jpg",
+   "visibleQ": null,
+   "afterNode": 61
+  }
+ ]
+}

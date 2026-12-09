@@ -1,0 +1,515 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116982,
+ "lesson_name": "[CD15-CCTK] Exercise 1 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114544,
+ "group_name": "CHUYÊN ĐỀ 15: CÁC CẤU TRÚC KHÁC (OTHER COMMON STRUCTURES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116982",
+ "captured_at": "2026-12-08T12:21:16.178Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 1. Rewrite the sentences using the word in the bracket so that it has a similar meaning to the given ones."
+  },
+  {
+   "t": "1. She was not able to lift the heavy box. (SO) → _______________________________________________________________."
+  },
+  {
+   "t": "The box was so heavy that she was not able to lift it."
+  },
+  {
+   "t": "Đáp án The box was so heavy that she was not able to lift it."
+  },
+  {
+   "t": "ID [572426]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The box was so heavy that she was not able to lift it. Giải thích:  - Cấu trúc: so + adj + that + S + V: quá...đến nỗi mà Tạm dịch: Cái hộp quá nặng đến nỗi cô ấy không thể nâng lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. The exam was very difficult. Only a few students passed. (SUCH) → _______________________________________________________________."
+  },
+  {
+   "t": "It was such a difficult exam that only a few students passed."
+  },
+  {
+   "t": "Đáp án It was such a difficult exam that only a few students passed."
+  },
+  {
+   "t": "ID [572427]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ It was such a difficult exam that only a few students passed. Giải thích: - Cấu trúc: such + (a/an) + N + that + S + V: quá ... đến nỗi mà  Tạm dịch: Đó là một kỳ thi quá khó đến nỗi chỉ có một vài học sinh vượt qua."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. The weather is so terrible that we can’t hang out. (TOO) → _______________________________________________________________."
+  },
+  {
+   "t": "The weather is too terrible for us to hang out"
+  },
+  {
+   "t": "Đáp án The weather is too terrible for us to hang out"
+  },
+  {
+   "t": "ID [572428]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The weather is too terrible for us to hang out. Giải thích:  - Cấu trúc: too + adj (+ for sb) + to V: quá để làm gì  Tạm dịch: Thời tiết quá tệ để chúng ta có thể đi chơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. The rope wasn't very long. It didn't reach the ground. (ENOUGH) → _______________________________________________________________."
+  },
+  {
+   "t": "The rope wasn't long enough to reach the ground"
+  },
+  {
+   "t": "Đáp án The rope wasn't long enough to reach the ground"
+  },
+  {
+   "t": "ID [572429]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The rope wasn't long enough to reach the ground. Giải thích: - Cấu trúc: adj + enough (+ for sb) + to V Tạm dịch: Dây không đủ dài để chạm đất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. It is very cold outside. We can't have a tea break in the garden. (TOO) → _______________________________________________________________."
+  },
+  {
+   "t": "It is too cold outside for us to have a tea break in the garden"
+  },
+  {
+   "t": "Đáp án It is too cold outside for us to have a tea break in the garden"
+  },
+  {
+   "t": "ID [572430]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ It is too cold outside for us to have a tea break in the garden. Giải thích: - Cấu trúc: too + adj (+ for sb) + to V: quá để làm gì  Tạm dịch: Bên ngoài trời quá lạnh để chúng tôi có thể uống trà trong vườn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. The noise in the classroom was distracting. Students couldn’t concentrate. (SO) → _______________________________________________________________."
+  },
+  {
+   "t": "The noise in the classroom was so distracting that students couldn’t concentrate"
+  },
+  {
+   "t": "Đáp án The noise in the classroom was so distracting that students couldn’t concentrate"
+  },
+  {
+   "t": "ID [572431]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The noise in the classroom was so distracting that students couldn’t concentrate. Giải thích: - Cấu trúc: so + adj + that + S + V: quá ... đến nỗi mà  Tạm dịch: Âm thanh trong lớp học gây rối đến nỗi học sinh không thể tập trung."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The book was easy to understand. It was suitable for beginners. (ENOUGH) → _______________________________________________________________."
+  },
+  {
+   "t": "The book was easy enough for beginners to understand"
+  },
+  {
+   "t": "Đáp án The book was easy enough for beginners to understand"
+  },
+  {
+   "t": "ID [572432]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The book was easy enough for beginners to understand. Giải thích: - Cấu trúc: adj + enough (+ for sb) + to V: đủ để làm gì  Tạm dịch: Cuốn sách đủ dễ hiểu cho người mới bắt đầu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. John was so busy that he couldn’t go to the party (TOO) → _______________________________________________________________."
+  },
+  {
+   "t": "John was too busy to go to the party"
+  },
+  {
+   "t": "Đáp án John was too busy to go to the party"
+  },
+  {
+   "t": "ID [572433]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ John was too busy to go to the party. Giải thích:  - Cấu trúc: too + adj (+ for sb) + to V: quá để làm gì  Tạm dịch: John bận rộn đến nỗi không thể đi dự tiệc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. The joke was very funny. Everyone laughed heartily. (SUCH) → _______________________________________________________________."
+  },
+  {
+   "t": "It was such a funny joke that everyone laughed heartily"
+  },
+  {
+   "t": "Đáp án It was such a funny joke that everyone laughed heartily"
+  },
+  {
+   "t": "ID [572434]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ It was such a funny joke that everyone laughed heartily. Giải thích:  - Cấu trúc: such + (a/an) + N + that + S + V: quá ... đến nỗi mà  Tạm dịch: Đó là một câu chuyện hài hước đến nỗi mọi người đều cười lớn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. The mountain was high. It was challenging to climb. (SO) → _______________________________________________________________."
+  },
+  {
+   "t": "The mountain was so high that it was challenging to climb"
+  },
+  {
+   "t": "Đáp án The mountain was so high that it was challenging to climb"
+  },
+  {
+   "t": "ID [572435]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The mountain was so high that it was challenging to climb. Giải thích: - so + adj + that + S + V: quá ... đến nỗi mà  Tạm dịch: Ngọn núi cao đến nỗi việc leo lên rất khó khăn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. He has a lot of experience. He is well-qualified for the position. (ENOUGH) → _______________________________________________________________."
+  },
+  {
+   "t": "He has enough experience to be well-qualified for the position"
+  },
+  {
+   "t": "Đáp án He has enough experience to be well-qualified for the position"
+  },
+  {
+   "t": "ID [572436]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ He has enough experience to be well-qualified for the position. Giải thích: - enough + N (+ for sb) + to V: đủ để làm gì Tạm dịch: Anh ấy có đủ kinh nghiệm để đủ điều kiện cho vị trí đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. The coffee is very hot. I can’t drink it yet. (TOO) → _______________________________________________________________."
+  },
+  {
+   "t": "The coffee is too hot for me to drink"
+  },
+  {
+   "t": "Đáp án The coffee is too hot for me to drink"
+  },
+  {
+   "t": "ID [572437]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The coffee is too hot for me to drink. Giải thích: - Cấu trúc: too + adj (+ for sb) + to V: quá để làm gì  Tạm dịch: Cà phê quá nóng để tôi có thể uống."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. We have a large number of chairs. Everyone can be seated comfortably. (ENOUGH) → _______________________________________________________________."
+  },
+  {
+   "t": "We have enough chairs for everyone to be seated comfortably"
+  },
+  {
+   "t": "Đáp án We have enough chairs for everyone to be seated comfortably"
+  },
+  {
+   "t": "ID [572438]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ We have enough chairs for everyone to be seated comfortably. Giải thích: - Cấu trúc: enough + N (+ for sb) + to V: đủ để làm gì  Tạm dịch: Chúng tôi có đủ ghế để mọi người có thể ngồi thoải mái."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. The deadline was tight. We had to work overtime to complete the project. (SUCH) → _______________________________________________________________."
+  },
+  {
+   "t": "It was such a tight deadline that we had to work overtime to complete the project"
+  },
+  {
+   "t": "Đáp án It was such a tight deadline that we had to work overtime to complete the project"
+  },
+  {
+   "t": "ID [572439]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ It was such a tight deadline that we had to work overtime to complete the project. Giải thích: - Cấu trúc: such + (a/an) + N + that + S + V: quá ... đến nỗi mà  Tạm dịch: Đó là thời hạn chặt chẽ đến mức chúng tôi phải làm việc ngoài giờ để hoàn thành dự án."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. The instructions are very complicated. It’s hard to follow them. (TOO) → _______________________________________________________________."
+  },
+  {
+   "t": "The instructions are too complicated to follow"
+  },
+  {
+   "t": "Đáp án The instructions are too complicated to follow"
+  },
+  {
+   "t": "ID [572440]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "→ The instructions are too complicated to follow. Giải thích: - Cấu trúc: too + adj (+ for sb) + to V: quá để làm gì  Tạm dịch: Các hướng dẫn quá phức tạp để có thể làm theo."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD15-CCTK] Exercise 1 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 The box wa...",
+   "r": "button"
+  },
+  {
+   "t": "2 It was suc...",
+   "r": "button"
+  },
+  {
+   "t": "3 The weathe...",
+   "r": "button"
+  },
+  {
+   "t": "4 The rope w...",
+   "r": "button"
+  },
+  {
+   "t": "5 It is too ...",
+   "r": "button"
+  },
+  {
+   "t": "6 The noise ...",
+   "r": "button"
+  },
+  {
+   "t": "7 The book w...",
+   "r": "button"
+  },
+  {
+   "t": "8 John was t...",
+   "r": "button"
+  },
+  {
+   "t": "9 It was suc...",
+   "r": "button"
+  },
+  {
+   "t": "10 The mounta...",
+   "r": "button"
+  },
+  {
+   "t": "11 He has eno...",
+   "r": "button"
+  },
+  {
+   "t": "12 The coffee...",
+   "r": "button"
+  },
+  {
+   "t": "13 We have en...",
+   "r": "button"
+  },
+  {
+   "t": "14 It was suc...",
+   "r": "button"
+  },
+  {
+   "t": "15 The instru...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

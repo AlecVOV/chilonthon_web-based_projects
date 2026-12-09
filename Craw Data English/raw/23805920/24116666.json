@@ -1,0 +1,341 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116666,
+ "lesson_name": "[TOPIC 9-WE] Exercise 5 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114429,
+ "group_name": "TOPIC 9: WORLD ENGLISHES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116666",
+ "captured_at": "2026-12-08T11:51:19.334Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. Peter decided to study abroad to experience different cultures and languages."
+  },
+  {
+   "t": "A.\nlocally\nB.\noverseas\nC.\ninternationally\nD.\ndistantly",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574126]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. locally /ˈləʊkəli/ (adv): trong nước, tại địa phương"
+  },
+  {
+   "t": "B. overseas /ˌəʊvəˈsiːz/ (adv): ở nước ngoài"
+  },
+  {
+   "t": "C. internationally /ˌɪntəˈnæʃnəli/ (adv): trên toàn thế giới, quốc tế"
+  },
+  {
+   "t": "D. distantly /ˈdɪstəntli/ (adv): xa xôi, cách xa"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "abroad /əˈbrɔːd/ (adv) ở nước ngoài >< locally /ˈləʊkəli/ (adv): trong nước, tại địa phương"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Peter quyết định du học để trải nghiệm các nền văn hóa và ngôn ngữ khác nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Maria is proficient in playing the piano, but she struggles with the guitar."
+  },
+  {
+   "t": "A.\nskilled\nB.\nincompetent\nC.\ncapable\nD.\nexcellent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574127]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. skilled /skɪld/ (adj): có kỹ năng, thành thạo"
+  },
+  {
+   "t": "B. incompetent /ɪnˈkɒmpɪtənt/ (adj): kém cỏi, không đủ năng lực"
+  },
+  {
+   "t": "C. capable /ˈkeɪpəbl/ (adj): có khả năng, có năng lực"
+  },
+  {
+   "t": "D. excellent /ˈɛksələnt/ (adj): xuất sắc, rất tốt"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "proficient /prəˈfɪʃ.ənt/ (adj) thành thạo >< incompetent /ɪnˈkɒmpɪtənt/ (adj): kém cỏi, không đủ năng lực"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Maria thành thạo việc chơi piano, nhưng cô ấy gặp khó khăn với cây guitar."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The location of the new grocery store is very inconvenient for residents, as it's too far from their homes."
+  },
+  {
+   "t": "A.\nflexible\nB.\nbeautiful\nC.\napproachable\nD.\nmagnificent",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574128]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. flexible /ˈflɛksɪbəl/ (adj): linh hoạt, dễ thay đổi"
+  },
+  {
+   "t": "B. beautiful /ˈbjuːtɪfəl/ (adj): đẹp, xinh đẹp"
+  },
+  {
+   "t": "C. approachable /əˈprəʊʃəbl/ (adj): dễ gần, dễ tiếp cận"
+  },
+  {
+   "t": "D. magnificent /mæɡˈnɪfɪsənt/ (adj): lộng lẫy, tuyệt vời"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "inconvenient (adj) bất tiện, không thuận tiện >< approachable /əˈprəʊʃəbl/ (adj): dễ gần, dễ tiếp cận"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Vị trí của cửa hàng tạp hóa mới rất bất tiện cho cư dân, vì nó quá xa so với nhà của họ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. My mother tongue, which is Bengali, connects me to my cultural heritage.\""
+  },
+  {
+   "t": "A.\nfirst language\nB.\nsecond language\nC.\nofficial language\nD.\ndialect",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574129]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. first language /ˈfɜːst ˈlæŋɡwɪdʒ/ (n): tiếng mẹ đẻ"
+  },
+  {
+   "t": "B. second language /ˈsɛkənd ˈlæŋɡwɪdʒ/ (n): ngôn ngữ thứ hai"
+  },
+  {
+   "t": "C. official language /əˈfɪʃəl ˈlæŋɡwɪdʒ/ (n): ngôn ngữ chính thức"
+  },
+  {
+   "t": "D. dialect /ˈdaɪəlɛkt/ (n): phương ngữ"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "Tiếng mẹ đẻ của tôi, là tiếng Bengal, kết nối tôi với di sản văn hóa của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. The course includes compulsory readings that all students must complete."
+  },
+  {
+   "t": "A.\nmandatory\nB.\noptional\nC.\nnecessary\nD.\nrequired",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574130]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. mandatory /ˈmændətəri/ (adj): bắt buộc"
+  },
+  {
+   "t": "B. optional /ˈɒpʃənl/ (adj): tùy chọn, không bắt buộc"
+  },
+  {
+   "t": "C. necessary /ˈnɛsɪsəri/ (adj): cần thiết"
+  },
+  {
+   "t": "D. required /rɪˈkwaɪəd/ (adj): được yêu cầu, bắt buộc"
+  },
+  {
+   "t": "=> Ta có:"
+  },
+  {
+   "t": "compulsory /kəmˈpʌlsəri/ (adj): bắt buộc, yêu cầu >< optional /ˈɒpʃənl/ (adj): tùy chọn, không bắt buộc"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khóa học bao gồm các bài đọc bắt buộc mà tất cả học sinh phải hoàn thành."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 9-WE] Exercise 5 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

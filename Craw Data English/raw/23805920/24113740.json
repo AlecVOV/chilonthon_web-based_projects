@@ -1,0 +1,406 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24113740,
+ "lesson_name": "[CD2-Mục III. Đại từ] Exercise 6 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24094992,
+ "group_name": "CHUYÊN ĐỀ 2: MỆNH ĐỀ, CÂU & ĐẠI TỪ (CLAUSES, SENTENCES & PRONOUNS)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24113740",
+ "captured_at": "2026-12-08T11:01:35.821Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 6. Choose the correct interrogative pronoun to complete each sentence. (who, whom, whose, which, what)"
+  },
+  {
+   "t": "1. __________ is your favorite subject at school?"
+  },
+  {
+   "t": "What"
+  },
+  {
+   "t": "Đáp án What"
+  },
+  {
+   "t": "ID [1189263]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền đứng đầu câu làm chủ ngữ để hỏi về môn học yêu thích. Do đó, ta cần sử dụng đại từ nghi vấn what. → What is your favorite subject at school? Tạm dịch: Môn học yêu thích nhất ở trường của bạn là gì?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. __________ borrowed my dictionary yesterday?"
+  },
+  {
+   "t": "Who"
+  },
+  {
+   "t": "Đáp án Who"
+  },
+  {
+   "t": "ID [1189264]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền đứng trước động từ hành động \"borrowed\" đóng vai trò làm chủ ngữ hành động, dùng để hỏi về người thực hiện việc mượn sách. Do đó, ta cần sử dụng đại từ nghi vấn chỉ người đóng vai trò chủ ngữ là who. → Who borrowed my dictionary yesterday? Tạm dịch: Ai đã mượn cuốn từ điển của tôi ngày hôm qua thế?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. __________ backpack is lying on the floor?"
+  },
+  {
+   "t": "Whose"
+  },
+  {
+   "t": "Đáp án Whose"
+  },
+  {
+   "t": "ID [1189265]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền đứng ngay trước danh từ \"backpack\" nhằm hỏi xem món đồ này thuộc quyền sở hữu của ai. Do đó, ta cần sử dụng đại từ nghi vấn chỉ sở hữu là whose. → Whose backpack is lying on the floor? Tạm dịch: Cái ba lô của ai đang nằm trên sàn nhà vậy?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. To __________ did you send the email?"
+  },
+  {
+   "t": "whom"
+  },
+  {
+   "t": "Đáp án whom"
+  },
+  {
+   "t": "ID [1189266]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền đứng sau giới từ \"To\", đóng vai trò làm tân ngữ chỉ người cho giới từ này trong một câu hỏi trang trọng. Do đó, ta cần sử dụng đại từ nghi vấn làm tân ngữ chỉ người là whom. → To whom did you send the email? Tạm dịch: Bạn đã gửi email này tới ai vậy?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. __________ of these dresses do you prefer?"
+  },
+  {
+   "t": "Which"
+  },
+  {
+   "t": "Đáp án Which"
+  },
+  {
+   "t": "ID [1189267]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền đứng trước \"of these dresses\". Khi hỏi về sự lựa chọn trong một phạm vi xác định, ta cần sử dụng đại từ nghi vấn which. → Which of these dresses do you prefer? Tạm dịch: Bạn thích chiếc váy nào hơn trong số những chiếc váy này?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. __________ are you talking about?"
+  },
+  {
+   "t": "What / Who"
+  },
+  {
+   "t": "Đáp án What / Who"
+  },
+  {
+   "t": "ID [1189268]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền dùng để hỏi về nội dung, sự vật hoặc hoặc ai đó, người nào đó làm tân ngữ cho giới từ \"about\". Do đó, ta cần sử dụng đại từ nghi vấn what hoặc who. → What / Who are you talking about? Tạm dịch: Bạn đang nói về cái gì thế?/ Bạn đang nói về ai thế?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. __________ won the singing competition last night?"
+  },
+  {
+   "t": "Who"
+  },
+  {
+   "t": "Đáp án Who"
+  },
+  {
+   "t": "ID [1189269]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền đứng trước động từ \"won\" đóng vai trò làm chủ ngữ để hỏi về người đã giành chiến thắng cuộc thi. Do đó, ta cần sử dụng đại từ nghi vấn chỉ người làm chủ ngữ là who. → Who won the singing competition last night? Tạm dịch: Ai đã thắng cuộc thi hát tối qua vậy?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. __________ car is parked in front of the gate?"
+  },
+  {
+   "t": "Whose"
+  },
+  {
+   "t": "Đáp án Whose"
+  },
+  {
+   "t": "ID [1189270]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền đứng ngay trước danh từ \"car\" nhằm hỏi xem chiếc xe này thuộc quyền sở hữu của người nào. Do đó, ta cần sử dụng đại từ nghi vấn chỉ sở hữu là whose. → Whose car is parked in front of the gate? Tạm dịch: Chiếc xe ô tô của ai đang đỗ ở trước cổng thế?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. __________ should we invite to the meeting?"
+  },
+  {
+   "t": "Who"
+  },
+  {
+   "t": "Đáp án Who"
+  },
+  {
+   "t": "ID [1189271]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền đóng vai trò làm tân ngữ chỉ người cho động từ \"invite\". Trong câu hỏi thông thường trong đời sống hàng ngày, who thường được ưu tiên sử dụng rộng rãi làm tân ngữ đứng đầu câu. → Who should we invite to the meeting? Tạm dịch: Chúng ta nên mời ai đến buổi họp đây?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. __________ is the meaning of this word?"
+  },
+  {
+   "t": "What"
+  },
+  {
+   "t": "Đáp án What"
+  },
+  {
+   "t": "ID [1189272]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Giải thích: Vị trí cần điền làm chủ ngữ đứng đầu câu hỏi nhằm tìm kiếm thông tin về định nghĩa, ý nghĩa của một từ ngữ. Do đó, ta cần sử dụng đại từ nghi vấn what. → What is the meaning of this word? Tạm dịch: Ý nghĩa của từ này là gì vậy?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD2-Mục III. Đại từ] Exercise 6 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 What",
+   "r": "button"
+  },
+  {
+   "t": "2 Who",
+   "r": "button"
+  },
+  {
+   "t": "3 Whose",
+   "r": "button"
+  },
+  {
+   "t": "4 whom",
+   "r": "button"
+  },
+  {
+   "t": "5 Which",
+   "r": "button"
+  },
+  {
+   "t": "6 What / Who",
+   "r": "button"
+  },
+  {
+   "t": "7 Who",
+   "r": "button"
+  },
+  {
+   "t": "8 Whose",
+   "r": "button"
+  },
+  {
+   "t": "9 Who",
+   "r": "button"
+  },
+  {
+   "t": "10 What",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  },
+  {
+   "t": "Báo lỗi nội dung"
+  }
+ ],
+ "images": []
+}

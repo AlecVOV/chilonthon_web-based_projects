@@ -1,0 +1,221 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706240,
+ "lesson_name": "Exercise 60: Library announcement",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706218,
+ "panel_name": "Exercise 56-60",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706240",
+ "captured_at": "2026-12-08T09:18:14.712Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Library Announcement"
+  },
+  {
+   "t": "There will be a library orientation session for new students in the school library on Monday, September 10th, at 10:00 AM. The session will (1) _____ how to access resources, check out books, and use study spaces: • Library tours will (2) _____ throughout the day, led by our library staff. • (3) _____ you have student ID card, you are not allowed to enter."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: There will be a library orientation session for new students in the school library on Monday, September 10th, at 10:00 AM. The session will explain how to access resources, check out books, and use study spaces: • Library tours will be held throughout the day, led by our library staff. • Unless you have student ID card, you are not allowed to enter. => Tạm dịch: Sẽ có một buổi hướng dẫn thư viện dành cho sinh viên mới tại thư viện trường vào thứ Hai, ngày 10 tháng 9, lúc 10:00 sáng. Buổi hướng dẫn sẽ giải thích cách truy cập tài nguyên, mượn sách và sử dụng không gian học tập: • Các buổi tham quan thư viện sẽ được tổ chức suốt cả ngày, do nhân viên thư viện dẫn dắt. • Trừ khi bạn có thẻ sinh viên, nếu không bạn sẽ không được phép vào."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nexplain\nB.\ntalk\nC.\ngive\nD.\ncover",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. explain /ɪkˈspleɪn/ (v): giải thích"
+  },
+  {
+   "t": "B. talk /tɔːk/ (v): nói, trò chuyện"
+  },
+  {
+   "t": "C. give /ɡɪv/ (v): cho, cung cấp"
+  },
+  {
+   "t": "D. cover /ˈkʌvər/ (v): bao quát, đề cập đến"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The session will explain how to access resources, check out books, and use study spaces."
+  },
+  {
+   "t": "(Buổi học sẽ giải thích cách truy cập tài nguyên, mượn sách và sử dụng các không gian học tập.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nhold\nB.\nheld\nC.\nbe held\nD.\nholding",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "=> Cấu trúc bị động của thì tương lai đơn vì chủ ngữ là vật:"
+  },
+  {
+   "t": "-  will be + P2: sẽ được làm gì"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Library tours will be held throughout the day, led by our library staff."
+  },
+  {
+   "t": "(Các buổi tham quan thư viện sẽ được tổ chức suốt cả ngày, do nhân viên thư viện của chúng tôi dẫn dắt.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nWhen\nB.\nWhile\nC.\nIf\nD.\nUnless",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. When: khi"
+  },
+  {
+   "t": "B. While: trong khi"
+  },
+  {
+   "t": "C. If: nếu"
+  },
+  {
+   "t": "D. Unless: trừ khi, nếu không"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Unless you have student ID card, you are not allowed to enter."
+  },
+  {
+   "t": "(Trừ khi bạn có thẻ sinh viên, nếu không bạn sẽ không được phép vào.)"
+  },
+  {
+   "t": "Note:"
+  },
+  {
+   "t": "Unless = If not: nếu không"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 60: Library announcement"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

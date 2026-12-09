@@ -1,0 +1,360 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116420,
+ "lesson_name": "[CD7-CTT] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114414,
+ "group_name": "CHUYÊN ĐỀ 7: CÂU TƯỜNG THUẬT (REPORTED SPEECH)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116420",
+ "captured_at": "2026-12-08T11:34:35.841Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Rewrite these sentences into reported speech in the form of imperative clause (câu mệnh lệnh)."
+  },
+  {
+   "t": "1. \"Close the window,\" she said. → _______________________________________________________."
+  },
+  {
+   "t": "She told me to close the window"
+  },
+  {
+   "t": "Đáp án She told me to close the window"
+  },
+  {
+   "t": "ID [573114]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → She told me to close the window. Giải thích: - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V Tạm dịch: Cô ấy đã bảo tôi đóng cửa sổ lại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. \"Do your homework now,\" he told me. → _______________________________________________________."
+  },
+  {
+   "t": "He told me to do my homework then."
+  },
+  {
+   "t": "Đáp án He told me to do my homework then."
+  },
+  {
+   "t": "ID [573115]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → He told me to do my homework then. Giải thích:  - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V - Đổi trạng từ chỉ thời gian (now → then) Tạm dịch: Anh ấy đã bảo tôi làm bài tập vào lúc đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. \"Stand up straight,\" the teacher said. → _______________________________________________________."
+  },
+  {
+   "t": "The teacher told us to stand up straight"
+  },
+  {
+   "t": "Đáp án The teacher told us to stand up straight"
+  },
+  {
+   "t": "ID [573116]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → The teacher told us to stand up straight. Giải thích:  - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V Tạm dịch: Giáo viên đã bảo chúng tôi đứng thẳng lên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. \"Don't touch that frog\" she said to her friends. → _______________________________________________________."
+  },
+  {
+   "t": "She told her friends not to touch that frog"
+  },
+  {
+   "t": "Đáp án She told her friends not to touch that frog"
+  },
+  {
+   "t": "ID [573117]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → She told her friends not to touch that frog. Giải thích: - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V Tạm dịch: Cô ấy đã bảo bạn của cô ấy không chạm vào con ếch đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. \"Please be quiet, everyone\" he said. → _______________________________________________________."
+  },
+  {
+   "t": "He asked everyone to be quiet"
+  },
+  {
+   "t": "Đáp án He asked everyone to be quiet"
+  },
+  {
+   "t": "ID [573118]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → He asked everyone to be quiet. Giải thích:  - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V Tạm dịch: Anh ấy đã yêu cầu mọi người giữ im lặng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. \"Turn off your phone and turn on the laptop,\" she said. → _______________________________________________________."
+  },
+  {
+   "t": "She told me to turn off my phone and turn on the laptop"
+  },
+  {
+   "t": "Đáp án She told me to turn off my phone and turn on the laptop"
+  },
+  {
+   "t": "ID [573119]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → She told me to turn off my phone and turn on the laptop. Giải thích: - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V - Đổi tính từ sở hữu (your → my) Tạm dịch: Cô ấy bảo tôi tắt điện thoại và bật máy tính xách tay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. \"Clean your room,\" their mother said. → _______________________________________________________."
+  },
+  {
+   "t": "Their mother told them to clean their room"
+  },
+  {
+   "t": "Đáp án Their mother told them to clean their room"
+  },
+  {
+   "t": "ID [573120]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → Their mother told them to clean their room. Giải thích: - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V - Đổi tính từ sở hữu (your → their) Tạm dịch: Mẹ của họ bảo họ dọn dẹp phòng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. “Wait here until I come back.” my brother told me. → _______________________________________________________."
+  },
+  {
+   "t": "My brother told me to wait there until he came back"
+  },
+  {
+   "t": "Đáp án My brother told me to wait there until he came back"
+  },
+  {
+   "t": "ID [573121]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → My brother told me to wait there until he came back. Giải thích: - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V - Đổi trạng từ chỉ nơi chốn (here → there) - Đổi đại từ chủ ngữ (I → he) Tạm dịch: Anh trai tôi bảo tôi đợi ở đó cho đến khi anh ấy quay lại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. “Give me some lemonade, please” the girl said to the waiter → _______________________________________________________."
+  },
+  {
+   "t": "The girl asked the waiter to give her some lemonade"
+  },
+  {
+   "t": "Đáp án The girl asked the waiter to give her some lemonade"
+  },
+  {
+   "t": "ID [573122]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → The girl asked the waiter to give her some lemonade. Giải thích: - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V - Đổi đại từ tân ngữ (me → her) Tạm dịch: Cô bé yêu cầu người phục vụ mang cho cô ấy một ít nước chanh."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. “Don’t eat too much sugary food.” my nutritionist said → _______________________________________________________."
+  },
+  {
+   "t": "My nutritionist told me not to eat too much sugary food"
+  },
+  {
+   "t": "Đáp án My nutritionist told me not to eat too much sugary food"
+  },
+  {
+   "t": "ID [573123]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → My nutritionist told me not to eat too much sugary food. Giải thích:  - Cấu trúc câu tường thuật của câu mệnh lệnh, yêu cầu: S + V- tường thuật + (O) + (not) to + V Tạm dịch: Chuyên gia dinh dưỡng của tôi bảo tôi không ăn quá nhiều đồ ngọt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD7-CTT] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 She told m...",
+   "r": "button"
+  },
+  {
+   "t": "2 He told me...",
+   "r": "button"
+  },
+  {
+   "t": "3 The teache...",
+   "r": "button"
+  },
+  {
+   "t": "4 She told h...",
+   "r": "button"
+  },
+  {
+   "t": "5 He asked e...",
+   "r": "button"
+  },
+  {
+   "t": "6 She told m...",
+   "r": "button"
+  },
+  {
+   "t": "7 Their moth...",
+   "r": "button"
+  },
+  {
+   "t": "8 My brother...",
+   "r": "button"
+  },
+  {
+   "t": "9 The girl a...",
+   "r": "button"
+  },
+  {
+   "t": "10 My nutriti...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,1046 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21413692,
+ "lesson_name": "Dạng 3: Which notice (A – H) say this (1- 5)?",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21413688,
+ "group_name": "Chương I: ĐỌC HIỂU BIỂN BÁO, THÔNG BÁO VÀ ĐỌC ĐIỀN ENTRY TỪ ĐIỂN",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21413692",
+ "captured_at": "2026-12-08T13:22:43.402Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 1,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Bài liên quan",
+   "r": "button"
+  },
+  {
+   "t": "Quay lại",
+   "r": "button"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11 Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Dạng 3: Which notice (A – H) say this (1- 5)?"
+  },
+  {
+   "t": "Tra ID",
+   "r": "button"
+  },
+  {
+   "t": "Đáp án: 1-E, 2-A, 3-F, 4-D, 5-C"
+  },
+  {
+   "t": "Xét từng đáp án:"
+  },
+  {
+   "t": "1-E"
+  },
+  {
+   "t": "Giải thích: Chilren cannot come here in the evening. (Trẻ em không thể vào đây vào buổi tối.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Swimming pool. (Bể bơi)"
+  },
+  {
+   "t": "Adults only 6 - 8 p.m. (Chỉ người lớn được phép vào từ 6 giờ đến 8 giờ tối.)"
+  },
+  {
+   "t": "=> Thông báo cho biết chỉ có người lớn được vào bể bơi từ 6 giờ đến 8 giờ tối, nên trẻ em không thể vào."
+  },
+  {
+   "t": "2 - A"
+  },
+  {
+   "t": "Giải thích: “Put this in a cold place.” (Đặt cái này vào nơi lạnh.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Keep in fridge. (Bảo quản trong tủ lạnh.)"
+  },
+  {
+   "t": "⇒ Thông báo yêu cầu bảo quản trong tủ lạnh, mà tủ lạnh là nơi lạnh, nên đúng với ý phải đặt cái này vào nơi lạnh → phù hợp với câu 2."
+  },
+  {
+   "t": "3 - F"
+  },
+  {
+   "t": "Giải thích: These are cheaper if you buy several of them. (Những thứ này sẽ rẻ hơn nếu bạn mua nhiều cái.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "3rd Pair Half Price. (Cặp thứ 3 được giảm một nửa giá.)"
+  },
+  {
+   "t": "⇒ Thông báo cho biết mua đến cặp thứ 3 sẽ được giảm giá 50%, tức là càng mua nhiều thì giá càng rẻ hơn → phù hợp hoàn toàn với câu 3."
+  },
+  {
+   "t": "4 - D"
+  },
+  {
+   "t": "Giải thích: “You are too late to have a seat.” (Bạn đến quá muộn nên không còn chỗ ngồi.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Tickets sold out (Vé đã bán hết)"
+  },
+  {
+   "t": "⇒ Khi vé đã bán hết, tức là những ai đến muộn sẽ không còn chỗ ngồi nữa, nên phù hợp với câu 4."
+  },
+  {
+   "t": "5 - C"
+  },
+  {
+   "t": "Giải thích: “Please pay the exact amount.\" (Vui lòng trả đúng số tiền.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "No change given (Không trả lại tiền thừa.)"
+  },
+  {
+   "t": "⇒ Nếu không trả lại tiền thừa, thì người mua bắt buộc phải trả đúng số tiền, nên phù hợp với câu 5."
+  },
+  {
+   "t": "6 – F"
+  },
+  {
+   "t": "“You cannot drive through this area.” (Bạn không thể lái xe qua khu vực này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Road closed to traffic due to accidents. (Đường bị đóng với các phương tiện do tai nạn.)"
+  },
+  {
+   "t": "⇒ Đường đã đóng, nên xe không thể đi qua, hoàn toàn khớp với câu 6."
+  },
+  {
+   "t": "7 – D"
+  },
+  {
+   "t": "“It is very noisy here.” (Ở đây rất ồn.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Hearing Protection Must Be Worn. (Phải đeo thiết bị bảo vệ tai.)"
+  },
+  {
+   "t": "⇒ Bắt buộc phải bảo vệ tai vì nơi đó rất ồn, đúng với câu 7."
+  },
+  {
+   "t": "8 – B"
+  },
+  {
+   "t": "“You may be late.” (Bạn có thể bị trễ.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "VJ 534 – Ha Noi to HCM City – Delayed. (VI534 - Hà Nội đến thành phố Hồ Chí Minh - bị hoãn.)"
+  },
+  {
+   "t": "⇒ Thông báo chuyến bị hoãn → có khả năng ảnh hưởng giờ đến → bạn có thể bị trễ, phù hợp với câu 8."
+  },
+  {
+   "t": "9 – C"
+  },
+  {
+   "t": "“You can study here soon.” (Bạn sắp có thể học ở đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Moon Study Coffee – Opening soon. (Quán cà phê Moon Study sẽ sớm mở cửa.)"
+  },
+  {
+   "t": "⇒ Quán cà phê sắp mở, nên sắp có thể học ở đây, trùng khớp với câu 9."
+  },
+  {
+   "t": "10 – A"
+  },
+  {
+   "t": "“You should not leave your vehicle here.” (Bạn không nên để xe ở đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "NO PARKING. (Cấm đậu xe.)"
+  },
+  {
+   "t": "⇒ Vì cấm đậu xe do đó không nên để xe ở đây, hoàn toàn chính xác với câu 10."
+  },
+  {
+   "t": "11 – F"
+  },
+  {
+   "t": "“You may collect your lost items by contacting this person.” (Bạn có thể lấy lại đồ thất lạc bằng cách liên hệ người này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Belongings found. Call Jennie – 557 817 (Đã tìm thấy đồ đạc. Gọi cho Jennie – 557 817.)"
+  },
+  {
+   "t": "⇒ Đúng là thông báo liên hệ để nhận lại đồ."
+  },
+  {
+   "t": "12 – C"
+  },
+  {
+   "t": "“These cost less than usual.” (Những món này rẻ hơn bình thường.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Special offer: 25% off (Giảm giá đặc biệt: 25%.)"
+  },
+  {
+   "t": "⇒ Đã giảm giá → chắc chắn rẻ hơn bình thường"
+  },
+  {
+   "t": "13 – E"
+  },
+  {
+   "t": "“The items are not in brand new condition.” (Những món này không còn trong tình trạng hoàn toàn mới.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "We sell second-hand clothes. (Chúng tôi bán quần áo đã qua sử dụng.)"
+  },
+  {
+   "t": "⇒ Quần áo đã qua sử dụng thì không mới hoàn toàn."
+  },
+  {
+   "t": "14 – A"
+  },
+  {
+   "t": "“You cannot use erasers in this area.” (Bạn không được dùng tẩy ở khu vực này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Only take pens into the examination room. (Chỉ được mang bút vào phòng thi.)"
+  },
+  {
+   "t": "⇒ Chỉ cho mang bút → đương nhiên không được dùng tẩy"
+  },
+  {
+   "t": "15 – D"
+  },
+  {
+   "t": "“Be careful where you put this.” (Hãy cẩn thận nơi bạn đặt cái này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Keep this item away from children. (Giữ vật này tránh xa trẻ em.)"
+  },
+  {
+   "t": "⇒ Phải cẩn thận nơi đặt nó vì trẻ em có thể tiếp cận, cần tránh xa trẻ em → đúng."
+  },
+  {
+   "t": "16 – E"
+  },
+  {
+   "t": "“You have to take the staircases.” (Bạn phải đi cầu thang bộ.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "LIFT NOT WORKING (Thang máy không hoạt động.)"
+  },
+  {
+   "t": "⇒ Thang máy hỏng → bắt buộc phải đi cầu thang bộ → khớp hoàn toàn."
+  },
+  {
+   "t": "17 – F"
+  },
+  {
+   "t": "“You should prepare some cash.” (Bạn nên chuẩn bị tiền mặt.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Do not take credit cards. (Không nhận thẻ tín dụng.)"
+  },
+  {
+   "t": "⇒ Không nhận thẻ → phải mang tiền mặt → phù hợp với câu 17."
+  },
+  {
+   "t": "18 – C"
+  },
+  {
+   "t": "“You have to come here on time on Monday.” (Bạn phải đến đây đúng giờ vào thứ Hai.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Monday Swimming lesson — From 8 to 11 a.m. Late students can’t join. (Lớp học bơi sáng thứ Hai. Từ 8 giờ đến 11 giờ sáng. Học sinh đến muộn không thể tham gia.)"
+  },
+  {
+   "t": "⇒ Có lớp học chỉ thứ Hai, và đến muộn thì không được tham gia → bắt buộc đến đúng giờ"
+  },
+  {
+   "t": "19 – B"
+  },
+  {
+   "t": "“This is a reminder to save water.” (Đây là lời nhắc để tiết kiệm nước.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Don’t leave the tap running after using it. (Đừng để vòi nước chảy sau khi dùng.)"
+  },
+  {
+   "t": "⇒ Đây là lời nhắc tiết kiệm nước"
+  },
+  {
+   "t": "20 – A"
+  },
+  {
+   "t": "“Stay outside this area.” (Ở ngoài khu vực này."
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "DANGER! DO NOT ENTER (Nguy hiểm! Cấm vào.)"
+  },
+  {
+   "t": "⇒ Cấm vào → phải đứng ngoài"
+  },
+  {
+   "t": "21 – B"
+  },
+  {
+   "t": "“You must not park your car here.” (Bạn không được đậu xe ở đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "NO PARKING – Tow Away Zone (Cấm đậu xe – sẽ bị kéo đi.)"
+  },
+  {
+   "t": "⇒ Thông báo cấm đậu xe nên không được đậu xe ở đây."
+  },
+  {
+   "t": "22 – D"
+  },
+  {
+   "t": "“Make sure you protect your head when driving this vehicle.” (Hãy đảm bảo bạn bảo vệ đầu khi lái phương tiện này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "MOTORBIKES ONLY – HELMET REQUIRED (Chỉ dành cho xe máy – bắt buộc đội mũ bảo hiểm.)"
+  },
+  {
+   "t": "⇒ Nói rõ phải đội mũ bảo hiểm để bảo vệ đầu khi lái xe máy."
+  },
+  {
+   "t": "23 – C"
+  },
+  {
+   "t": "“Put your trash in the right place.” (Hãy bỏ rác đúng nơi quy định.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "PLEASE USE THE BINS PROVIDED (Vui lòng sử dụng các thùng rác được cung cấp.)"
+  },
+  {
+   "t": "⇒ Cùng ý nghĩa yêu cầu bỏ rác đúng chỗ → trùng khớp."
+  },
+  {
+   "t": "24 – A"
+  },
+  {
+   "t": "“Don’t talk loudly because people are working or studying.” (Đừng nói to vì mọi người đang làm việc hoặc học.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "SILENCE PLEASE – Library (Xin giữ yên lặng – Thư viện.)"
+  },
+  {
+   "t": "⇒ Yêu cầu giữ im lặng, tức là đừng nói trong thư viện"
+  },
+  {
+   "t": "25 – E"
+  },
+  {
+   "t": "“You can come here at any time, even at midnight.” (Bạn có thể đến đây bất cứ lúc nào, kể cả nửa đêm.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "OPEN ALL DAY – 24/7 SERVICE (Mở cửa cả ngày – phục vụ 24/7.)"
+  },
+  {
+   "t": "⇒ Mở mọi giờ, tức là có thể đến kể cả nửa đêm"
+  },
+  {
+   "t": "26 – B"
+  },
+  {
+   "t": "“Leave this way free.” (Hãy để lối này thông thoáng.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "KEEP CLEAR – EMERGENCY EXIT (Giữ lối thoát hiểm thông thoáng.)"
+  },
+  {
+   "t": "⇒ Lối thoát hiểm phải luôn thông thoáng → khớp hoàn toàn với yêu cầu."
+  },
+  {
+   "t": "27 – D"
+  },
+  {
+   "t": "“Buy on the website and receive your items in person.” (Mua trên website và đến trực tiếp nhận hàng.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "ONLINE PURCHASE — OFFICE COLLECTION ONLY (Mua online — chỉ nhận tại văn phòng.)"
+  },
+  {
+   "t": "⇒ Mua online nhưng phải đến lấy trực tiếp → chính xác với ý câu 27."
+  },
+  {
+   "t": "28 – E"
+  },
+  {
+   "t": "“Keep the noise down!” (Giữ trật tự, đừng ồn ào!)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Test in progress. Be quiet! (Đang diễn ra bài kiểm tra. Xin giữ im lặng!)"
+  },
+  {
+   "t": "⇒ Yêu cầu giữ im lặng vì đang diễn ra bài kiểm tra."
+  },
+  {
+   "t": "29 – C"
+  },
+  {
+   "t": "“Children shouldn’t go near this place alone.” (Trẻ em không nên đến gần chỗ này một mình.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Children must be supervised at all times. (Trẻ em phải có người giám sát mọi lúc.)"
+  },
+  {
+   "t": "⇒ Trẻ em không được ở đây một mình nên phải có người giám sát mọi lúc → khớp."
+  },
+  {
+   "t": "30 – A"
+  },
+  {
+   "t": "“Children pay less than adults.” (Trẻ em trả tiền ít hơn người lớn.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Under 10s — HALF PRICE (Trẻ dưới 10 tuổi — giảm giá 50%.)"
+  },
+  {
+   "t": "⇒ Trẻ em được giảm giá nên trả tiền ít hơn người lớn."
+  },
+  {
+   "t": "31 – D"
+  },
+  {
+   "t": "“You have to sit inside unless you made arrangements before.” (Bạn phải ngồi bên trong trừ khi đã đặt trước.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Outside tables are all reserved. (Bàn ngoài trời đã được đặt hết rồi.)"
+  },
+  {
+   "t": "⇒ Nếu bàn ngoài đã đặt hết → bạn phải ngồi trong → khớp chính xác."
+  },
+  {
+   "t": "32 – C"
+  },
+  {
+   "t": "“Talk to the staff if you’d like to book a seat for later.” (Hãy nói chuyện với nhân viên nếu bạn muốn đặt chỗ cho lần sau.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Ask our waiters for the next reservation. (Hỏi nhân viên phục vụ nếu muốn đặt chỗ cho lần tiếp theo.)"
+  },
+  {
+   "t": "⇒ Thông báo gợi ý về việc nói với nhân viên để đặt chỗ cho lần tiếp theo → trùng khớp."
+  },
+  {
+   "t": "33 – A"
+  },
+  {
+   "t": "“Slots are almost sold out.” (Các suất gần như đã bán hết.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Ha Long Bay Trip — Just a few tickets left. (Chuyến đi Hạ Long — chỉ còn vài vé.)"
+  },
+  {
+   "t": "⇒ chỉ còn vài vé = gần hết vé → khớp hoàn toàn."
+  },
+  {
+   "t": "34 – E"
+  },
+  {
+   "t": "“You will pick up something for your meals here.” (Bạn sẽ học được cái gì đó cho các bữa ăn của bạn tại đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "French Cooking Lessons start here on Friday morning. (Các buổi học nấu ăn kiểu Pháp bắt đầu ở đây vào sáng thứ Sáu.)"
+  },
+  {
+   "t": "⇒ Trong buổi học nấu ăn → bạn sẽ học được một số thứ để nấu ăn (ví dụ như cách nấu,...) → phù hợp."
+  },
+  {
+   "t": "35 – B"
+  },
+  {
+   "t": "“They’re looking for someone who can handle repairs.” (Họ đang tìm người có thể xử lý sửa chữa.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Technician Needed — Call Rosé – 037 947 726 (Cần thợ kỹ thuật — gọi Rosé - 037 947 726)"
+  },
+  {
+   "t": "⇒ Thông báo cần tìm thợ kỹ thuật, tức là người có thể sửa chữa."
+  },
+  {
+   "t": "36 – B"
+  },
+  {
+   "t": "“Be aware of what you pour here.” (Hãy cẩn thận thứ bạn đổ vào đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Do not put fatty food down the drain (Không đổ đồ ăn có mỡ xuống cống.)"
+  },
+  {
+   "t": "⇒ Cảnh báo phải cẩn thận, không đổ đồ ăn có mỡ xuống cống → hoàn toàn khớp."
+  },
+  {
+   "t": "37 – A"
+  },
+  {
+   "t": "“You’re welcome to eat here if you don’t eat meat.” (Nếu bạn không ăn thịt, bạn có thể ăn ở đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Vegan Menu Available Here (Có thực đơn thuần chay ở đây.)"
+  },
+  {
+   "t": "⇒  Thực đơn chay tức là dành cho người không ăn thịt, nên bạn có thể ăn ở đây → chính xác."
+  },
+  {
+   "t": "38 – E"
+  },
+  {
+   "t": "“You’ll get an extra meal at no cost when you reach this number of purchases.” (Bạn sẽ được thêm 1 bữa miễn phí khi đạt được đủ số lượng mua hàng này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Buy 10 items – enjoy 1 free lunch (Mua 10 món – tặng 1 bữa trưa miễn phí.)"
+  },
+  {
+   "t": "⇒ Mua đủ số lượng 10 món hàng, sẽ được tặng một bữa trưa miễn phí → khớp hoàn toàn."
+  },
+  {
+   "t": "39 – D"
+  },
+  {
+   "t": "“Press the button if you want to speak to someone.” (Bấm nút nếu bạn muốn nói chuyện với ai đó.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Ring the bell to meet the receptionists (Bấm chuông để gặp lễ tân.)"
+  },
+  {
+   "t": "⇒ Bấm chuông để gọi người, tức là gọi lễ tên → trùng khớp."
+  },
+  {
+   "t": "40 – C"
+  },
+  {
+   "t": "“You can’t come in now.” (Hiện tại bạn không thể vào.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Closed for lunch (Đóng cửa vì ăn trưa.)"
+  },
+  {
+   "t": "⇒ Đang đóng cửa để ăn trưa → do đó không thể vào lúc này → chính xác."
+  },
+  {
+   "t": "41 – C"
+  },
+  {
+   "t": "“Read the ingredients carefully.” (Đọc kỹ thành phần.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Contains soybeans that may cause allergy (Chứa đậu nành có thể gây dị ứng.)"
+  },
+  {
+   "t": "⇒ Cảnh báo về thành phần trong món ăn vì chứa chất đậu nành có thể gây kích ích -> nên cần đọc kỹ thành phần."
+  },
+  {
+   "t": "42 – D"
+  },
+  {
+   "t": "“Keep your voice low and behave calmly in this area.” (Giữ giọng nói thấp và hành xử bình tĩnh ở khu vực này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Quiet zone - no shouting (Khu vực yên tĩnh - không được la hét.)"
+  },
+  {
+   "t": "⇒ Cả hai đều yêu cầu giữ yên lặng, không ồn ào → khớp hoàn toàn."
+  },
+  {
+   "t": "43 – E"
+  },
+  {
+   "t": "“A small amount of money must be paid before entering.” (Một khoản tiền nhỏ phải được trả trước khi vào.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Entrance fee required (Cần phải trả phí vào cửa.)"
+  },
+  {
+   "t": "⇒ Cả hai đều đề cập đến việc trả phí trước khi vào → chính xác."
+  },
+  {
+   "t": "44 – A"
+  },
+  {
+   "t": "“The place isn't open for service at this hour.” (Nơi này không mở cửa phục vụ vào giờ này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Temporarily Not Accepting Guests (Tạm thời không tiếp nhận khách.)"
+  },
+  {
+   "t": "⇒ Cả hai đều thông báo về việc không phục vụ vào thời điểm này → khớp hoàn toàn."
+  },
+  {
+   "t": "45 – B"
+  },
+  {
+   "t": "“Don't leave your vehicle here.” (Không để xe ở đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "No bicycle parking allowed (Không cho đậu xe đạp ở đây.)"
+  },
+  {
+   "t": "⇒ Đều là cảnh báo không được đậu xe → chính xác."
+  },
+  {
+   "t": "46 – C"
+  },
+  {
+   "t": "“If something bad happens, hit this to alert people.” (Nếu có chuyện xấu xảy ra, nhấn cái này để báo cho mọi người.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Emergency button – press if needed (Nút khẩn cấp – nhấn khi cần)"
+  },
+  {
+   "t": "⇒ Đây là cảnh báo nhấn nút khẩn cấp khi có sự cố → chính xác."
+  },
+  {
+   "t": "47 – E"
+  },
+  {
+   "t": "“If there's a fire, use this way to get out.” (Nếu có hỏa hoạn, dùng lối này để ra ngoài.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Emergency exit – follow this route (Lối thoát hiểm – đi theo hướng này)"
+  },
+  {
+   "t": "⇒ Đây là hướng dẫn thoát hiểm khi có hỏa hoạn → chính xác."
+  },
+  {
+   "t": "48 – B"
+  },
+  {
+   "t": "“This product hasn't been checked for safety yet.” (Sản phẩm này chưa được kiểm tra an toàn.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Not tested – use at your own risk (Chưa được kiểm tra – bạn tự chịu rủi ro khi sử dụng)"
+  },
+  {
+   "t": "⇒ Thông báo cảnh báo sản phẩm chưa được kiểm tra, nên phải tự chịu rủi ro khi sử dụng → chính xác."
+  },
+  {
+   "t": "49 – A"
+  },
+  {
+   "t": "“Use another way to move between floors.” (Dùng cách khác để di chuyển giữa các tầng.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Elevator out of order (Thang máy hỏng)"
+  },
+  {
+   "t": "⇒ Thông báo hướng dẫn dùng lối khác khi thang máy hỏng → chính xác."
+  },
+  {
+   "t": "50 – D"
+  },
+  {
+   "t": "“Surveillance cameras in operation” (Camera giám sát đang hoạt động)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "You're being recorded while in this area (Bạn đang bị ghi hình trong khu vực này)"
+  },
+  {
+   "t": "⇒ Thông báo cảnh báo giám sát bằng camera, tức là bạn sẽ bị ghi hình → chính xác."
+  },
+  {
+   "t": "51 – B"
+  },
+  {
+   "t": "“You mustn't smoke here.” (Bạn không được hút thuốc ở đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Smoking Strictly Prohibited (Cấm hút thuốc nghiêm ngặt)"
+  },
+  {
+   "t": "⇒ Đây là cảnh báo nghiêm cấm hút thuốc → chính xác."
+  },
+  {
+   "t": "52 – E"
+  },
+  {
+   "t": "“You will get a cheaper meal at lunchtime.” (Bạn sẽ có bữa ăn rẻ hơn vào giờ trưa.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Discount Menu – 11 a.m. to 2 p.m. (Thực đơn giảm giá – 11 giờ sáng đến 2 giờ chiều)"
+  },
+  {
+   "t": "⇒ Thông báo cung cấp ưu đãi ăn trưa. Do được giảm giá nên bữa ăn sẽ rẻ hơn. → chính xác."
+  },
+  {
+   "t": "53 – D"
+  },
+  {
+   "t": "“It is dangerous to swim in this area.” (Bơi ở khu vực này rất nguy hiểm.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Deep Water (Nước sâu)"
+  },
+  {
+   "t": "⇒ Thông báo để cảnh báo nguy hiểm khi bơi vì nước sâu → chính xác."
+  },
+  {
+   "t": "54 – A"
+  },
+  {
+   "t": "“Your car is not allowed to be here.” (Xe của bạn không được để ở đây.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "No Parking at Any Time (Cấm đậu xe mọi lúc)"
+  },
+  {
+   "t": "⇒ Đây là cảnh báo không được đậu xe → chính xác."
+  },
+  {
+   "t": "55 – C"
+  },
+  {
+   "t": "“You need to put on the right clothes for this activity.” (Bạn cần mặc trang phục phù hợp cho hoạt động này.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Please Wear a Helmet and Gloves (Vui lòng đội mũ bảo hiểm và đeo găng tay)"
+  },
+  {
+   "t": "⇒ Thông báo hướng dẫn mặc trang phục an toàn để phù hợp, bao gồm mũ bảo hiểm và đeo găng tay → chính xác."
+  },
+  {
+   "t": "56 – E"
+  },
+  {
+   "t": "“You must pay before you get your food.” (Bạn phải thanh toán trước khi nhận đồ ăn.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Cashier: Pay First, Then Collect Order (Quầy thu ngân: Thanh toán trước, nhận đồ sau)"
+  },
+  {
+   "t": "⇒ Đây là hướng dẫn quy trình thanh toán: thanh toán trước và nhận đồ sau. → chính xác."
+  },
+  {
+   "t": "57 – F"
+  },
+  {
+   "t": "“Students can enter this room only with permission.” (Học sinh chỉ được vào phòng khi có phép.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Staff Only – Students Must Knock Before Entering (Chỉ nhân viên – Học sinh phải gõ cửa trước khi vào)"
+  },
+  {
+   "t": "⇒ Thông báo giới hạn quyền truy cập đối với học sinh, yêu cầu xin phép bằng cách gõ cửa→ chính xác."
+  },
+  {
+   "t": "58 – D"
+  },
+  {
+   "t": "“This shop does not open on Sundays.” (Cửa hàng này không mở cửa vào Chủ nhật.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Closed Every Weekend (Đóng cửa mỗi cuối tuần)"
+  },
+  {
+   "t": "⇒ Thông báo cho biết thời gian đóng cửa vào cuối tuần, tức là Chủ Nhật → chính xác."
+  },
+  {
+   "t": "59 – C"
+  },
+  {
+   "t": "“You have to go to another place.” (Bạn phải đến chỗ khác.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Bus Stop Closed – Use Next Stop (Trạm xe buýt đóng – Hãy dùng trạm kế tiếp)"
+  },
+  {
+   "t": "⇒ Thông báo hướng dẫn dùng nơi khác → chính xác."
+  },
+  {
+   "t": "60 – A"
+  },
+  {
+   "t": "“You can only use this door in urgent situations.” (Bạn chỉ được dùng cửa này trong trường hợp khẩn cấp.)"
+  },
+  {
+   "t": "Thông báo:"
+  },
+  {
+   "t": "Emergency Exit – Keep Clear (Lối thoát hiểm – Giữ thông thoáng)"
+  },
+  {
+   "t": "⇒ Thông báo cảnh báo dùng lối thoát hiểm, chỉ dùng cho trường hợp khẩn cấp → chính xác."
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "Phần 2"
+  },
+  {
+   "t": "Phần 3"
+  },
+  {
+   "t": "Phần 4"
+  },
+  {
+   "t": "Phần 5"
+  },
+  {
+   "t": "Phần 6"
+  },
+  {
+   "t": "Phần 7"
+  },
+  {
+   "t": "Phần 8"
+  },
+  {
+   "t": "Phần 9"
+  },
+  {
+   "t": "Phần 10"
+  },
+  {
+   "t": "Phần 11"
+  },
+  {
+   "t": "Phần 12"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/9898d890-e42b-4fe7-ab23-8df7b6a08509.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/bacb4d4b-0400-4168-a1ad-d55fe091a4ce.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/504bf306-564c-4369-b81c-5faaf6a26e02.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/5eae14a5-5354-4bee-960d-d60e49af7fee.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/31f7b7aa-2d43-4b12-83d8-d543008102f6.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/749c1b43-d04b-4170-82fa-b95237bc7a4a.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/b66cd311-9999-4513-83c3-20cc87e207d0.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/a3ce29c7-449d-4c50-947b-155b884b7d94.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/ff67e627-dba6-4e56-9329-863acf06df0a.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/56cfc510-9b24-4c15-9010-8a0fec71c7d3.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/e6b99faf-de3b-4f33-9836-bea39fc30c2d.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  },
+  {
+   "url": "https://asset.moon.vn/img/chat/large/2025/10/dd1ca79d-31eb-4794-a4d7-051822f2cec3.jpg",
+   "visibleQ": null,
+   "afterNode": 320
+  }
+ ]
+}

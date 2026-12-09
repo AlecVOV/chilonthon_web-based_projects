@@ -1,0 +1,665 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116078,
+ "lesson_name": "[CD6-Mục IV. Cấu trúc câu ước] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114408,
+ "group_name": "CHUYÊN ĐỀ 6: CÂU ĐIỀU KIỆN & CÂU ƯỚC (CONDITIONAL SENTENCES & WISHES)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116078",
+ "captured_at": "2026-12-08T11:28:09.663Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 15,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Circle the correct modal verb to complete each First Conditional sentence."
+  },
+  {
+   "t": "1. If you arrive late, you (can / must) explain your reason to the teacher"
+  },
+  {
+   "t": "If you arrive late, you must explain your reason to the teacher"
+  },
+  {
+   "t": "Đáp án If you arrive late, you must explain your reason to the teacher"
+  },
+  {
+   "t": "ID [1187014]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If you arrive late, you must explain your reason to the teacher."
+  },
+  {
+   "t": "Giải thích: Câu này diễn tả một quy định, nghĩa vụ bắt buộc trong trường học."
+  },
+  {
+   "t": "Tạm dịch: Nếu bạn đến muộn, bạn phải giải thích lý do của mình với giáo viên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. If you study hard, you (can / might) pass the exam."
+  },
+  {
+   "t": "If you study hard, you can pass the exam"
+  },
+  {
+   "t": "Đáp án If you study hard, you can pass the exam"
+  },
+  {
+   "t": "ID [1187015]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If you study hard, you can pass the exam."
+  },
+  {
+   "t": "Giải thích: Việc học hành chăm chỉ mang lại một khả năng chắc chắn xảy ra (can)."
+  },
+  {
+   "t": "Tạm dịch: Nếu bạn học hành chăm chỉ, bạn có thể thi đỗ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. If she is late again, she (will / may) be punished."
+  },
+  {
+   "t": "If she is late again, she will be punished"
+  },
+  {
+   "t": "Đáp án If she is late again, she will be punished"
+  },
+  {
+   "t": "ID [1187016]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If she is late again, she will be punished."
+  },
+  {
+   "t": "Giải thích: Đây là một lời cảnh cáo hoặc một nội quy chắc chắn sẽ xảy ra nếu vi phạm, will thể hiện mức độ chắc chắn."
+  },
+  {
+   "t": "Tạm dịch: Nếu cô ấy lại đi muộn lần nữa, cô ấy sẽ bị phạt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. If we leave now, we (might / will) catch the bus."
+  },
+  {
+   "t": "If we leave now, we will catch the bus"
+  },
+  {
+   "t": "Đáp án If we leave now, we will catch the bus"
+  },
+  {
+   "t": "ID [1187017]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If we leave now, we will catch the bus."
+  },
+  {
+   "t": "Giải thích: might không dùng trong câu điều kiện loại 1."
+  },
+  {
+   "t": "Tạm dịch: Nếu chúng ta đi ngay bây giờ, chúng ta sẽ bắt kịp xe buýt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. If he feels tired, he (should / can) take a rest."
+  },
+  {
+   "t": "If he feels tired, he should take a rest"
+  },
+  {
+   "t": "Đáp án If he feels tired, he should take a rest"
+  },
+  {
+   "t": "ID [1187018]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If he feels tired, he should take a rest."
+  },
+  {
+   "t": "Giải thích: Mệnh đề chính đưa ra một lời khuyên cho vấn đề được đề cập ở mệnh đề điều kiện."
+  },
+  {
+   "t": "Tạm dịch: Nếu cậu ấy cảm thấy mệt, cậu ấy nên nghỉ ngơi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. If you heat ice, it (may / will) melt."
+  },
+  {
+   "t": "If you heat ice, it will melt"
+  },
+  {
+   "t": "Đáp án If you heat ice, it will melt"
+  },
+  {
+   "t": "ID [1187019]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If you heat ice, it will melt."
+  },
+  {
+   "t": "Giải thích: Đây là một sự thật hiển nhiên, một quy luật vật lý (đun nóng đá thì đá tan chảy)."
+  },
+  {
+   "t": "Tạm dịch: Nếu bạn đun nóng đá, nó sẽ tan chảy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. If they hurry, they (can / must) arrive on time."
+  },
+  {
+   "t": "If they hurry, they can arrive on time"
+  },
+  {
+   "t": "Đáp án If they hurry, they can arrive on time"
+  },
+  {
+   "t": "ID [1187020]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If they hurry, they can arrive on time."
+  },
+  {
+   "t": "Giải thích: Việc khẩn trương có thể đến nơi đúng giờ."
+  },
+  {
+   "t": "Tạm dịch: Nếu họ khẩn trương, họ có thể đến nơi đúng giờ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. If I see her, I (might / will) tell her the news."
+  },
+  {
+   "t": "If I see her, I will tell her the news"
+  },
+  {
+   "t": "Đáp án If I see her, I will tell her the news"
+  },
+  {
+   "t": "ID [1187021]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If I see her, I will tell her the news."
+  },
+  {
+   "t": "Giải thích: Diễn tả một quyết định định sẵn hoặc một lời hứa."
+  },
+  {
+   "t": "Tạm dịch: Nếu tôi gặp cô ấy, tôi sẽ nói cho cô ấy biết tin tức này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. If the weather is fine, we (may / must) go for a picnic."
+  },
+  {
+   "t": "If the weather is fine, we may go for a picnic"
+  },
+  {
+   "t": "Đáp án If the weather is fine, we may go for a picnic"
+  },
+  {
+   "t": "ID [1187022]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If the weather is fine, we may go for a picnic."
+  },
+  {
+   "t": "Giải thích: Diễn tả là một khả năng, một dự định sẽ làm gì đó nếu điều kiện thời tiết cho phép."
+  },
+  {
+   "t": "Tạm dịch: Nếu thời tiết đẹp, chúng ta có thể sẽ đi dã ngoại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. If you don’t eat breakfast, you (might / can) feel hungry later."
+  },
+  {
+   "t": "If you don’t eat breakfast, you might feel hungry later"
+  },
+  {
+   "t": "Đáp án If you don’t eat breakfast, you might feel hungry later"
+  },
+  {
+   "t": "ID [1187023]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If you don’t eat breakfast, you might feel hungry later."
+  },
+  {
+   "t": "Giải thích: Diễn tả một khả năng, một dự đoán về trạng thái cơ thể trong tương lai nếu không ăn sáng."
+  },
+  {
+   "t": "Tạm dịch: Nếu bạn không ăn sáng, lát nữa có lẽ bạn sẽ cảm thấy đói đấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. If he studies more, he (can / must) improve his English."
+  },
+  {
+   "t": "If he studies more, he can improve his English"
+  },
+  {
+   "t": "Đáp án If he studies more, he can improve his English"
+  },
+  {
+   "t": "ID [1187024]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If he studies more, he can improve his English."
+  },
+  {
+   "t": "Giải thích: Diễn tả khả năng có thể cải thiện tiếng Anh nếu chăm học."
+  },
+  {
+   "t": "Tạm dịch: Nếu cậu ấy học nhiều hơn, cậu ấy có thể cải thiện được tiếng Anh của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. If you touch that wire, you (will / should) get an electric shock."
+  },
+  {
+   "t": "If you touch that wire, you will get an electric shock"
+  },
+  {
+   "t": "Đáp án If you touch that wire, you will get an electric shock"
+  },
+  {
+   "t": "ID [1187025]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If you touch that wire, you will get an electric shock."
+  },
+  {
+   "t": "Giải thích: Đây là một cảnh báo về hậu quả nguy hiểm chắc chắn xảy ra."
+  },
+  {
+   "t": "Tạm dịch: Nếu bạn chạm vào sợi dây điện đó, bạn sẽ bị điện giật."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. If she practices every day, she (may / must) become better at singing."
+  },
+  {
+   "t": "If she practices every day, she may become better at singing"
+  },
+  {
+   "t": "Đáp án If she practices every day, she may become better at singing"
+  },
+  {
+   "t": "ID [1187026]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If she practices every day, she may become better at singing."
+  },
+  {
+   "t": "Giải thích: Diễn tả việc luyện tập hàng ngày đem lại một khả năng, một cơ hội tiến bộ trong tương lai."
+  },
+  {
+   "t": "Tạm dịch: Nếu cô ấy luyện tập mỗi ngày, cô ấy có thể sẽ hát hay hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. If we don’t hurry, we (must / will) miss the train."
+  },
+  {
+   "t": "If we don’t hurry, we will miss the train"
+  },
+  {
+   "t": "Đáp án If we don’t hurry, we will miss the train"
+  },
+  {
+   "t": "ID [1187027]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If we don’t hurry, we will miss the train."
+  },
+  {
+   "t": "Giải thích: Mô tả một hậu quả tất yếu và chắc chắn xảy ra nếu không khẩn trương."
+  },
+  {
+   "t": "Tạm dịch: Nếu chúng ta không khẩn trương, chúng ta sẽ lỡ chuyến tàu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. If it is too hot, you (should / can) drink more water."
+  },
+  {
+   "t": "If it is too hot, you can drink more water"
+  },
+  {
+   "t": "Đáp án If it is too hot, you can drink more water"
+  },
+  {
+   "t": "ID [1187028]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> If it is too hot, you can drink more water."
+  },
+  {
+   "t": "Giải thích: Trời quá nóng là một tình huống thực tế, vế sau đưa ra một lời khuyên."
+  },
+  {
+   "t": "Tạm dịch: Nếu trời quá nóng, bạn nên uống nhiều nước hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD6-Mục IV. Cấu trúc câu ước] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 If you arr...",
+   "r": "button"
+  },
+  {
+   "t": "2 If you stu...",
+   "r": "button"
+  },
+  {
+   "t": "3 If she is ...",
+   "r": "button"
+  },
+  {
+   "t": "4 If we leav...",
+   "r": "button"
+  },
+  {
+   "t": "5 If he feel...",
+   "r": "button"
+  },
+  {
+   "t": "6 If you hea...",
+   "r": "button"
+  },
+  {
+   "t": "7 If they hu...",
+   "r": "button"
+  },
+  {
+   "t": "8 If I see h...",
+   "r": "button"
+  },
+  {
+   "t": "9 If the wea...",
+   "r": "button"
+  },
+  {
+   "t": "10 If you don...",
+   "r": "button"
+  },
+  {
+   "t": "11 If he stud...",
+   "r": "button"
+  },
+  {
+   "t": "12 If you tou...",
+   "r": "button"
+  },
+  {
+   "t": "13 If she pra...",
+   "r": "button"
+  },
+  {
+   "t": "14 If we don’...",
+   "r": "button"
+  },
+  {
+   "t": "15 If it is t...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

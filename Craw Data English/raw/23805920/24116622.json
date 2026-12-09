@@ -1,0 +1,430 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116622,
+ "lesson_name": "[CD9-SS] Exercise 4 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114427,
+ "group_name": "CHUYÊN ĐỀ 9: SO SÁNH (COMPARISON)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116622",
+ "captured_at": "2026-12-08T11:47:52.519Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 10,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4. Find and correct the mistake in each sentence."
+  },
+  {
+   "t": "1. The cost of living in the city is much higher than the countryside. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "in the countryside"
+  },
+  {
+   "t": "Đáp án in the countryside"
+  },
+  {
+   "t": "ID [1187313]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> the countryside -> in the countryside"
+  },
+  {
+   "t": "Giải thích: Chủ ngữ ở vế đầu là \"The cost of living\" (Chi phí sinh hoạt ở thành phố) nên vế sau phải so sánh với \"chi phí sinh hoạt ở nông thôn\", chứ không thể so sánh trực tiếp với \"nông thôn\"."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Of the two sisters, Linda is the most talented and hard-working. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "the more"
+  },
+  {
+   "t": "Đáp án the more"
+  },
+  {
+   "t": "ID [1187314]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> the most -> the more"
+  },
+  {
+   "t": "Giải thích: Khi so sánh giữa hai đối tượng (\"Of the two sisters\"), chúng ta phải sử dụng cấu trúc so sánh hơn chứ không dùng so sánh nhất."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. The farther the sun is from a planet, the coldest the planet’s surface is. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "the colder"
+  },
+  {
+   "t": "Đáp án the colder"
+  },
+  {
+   "t": "ID [1187315]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> the coldest -> the colder"
+  },
+  {
+   "t": "Giải thích: Câu này sử dụng cấu trúc so sánh lũy tiến (càng... càng...): The + tính từ so sánh hơn + S + V, the + tính từ so sánh hơn + S + V."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. This year's harvest is more superior to last year's because of the favorable weather. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "superior"
+  },
+  {
+   "t": "Đáp án superior"
+  },
+  {
+   "t": "ID [1187316]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> more superior -> superior"
+  },
+  {
+   "t": "Giải thích: Tính từ \"superior\" (tốt hơn, cao cấp hơn) bản thân nó đã mang ý nghĩa so sánh hơn và luôn đi với giới từ \"to\"."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. He owns as many as three houses, but none of them is as moderner as mine. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "modern"
+  },
+  {
+   "t": "Đáp án modern"
+  },
+  {
+   "t": "ID [1187317]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> moderner -> modern"
+  },
+  {
+   "t": "Giải thích: Câu này sử dụng cấu trúc so sánh ngang bằng, do đó tính từ phải giữ nguyên ở dạng nguyên thể."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. The movie was far more interesting as the book I read last week. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "than"
+  },
+  {
+   "t": "Đáp án than"
+  },
+  {
+   "t": "ID [1187318]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> as -> than"
+  },
+  {
+   "t": "Giải thích: Câu này dùng cấu trúc so sánh hơn do đó từ đi kèm với so sánh hơn phải dùng \"than\" chứ không dùng \"as\"."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. She feels much more better today after taking the medicine prescribed by the doctor. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "better"
+  },
+  {
+   "t": "Đáp án better"
+  },
+  {
+   "t": "ID [1187319]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> more better -> better"
+  },
+  {
+   "t": "Giải thích: Từ \"better\" đã là dạng so sánh hơn của \"good/ well\". Ta chỉ dùng trạng từ \"much\" hoặc \"far\" để nhấn mạnh mức độ so sánh hơn (much better)."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. The elder he grew, the more wise he became in dealing with difficult situations. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "The older"
+  },
+  {
+   "t": "Đáp án The older"
+  },
+  {
+   "t": "ID [1187320]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> The elder -> The older"
+  },
+  {
+   "t": "Giải thích: Trong cấu trúc so sánh kép \"càng... càng...\", khi nói về tuổi tác ngày một lớn hơn của một người, ta dùng tính từ \"old\" chuyển sang dạng so sánh hơn là \"older\". Từ \"elder\" chỉ dùng làm tính từ đứng trước danh từ để chỉ thứ bậc trong gia đình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. My brother’s salary is as twice as high as mine, which makes me a bit jealous. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "twice as"
+  },
+  {
+   "t": "Đáp án twice as"
+  },
+  {
+   "t": "ID [1187321]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> as twice as -> twice as"
+  },
+  {
+   "t": "Giải thích: Khi sử dụng cấu trúc so sánh gấp số lần, từ chỉ số lần (half, twice, three times,...) phải đứng trước chữ \"as\" đầu tiên."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. This is the most unique piece of art I have ever seen in this gallery. Mistake: __________ Correction: __________"
+  },
+  {
+   "t": "unique"
+  },
+  {
+   "t": "Đáp án unique"
+  },
+  {
+   "t": "ID [1187322]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "=> most unique -> unique"
+  },
+  {
+   "t": "Giải thích: \"unique\" mang nghĩa là \"độc nhất vô nhị\", \"duy nhất\". Đây là một tính từ mang tính tuyệt đối, bản thân nó không có cấp độ hơn kém hay nhất, vì vậy không đi kèm với các từ bổ trợ so sánh như \"more\" hoặc \"most\"."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD9-SS] Exercise 4 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 in the cou...",
+   "r": "button"
+  },
+  {
+   "t": "2 the more",
+   "r": "button"
+  },
+  {
+   "t": "3 the colder",
+   "r": "button"
+  },
+  {
+   "t": "4 superior",
+   "r": "button"
+  },
+  {
+   "t": "5 modern",
+   "r": "button"
+  },
+  {
+   "t": "6 than",
+   "r": "button"
+  },
+  {
+   "t": "7 better",
+   "r": "button"
+  },
+  {
+   "t": "8 The older",
+   "r": "button"
+  },
+  {
+   "t": "9 twice as",
+   "r": "button"
+  },
+  {
+   "t": "10 unique",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,212 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706194,
+ "lesson_name": "Exercise 50: Discover Vietnam: a journey through time",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706177,
+ "panel_name": "Exercise 46-50",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706194",
+ "captured_at": "2026-12-08T09:16:07.522Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "DISCOVER VIETNAM: A JOURNEY THROUGH TIME"
+  },
+  {
+   "t": "• Our trip to (1) ___ SaPa will bring you the most unforgettable memory in Vietnam • Visit local families that preserve old customs and live (2) _____ harmony. • Get involved in the Xuong Dong festival where modern sports like basketball and badminton are associated with traditional (3) _____ like Pao ball throwing."
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: DISCOVER VIETNAM: A JOURNEY THROUGH TIME • Our trip to SaPa will bring you the most unforgettable memory in Vietnam • Visit local families that preserve old customs and live in harmony. • Get involved in the Xuong Dong festival where modern sports like basketball and badminton are associated with traditional values like Pao ball throwing. => Tạm dịch: KHÁM PHÁ VIỆT NAM: HÀNH TRÌNH XUYÊN THỜI GIAN • Chuyến đi đến SaPa của chúng tôi sẽ mang lại cho bạn kỷ niệm khó quên nhất ở Việt Nam. • Thăm những gia đình địa phương bảo tồn các phong tục cổ xưa và sống hòa hợp. • Tham gia vào lễ hội Xuông Đông, nơi các môn thể thao hiện đại như bóng rổ và cầu lông được kết hợp với những giá trị truyền thống như ném bóng Pao."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\na\nB.\nan\nC.\nthe\nD.\nØ",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- a: đi với danh từ số ít bắt đầu bằng phụ âm"
+  },
+  {
+   "t": "- an: đi với danh từ số ít bắt đầu bằng nguyên âm"
+  },
+  {
+   "t": "- the: đi với các danh từ cụ thể, đã xác định, được nhắc đến lần 2 hoặc những danh từ chỉ sự duy nhất"
+  },
+  {
+   "t": "=> SaPa là tên riêng của một địa danh, và tên riêng thường không cần mạo từ"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Our trip to SaPa will bring you the most unforgettable memory in Vietnam."
+  },
+  {
+   "t": "(Chuyến đi đến SaPa của chúng tôi sẽ mang lại cho bạn kỷ niệm khó quên nhất ở Việt Nam.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nin\nB.\nto\nC.\nat\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- live in harmony /lɪv ɪn ˈhɑːməni/: sống hòa hợp"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Visit local families that preserve old customs and live in harmony."
+  },
+  {
+   "t": "(Thăm những gia đình địa phương bảo tồn các phong tục cổ xưa và sống hòa hợp.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\neducations\nB.\ndifferences\nC.\ntypes\nD.\nvalues",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. educations /ɪˌdʒʊˈkeɪʃənz/ (n): giáo dục"
+  },
+  {
+   "t": "B. differences /ˈdɪfərənsɪz/ (n): sự khác biệt"
+  },
+  {
+   "t": "C. types /taɪps/ (n): loại"
+  },
+  {
+   "t": "D. values /ˈvæljuːz/ (n): giá trị"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Get involved in the Xuong Dong festival where modern sports like basketball and badminton are associated with traditional values like Pao ball throwing."
+  },
+  {
+   "t": "(Tham gia vào lễ hội Xuông Đông, nơi các môn thể thao hiện đại như bóng rổ và cầu lông được kết hợp với những giá trị truyền thống như ném bóng Pao.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 50: Discover Vietnam: a journey through time"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. D",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

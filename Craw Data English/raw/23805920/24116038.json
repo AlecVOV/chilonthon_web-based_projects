@@ -1,0 +1,407 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116038,
+ "lesson_name": "[TOPIC 5-OE] Exercise 8 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114406,
+ "group_name": "TOPIC 5: OUR EXPERIENCES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116038",
+ "captured_at": "2026-12-08T11:27:35.686Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 8. Mark the letter A, B, C or D to indicate the correct arrangement of the sentences to make a meaningful paragraph/letter for the following questions."
+  },
+  {
+   "t": "1. a. Phong: Wow, it must abe a very enjoyable experience. b. Phong: Did you join the eco-tour last weekend? c. Lan: We explored a coral reef and went snorkelling. d. Phong: What did you do there? e. Lan: Yes, I did. It was unforgettable."
+  },
+  {
+   "t": "A.\nb – e – d – c – a\nB.\nb – d – e – c – a\nC.\nd – b – e – a – c\nD.\ne – b – d – c – a",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184167]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích chi tiết:"
+  },
+  {
+   "t": "b. Phong: Did you join the eco-tour last weekend? (Cậu có tham gia chuyến du lịch sinh thái cuối tuần trước không?)"
+  },
+  {
+   "t": "-> Câu mở đầu bằng một câu hỏi."
+  },
+  {
+   "t": "e. Lan: Yes, I did. It was unforgettable. (Có chứ. Nó thật là không thể nào quên.)"
+  },
+  {
+   "t": "-> Câu trả lời cho câu hỏi Yes/ No của Phong."
+  },
+  {
+   "t": "d. Phong: What did you do there? (Cậu đã làm gì ở đó?)"
+  },
+  {
+   "t": "-> Câu hỏi tiếp theo của Phong để khai thác thêm thông tin về các hoạt động trong chuyến đi."
+  },
+  {
+   "t": "c. Lan: We explored a coral reef and went snorkelling. (Bọn tớ đã khám phá một rạn san hô và đi lặn với ống thở.)"
+  },
+  {
+   "t": "-> Câu trả lời liệt kê các hoạt động cụ thể để đáp lại câu hỏi của Phong."
+  },
+  {
+   "t": "a. Phong: Wow, it must be a very enjoyable experience. (Ồ, đó chắc chắn là một trải nghiệm rất thú vị.)"
+  },
+  {
+   "t": "-> Câu nhận xét/ cảm thán của Phong sau khi nghe Lan chia sẻ thông tin."
+  },
+  {
+   "t": "=> Trình tự đúng: b – e – d – c – a"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Dear Minh, a. I realized that I felt a little embarrassed at first, but I became more confident later. b. I want to tell you about my summer course experience. c. We learned many soft skills from him and through team-building activities. d. The instructor was very strict but helpful. e. It was an unforgettable experience that benefits me a lot. Write to me soon. An"
+  },
+  {
+   "t": "A.\nb – e – d – c – a\nB.\nb – d – c – a – e\nC.\ne – b – d – c – a\nD.\nb – c – d – a – e",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184168]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích chi tiết:"
+  },
+  {
+   "t": "b. I want to tell you about my summer course experience. (Tớ muốn kể cho cậu nghe về trải nghiệm khóa học hè của tớ.)"
+  },
+  {
+   "t": "-> Câu mở đầu: Đưa ra mục đích viết thư."
+  },
+  {
+   "t": "d. The instructor was very strict but helpful. (Người hướng dẫn rất nghiêm khắc nhưng lại rất hay giúp đỡ.)"
+  },
+  {
+   "t": "-> Giới thiệu về người hướng dẫn của khóa học."
+  },
+  {
+   "t": "c. We learned many soft skills from him and through team-building activities. (Bọn tớ đã học được nhiều kỹ năng mềm từ thầy ấy và thông qua các hoạt động xây dựng đội ngũ.)"
+  },
+  {
+   "t": "-> Phát triển ý: Đại từ \"him\" trong câu này dùng để thay thế cho danh từ \"The instructor\" ở câu (d) trước đó. Do đó, câu (c) bắt buộc phải đứng sau câu (d)."
+  },
+  {
+   "t": "a. I realized that I felt a little embarrassed at first, but I became more confident later. (Tớ nhận ra rằng lúc đầu tớ cảm thấy hơi ngượng ngùng, nhưng sau đó đã trở nên tự tin hơn.)"
+  },
+  {
+   "t": "-> Cảm xúc cá nhân: Nêu lên sự thay đổi của bản thân sau khi tham gia các hoạt động đã kể ở câu (c)."
+  },
+  {
+   "t": "e. It was an unforgettable experience that benefits me a lot. (Đó là một trải nghiệm không thể nào quên và giúp ích cho tớ rất nhiều.)"
+  },
+  {
+   "t": "-> Câu kết luận: Đưa ra đánh giá về toàn bộ khóa học."
+  },
+  {
+   "t": "=> Trình tự đúng: b – d – c – a – e"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. a. Last week, I decided to leave my comfort zone to participate in a parachute activity. b. At first, I was frightened, but the instructor encouraged me. c. That moment helped me become more confident. d. He showed me how to jump and control the parachute. e. Since then, I have been much stronger dealing with my fears."
+  },
+  {
+   "t": "A.\nd – a – b – e – c\nB.\na – d – b – e – c\nC.\nd – b – a – c – e\nD.\na – b – d – c – e",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [1184169]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích chi tiết:"
+  },
+  {
+   "t": "a. Last week, I decided to leave my comfort zone to participate in a parachute activity. (Tuần trước, tớ đã quyết định bước ra khỏi vùng an toàn của mình để tham gia vào hoạt động nhảy dù.)"
+  },
+  {
+   "t": "-> Câu mở đầu: Giới thiệu mốc thời gian, bối cảnh và sự kiện chính của đoạn văn."
+  },
+  {
+   "t": "b. At first, I was frightened, but the instructor encouraged me. (Lúc đầu, tớ đã rất sợ hãi, nhưng người hướng dẫn đã động viên tớ.)"
+  },
+  {
+   "t": "-> Phát triển ý (Hành động đầu tiên): Diễn tả cảm xúc e sợ ban đầu khi chuẩn bị thực hiện hoạt động."
+  },
+  {
+   "t": "d. He showed me how to jump and control the parachute. (Thầy ấy đã chỉ cho tớ cách nhảy và kiểm soát chiếc dù.)"
+  },
+  {
+   "t": "-> Phát triển ý (Hành động tiếp theo): Đại từ \"He\" ở đầu câu này dùng để thay thế cho danh từ \"the instructor\" ở câu (b) ngay trước đó. Do đó, câu (d) bắt buộc phải đứng sau câu (b)."
+  },
+  {
+   "t": "c. That moment helped me become more confident. (Khoảnh khắc đó đã giúp tớ trở nên tự tin hơn.)"
+  },
+  {
+   "t": "-> Kết quả: \"That moment\" chính là lúc thực hiện cú nhảy dù thành công."
+  },
+  {
+   "t": "e. Since then, I have been much stronger dealing with my fears. (Kể từ đó, tớ đã mạnh mẽ hơn nhiều khi đối mặt với nỗi sợ hãi của mình.)"
+  },
+  {
+   "t": "-> Câu kết đoạn: Dấu hiệu \"Since then\" (Kể từ đó) dùng để chỉ một hệ quả, một sự thay đổi tích cực kéo dài từ quá khứ đó cho tới tận bây giờ."
+  },
+  {
+   "t": "=> Trình tự đúng: a – b – d – c – e"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. a. At school, I once had a difficult experience related to bullying from some classmates. b. At first, I felt very embarrassed and did not know how to deal with the situation. c. I decided to talk to my teacher to get help and support. d. After that, the school took action to deal with cyberbullying and bullying problems. e. Gradually, I became more confident and learned how to protect myself. f. It was a painful but meaningful experience that taught me a lot about respect."
+  },
+  {
+   "t": "A.\na – b – c – d – e – f\nB.\nb – a – c – d – e – f\nC.\na – c – b – d – e – f\nD.\na – b – d – c – e – f",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [1184170]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích chi tiết:"
+  },
+  {
+   "t": "a. At school, I once had a difficult experience related to bullying from some classmates. (Ở trường, tôi từng có một trải nghiệm khó khăn liên quan đến việc bị một vài người bạn cùng lớp bắt nạt.)"
+  },
+  {
+   "t": "-> Câu mở đầu: Giới thiệu bối cảnh chính của đoạn văn (trải nghiệm bị bắt nạt)."
+  },
+  {
+   "t": "b. At first, I felt very embarrassed and did not know how to deal with the situation. (Lúc đầu, tôi cảm thấy rất ngượng ngùng và không biết phải đối phó với tình huống đó như thế nào.)"
+  },
+  {
+   "t": "-> Phát triển ý (Trạng thái đầu tiên): Dấu hiệu \"At first\" (Lúc đầu) diễn tả tâm lý e sợ, bất lực ngay sau khi sự việc bắt nạt diễn ra. Do đó, câu (b) phải nối tiếp ngay sau câu (a)."
+  },
+  {
+   "t": "c. I decided to talk to my teacher to get help and support. (Tôi đã quyết định nói chuyện với giáo viên của mình để nhận được sự giúp đỡ và hỗ trợ.)"
+  },
+  {
+   "t": "-> Hành động tiếp đó: Đưa ra giải pháp cho vấn đề ở câu (b)."
+  },
+  {
+   "t": "d. After that, the school took action to deal with cyberbullying and bullying problems. (Sau đó, nhà trường đã có biện pháp xử lý các vấn đề bắt nạt và bắt nạt trên mạng.)"
+  },
+  {
+   "t": "-> Kết quả: Sau khi học sinh báo cáo với giáo viên ở câu (c), nhà trường bắt đầu vào cuộc xử lý."
+  },
+  {
+   "t": "e. Gradually, I became more confident and learned how to protect myself. (Dần dần, tôi trở nên tự tin hơn và học được cách tự bảo vệ mình.)"
+  },
+  {
+   "t": "-> Sự thay đổi của bản thân: Dấu hiệu \"Gradually\" (Dần dần) chỉ một tiến trình chuyển biến tâm lý tích cực của người viết."
+  },
+  {
+   "t": "f. It was a painful but meaningful experience that taught me a lot about respect. (Đó là một trải nghiệm đau đớn nhưng đầy ý nghĩa đã dạy cho tôi rất nhiều điều về sự tôn trọng.)"
+  },
+  {
+   "t": "-> Câu kết đoạn: Đưa ra lời tổng kết, đánh giá và bài học sâu sắc rút ra từ toàn bộ câu chuyện đã kể."
+  },
+  {
+   "t": "=> Trình tự đúng: a – b – c – d – e – f"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "5. a. My classmates and I went on a luxury yacht cruise last summer. b. However, the magnificent scenery of the sea and islands made them calm down. c. At first, some students felt a little frightened because the yacht was moving on big waves. d. We set off early in the morning and spent the whole day on the cruise. e. During the trip, we relaxed, took photos, and enjoyed the fresh air on the deck. f. It turned out to be a thrilling and enjoyable experience for everyone on board."
+  },
+  {
+   "t": "A.\nd – a – b – c – e – f\nB.\na – d – c – b – e – f\nC.\nd – b – a – c – e – f\nD.\na – b – d – c – e – f",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [1184171]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân tích chi tiết:"
+  },
+  {
+   "t": "a. My classmates and I went on a luxury yacht cruise last summer. (Tớ và các bạn cùng lớp đã đi du thuyền hạng sang vào mùa hè năm ngoái.)"
+  },
+  {
+   "t": "-> Câu mở đầu: Giới thiệu hoạt động chính."
+  },
+  {
+   "t": "d. We set off early in the morning and spent the whole day on the cruise. (Bọn tớ khởi hành từ sáng sớm và dành cả ngày trên du thuyền.)"
+  },
+  {
+   "t": "-> Phát triển ý (Bắt đầu hành trình): Mô tả chi tiết thời gian khởi hành và thời lượng của chuyến đi. Do đó, câu (d) phải nối tiếp câu (a)."
+  },
+  {
+   "t": "c. At first, some students felt a little frightened because the yacht was moving on big waves. (Lúc đầu, một vài học sinh cảm thấy hơi sợ hãi vì du thuyền di chuyển trên những con sóng lớn.)"
+  },
+  {
+   "t": "-> Phát triển ý (Tình huống đầu tiên): Dấu hiệu \"At first\" (Lúc đầu) mô tả cảm xúc của một số học sinh."
+  },
+  {
+   "t": "b. However, the magnificent scenery of the sea and islands made them calm down. (Tuy nhiên, phong cảnh thiên nhiên hùng vĩ của biển đảo đã khiến họ bình tĩnh lại.)"
+  },
+  {
+   "t": "-> Giải quyết tình huống: Từ nối tương phản \"However\" (Tuy nhiên) liên kết trực tiếp với câu (c). Đại từ \"them\" ở câu này dùng để thay thế cho danh từ \"some students\" ở câu (c) trước đó."
+  },
+  {
+   "t": "e. During the trip, we relaxed, took photos, and enjoyed the fresh air on the deck. (Trong suốt chuyến đi, bọn tớ đã thư giãn, chụp ảnh và tận hưởng không khí trong lành trên boong tàu.)"
+  },
+  {
+   "t": "-> Hoạt động tiếp theo: Liệt kê các hoạt động trải nghiệm vui vẻ, thư thả tiếp theo trong chuyến đi."
+  },
+  {
+   "t": "f. It turned out to be a thrilling and enjoyable experience for everyone on board. (Hóa ra đó lại là một trải nghiệm đầy phấn khích và thú vị cho tất cả mọi người trên tàu.)"
+  },
+  {
+   "t": "-> Câu kết đoạn: Cấu trúc \"It turned out to be...\" (Hóa ra/ Cuối cùng thì...) dùng để đưa ra lời tổng kết và đánh giá cảm xúc chung sau chuyến đi."
+  },
+  {
+   "t": "=> Trình tự đúng: a – d – c – b – e – f"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 5-OE] Exercise 8 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  },
+  {
+   "t": "5. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

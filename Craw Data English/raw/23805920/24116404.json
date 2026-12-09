@@ -1,0 +1,899 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116404,
+ "lesson_name": "[CD7-CTT] Exercise 2 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114414,
+ "group_name": "CHUYÊN ĐỀ 7: CÂU TƯỜNG THUẬT (REPORTED SPEECH)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116404",
+ "captured_at": "2026-12-08T11:34:00.797Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 19,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 2. Rewrite these sentences using reported speech in the form of YES/NO questions or WH- questions."
+  },
+  {
+   "t": "1. \"What time does the train leave?\" she asked. → _______________________________________________________."
+  },
+  {
+   "t": "She asked what time the train left"
+  },
+  {
+   "t": "Đáp án She asked what time the train left"
+  },
+  {
+   "t": "ID [573104]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → She asked what time the train left. Giải thích:  - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O)  + Wh- + S + V - Câu trực tiếp ở thì hiện tại đơn dạng nghi vấn (does the train leave) => chuyển sang câu tường thuật là thì quá khứ đơn dạng khẳng định (the train left) Tạm dịch: Cô ấy hỏi tàu rời đi lúc mấy giờ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. \"Have you finished your homework?\" he wondered. → _______________________________________________________."
+  },
+  {
+   "t": "He wondered if you had finished your homework"
+  },
+  {
+   "t": "Đáp án He wondered if you had finished your homework"
+  },
+  {
+   "t": "ID [573105]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → He wondered if you had finished your homework. Giải thích:   - Cấu trúc câu tường thuật của câu hỏi Yes/No: S + V- tường thuật + (O) + (that) + if/whether + S + V  - Câu trực tiếp ở thì hiện tại hoàn thành dạng nghi vấn (have you finished) => chuyển sang câu tường thuật là thì quá khứ hoàn thành dạng khẳng định (had finished) Tạm dịch: Anh ấy tự hỏi liệu bạn đã làm xong bài tập về nhà chưa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. \"Why didn't you tell me about this earlier?\" Paula asked me. → _______________________________________________________."
+  },
+  {
+   "t": "Paula asked me why I hadn't told her about that earlier"
+  },
+  {
+   "t": "Đáp án Paula asked me why I hadn't told her about that earlier"
+  },
+  {
+   "t": "ID [573106]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → Paula asked me why I hadn't told her about that earlier. Giải thích:  - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O) + (that) + Wh- + S + V - Câu trực tiếp ở thì quá khứ đơn dạng nghi vấn (didn't you tell) => chuyển sang câu tường thuật là thì quá khứ hoàn thành dạng khẳng định (hadn't told) - Đổi đại từ chủ ngữ (you → I) - Đổi đại từ tân ngữ (me → her) - Đổi đại từ chỉ định (this → that) Tạm dịch: Paula hỏi tôi tại sao tôi không nói với cô ấy về chuyện đó sớm hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. Where are you going on vacation?\" they asked Lola. → _______________________________________________________."
+  },
+  {
+   "t": "They asked Lola where she was going on vacation"
+  },
+  {
+   "t": "Đáp án They asked Lola where she was going on vacation"
+  },
+  {
+   "t": "ID [573107]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → They asked Lola where she was going on vacation. Giải thích: - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O) + (that) + Wh- + S + V - Câu trực tiếp ở thì tương lai gần dạng nghi vấn (are you going) => chuyển sang câu tường thuật dạng khẳng định (she was going) - Đổi đại từ chủ ngữ (you → she) Tạm dịch: Họ hỏi Lola rằng cô ấy sẽ đi nghỉ ở đâu."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. \"How did you solve that problem?\" he asked. → _______________________________________________________."
+  },
+  {
+   "t": "He asked how I had solved that problem."
+  },
+  {
+   "t": "Đáp án He asked how I had solved that problem."
+  },
+  {
+   "t": "ID [573108]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → He asked how I had solved that problem. Giải thích:  - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O) + (that) + Wh- + S + V - Câu trực tiếp ở thì quá khứ đơn dạng nghi vấn (did you solve) => chuyển sang câu tường thuật là thì quá khứ hoàn thành dạng khẳng định (had solved) - Đổi đại từ chủ ngữ (you → I) Tạm dịch: Anh ấy hỏi tôi làm thế nào tôi đã giải quyết được vấn đề đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. \"Will you be attending the meeting tomorrow?\" she wanted to know. → _______________________________________________________."
+  },
+  {
+   "t": "She wanted to know if I would be attending the meeting the next day."
+  },
+  {
+   "t": "Đáp án She wanted to know if I would be attending the meeting the next day."
+  },
+  {
+   "t": "ID [573109]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → She wanted to know if I would be attending the meeting the next day. Giải thích:  - Cấu trúc câu tường thuật của câu hỏi Yes/No: S + V- tường thuật + (O) + (that) + if/whether + S + V - Câu trực tiếp ở thì tương lai tiếp diễn dạng nghi vấn (will you be attending) => chuyển sang câu tường thuật dạng khẳng định (I would be attending) - Đổi đại từ chủ ngữ (you → I) Tạm dịch: Cô ấy muốn biết liệu tôi có tham dự cuộc họp vào ngày hôm sau không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. \"Did you enjoy the concert?\" he asked. → _______________________________________________________."
+  },
+  {
+   "t": "He asked if I had enjoyed the concert"
+  },
+  {
+   "t": "Đáp án He asked if I had enjoyed the concert"
+  },
+  {
+   "t": "ID [573110]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → He asked if I had enjoyed the concert. Giải thích: - Cấu trúc câu tường thuật của câu hỏi Yes/No: S + V- tường thuật + (O) + (that) + if/whether + S + V - Câu trực tiếp ở thì quá khứ đơn dạng nghi vấn (did you enjoy) => chuyển sang câu tường thuật là thì quá khứ hoàn thành dạng khẳng định (had enjoyed) - Đổi đại từ chủ ngữ (you → I) Tạm dịch: Anh ấy hỏi liệu tôi có thích buổi hòa nhạc không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. \"How long have you been waiting?\" Kevin asked Sarah → _______________________________________________________."
+  },
+  {
+   "t": "Kevin asked Sarah how long she had been waiting"
+  },
+  {
+   "t": "Đáp án Kevin asked Sarah how long she had been waiting"
+  },
+  {
+   "t": "ID [573111]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → Kevin asked Sarah how long she had been waiting. Giải thích:  - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O) + Wh- + S + V - Câu trực tiếp ở thì hiện tại hoàn thành tiếp diễn dạng nghi vấn (have you been waiting) => chuyển sang câu tường thuật là thì quá khứ hoàn thành tiếp diễn dạng khẳng định (had been waiting) - Đổi đại từ chủ ngữ (you → she) Tạm dịch: Kevin hỏi Sarah rằng cô ấy đã đợi bao lâu rồi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. \"Where can I find a good restaurant around here?\" they asked. → _______________________________________________________."
+  },
+  {
+   "t": "They asked where they could find a good restaurant around there"
+  },
+  {
+   "t": "Đáp án They asked where they could find a good restaurant around there"
+  },
+  {
+   "t": "ID [573112]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → They asked where they could find a good restaurant around there. Giải thích:  - Cấu trúc câu tường thuật của câu hỏi Wh-: S + V- tường thuật + (O) + (that) + Wh- + S + V - Câu trực tiếp ở dạng nghi vấn của động từ khuyết thiếu (can I find) => chuyển sang câu tường thuật dạng khẳng định (could find) - Đổi đại từ chủ ngữ (I → they) - Đổi trạng từ chỉ nơi chốn (here → there) Tạm dịch: Họ hỏi rằng họ có thể tìm nhà hàng ngon ở đâu quanh đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. \"Have you seen my keys anywhere?\" he wanted to know. → _______________________________________________________."
+  },
+  {
+   "t": "He wanted to know if I had seen his keys anywhere"
+  },
+  {
+   "t": "Đáp án He wanted to know if I had seen his keys anywhere"
+  },
+  {
+   "t": "ID [573113]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật  → He wanted to know if I had seen his keys anywhere. Giải thích: - Cấu trúc câu tường thuật của câu hỏi Yes/No: S + V- tường thuật + (O) + (that) + if/whether + S + V - Câu trực tiếp ở thì hiện tại hoàn thành dạng nghi vấn => chuyển sang câu tường thuật là thì quá khứ hoàn thành dạng khẳng định (had seen) - Đổi đại từ chủ ngữ (you → I) - Đổi tính từ sở hữu (my → his) Tạm dịch: Anh ấy muốn biết liệu tôi có thấy chìa khóa của anh ấy ở đâu không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. “What time do you leave school today?” Kevin asked Mai, →________________________________________."
+  },
+  {
+   "t": "Kevin asked Mai what time she left school that day"
+  },
+  {
+   "t": "Đáp án Kevin asked Mai what time she left school that day"
+  },
+  {
+   "t": "ID [1187152]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ Kevin asked Mai what time she left school that day."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi có từ để hỏi (Wh-questions): S + asked + O + Wh-word + S + V (lùi thì)."
+  },
+  {
+   "t": "- Câu trực tiếp ở thì hiện tại đơn dạng nghi vấn (do you leave) => chuyển sang câu tường thuật ở thì quá khứ đơn dạng khẳng định (left)."
+  },
+  {
+   "t": "- Đổi đại từ chủ ngữ (you → she theo tân ngữ Mai)."
+  },
+  {
+   "t": "- Đổi trạng từ chỉ thời gian (today → that day)."
+  },
+  {
+   "t": "Tạm dịch: Kevin đã hỏi Mai xem cô ấy rời trường lúc mấy giờ vào ngày hôm đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. “Did Ann see the film last night?” Peter wanted to know →________________________________________."
+  },
+  {
+   "t": "Peter wanted to know if/whether Ann had seen the film the night before"
+  },
+  {
+   "t": "Đáp án Peter wanted to know if/whether Ann had seen the film the night before"
+  },
+  {
+   "t": "ID [1187153]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ Peter wanted to know if/whether Ann had seen the film the night before (hoặc the previous night)."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi Yes/No: S + wanted to know + if/whether + S + V (lùi thì)."
+  },
+  {
+   "t": "- Câu trực tiếp ở thì quá khứ đơn dạng nghi vấn (Did Ann see) => chuyển sang câu tường thuật ở thì quá khứ hoàn thành dạng khẳng định (had seen)."
+  },
+  {
+   "t": "- Đổi trạng từ chỉ thời gian (last night → the night before/ the previous night)."
+  },
+  {
+   "t": "Tạm dịch: Peter muốn biết liệu Ann có xem bộ phim vào tối hôm trước hay không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "13. “Can you explain this rule to me?” He asked me →________________________________________."
+  },
+  {
+   "t": "He asked me if/whether I could explain that rule to him"
+  },
+  {
+   "t": "Đáp án He asked me if/whether I could explain that rule to him"
+  },
+  {
+   "t": "ID [1187154]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ He asked me if/whether I could explain that rule to him."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi Yes/No: S + asked + O + if/whether + S + V (lùi thì)."
+  },
+  {
+   "t": "- Câu trực tiếp chứa động từ khuyết thiếu (Can you explain) => chuyển sang câu tường thuật lùi về quá khứ (could explain)."
+  },
+  {
+   "t": "- Đổi đại từ chủ ngữ (you → I theo tân ngữ me) và đại từ tân ngữ (me → him theo chủ ngữ He)."
+  },
+  {
+   "t": "- Đổi từ chỉ định (this → that)."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy hỏi tôi liệu tôi có thể giải thích quy tắc đó cho anh ấy nghe không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. “Are you enjoying your holiday in Da Lat?” My aunt asked me →________________________________________."
+  },
+  {
+   "t": "My aunt asked me if/whether I was enjoying my holiday in Da Lat."
+  },
+  {
+   "t": "Đáp án My aunt asked me if/whether I was enjoying my holiday in Da Lat."
+  },
+  {
+   "t": "ID [1187155]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ My aunt asked me if/whether I was enjoying my holiday in Da Lat."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi Yes/No: S + asked + O + if/whether + S + V (lùi thì)."
+  },
+  {
+   "t": "- Câu trực tiếp ở thì hiện tại tiếp diễn dạng nghi vấn (Are you enjoying) => chuyển sang câu tường thuật ở thì quá khứ tiếp diễn dạng khẳng định (was enjoying)."
+  },
+  {
+   "t": "- Đổi đại từ chủ ngữ (you → I) và tính từ sở hữu (your → my) phù hợp với tân ngữ \"me\"."
+  },
+  {
+   "t": "Tạm dịch: Dì của tôi đã hỏi tôi liệu tôi có đang tận hưởng kỳ nghỉ của mình ở Đà Lạt hay không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. “Will he be free this weekend?” Linda asked Linh →________________________________________."
+  },
+  {
+   "t": "Linda asked Linh if/whether he would be free that weekend"
+  },
+  {
+   "t": "Đáp án Linda asked Linh if/whether he would be free that weekend"
+  },
+  {
+   "t": "ID [1187156]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ Linda asked Linh if/whether he would be free that weekend."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi Yes/No: S + asked + O + if/whether + S + V (lùi thì)."
+  },
+  {
+   "t": "- Câu trực tiếp ở thì tương lai đơn dạng nghi vấn (Will he be) => chuyển sang câu tường thuật lùi thì thành (would be)."
+  },
+  {
+   "t": "- Giữ nguyên đại từ chủ ngữ ngôi thứ ba (he)."
+  },
+  {
+   "t": "- Đổi từ chỉ định (this weekend → that weekend)."
+  },
+  {
+   "t": "Tạm dịch: Linda đã hỏi Linh liệu anh ấy có rảnh vào cuối tuần đó không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. \"Why don't we go to the cinema tonight?\" he asked. →________________________________________."
+  },
+  {
+   "t": "He suggested going to the cinema that night"
+  },
+  {
+   "t": "Đáp án He suggested going to the cinema that night"
+  },
+  {
+   "t": "ID [1187157]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ He suggested going to the cinema that night."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Bản chất của cấu trúc \"Why don't we + V?\" là một câu đề nghị, gợi ý => chuyển thành cấu trúc với Suggest: S + suggested + V-ing."
+  },
+  {
+   "t": "- Đổi trạng từ chỉ thời gian (tonight → that night)."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy đã đề nghị cùng đi xem phim vào tối hôm đó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. \"Is she still working on the final report for the meeting tomorrow?\" the boss asked. →________________________________________."
+  },
+  {
+   "t": "ID [1187158]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ The boss asked if/whether she was still working on the final report for the meeting the following day (hoặc the next day)."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi Yes/No: S + asked + if/whether + S + V (lùi thì)."
+  },
+  {
+   "t": "- Câu trực tiếp ở thì hiện tại tiếp diễn dạng nghi vấn (Is she still working) => chuyển sang câu tường thuật ở thì quá khứ tiếp diễn dạng khẳng định (was still working)."
+  },
+  {
+   "t": "- Ngôi thứ ba (she) giữ nguyên."
+  },
+  {
+   "t": "- Đổi trạng từ chỉ thời gian (tomorrow → the following day/ the next day)."
+  },
+  {
+   "t": "Tạm dịch: Sếp đã hỏi liệu cô ấy có còn đang làm bản báo cáo cuối cùng cho cuộc họp ngày mai hay không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. \"Do you think it's going to rain, or will the sun come out soon?\" he asked her. →________________________________________."
+  },
+  {
+   "t": "He asked her if/whether she thought it was going to rain or the sun would come out soon"
+  },
+  {
+   "t": "Đáp án He asked her if/whether she thought it was going to rain or the sun would come out soon"
+  },
+  {
+   "t": "ID [1187159]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ He asked her if/whether she thought it was going to rain or the sun would come out soon."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi lựa chọn Yes/No: S + asked + O + if/whether + S + V (lùi thì)."
+  },
+  {
+   "t": "- Mệnh đề 1 ở thì hiện tại đơn dạng nghi vấn (Do you think... is going to) → lùi về quá khứ đơn và quá khứ gần dạng khẳng định (she thought... was going to)."
+  },
+  {
+   "t": "- Mệnh đề 2 ở tương lai đơn (will come) → lùi về (would come)."
+  },
+  {
+   "t": "- Đổi đại từ chủ ngữ (you → she theo tân ngữ her)."
+  },
+  {
+   "t": "Tạm dịch: Anh ấy hỏi cô ấy liệu cô ấy có nghĩ trời sắp mưa, hay mặt trời sẽ sớm hửng nắng hay không."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. \"Where are you going to spend your summer vacation if the borders remain closed?\" they asked us. →________________________________________."
+  },
+  {
+   "t": "They asked us where we were going to spend our summer vacation if the borders remained closed"
+  },
+  {
+   "t": "Đáp án They asked us where we were going to spend our summer vacation if the borders remained closed"
+  },
+  {
+   "t": "ID [1187160]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ They asked us where we were going to spend our summer vacation if the borders remained closed."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi có từ để hỏi (Wh-questions) chứa mệnh đề điều kiện: S + asked + O + Wh-word + S + V (lùi thì)."
+  },
+  {
+   "t": "- Vế đầu ở thì tương lai gần nghi vấn (are you going to) => lùi về quá khứ gần khẳng định (were going to). Vế sau ở hiện tại đơn (remain) => lùi về quá khứ đơn (remained)."
+  },
+  {
+   "t": "- Đổi đại từ chủ ngữ (you → we) và tính từ sở hữu (your → our) theo tân ngữ \"us\"."
+  },
+  {
+   "t": "Tạm dịch: Họ đã hỏi chúng tôi xem chúng tôi dự định dành kỳ nghỉ hè ở đâu nếu biên giới vẫn tiếp tục đóng cửa."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. \"Shall I help you with these heavy suitcases, or can you manage?\" the porter asked the lady. →________________________________________."
+  },
+  {
+   "t": "The porter asked the lady if/whether he should help her with those heavy suitcases, or if she could manage."
+  },
+  {
+   "t": "Đáp án The porter asked the lady if/whether he should help her with those heavy suitcases, or if she could manage."
+  },
+  {
+   "t": "ID [1187161]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu tường thuật"
+  },
+  {
+   "t": "→ The porter asked the lady if/whether he should help her with those heavy suitcases, or if she could manage."
+  },
+  {
+   "t": "Giải thích:"
+  },
+  {
+   "t": "- Cấu trúc câu tường thuật của câu hỏi lựa chọn Yes/No: S + asked + O + if/whether + S + V (lùi thì)."
+  },
+  {
+   "t": "- Động từ khuyết thiếu mang tính đề nghị (Shall I) => đổi thành dạng lời khuyên/nghĩa vụ (he should) và động từ (can you) => đổi thành (she could)."
+  },
+  {
+   "t": "- Đổi đại từ chủ ngữ (I → he theo porter; you → she theo lady) và đại từ tân ngữ (you → her)."
+  },
+  {
+   "t": "- Đổi từ chỉ định (these → those)."
+  },
+  {
+   "t": "Tạm dịch: Người phụ khuân vác hỏi quý bà liệu anh ta có nên giúp bà ấy với những chiếc va li nặng này không, hay bà ấy có thể tự xoay xở được."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "[CD7-CTT] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 She asked ...",
+   "r": "button"
+  },
+  {
+   "t": "2 He wondere...",
+   "r": "button"
+  },
+  {
+   "t": "3 Paula aske...",
+   "r": "button"
+  },
+  {
+   "t": "4 They asked...",
+   "r": "button"
+  },
+  {
+   "t": "5 He asked h...",
+   "r": "button"
+  },
+  {
+   "t": "6 She wanted...",
+   "r": "button"
+  },
+  {
+   "t": "7 He asked i...",
+   "r": "button"
+  },
+  {
+   "t": "8 Kevin aske...",
+   "r": "button"
+  },
+  {
+   "t": "9 They asked...",
+   "r": "button"
+  },
+  {
+   "t": "10 He wanted ...",
+   "r": "button"
+  },
+  {
+   "t": "11 Kevin aske...",
+   "r": "button"
+  },
+  {
+   "t": "12 Peter want...",
+   "r": "button"
+  },
+  {
+   "t": "13 He asked m...",
+   "r": "button"
+  },
+  {
+   "t": "14 My aunt as...",
+   "r": "button"
+  },
+  {
+   "t": "15 Linda aske...",
+   "r": "button"
+  },
+  {
+   "t": "16 He suggest...",
+   "r": "button"
+  },
+  {
+   "t": "17 -",
+   "r": "button"
+  },
+  {
+   "t": "18 He asked h...",
+   "r": "button"
+  },
+  {
+   "t": "19 They asked...",
+   "r": "button"
+  },
+  {
+   "t": "20 The porter...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

@@ -1,0 +1,670 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116617,
+ "lesson_name": "[CD9-SS] Exercise 3 - Lời giải Text",
+ "lesson_module": "stest-key",
+ "lesson_view": "test-block-key",
+ "group_id": 24114427,
+ "group_name": "CHUYÊN ĐỀ 9: SO SÁNH (COMPARISON)",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116617",
+ "captured_at": "2026-12-08T11:47:38.093Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 18,
+ "keyCount": 0,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Rewrite each sentence so it has the same meaning."
+  },
+  {
+   "t": "1. The new model of the car is faster than the old one. → The old car model____________________________________________."
+  },
+  {
+   "t": "The old car model is not as/so fast as the new one"
+  },
+  {
+   "t": "Đáp án The old car model is not as/so fast as the new one"
+  },
+  {
+   "t": "ID [573265]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → The old car model is not as/so fast as the new one. Giải thích:  - Cấu trúc so sánh không bằng với tính từ: S1 + be + not + as/so + adj + as + S2 Tạm dịch: Mẫu xe cũ không nhanh bằng mẫu xe mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2. No one in the company is more hard-working than Kevin. → Kevin______________________________________________________."
+  },
+  {
+   "t": "Kevin is the most hard-working person in the company"
+  },
+  {
+   "t": "Đáp án Kevin is the most hard-working person in the company"
+  },
+  {
+   "t": "ID [573266]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → Kevin is the most hard-working person in the company. Giải thích: - Cấu trúc so sánh hơn nhất với trạng từ dài: S + tobe + the + most + adj.. Tạm dịch: Kevin là người chăm chỉ nhất trong công ty."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3. He speaks too much, and people feel bored. → The more___________________________________________________."
+  },
+  {
+   "t": "The more he speaks, the more bored people feel"
+  },
+  {
+   "t": "Đáp án The more he speaks, the more bored people feel"
+  },
+  {
+   "t": "ID [573267]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → The more he speaks, the more bored people feel. Giải thích:  - Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V Tạm dịch: Anh ấy càng nói nhiều, mọi người càng cảm thấy chán.v"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4. I’ve never tasted a more delicious dish than this one. → This is the__________________________________________________."
+  },
+  {
+   "t": "This is the most delicious dish I’ve ever tasted."
+  },
+  {
+   "t": "Đáp án This is the most delicious dish I’ve ever tasted."
+  },
+  {
+   "t": "ID [573268]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → This is the most delicious dish I’ve ever tasted.  Giải thích: - Cấu trúc: This is + so sánh hơn nhất + S +have/has+P2 - Dạng so sánh hơn nhất của tính từ dài: the most + adj Tạm dịch: Đây là món ăn ngon nhất mà tôi từng nếm thử."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. Linda’s hair is as long as mine. → Linda’s hair is the____________________________________________."
+  },
+  {
+   "t": "Linda’s hair is the same length as mine"
+  },
+  {
+   "t": "Đáp án Linda’s hair is the same length as mine"
+  },
+  {
+   "t": "ID [573269]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → Linda’s hair is the same length as mine. Giải thích: - Cấu trúc so sánh bằng với danh từ (length): the same + N + as Tạm dịch: Tóc của Linda dài bằng với tóc của tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6. My brother studies better than my sister. → My sister doesn’t_____________________________________________."
+  },
+  {
+   "t": "study as well as my brother"
+  },
+  {
+   "t": "Đáp án study as well as my brother"
+  },
+  {
+   "t": "ID [573270]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → My sister doesn’t study as well as my brother. Giải thích: - Cấu trúc so sánh không bằng với tính từ: S1 + V + not + as/so + adv + as + S2 Tạm dịch: Em gái tôi học không tốt bằng anh trai tôi."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "7. The students are interested in the difficult Math exercise. → The more___________________________________________________."
+  },
+  {
+   "t": "The more difficult the Math exercise is, the more interested the students are"
+  },
+  {
+   "t": "Đáp án The more difficult the Math exercise is, the more interested the students are"
+  },
+  {
+   "t": "ID [573271]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → The more difficult the Math exercise is, the more interested the students are. Giải thích:  - Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V Tạm dịch: Bài toán càng khó, học sinh càng hứng thú."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "8. The skyscraper is taller than any other buildings in the city. → The skyscraper_______________________________________________."
+  },
+  {
+   "t": "The skyscraper is the tallest building in the city"
+  },
+  {
+   "t": "Đáp án The skyscraper is the tallest building in the city"
+  },
+  {
+   "t": "ID [573272]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → The skyscraper is the tallest building in the city. Giải thích: - Cấu trúc so sánh hơn nhất với tính từ dài: S + tobe + the + most + adj.. Tạm dịch: Tòa nhà chọc trời này là tòa nhà cao nhất trong thành phố."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "9. This bed isn’t so comfortable as the one Paul had before. → The bed Paul had before _______________________________________."
+  },
+  {
+   "t": "The bed Paul had before is more comfortable than this one"
+  },
+  {
+   "t": "Đáp án The bed Paul had before is more comfortable than this one"
+  },
+  {
+   "t": "ID [573273]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → The bed Paul had before is more comfortable than this one. Giải thích:  - Cấu trúc so sánh hơn với tính từ dài: S1 + be + more + adj + than + S2 Tạm dịch: Chiếc giường mà Paul từng có thoải mái hơn chiếc này."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "10. This is the most boring film that I’ve ever seen. → I’ve never___________________________________________________."
+  },
+  {
+   "t": "ID [573274]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → I’ve never seen a more boring film than this one./ I’ve never seen such a boring film. Giải thích:  - This is + so sánh hơn nhất + S + have/has+ P2 → S +have/ has + never + P2 + such a/an + adj + N.. → S+ have/ has never+ P2 + a more +adj + N than.. Tạm dịch: Tôi chưa từng xem một bộ phim nào tẻ nhạt hơn bộ phim này./ Tôi chưa từng xem bộ phim nào tẻ nhạt đến vậy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "11. She does not play badminton as well as Jake. → Jake can____________________________________________________."
+  },
+  {
+   "t": "Jake can play badminton better than she can"
+  },
+  {
+   "t": "Đáp án Jake can play badminton better than she can"
+  },
+  {
+   "t": "ID [573275]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → Jake can play badminton better than she can. Giải thích: - Dạng so sánh hơn của \"well\" là \"better\" - Cấu trúc so sánh hơn với trạng từ \"well\": S1 + V + better + than + S2 Tạm dịch: Jake chơi cầu lông giỏi hơn cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "12. Liam is the tallest student in the class. → No one_____________________________________________________."
+  },
+  {
+   "t": "No one in the class is as tall as Liam"
+  },
+  {
+   "t": "Đáp án No one in the class is as tall as Liam"
+  },
+  {
+   "t": "ID [573276]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → No one in the class is as tall as Liam. Giải thích:  - Cấu trúc so sánh bằng với tính từ: S1 + be + as + adj + as + S2 Tạm dịch: Không ai trong lớp cao bằng Liam."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. The apartment is bigger so the rent will be higher. → The bigger__________________________________________________."
+  },
+  {
+   "t": "The bigger the apartment is, the higher the rent will be"
+  },
+  {
+   "t": "Đáp án The bigger the apartment is, the higher the rent will be"
+  },
+  {
+   "t": "ID [573277]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → The bigger the apartment is, the higher the rent will be. Giải thích:  - Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V Tạm dịch: Căn hộ càng lớn thì tiền thuê càng cao."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "14. This car is the same price as that one. → This car is as________________________________________________."
+  },
+  {
+   "t": "This car is as expensive as that one."
+  },
+  {
+   "t": "Đáp án This car is as expensive as that one."
+  },
+  {
+   "t": "ID [573278]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → This car is as expensive as that one. Giải thích:  - Cấu trúc so sánh bằng với tính từ: S1 + be + as + adj + as + S2 Tạm dịch: Chiếc xe này đắt bằng chiếc xe kia."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "15. Michael drives more carefully than Peter. → Peter drives_________________________________________________. → Peter doesn’t drive___________________________________________."
+  },
+  {
+   "t": "(1)"
+  },
+  {
+   "t": "(2)"
+  },
+  {
+   "t": "(3)"
+  },
+  {
+   "t": "(4)"
+  },
+  {
+   "t": "ID [573279]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → Peter drives less carefully than Michael. Giải thích:  - Cấu trúc so sánh kém với trạng từ dài: S1 + V + less + adv + than + S2 Tạm dịch: Peter lái xe ít cẩn thận hơn Michael. → Peter doesn’t drive as carefully as Michael. Giải thích: - Cấu trúc so sánh không bằng với trạng từ: S1 + V + not + as/so + adv + as + S2 Tạm dịch: Peter lái xe không cẩn thận bằng Michael."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "16. She thinks P.E is easier than Science. → She thinks P.E isn’t___________________________________________."
+  },
+  {
+   "t": "She thinks P.E isn’t as difficult as Science"
+  },
+  {
+   "t": "Đáp án She thinks P.E isn’t as difficult as Science"
+  },
+  {
+   "t": "ID [573280]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → She thinks P.E isn’t as difficult as Science. Giải thích: - Cấu trúc so sánh không bằng với tính từ: S1 + tobe + not + as/so + adj + as + S2 Tạm dịch: Cô ấy nghĩ rằng môn Thể dục không khó bằng môn Khoa học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "17. Joan can’t cook as well as her mom. → Joan’s mother can____________________________________________."
+  },
+  {
+   "t": "Joan’s mother can cook better than she can."
+  },
+  {
+   "t": "Đáp án Joan’s mother can cook better than she can."
+  },
+  {
+   "t": "ID [573281]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → Joan’s mother can cook better than she can. Giải thích: - Dạng so sánh hơn của \"well\" là \"better\" - Cấu trúc so sánh hơn với trạng từ \"well\": S1 + V + better + than + S2 Tạm dịch: Mẹ của Joan nấu ăn giỏi hơn cô ấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "18. If the story is interesting, people will concentrate on it. → The more___________________________________________________."
+  },
+  {
+   "t": "The more interesting the story is, the more people will concentrate on it"
+  },
+  {
+   "t": "Đáp án The more interesting the story is, the more people will concentrate on it"
+  },
+  {
+   "t": "ID [573282]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → The more interesting the story is, the more people will concentrate on it. Giải thích:  - Cấu trúc so sánh kép với 2 tính từ (càng ... càng): The + so sánh hơn + S + V, the + so sánh hơn + S + V Tạm dịch: Câu chuyện càng thú vị, mọi người sẽ càng tập trung vào nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "19. No one in the room dances as gracefully as Cinderella. → Cinderella___________________________________________________."
+  },
+  {
+   "t": "Cinderella is the most graceful dancer in the room"
+  },
+  {
+   "t": "Đáp án Cinderella is the most graceful dancer in the room"
+  },
+  {
+   "t": "ID [573283]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → Cinderella is the most graceful dancer in the room Giải thích:  - Cấu trúc so sánh hơn nhất với tính từ ngắn: S + be + the + adj-est.. Tạm dịch: Lọ Lem là vũ công duyên dáng nhất trong phòng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "20. Have you got any bigger size for this dress? → Is this_______________________________________________________?"
+  },
+  {
+   "t": "Is this the biggest size you have got for this dress?"
+  },
+  {
+   "t": "Đáp án Is this the biggest size you have got for this dress?"
+  },
+  {
+   "t": "ID [573284]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Kiến thức về câu so sánh  → Is this the biggest size you have got for this dress? - Dạng so sánh hơn nhất của tính từ ngắn: the + adj-est Tạm dịch: Đây có phải là cỡ lớn nhất bạn có của chiếc váy này không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[CD9-SS] Exercise 3 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1 The old ca...",
+   "r": "button"
+  },
+  {
+   "t": "2 Kevin is t...",
+   "r": "button"
+  },
+  {
+   "t": "3 The more h...",
+   "r": "button"
+  },
+  {
+   "t": "4 This is th...",
+   "r": "button"
+  },
+  {
+   "t": "5 Linda’s ha...",
+   "r": "button"
+  },
+  {
+   "t": "6 study as w...",
+   "r": "button"
+  },
+  {
+   "t": "7 The more d...",
+   "r": "button"
+  },
+  {
+   "t": "8 The skyscr...",
+   "r": "button"
+  },
+  {
+   "t": "9 The bed Pa...",
+   "r": "button"
+  },
+  {
+   "t": "10 -",
+   "r": "button"
+  },
+  {
+   "t": "11 Jake can p...",
+   "r": "button"
+  },
+  {
+   "t": "12 No one in ...",
+   "r": "button"
+  },
+  {
+   "t": "13 The bigger...",
+   "r": "button"
+  },
+  {
+   "t": "14 This car i...",
+   "r": "button"
+  },
+  {
+   "t": "15 -",
+   "r": "button"
+  },
+  {
+   "t": "16 She thinks...",
+   "r": "button"
+  },
+  {
+   "t": "17 Joan’s mot...",
+   "r": "button"
+  },
+  {
+   "t": "18 The more i...",
+   "r": "button"
+  },
+  {
+   "t": "19 Cinderella...",
+   "r": "button"
+  },
+  {
+   "t": "20 Is this th...",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

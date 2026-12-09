@@ -1,0 +1,221 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706252,
+ "lesson_name": "Exercise 63: Discover the joy of cooking!",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706245,
+ "panel_name": "Exercise 61-65",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706252",
+ "captured_at": "2026-12-08T09:18:54.588Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 3,
+ "keyCount": 3,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "DISCOVER THE JOY OF COOKING!"
+  },
+  {
+   "t": "Are you enthusiastic about cooking and baking? Are you between 20 and 35 years old? Join our Cooking Workshop to enhance your culinary skills! • (1) __________ cooking experience needed • Opportunity to create your own recipe book • Learn from (2) __________ chefs Sign up now for more (3) __________: cookingclass@foodlovers.com"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: Are you enthusiastic about cooking and baking? Are you between 20 and 35 years old? Join our Cooking Workshop to enhance your culinary skills! • No cooking experience needed • Opportunity to create your own recipe book • Learn from professional chefs Sign up now for more updates: cookingclass@foodlovers.com => Tạm dịch: Bạn đam mê nấu ăn và làm bánh? Bạn từ 20 đến 35 tuổi? Hãy tham gia workshop nấu ăn của chúng tôi để nâng cao kỹ năng ẩm thực của bạn! • Không cần kinh nghiệm nấu ăn • Cơ hội tạo ra cuốn sách công thức riêng • Học hỏi từ các đầu bếp chuyên nghiệp Đăng ký ngay để nhận thêm thông tin cập nhật: cookingclass@foodlovers.com"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nNot\nB.\nNo\nC.\nNever\nD.\nNeither",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. not /nɒt/ (adv) không"
+  },
+  {
+   "t": "B. no /noʊ/ (det) không có"
+  },
+  {
+   "t": "C. never /ˈnɛvər/ (adv) không bao giờ"
+  },
+  {
+   "t": "D. neither /ˈnaɪðər/ (conj) không... cũng không (cấu trúc: neither ... nor)"
+  },
+  {
+   "t": "=> Chọn B vì theo sau là danh từ \"cooking experience\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "No cooking experience needed"
+  },
+  {
+   "t": "(Không cần kinh nghiệm nấu ăn)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nprofessional\nB.\nprofessionally\nC.\nprofession\nD.\nprofiting",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. professional /prəˈfɛʃənl/ (adj-n) chuyên nghiệp, chuyên gia"
+  },
+  {
+   "t": "B. professionally /prəˈfɛʃənəli/ (adv) một cách chuyên nghiệp"
+  },
+  {
+   "t": "C. profession /prəˈfɛʃən/ (n) nghề nghiệp"
+  },
+  {
+   "t": "D. profiting /ˈprɒfɪtɪŋ/ (v) thu lợi, có lãi"
+  },
+  {
+   "t": "=> Chọn A vì cần một tính từ trước danh từ \"chefs\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Learn from professional chefs"
+  },
+  {
+   "t": "(Học hỏi từ những đầu bếp chuyên gia)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nupdates\nB.\nupdating\nC.\nupdated\nD.\nupdate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. updates /ˈʌpdeɪts/ (n) các bản cập nhật (số nhiều)"
+  },
+  {
+   "t": "B. updating /ˈʌpdeɪtɪŋ/ (n/v) việc cập nhật hoặc đang cập nhật"
+  },
+  {
+   "t": "C. updated /ˈʌpdeɪtɪd/ (adj/v) đã được cập nhật"
+  },
+  {
+   "t": "D. update /ˈʌpdeɪt/ (n/v) bản cập nhật hoặc cập nhật (nguyên mẫu)"
+  },
+  {
+   "t": "=> Chọn A vì cần danh từ số nhiều do đứng sau more"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sign up now for more updates."
+  },
+  {
+   "t": "(Đăng ký ngay để nhận thêm các bản cập nhật.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 63: Discover the joy of cooking!"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

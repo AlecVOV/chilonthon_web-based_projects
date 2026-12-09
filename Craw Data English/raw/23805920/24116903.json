@@ -1,0 +1,1657 @@
+{
+ "course_id": 23805920,
+ "course_name": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+ "lesson_id": 24116903,
+ "lesson_name": "[TOPIC 12-CC] Exercise 2 - Lời giải Text",
+ "lesson_module": "keys",
+ "lesson_view": "test-block-key",
+ "group_id": 24114537,
+ "group_name": "TOPIC 12: CAREER CHOICES",
+ "panel_id": null,
+ "panel_name": null,
+ "url": "https://moon.vn/khoa-hoc/23805920/block-key/24116903",
+ "captured_at": "2026-12-08T12:10:51.974Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 30,
+ "keyCount": 30,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "1. In the clothing industry, a __________ is someone who works in the production of clothing items like sewing the buttons onto the shirts in the factory."
+  },
+  {
+   "t": "A.\nfashion designer\nB.\ngarment worker\nC.\nmechanic\nD.\nengineer",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574166]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. fashion designer /ˈfæʃ.ən dɪˈzaɪ.nər/ (n) nhà thiết kế thời trang"
+  },
+  {
+   "t": "B. garment worker /ˈɡɑːr.mənt ˈwɝː.kər/ (n) công nhân may"
+  },
+  {
+   "t": "C. mechanic /məˈkæn.ɪk/ (n) thợ máy"
+  },
+  {
+   "t": "D. engineer /ˌɛn.dʒɪˈnɪr/ (n) kỹ sư"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trong ngành may mặc, công nhân may là người làm việc trong việc sản xuất các mặt hàng quần áo, chẳng hạn như khâu cúc áo vào áo sơ mi trong nhà máy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "2. Before entering university, students often attend career ________ sessions to explore different jobs and career paths."
+  },
+  {
+   "t": "A.\nacademic\nB.\npresentation\nC.\norientation\nD.\npath",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574167]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. academic /ˌæk.əˈdɛm.ɪk/ (adj) thiên về học thuật"
+  },
+  {
+   "t": "B. presentation /ˌprɛz.ənˈteɪ.ʃən/ (n) bài thuyết trình"
+  },
+  {
+   "t": "C. orientation /ˌɔːr.i.ənˈteɪ.ʃən/ (n) buổi định hướng"
+  },
+  {
+   "t": "D. path /pæθ/ (n) con đường, lộ trình"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trước khi vào đại học, sinh viên thường tham dự các buổi định hướng nghề nghiệp để khám phá các công việc và lộ trình nghề nghiệp khác nhau."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "3. Customers often ________ about poor service or product quality to managers."
+  },
+  {
+   "t": "A.\ncompliment\nB.\ncritique\nC.\nlisten\nD.\ncomplain",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574168]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. compliment /ˈkɑːm.plə.mənt/ (v-n) khen, lời khen"
+  },
+  {
+   "t": "B. critique /krɪˈtiːk/ (n) bài phê bình"
+  },
+  {
+   "t": "C. listen /ˈlɪs.ən/ (v) lắng nghe"
+  },
+  {
+   "t": "D. complain /kəmˈpleɪn/ (v) phàn nàn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khách hàng thường phàn nàn với quản lý về dịch vụ kém hoặc chất lượng sản phẩm không tốt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "4. Sarah is extremely ________, always eager to take part in conversations and make new friends."
+  },
+  {
+   "t": "A.\nintroverted\nB.\npolite\nC.\nsociable\nD.\nhonest",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574169]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. introverted /ˈɪn.trə.vɜːr.tɪd/ (adj) hướng nội"
+  },
+  {
+   "t": "B. polite /pəˈlaɪt/ (adj) lịch sự"
+  },
+  {
+   "t": "C. sociable /ˈsoʊ.ʃə.bəl/ (adj) hòa đồng"
+  },
+  {
+   "t": "D. honest /ˈɑː.nɪst/ (adj) trung thực"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sarah rất hòa đồng, luôn háo hức tham gia vào các cuộc trò chuyện và kết bạn mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5. In group projects, ________ skills to analyze challenges are important for overcoming them."
+  },
+  {
+   "t": "A.\nleadership\nB.\ntime management\nC.\nproblem-solving\nD.\ncommunication",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574170]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. leadership /ˈliː.dɚ.ʃɪp/ (n) khả năng lãnh đạo"
+  },
+  {
+   "t": "B. time management /taɪm ˈmæn.ɪdʒ.mənt/ (n) quản lý thời gian"
+  },
+  {
+   "t": "C. problem-solving /ˈprɒb.ləm ˌsɒlv.ɪŋ/ (n) giải quyết vấn đề"
+  },
+  {
+   "t": "D. communication /kəˌmjun.ɪˈkeɪ.ʃən/ (n) giao tiếp"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trong các dự án nhóm, kỹ năng giải quyết vấn đề để phân tích những thách thức là rất quan trọng để vượt qua chúng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "6. This fair provides opportunities for students to explore many ________ options with potential employers."
+  },
+  {
+   "t": "A.\njob\nB.\neducation\nC.\nhobby\nD.\ncareer",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574171]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. job /dʒɒb/ (n) công việc"
+  },
+  {
+   "t": "B. education /ˌɛdʒ.uˈkeɪ.ʃən/ (n) giáo dục"
+  },
+  {
+   "t": "C. hobby /ˈhɒb.i/ (n) sở thích"
+  },
+  {
+   "t": "D. career /kəˈrɪər/ (n) nghề nghiệp"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Hội chợ này cung cấp cơ hội cho sinh viên khám phá nhiều lựa chọn nghề nghiệp với các nhà tuyển dụng tiềm năng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "7. Jane is known for always being ________, never arriving late to appointments or meetings."
+  },
+  {
+   "t": "A.\nflexible\nB.\npunctual\nC.\norganized\nD.\npatient",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574172]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. flexible /ˈflɛk.sɪ.bəl/ (adj) linh hoạt"
+  },
+  {
+   "t": "B. punctual /ˈpʌŋk.tʃu.əl/ (adj) đúng giờ"
+  },
+  {
+   "t": "C. organized /ˈɔːr.ɡən.aɪzd/ (adj) có tổ chức"
+  },
+  {
+   "t": "D. patient /ˈpeɪ.ʃənt/ (adj) kiên nhẫn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Jane nổi tiếng vì luôn đúng giờ, không bao giờ đến muộn các cuộc hẹn hoặc cuộc họp."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "8. Submitting a resume and cover letter is a common ________ when applying for a job."
+  },
+  {
+   "t": "A.\nchoice\nB.\nsuggestion\nC.\nrequirement\nD.\noption",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574173]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. choice /tʃɔɪs/ (n) sự lựa chọn"
+  },
+  {
+   "t": "B. suggestion /səˈdʒɛs.tʃən/ (n) gợi ý"
+  },
+  {
+   "t": "C. requirement /rɪˈkwaɪər.mənt/ (n) yêu cầu"
+  },
+  {
+   "t": "D. option /ˈɒp.ʃən/ (n) tùy chọn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Việc nộp sơ yếu lý lịch và thư xin việc là một yêu cầu phổ biến khi ứng tuyển vào một công việc."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "9. Your ________ is the money you receive regularly, usually from work and other business."
+  },
+  {
+   "t": "A.\nsavings\nB.\nsalary\nC.\nincome\nD.\nprofit",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574174]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. savings /ˈseɪ.vɪŋz/ (n) tiền tiết kiệm"
+  },
+  {
+   "t": "B. salary /ˈsæl.ər.i/ (n) lương cố định"
+  },
+  {
+   "t": "C. income /ˈɪn.kʌm/ (n) thu nhập"
+  },
+  {
+   "t": "D. profit /ˈprɒf.ɪt/ (n) lợi nhuận"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Thu nhập của bạn là số tiền bạn nhận được đều đặn, thường từ công việc và các hoạt động kinh doanh khác."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "10. In assembly line work, workers often do ________ tasks to ensure the production process runs smoothly."
+  },
+  {
+   "t": "A.\ncomplex\nB.\ncreative\nC.\nrepetitive\nD.\nvaried",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574175]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. complex /ˈkɒm.pleks/ (adj) phức tạp"
+  },
+  {
+   "t": "B. creative /kriˈeɪ.tɪv/ (adj) sáng tạo"
+  },
+  {
+   "t": "C. repetitive /rɪˈpɛtɪtɪv/ (adj) lặp đi lặp lại"
+  },
+  {
+   "t": "D. varied /ˈvɛə.riːd/ (adj) đa dạng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Trong công việc trên dây chuyền sản xuất, công nhân thường thực hiện các nhiệm vụ lặp đi lặp lại để đảm bảo quá trình sản xuất diễn ra suôn sẻ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "11. Improving ______________ can increase your ability to catch, throw, and hit things accurately."
+  },
+  {
+   "t": "A.\nbalance\nB.\nspeed\nC.\nhand-eye coordination\nD.\nflexibility",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574176]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. balance /ˈbæl.əns/ (n) sự cân bằng"
+  },
+  {
+   "t": "B. speed /spiːd/ (n) tốc độ"
+  },
+  {
+   "t": "C. hand-eye coordination /hænd aɪ ˌkoʊ.ɔːr.dɪˈneɪ.ʃən/ (n) sự phối hợp tay-mắt"
+  },
+  {
+   "t": "D. flexibility /ˌflɛk.səˈbɪl.ɪ.ti/ (n) tính linh hoạt"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cải thiện sự phối hợp tay-mắt có thể tăng cường khả năng bắt, ném và đánh các vật một cách chính xác."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "12. Remember to keep your______________ on your luggage while you're waiting at the airport."
+  },
+  {
+   "t": "A.\neye\nB.\nmouth\nC.\nhand\nD.\nfinger",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574177]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. eye /aɪ/ (n) mắt"
+  },
+  {
+   "t": "B. mouth /maʊθ/ (n) miệng"
+  },
+  {
+   "t": "C. hand /hænd/ (n) tay"
+  },
+  {
+   "t": "D. finger /ˈfɪŋ.ɡər/ (n) ngón tay"
+  },
+  {
+   "t": "=> Cụm từ:"
+  },
+  {
+   "t": "keep an eye on sb/sth: để mắt/trông chừng ai/cái gì"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Nhớ để mắt trên hành lý của bạn trong khi bạn chờ đợi ở sân bay."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "13. After years of hard work, she finally got a ______________ position in the company."
+  },
+  {
+   "t": "A.\nrepetitive\nB.\ndemanding\nC.\nwell-paid\nD.\nchallenging",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574178]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. repetitive /rɪˈpɛtɪtɪv/ (adj) lặp đi lặp lại"
+  },
+  {
+   "t": "B. demanding /dɪˈmændɪŋ/ (adj) đòi hỏi cao"
+  },
+  {
+   "t": "C. well-paid /ˌwɛlˈpeɪd/ (adj) được trả lương cao"
+  },
+  {
+   "t": "D. challenging /ˈtʃæl.ɪn.dʒɪŋ/ (adj) đầy thách thức"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sau nhiều năm làm việc chăm chỉ, cô ấy cuối cùng đã có được một vị trí được trả lương cao trong công ty."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "14. To achieve success in the project, it's essential for team members to ______________ effectively."
+  },
+  {
+   "t": "A.\ncompete\nB.\nrequire\nC.\ncomplement\nD.\ncollaborate",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [574179]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. compete /kəmˈpiːt/ (v) cạnh tranh, thi đua"
+  },
+  {
+   "t": "B. require /rɪˈkwaɪər/ (v) yêu cầu"
+  },
+  {
+   "t": "C. complement /ˈkɒm.plɪ.mənt/ (v) bổ sung"
+  },
+  {
+   "t": "D. collaborate /kəˈlæb.ə.reɪt/ (v) hợp tác"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Để đạt được thành công trong dự án, điều quan trọng là các thành viên trong nhóm phải hợp tác hiệu quả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "15. The workshop gives participants a chance to get ______________ experience in the field of robotics, which they do not do in the classroom."
+  },
+  {
+   "t": "A.\ntheoretical\nB.\nacademic\nC.\nhands-on\nD.\ntemporary",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574180]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. theoretical /ˌθɪəˈrɛtɪkəl/ (adj) mang tính lý thuyết"
+  },
+  {
+   "t": "B. academic /ˌækəˈdɛmɪk/ (adj) thuộc về học thuật"
+  },
+  {
+   "t": "C. hands-on /ˌhændzˈɒn/ (adj) thực hành, thực tiễn"
+  },
+  {
+   "t": "D. temporary /ˈtɛmpərəri/ (adj) tạm thời"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Buổi workshop cung cấp cho người tham gia cơ hội để có được kinh nghiệm thực hành trong lĩnh vực người máy, điều mà họ không có được trong lớp học."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "16. The job requires candidates who can do ______________ tasks and work well under pressure."
+  },
+  {
+   "t": "A.\nrepetitive\nB.\nleisurely\nC.\ndemanding\nD.\nrelaxed",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574181]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. repetitive /rɪˈpɛtɪtɪv/ (adj) lặp đi lặp lại"
+  },
+  {
+   "t": "B. leisurely /ˈliː.ʒɚ.li/ (adj-adv) nhàn nhã, thong thả"
+  },
+  {
+   "t": "C. demanding /dɪˈmændɪŋ/ (adj) đòi hỏi cao"
+  },
+  {
+   "t": "D. relaxed /rɪˈlækst/ (adj) thoải mái"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Công việc yêu cầu ứng viên có thể thực hiện các nhiệm vụ đòi hỏi cao và làm việc tốt dưới áp lực."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "17. The teacher always sets ______________ deadlines for students to study efficiently."
+  },
+  {
+   "t": "A.\nstrict\nB.\npermanent\nC.\nreasonable\nD.\npatient",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574182]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. strict /strɪkt/ (adj) nghiêm ngặt"
+  },
+  {
+   "t": "B. permanent /ˈpɜːr.mə.nənt/ (adj) lâu dài, vĩnh viễn"
+  },
+  {
+   "t": "C. reasonable /ˈriː.zən.ə.bəl/ (adj) hợp lý"
+  },
+  {
+   "t": "D. patient /ˈpeɪ.ʃənt/ (adj) kiên nhẫn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Giáo viên luôn đặt ra các hạn chót nghiêm khắc để học sinh có thể học tập hiệu quả."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "18. To achieve the job, Mark must ______________ it before the deadline."
+  },
+  {
+   "t": "A.\nlook after\nB.\napply for\nC.\nworry about\nD.\nattend to",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574183]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. look after /lʊk ˈæf.tər/ (v) chăm sóc"
+  },
+  {
+   "t": "B. apply for /əˈplaɪ fɔːr/ (v) ứng tuyển"
+  },
+  {
+   "t": "C. worry about /ˈwɜː.ri əˈbaʊt/ (v) lo lắng về"
+  },
+  {
+   "t": "D. attend to /əˈtɛnd tuː/ (v) chú ý đến, xử lý"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Để có được công việc, Mark phải ứng tuyển trước thời hạn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "19. The company is hiring a new ______________ to repair and maintain electronic equipment."
+  },
+  {
+   "t": "A.\nmechanic\nB.\ntechnician\nC.\naccountant\nD.\ntailor",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574184]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. mechanic /məˈkæn.ɪk/ (n) thợ cơ khí"
+  },
+  {
+   "t": "B. technician /tɛkˈnɪʃ.ən/ (n) kỹ thuật viên"
+  },
+  {
+   "t": "C. accountant /əˈkaʊn.tənt/ (n) kế toán"
+  },
+  {
+   "t": "D. tailor /ˈteɪ.lər/ (n) thợ may, nhà thiết kế thời trang"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Công ty đang tuyển dụng một kỹ thuật viên mới để sửa chữa và bảo trì thiết bị điện tử."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "20. When applying for a job, it's important to understand what employers ______________ from potential candidates."
+  },
+  {
+   "t": "A.\ndemand\nB.\nexpect\nC.\ncomplain\nD.\ndream",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [574185]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. demand /dɪˈmænd/ (v) yêu cầu"
+  },
+  {
+   "t": "B. expect /ɪkˈspɛkt/ (v) mong đợi"
+  },
+  {
+   "t": "C. complain /kəmˈpleɪn/ (v) phàn nàn"
+  },
+  {
+   "t": "D. dream /driːm/ (v) mơ ước"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi ứng tuyển vào một công việc, điều quan trọng là hiểu những gì nhà tuyển dụng yêu cầu từ các ứng viên tiềm năng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "21. The artists’ _______ is the way they make new ideas in their work, experimenting with new techniques and materials."
+  },
+  {
+   "t": "A.\nhonesty\nB.\npoliteness\nC.\ncreativity\nD.\nresponsibility",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574186]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. honesty /ˈɒn.ɪ.sti/ (n) sự trung thực"
+  },
+  {
+   "t": "B. politeness /pəˈlaɪt.nəs/ (n) sự lịch sự"
+  },
+  {
+   "t": "C. creativity /kriː.eɪˈtɪv.ɪ.ti/ (n) sự sáng tạo"
+  },
+  {
+   "t": "D. responsibility /rɪˌspɒn.səˈbɪl.ɪ.ti/ (n) trách nhiệm"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Sự sáng tạo của các nghệ sĩ là cách họ tạo ra những ý tưởng mới trong công việc của mình, thử nghiệm với các kỹ thuật và vật liệu mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "22. Parents have the responsibility to _______ their children's well-being and provide for their needs."
+  },
+  {
+   "t": "A.\ncare with\nB.\nlook after\nC.\ngive up\nD.\nrun out",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574187]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. care with /ker wɪð/ (v) cụm từ này không phổ biến trong tiếng Anh"
+  },
+  {
+   "t": "B. look after /lʊk ˈæf.tər/ (v) chăm sóc"
+  },
+  {
+   "t": "C. give up /ɡɪv ʌp/ (v) từ bỏ"
+  },
+  {
+   "t": "D. run out /rʌn aʊt/ (v) hết, cạn kiệt"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Cha mẹ có trách nhiệm chăm sóc sự phát triển của con cái và đáp ứng các nhu cầu của chúng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "23. The skilled _______ performed the surgery with precision and care."
+  },
+  {
+   "t": "A.\ndoctor\nB.\nsurgeon\nC.\nnurse\nD.\ndentist",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574188]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. doctor /ˈdɒk.tər/ (n) bác sĩ"
+  },
+  {
+   "t": "B. surgeon /ˈsɜː.dʒən/ (n) bác sĩ phẫu thuật"
+  },
+  {
+   "t": "C. nurse /nɜːrs/ (n) y tá"
+  },
+  {
+   "t": "D. dentist /ˈdɛn.tɪst/ (n) nha sĩ"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bác sĩ phẫu thuật tay nghề cao đã thực hiện ca mổ với sự chính xác và cẩn thận."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "24. To become a doctor, one must undergo years of strict _______ training."
+  },
+  {
+   "t": "A.\ndental\nB.\nmedical\nC.\nengineering\nD.\ncooking",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574189]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. dental /ˈdɛn.təl/ (adj) thuộc về nha khoa"
+  },
+  {
+   "t": "B. medical /ˈmɛd.ɪ.kəl/ (adj) thuộc về y học"
+  },
+  {
+   "t": "C. engineering /ˌɛn.dʒɪˈnɪə.rɪŋ/ (adj) thuộc về kỹ thuật"
+  },
+  {
+   "t": "D. cooking /ˈkʊk.ɪŋ/ (adj) thuộc về nấu ăn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Để trở thành bác sĩ, người ta phải trải qua nhiều năm đào tạo y học nghiêm ngặt."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "25. Doctors must show understanding towards each _______ they treat."
+  },
+  {
+   "t": "A.\nstudent\nB.\ncustomer\nC.\npatient\nD.\nnurse",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574190]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. student /ˈstjuː.dənt/ (n) sinh viên"
+  },
+  {
+   "t": "B. customer /ˈkʌs.tə.mər/ (n) khách hàng"
+  },
+  {
+   "t": "C. patient /ˈpeɪ.ʃənt/ (n) bệnh nhân"
+  },
+  {
+   "t": "D. nurse /nɜːrs/ (n) y tá"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Bác sĩ phải thể hiện sự thấu hiểu đối với từng bệnh nhân mà họ điều trị."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "26. The _______ teacher calmly explained the lessons to struggling students."
+  },
+  {
+   "t": "A.\npersonal\nB.\npatient\nC.\nshy\nD.\nstrict",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574191]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. personal /ˈpɜːr.sə.nəl/ (adj) cá nhân"
+  },
+  {
+   "t": "B. patient /ˈpeɪ.ʃənt/ (n) bệnh nhân"
+  },
+  {
+   "t": "C. shy /ʃaɪ/ (adj) nhút nhát, ngại ngùng"
+  },
+  {
+   "t": "D. strict /strɪkt/ (adj) nghiêm ngặt"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Người giáo viên kiên nhẫn đã bình tĩnh giải thích bài học cho các học sinh đang gặp khó khăn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "27. Despite the long wait, the customer did not _______ about the service."
+  },
+  {
+   "t": "A.\nexpect\nB.\ncomplain\nC.\ncompliment\nD.\napologize",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574192]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. expect /ɪkˈspɛkt/ (v) mong đợi"
+  },
+  {
+   "t": "B. complain /kəmˈpleɪn/ (v) phàn nàn"
+  },
+  {
+   "t": "C. compliment /ˈkɒm.plɪ.mənt/ (v) khen ngợi"
+  },
+  {
+   "t": "D. apologize /əˈpɒl.ə.dʒaɪz/ (v) xin lỗi"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Mặc dù phải chờ đợi lâu, khách hàng đã không phàn nàn về dịch vụ."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "28. To create innovation, companies encourage employees to _______ and explore new ideas."
+  },
+  {
+   "t": "A.\nstay within limits\nB.\nthink inside the box\nC.\nthink outside the box\nD.\nfollow traditional methods",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [574193]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. stay within limits /steɪ wɪˈðɪn ˈlɪmɪts/ (v) giữ trong giới hạn"
+  },
+  {
+   "t": "B. think inside the box /θɪŋk ˈɪn.saɪd ðə bɒks/ (v) suy nghĩ theo cách truyền thống"
+  },
+  {
+   "t": "C. think outside the box /θɪŋk aʊtsaɪd ðə bɒks/ (v) suy nghĩ sáng tạo, khác biệt"
+  },
+  {
+   "t": "D. follow traditional methods /ˈfɒl.oʊ trəˈdɪʃ.ən.əl ˈmɛθədz/ (v) theo phương pháp truyền thống"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Để tạo ra sự đổi mới, các công ty khuyến khích nhân viên suy nghĩ sáng tạo và khám phá những ý tưởng mới."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "29. The professor's __________ achievements earned him recognition in his field."
+  },
+  {
+   "t": "A.\nvocational\nB.\nacademic\nC.\ndemanding\nD.\ntemporary",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574194]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. vocational /vəʊˈkeɪ.ʃən.əl/ (adj) thuộc về nghề nghiệp"
+  },
+  {
+   "t": "B. academic /ˌæk.əˈdɛm.ɪk/ (adj) thuộc về học thuật"
+  },
+  {
+   "t": "C. demanding /dɪˈmændɪŋ/ (adj) đòi hỏi cao"
+  },
+  {
+   "t": "D. temporary /ˈtɛmpərəri/ (adj) tạm thời"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Các thành tựu học thuật của giáo sư đã mang lại cho ông sự công nhận trong lĩnh vực của mình."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Video lời giải",
+   "r": "button"
+  },
+  {
+   "t": "30. When I have free time, I love to _______ my friends at the local café."
+  },
+  {
+   "t": "A.\nrun into\nB.\nhang out with\nC.\nlook forward to\nD.\nkeep an eye on",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [574195]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. run into /rʌn ˈɪntuː/ (v) tình cờ gặp"
+  },
+  {
+   "t": "B. hang out with /hæŋ aʊt wɪð/ (v) giao lưu, tụ tập với"
+  },
+  {
+   "t": "C. look forward to /lʊk ˈfɔːrwərd tuː/ (v) mong đợi"
+  },
+  {
+   "t": "D. keep an eye on /kiːp ən aɪ ɒn/ (v) để mắt, trông chừng"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Khi có thời gian rảnh, tôi thích giao lưu với bạn bè tại quán cà phê địa phương."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "[TOPIC 12-CC] Exercise 2 - Lời giải Text"
+  },
+  {
+   "t": "Tổng ôn Tiếng Anh 9 - Tập 1 - 2K12",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  },
+  {
+   "t": "7. B",
+   "r": "button"
+  },
+  {
+   "t": "8. C",
+   "r": "button"
+  },
+  {
+   "t": "9. C",
+   "r": "button"
+  },
+  {
+   "t": "10. C",
+   "r": "button"
+  },
+  {
+   "t": "11. C",
+   "r": "button"
+  },
+  {
+   "t": "12. A",
+   "r": "button"
+  },
+  {
+   "t": "13. C",
+   "r": "button"
+  },
+  {
+   "t": "14. D",
+   "r": "button"
+  },
+  {
+   "t": "15. C",
+   "r": "button"
+  },
+  {
+   "t": "16. C",
+   "r": "button"
+  },
+  {
+   "t": "17. A",
+   "r": "button"
+  },
+  {
+   "t": "18. B",
+   "r": "button"
+  },
+  {
+   "t": "19. B",
+   "r": "button"
+  },
+  {
+   "t": "20. A",
+   "r": "button"
+  },
+  {
+   "t": "21. C",
+   "r": "button"
+  },
+  {
+   "t": "22. B",
+   "r": "button"
+  },
+  {
+   "t": "23. B",
+   "r": "button"
+  },
+  {
+   "t": "24. B",
+   "r": "button"
+  },
+  {
+   "t": "25. C",
+   "r": "button"
+  },
+  {
+   "t": "26. B",
+   "r": "button"
+  },
+  {
+   "t": "27. B",
+   "r": "button"
+  },
+  {
+   "t": "28. C",
+   "r": "button"
+  },
+  {
+   "t": "29. B",
+   "r": "button"
+  },
+  {
+   "t": "30. B",
+   "r": "button"
+  },
+  {
+   "t": "Trang Doãn Moon"
+  },
+  {
+   "t": "THPT MOON.VN - Hà Nội"
+  }
+ ],
+ "images": []
+}

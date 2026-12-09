@@ -1,0 +1,216 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709538,
+ "lesson_name": "Passage 51",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706586,
+ "panel_name": "Passage 51-55",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709538",
+ "captured_at": "2026-12-08T10:23:48.184Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 5,
+ "keyCount": 5,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Scientists have learned that music affects both our bodies and brains. Our hearts beat at the same speed (1) _____ the rhythms we hear. (2) _____, fast music makes our hearts beat faster and slow music makes our hearts beat more slowly. Our brains translate these different heart rates into emotions. So, a loud, fast rock song can make us feel like we have more energy, and a slow, classical violin piece can make us feel calmer and less (3) _____. Music also affects the hormones in our bodies. Studies have shown that when we listen to slow, quiet music, our bodies produce fewer stress hormones and more of the hormones that make us feel happy. But it's not only calm, quiet music that makes us feel good. Loud, fast music can move a small part of the ear (4) ______ then tells the brain to produce endorphins. Endorphins can make us feel positive and happy. More endorphins are (5) _____ at higher volume levels. The louder the music, the higher the level of endorphins. So, the next time you're sad and you want to feel happy, or you're in pain and you want to feel better, listen to your favorite song. Music really can help you feel better."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nlike\nB.\nas\nC.\nsuch as\nD.\nalike",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. Our hearts beat at the same speed (1) as the rhythms we hear. Giải thích: - Cấu trúc: the same + noun + as: giống như Tạm dịch: Tim của chúng ta đập với tốc độ như nhịp điệu mà chúng ta nghe thấy."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nAlthough\nB.\nHowever\nC.\nFor example\nD.\nBecause",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. (2) For example, fast music makes our hearts beat faster and slow music makes our hearts beat more slowly. Xét các đáp án:  A. Although: mặc dù B. However: tuy nhiên C. For example: ví dụ D. Because: bởi vì => Câu đang đưa ra ví dụ minh họa cho việc nhịp điệu âm nhạc ảnh hưởng đến nhịp tim  Tạm dịch: Ví dụ, nhạc nhanh khiến tim đập nhanh hơn, và nhạc chậm khiến tim đập chậm lại."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nstressed\nB.\nstresses\nC.\nstressful\nD.\nstressing",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. So, a loud, fast rock song can make us feel like we have more energy, and a slow, classical violin piece can make us feel calmer and less (3) stressed. Xét các đáp án: A. stressed (adj) /strɛst/: căng thẳng (miêu tả trạng thái, cảm nhận của con người về điều xảy ra) B. stresses (n) /ˈstrɛsɪz/: áp lực, sự căng thẳng C. stressful (adj) /ˈstrɛsfəl/: gây căng thẳng, đầy áp lực (miêu tả đặc điểm của sự vật/sự việc) D. stressing (v-ing) /ˈstrɛsɪŋ/: nhấn mạnh, làm căng thẳng  => Vị trí cần điền là một tính từ, mang nghĩa \"căng thẳng\" => đáp án A là đáp án phù hợp. Tạm dịch: Vì vậy, một bài hát rock nhanh, to có thể khiến chúng ta cảm thấy tràn đầy năng lượng, trong khi một bản nhạc violin cổ điển chậm có thể khiến chúng ta cảm thấy bình tĩnh hơn và bớt căng thẳng."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nwho\nB.\nwhich\nC.\nwhere\nD.\nwhen",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Loud, fast music can move a small part of the ear (4) which then tells the brain to produce endorphins. Xét các đáp án: A. who: đại từ quan hệ thay thế cho danh từ chỉ người trong mệnh đề quan hệ  B. which: đại từ quan hệ thay thế cho danh từ chỉ vật trong mệnh đề quan hệ  C. where: trạng từ quan hệ thay thế cho danh từ chỉ nơi chốn, địa điểm  D. when: trạng từ quan hệ thay thế cho danh từ chỉ thời gian => Vị trí cần điền là đại từ quan hệ thay thế \"a small part of the ear\" (một phần nhỏ của cái tai) nên đáp án B là đáp án phù hợp. Tạm dịch: Nhạc nhanh, to có thể làm di chuyển một phần nhỏ của tai, cái mà sau đó báo hiệu cho não bộ sản xuất endorphins."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nemitted\nB.\nreduced\nC.\nreleased\nD.\ninvented",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. More endorphins are (5) released at higher volume levels. The louder themusic, the higher the level of endorphins. Xét các đáp án: A. emitted (vpii) /ɪˈmɪtɪd/: được phát ra (ánh sáng, âm thanh, khí, nhiệt) => không dùng với hormone B. reduced (vpii) /rɪˈdjuːst/: được giảm bớt C. released (vpii) /rɪˈliːst/: được giải phóng, tiết ra D. invented (vpii) /ɪnˈvɛntɪd/: được phát minh => Câu nói về việc endorphins (một loại hormone) được tiết ra khi nghe nhạc to. Động từ phù hợp nhất là \"released\" (giải phóng/tiết ra) Tạm dịch: Nhiều endorphins được giải phóng hơn ở mức âm lượng lớn hơn. Âm nhạc càng to, mức endorphins càng cao. Dịch đoạn văn: Scientists have learned that music affects both our bodies and brains. Our hearts beat at thesame speed (1) as the rhythms we hear. (2) For example, fast music makes our hearts beat fasterand slow music makes our hearts beat more slowly. Our brains translate these different heartrates into emotions. So, a loud, fast rock song can make us feel like we have more energy, anda slow, classical violin piece can make us feel calmer and less (3) stressed. Music also affects thehormones in our bodies. Studies have shown that when we listen to slow, quiet music, ourbodies produce fewer stress hormones and more of the hormones that make us feel happy. Butit's not only calm, quiet music that makes us feel good. Loud, fast music can move a small part of the ear (4) which then tells the brain to produce endorphins. Endorphins can make us feelpositive and happy. More endorphins are (5) released at higher volume levels. The louder themusic, the higher the level of endorphins. So, the next time you're sad and you want to feel happy, or you're in pain and you want tofeel better, listen to your favorite song. Music really can help you feel better. Các nhà khoa học đã phát hiện ra rằng âm nhạc ảnh hưởng đến cả cơ thể và não bộ của chúng ta. Tim của chúng ta đập với tốc độ như nhịp điệu mà chúng ta nghe thấy. Ví dụ, nhạc nhanh khiến tim đập nhanh hơn, và nhạc chậm khiến tim đập chậm lại. Não bộ của chúng ta chuyển hóa những nhịp tim khác nhau này thành cảm xúc. Vì vậy, một bài hát rock nhanh, to có thể khiến chúng ta cảm thấy tràn đầy năng lượng, trong khi một bản nhạc violin cổ điển chậm có thể khiến chúng ta cảm thấy bình tĩnh hơn và bớt căng thẳng.Âm nhạc cũng ảnh hưởng đến hormone trong cơ thể chúng ta. Các nghiên cứu đã chỉ ra rằng khi chúng ta nghe nhạc chậm, nhẹ nhàng, cơ thể sẽ sản xuất ít hormone gây căng thẳng hơn và nhiều hormone khiến chúng ta cảm thấy hạnh phúc hơn. Nhưng không chỉ nhạc nhẹ, yên bình mới làm chúng ta cảm thấy tốt hơn. Nhạc nhanh, to có thể làm di chuyển một phần nhỏ của tai, cái mà sau đó báo hiệu cho não bộ sản xuất endorphins. Endorphins có thể khiến chúng ta cảm thấy tích cực và hạnh phúc. Nhiều endorphins được giải phóng hơn ở mức âm lượng lớn hơn. Âm nhạc càng to, mức endorphins càng cao.  Vì vậy, lần sau khi bạn buồn và muốn cảm thấy vui hơn, hoặc khi bạn đau đớn và muốn cảm thấy dễ chịu hơn, hãy nghe bài hát yêu thích của bạn. Âm nhạc thực sự có thể giúp bạn cảm thấy tốt hơn."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 51"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. C",
+   "r": "button"
+  },
+  {
+   "t": "3. A",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  },
+  {
+   "t": "5. C",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/c6c8b2a5-24c5-4d66-bd49-54ab8e069863.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 53
+  }
+ ]
+}

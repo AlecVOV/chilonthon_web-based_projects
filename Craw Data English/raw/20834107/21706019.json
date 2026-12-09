@@ -1,0 +1,262 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706019,
+ "lesson_name": "Exercise 14: Volunteer wanted!",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706010,
+ "panel_name": "Exercise 11-15",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706019",
+ "captured_at": "2026-12-08T08:27:56.017Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "VOLUNTEER WANTED!"
+  },
+  {
+   "t": "Do you have the ability to take care (1) _____ others? Are you a good listener? Can you work weekends? We are looking for volunteers who can look (2) _____ the elderly at the local nursing home. Your (3) _____ are talking with old people, helping them to go around and (4) _____ the sunshine. If you have answered yes to the above questions, please apply now!"
+  },
+  {
+   "t": "Ta có đoạn văn hoàn chỉnh: Do you have the ability to take care of others? Are you a good listener? Can you work weekends? We are looking for volunteers who can look after the elderly at the local nursing home. Your responsibilities are talking with old people, helping them to go around and enjoy the sunshine. If you have answered yes to the above questions, please apply now! => Tạm dịch: Bạn có khả năng chăm sóc người khác không? Bạn có phải là một người biết lắng nghe? Bạn có thể làm việc vào cuối tuần không? Chúng tôi đang tìm kiếm các tình nguyện viên có thể chăm sóc người già tại viện dưỡng lão địa phương. Nhiệm vụ của bạn là trò chuyện với người già, giúp họ đi lại và tận hưởng ánh nắng mặt trời. Nếu câu trả lời của bạn là \"có\" cho các câu hỏi trên, hãy đăng ký ngay bây giờ!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nup\nB.\non\nC.\nof\nD.\nto",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cụm từ:"
+  },
+  {
+   "t": "- Take care of sb/sth: chăm sóc ai/cái gì"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Do you have the ability to take care of others?"
+  },
+  {
+   "t": "(Bạn có khả năng chăm sóc những người khác không?)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\non\nB.\nup\nC.\nfor\nD.\nafter",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có:"
+  },
+  {
+   "t": "- Look on /lʊk ɒn/: quan sát"
+  },
+  {
+   "t": "- Look up /lʊk ʌp/: tra từ điển"
+  },
+  {
+   "t": "- Look for /lʊk fɔːr/: tìm kiếm"
+  },
+  {
+   "t": "- Look after /lʊk ˈɑːftər/: chăm sóc"
+  },
+  {
+   "t": "=> Chọn D"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We are looking for volunteers who can look after the elderly at the local nursing home."
+  },
+  {
+   "t": "(Chúng tôi đang tìm kiếm tình nguyện viên có thể chăm sóc người già tại viện dưỡng lão địa phương.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nresponses\nB.\nresponsibilities\nC.\nresponsible\nD.\nrespond",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. responses /rɪˈspɒnsɪz/ (n): những câu trả lời, phản ứng"
+  },
+  {
+   "t": "B. responsibilities /rɪˌspɒnsɪˈbɪlɪtiz/ (n): trách nhiệm"
+  },
+  {
+   "t": "C. responsible /rɪˈspɒnsəbl/ (adj): có trách nhiệm"
+  },
+  {
+   "t": "D. respond /rɪˈspɒnd/ (v): trả lời, phản hồi"
+  },
+  {
+   "t": "=> Vị trí cần điền là một danh từ vì đứng sau tính từ sở hữu \"your\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Your responsibilities are talking with old people"
+  },
+  {
+   "t": "(Trách nhiệm của bạn là nói chuyện với người già.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nenjoying\nB.\nenjoy\nC.\nenjoyed\nD.\nenjoys",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Ta có cấu trúc:"
+  },
+  {
+   "t": "Help sb + to V: giúp đỡ ai làm gì"
+  },
+  {
+   "t": "=> Vì động từ \"go\" đang ở dạng nguyên thể nên theo sau \"and\" ta cần dùng động từ dạng nguyên thể"
+  },
+  {
+   "t": "=> Chọn B"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Your responsibilities are talking with old people, helping them to go around and enjoy the sunshine."
+  },
+  {
+   "t": "(Trách nhiệm của bạn là nói chuyện với người già, giúp họ di chuyển và tận hưởng ánh nắng mặt trời.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 14: Volunteer wanted!"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. C",
+   "r": "button"
+  },
+  {
+   "t": "2. D",
+   "r": "button"
+  },
+  {
+   "t": "3. B",
+   "r": "button"
+  },
+  {
+   "t": "4. B",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

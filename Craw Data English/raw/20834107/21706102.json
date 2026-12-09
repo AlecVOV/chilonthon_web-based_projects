@@ -1,0 +1,277 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21706102,
+ "lesson_name": "Exercise 35: Winter workshop invitation",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21706092,
+ "panel_name": "Exercise 31-35",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21706102",
+ "captured_at": "2026-12-08T09:12:58.589Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "WINTER WORKSHOP INVITATION"
+  },
+  {
+   "t": "Do you enjoy crafts and creativity? Would you like to join us for a fun workshop this winter? We invite you to our (1) _____Winter Workshop on December 5th. Participants will learn how to make beautiful decorations and (2) ______ gifts. All materials will be provided, and the workshop is suitable for (3) ______ skill levels. Spaces are limited, so please register (4) ______ to secure your spot!"
+  },
+  {
+   "t": "Ta có đoạn hoàn chỉnh: WINTER WORKSHOP INVITATION Do you enjoy crafts and creativity? Would you like to join us for a fun workshop this winter? We invite you to our exciting Winter Workshop on December 5th. Participants will learn how to make beautiful decorations and handmade gifts. All materials will be provided, and the workshop is suitable for all skill levels. Spaces are limited, so please register early to secure your spot! => Tạm dịch: LỜI MỜI THAM DỰ WORKSHOP MÙA ĐÔNG Bạn yêu thích thủ công và sáng tạo? Bạn muốn tham gia một workshop vui nhộn vào mùa đông này? Chúng tôi xin mời bạn đến tham gia Workshop Mùa Đông thú vị vào ngày 5 tháng 12. Người tham gia sẽ được học cách làm những món trang trí đẹp mắt và quà tặng thủ công. Tất cả nguyên liệu sẽ được cung cấp, và workshop phù hợp với mọi trình độ kỹ năng. Số lượng chỗ ngồi có hạn, vì vậy hãy đăng ký sớm để giữ chỗ cho mình!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nexciting\nB.\nexcite\nC.\nexcitement\nD.\nexcited",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. exciting /ɪkˈsaɪtɪŋ/ (adj): thú vị, gây hứng thú"
+  },
+  {
+   "t": "B. excite /ɪkˈsaɪt/ (v): kích thích, làm cho hứng thú"
+  },
+  {
+   "t": "C. excitement /ɪkˈsaɪtmənt/ (n): sự phấn khích, sự hứng thú"
+  },
+  {
+   "t": "D. excited /ɪkˈsaɪtɪd/ (adj): hào hứng, phấn khích (dành cho người)"
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ, vì đứng trước danh từ \"Winter Workshop\" (Adj+ N)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "We invite you to our exciting Winter Workshop on December 5th."
+  },
+  {
+   "t": "(Chúng tôi mời bạn tham gia Hội thảo Mùa Đông đầy thú vị của chúng tôi vào ngày 5 tháng 12.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nhandmade\nB.\nhandmake\nC.\nhand\nD.\nhands",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. handmade /ˌhændˈmeɪd/ (adj): làm thủ công"
+  },
+  {
+   "t": "B. handmake /ˈhændˌmeɪk/ (v): không tồn tại, không đúng ngữ pháp"
+  },
+  {
+   "t": "C. hand /hænd/ (n, v): bàn tay, trao tay"
+  },
+  {
+   "t": "D. hands /hændz/ (n): số nhiều của \"hand\" => Chọn A vì vị trí cần điền là một tính từ do đứng trước"
+  },
+  {
+   "t": "danh từ \"gifts\" (adj+ N)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Participants will learn how to make beautiful decorations and handmade gifts."
+  },
+  {
+   "t": "(Những người tham gia sẽ học cách làm những món đồ trang trí đẹp mắt và những món quà thủ công.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nsome\nB.\nevery\nC.\nall\nD.\nmuch",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. some: một vài, một số (dùng với danh từ không đếm được hoặc danh từ số nhiều)"
+  },
+  {
+   "t": "B. every: mỗi (dùng với danh từ số ít)"
+  },
+  {
+   "t": "C. all: tất cả (dùng khi nhấn mạnh toàn bộ)"
+  },
+  {
+   "t": "D. much: nhiều (dùng với danh từ không đếm được)"
+  },
+  {
+   "t": "=> Chọn C"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "All materials will be provided, and the workshop is suitable for all skill levels."
+  },
+  {
+   "t": "(Tất cả tài liệu sẽ được cung cấp, và hội thảo phù hợp với tất cả mức độ kỹ năng.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nearly\nB.\nlate\nC.\nquick\nD.\nlater",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. early /ˈɜːrli/ (adj, adv): sớm, đúng giờ (dùng khi muốn chỉ sự đến sớm)"
+  },
+  {
+   "t": "B. late /leɪt/ (adj, adv): muộn, trễ"
+  },
+  {
+   "t": "C. quick /kwɪk/ (adj): nhanh (dùng cho tốc độ)"
+  },
+  {
+   "t": "D. later /ˈleɪtər/ (adv): sau này, muộn hơn"
+  },
+  {
+   "t": "=> Chọn A"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Spaces are limited, so please register early to secure your spot!"
+  },
+  {
+   "t": "(Chỗ ngồi có hạn, vì vậy vui lòng đăng ký sớm để đảm bảo vị trí của bạn!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 35: Winter workshop invitation"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

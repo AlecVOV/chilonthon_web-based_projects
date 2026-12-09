@@ -1,0 +1,274 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705577,
+ "lesson_name": "Exercise 4: Cats!",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340188,
+ "group_name": "CHƯƠNG II: ĐỌC ĐIỀN BẢNG THÔNG TIN, QUẢNG CÁO, THƯ, HƯỚNG DẪN AN TOÀN",
+ "panel_id": 21340195,
+ "panel_name": "Exercise 1-5",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705577",
+ "captured_at": "2026-12-08T08:19:54.145Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "CATS!"
+  },
+  {
+   "t": "Come to our musical! Saturday 12 July (1) _____ 7 p.m to 11 p.m in the school hall. Please help us (2) _____ $1000 for new (3) _____ instruments for the school. We need your help! Come to see us dance and hear us sing! Fun for all the family! Please (4) _____ a friend! Adapted from Solutions Elementary"
+  },
+  {
+   "t": "Ta có bài hoàn chỉnh: Come to our musical! Saturday 12 July from 7 p.m to 11 p.m in the school hall. Please help us to raise $1000 for new musical instruments for the school. We need your help! Come to see us dance and hear us sing! Fun for all the family! Please bring a friend! Tạm dịch: Hãy đến xem vở nhạc kịch của chúng tôi! Thứ Bảy, ngày 12 tháng 7 từ 7 giờ tối đến 11 giờ tối tại hội trường trường. Xin hãy giúp chúng tôi quyên góp 1000 đô la để mua nhạc cụ mới cho trường. Chúng tôi cần sự giúp đỡ của bạn! Hãy đến để xem chúng tôi nhảy múa và nghe chúng tôi hát! Vui vẻ cho cả gia đình! Hãy mang theo một người bạn!"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nfrom\nB.\nbetween\nC.\nat\nD.\non",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. from /frɒm/: từ"
+  },
+  {
+   "t": "B. between /bɪˈtwiːn/: giữa"
+  },
+  {
+   "t": "C. at /æt/: vào lúc"
+  },
+  {
+   "t": "D. on /ɒn/: vào ngày"
+  },
+  {
+   "t": "=> Chọn A vì ta có cấu trúc: from ... to ..."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Saturday 12 July from 7 p.m to 11 p.m in the school hall."
+  },
+  {
+   "t": "(Thứ Bảy ngày 12 tháng 7 từ 7 giờ tối đến 11 giờ tối tại hội trường trường học.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nraising\nB.\nto raise\nC.\nrising\nD.\nto rise",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Phân biệt hai từ dễ nhầm lẫn:"
+  },
+  {
+   "t": "- Rise /raɪz/ (v) tăng lên, mọc (là nội động từ nên không cần tân ngữ phía sau)"
+  },
+  {
+   "t": "- Raise /reɪz/ (v) nâng lên, tăng lên (là ngoại động từ nên cần tân ngữ phía sau)"
+  },
+  {
+   "t": "=> Ta có cấu trúc:"
+  },
+  {
+   "t": "- Help sb + Vo/to Vo: giúp ai làm gì"
+  },
+  {
+   "t": "=> Chọn B vì theo sau raise có tân ngữ \" 1 0 0 0 \" < / b > < / d i v > < d i v > < b > = > T ạ m d ị c h : < / b > < / d i v > < d i v > P l e a s e h e l p u s t o r a i s e 1000."
+  },
+  {
+   "t": "(Hãy giúp chúng tôi gây quỹ 1000 đô la.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nmusic\nB.\nmusician\nC.\nmusical \nD.\nmusics",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. music /ˈmjuːzɪk/ (n): âm nhạc"
+  },
+  {
+   "t": "B. musician /mjuːˈzɪʃn/ (n): nhạc sĩ"
+  },
+  {
+   "t": "C. musical /ˈmjuːzɪkl/ (adj) thuộc về âm nhạc"
+  },
+  {
+   "t": "D. musics: Không tồn tại dạng số nhiều của \"music\""
+  },
+  {
+   "t": "=> Vị trí cần điền là một tính từ vì đứng trước danh từ \"instruments\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Please help us to raise $1000 for new musical instruments for the school."
+  },
+  {
+   "t": "(Hãy giúp chúng tôi gây quỹ 1000 đô la để mua các nhạc cụ mới cho trường học.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nmake\nB.\ndo\nC.\ncome\nD.\nbring",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. make /meɪk/ (v): tạo ra"
+  },
+  {
+   "t": "B. do /duː/ (v) làm"
+  },
+  {
+   "t": "C. come /kʌm/ (v): đến"
+  },
+  {
+   "t": "D. bring /brɪŋ/ (v): mang, đem theo"
+  },
+  {
+   "t": "=> Chọn D vì phù hợp nghĩa"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Please bring a friend!"
+  },
+  {
+   "t": "(Hãy đưa một người bạn đến cùng nhé!)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Exercise 4: Cats!"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. C",
+   "r": "button"
+  },
+  {
+   "t": "4. D",
+   "r": "button"
+  },
+  {
+   "t": "Phần 2"
+  }
+ ],
+ "images": []
+}

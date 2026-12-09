@@ -1,0 +1,328 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21705902,
+ "lesson_name": "Passage 4",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21340090,
+ "group_name": "CHƯƠNG IV: ĐỌC ĐIỀN VẾ CÂU, CÂU VÀO ĐOẠN VĂN ",
+ "panel_id": 21340101,
+ "panel_name": "[Dạng 2] - Passage 1-5. Đọc điền nhiều vế câu/ câu (mỗi câu hỏi gồm 4 lựa chọn)",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21705902",
+ "captured_at": "2026-12-08T09:32:01.355Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 4,
+ "keyCount": 4,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "Read the following passage and mark the letter A, B, C, or D on your answer sheet to indicate the option that best fits each of the numbered blanks."
+  },
+  {
+   "t": "The Greeks and the Trojans were at war for ten years. (1) _____, the Greeks had a brilliant idea. They built a huge wooden horse, (2) _____ and then sailed away. The Trojans thought the horse was a gift and pulled it into their city. They didn't know that there were Greek soldiers hiding inside the horse. During the night, the Greek army sailed back and waited for the soldiers inside the horse to get out and open the city gates for them. The Rothschild Fabergé egg was a gift from Béatrice Ephrussi to Germaine Halphen, (3) _____, Baron Edouard de Rothschild, in Paris in 1902. The egg is made of pink enamel and gold; on the front is a clock. Every hour, a cockerel set with diamonds appears from inside the egg, flaps his wings four times and then nods his head three times. It still (4) _____."
+  },
+  {
+   "t": "Ta có bài hoàn chỉnh:"
+  },
+  {
+   "t": "The Greeks and the Trojans were at war for ten years. To bring the war to an end, the Greeks had a brilliant idea. They built a huge wooden horse, left it at the gates of Troy and then sailed away. The Trojans thought the horse was a gift and pulled it into their city. They didn't know that there were Greek soldiers hiding inside the horse. During the night, the Greek army sailed back and waited for the soldiers inside the horse to get out and open the city gates for them."
+  },
+  {
+   "t": "The Rothschild Fabergé egg was a gift from Béatrice Ephrussi to Germaine Halphen, when she became engaged to Besatrice’s younger brother, Baron Edouard de Rothschild, in Paris in 1902. The egg is made of pink enamel and gold; on the front is a clock. Every hour, a cockerel set with diamonds appears from inside the egg, flaps his wings four times and then nods his head three times. It still remained in the Rothschild collection for over a hundred years."
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "Người Hy Lạp và người Trojan đã chiến tranh trong suốt mười năm. Để kết thúc cuộc chiến, người Hy Lạp đã nảy ra một ý tưởng tuyệt vời. Họ xây dựng một con ngựa gỗ khổng lồ, để lại nó ở cổng thành Troy rồi giương buồm rời đi. Người Trojan nghĩ rằng con ngựa là một món quà và kéo nó vào thành phố của họ. Họ không biết rằng bên trong con ngựa có những người lính Hy Lạp đang trốn. Trong đêm, quân đội Hy Lạp quay lại và chờ những người lính bên trong con ngựa chui ra, mở cổng thành cho họ."
+  },
+  {
+   "t": "Quả trứng Fabergé của nhà Rothschild là một món quà từ Béatrice Ephrussi tặng Germaine Halphen khi cô đính hôn với em trai của Béatrice, Nam tước Edouard de Rothschild, tại Paris vào năm 1902. Quả trứng được làm từ men hồng và vàng; ở mặt trước có một chiếc đồng hồ. Mỗi giờ, một chú gà trống được đính kim cương xuất hiện từ bên trong quả trứng, vỗ cánh bốn lần rồi gật đầu ba lần. Quả trứng vẫn được giữ trong bộ sưu tập của gia đình Rothschild suốt hơn một thế kỷ."
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nTo bring the war to an end\nB.\nThey want to bring the war to an end\nC.\nBrought the war to an end\nD.\nWhen the war had ended",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. To bring the war to an end: để kết thúc cuộc chiến tranh -> chọn vì phù hợp nghĩa (chỉ mục đích)"
+  },
+  {
+   "t": "B. They want to bring the war to an end: họ muốn kết thúc cuộc chiến tranh"
+  },
+  {
+   "t": "-> loại vì cần liên từ để nối hai mệnh đề"
+  },
+  {
+   "t": "C. Brought the war to an end: kết thúc chiến tranh"
+  },
+  {
+   "t": "-> loại vì cần sử dụng phân từ hiện tại -> bringing (do chủ ngữ chính là \"the Greeks\" nên ở dạng chủ động)"
+  },
+  {
+   "t": "D. When the war had ended: khi chiến tranh đã kết thúc"
+  },
+  {
+   "t": "-> loại vì không phù hợp nghĩa (chiến tranh chưa kết thúc)"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The Greeks and the Trojans were at war for ten years. To bring the war to an end, the Greeks had a brilliant idea."
+  },
+  {
+   "t": "(Người Hy Lạp và người Trojan đã chiến tranh trong suốt mười năm. Để kết thúc cuộc chiến tranh, người Hy Lạp đã nảy ra một ý tưởng tuyệt vời.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nin front of the gates of Troy\nB.\nleft it at the gates of Troy\nC.\nwas put in front of the gates of Troy\nD.\nthat left at the gates of Troy",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. in front of the gates of Troy: trước cổng thành Troy"
+  },
+  {
+   "t": "-> loại vì thiếu động từ"
+  },
+  {
+   "t": "B. left it at the gates of Troy: để nó tại cổng thành Troy"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa"
+  },
+  {
+   "t": "C. was put in front of the gates of Troy: được đặt trước cổng thành Troy"
+  },
+  {
+   "t": "-> loại vì không dùng bị động mà phải dùng chủ động (chủ ngữ là người \"they\")"
+  },
+  {
+   "t": "D. that left at the gates of Troy: người đã để lại ở cổng thành Troy"
+  },
+  {
+   "t": "-> loại vì sau dấu phẩy không dùng \"that\""
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "They built a huge wooden horse, left it at the gates of Troy and then sailed away. The Trojans thought the horse was a gift and pulled it into their city."
+  },
+  {
+   "t": "(Họ xây dựng một con ngựa gỗ khổng lồ, để lại nó ở cổng thành Troy rồi giương buồm rời đi. Người Trojan nghĩ rằng con ngựa là một món quà và kéo nó vào thành phố của họ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nbecause of she was engaged to Béatrice's younger brother\nB.\nbecoming engaged to Béatrice's younger brother\nC.\nwho Béatrice's younger brother\nD.\nwhen she became engaged to Béatrice's younger brother",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. because of she was engaged to Béatrice's younger brother: vì cô ấy đã đính hôn với em trai của Béatrice"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp (because + S + V)"
+  },
+  {
+   "t": "B. becoming engaged to Béatrice's younger brother: đính hôn với em trai của Béatrice"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp"
+  },
+  {
+   "t": "C. who Béatrice's younger brother: người mà em trai của Béatrice: khi cô ấy đính hôn với em trai của Béatrice"
+  },
+  {
+   "t": "-> loại vì sai cấu trúc, who thay chỉ thay cho chủ ngữ nên theo sau cần động từ"
+  },
+  {
+   "t": "D. when she became engaged to Béatrice's younger brother: khi cô ấy đính hôn với em trai của Béatrice"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa và cấu trúc"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The Rothschild Fabergé egg was a gift from Béatrice Ephrussi to Germaine Halphen, when she became engaged to Besatrice’s younger brother, Baron Edouard de Rothschild, in Paris in 1902."
+  },
+  {
+   "t": "(Quả trứng Fabergé của nhà Rothschild là một món quà từ Béatrice Ephrussi tặng Germaine Halphen khi cô đính hôn với em trai của Béatrice, Nam tước Edouard de Rothschild, tại Paris vào năm 1902.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nremained in the Rothschild collection for over a hundred years\nB.\nstaying in the Rothschild collection since then\nC.\nbe a part of the Rothschild family\nD.\nstays in the collection of Rothschild family until the 1970s",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "-> Cần một động từ chính theo sau chủ ngữ \"It\""
+  },
+  {
+   "t": "Xét các đáp án:"
+  },
+  {
+   "t": "A. remained in the Rothschild collection for over a hundred years: đã được giữ trong bộ sưu tập của gia đình Rothschild hơn một trăm năm"
+  },
+  {
+   "t": "-> chọn vì phù hợp nghĩa và cấu trúc"
+  },
+  {
+   "t": "B. staying in the Rothschild collection since then: vẫn nằm trong bộ sưu tập của gia đình Rothschild kể từ đó"
+  },
+  {
+   "t": "-> loại vì \"since\" là thì hiện tại hoàn thành  nên không dùng \"staying\""
+  },
+  {
+   "t": "C. be a part of the Rothschild family: là một phần của gia đình Rothschild"
+  },
+  {
+   "t": "-> loại vì sai ngữ pháp, động từ \"be\" không đi với chủ ngữ \"It\""
+  },
+  {
+   "t": "D. stays in the collection of Rothschild family until the 1970s: ở lại trong bộ sưu tập của gia đình Rothschild cho đến những năm 1970"
+  },
+  {
+   "t": "-> loại vì 1970s là mốc quá khứ nên động từ phải chia quá khứ đơn"
+  },
+  {
+   "t": "=> Tạm dịch:"
+  },
+  {
+   "t": "The egg is made of pink enamel and gold; on the front is a clock. Every hour, a cockerel set with diamonds appears from inside the egg, flaps his wings four times and then nods his head three times. It still remained in the Rothschild collection for over a hundred years."
+  },
+  {
+   "t": "(Quả trứng được làm từ men hồng và vàng; ở mặt trước có một chiếc đồng hồ. Mỗi giờ, một chú gà trống được đính kim cương xuất hiện từ bên trong quả trứng, vỗ cánh bốn lần rồi gật đầu ba lần. Quả trứng vẫn được giữ trong bộ sưu tập của gia đình Rothschild suốt hơn một thế kỷ.)"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 4"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. A",
+   "r": "button"
+  },
+  {
+   "t": "2. B",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. A",
+   "r": "button"
+  }
+ ],
+ "images": []
+}

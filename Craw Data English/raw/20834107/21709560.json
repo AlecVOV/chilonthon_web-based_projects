@@ -1,0 +1,254 @@
+{
+ "course_id": 20834107,
+ "course_name": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+ "lesson_id": 21709560,
+ "lesson_name": "Passage 59",
+ "lesson_module": "test-block-key",
+ "lesson_view": "test-block-key",
+ "group_id": 21706389,
+ "group_name": "CHƯƠNG V: ĐỌC ĐIỀN TỪ, CỤM TỪ VÀO ĐOẠN VĂN",
+ "panel_id": 21706589,
+ "panel_name": "Passage 56-62",
+ "url": "https://moon.vn/khoa-hoc/20834107/block-key/21709560",
+ "captured_at": "2026-12-08T10:25:41.295Z",
+ "capture_method": "semantics-leaf-scroll",
+ "status": "ok",
+ "qCount": 6,
+ "keyCount": 6,
+ "nodes": [
+  {
+   "t": "Đề thi",
+   "r": "button"
+  },
+  {
+   "t": "Trắc nghiệm nhiều lựa chọn"
+  },
+  {
+   "t": "DO COMPUTERS HAVE PERSONALITIES?"
+  },
+  {
+   "t": "Think about your computer, or your mobile phone. It is definitely 'clever' in some ways, but it doesn't feel sad when you (1) _____ it off. It doesn't (2) _____ forward to you using it. It can't feel any emotions when you start using it. In other words, it doesn't have a (3)_____. Humans have 'consciousness'. This (4) _____ that we can think and feel, but what about computers? Scientists are looking into this, and (5)____ think that technology can become 'conscious'. They say: 'Maybe the internet can already think. How would we know?' (6) _____ believe that only things that are alive can have consciousness. In the future, if our computers turn into conscious machines, will they end up being more creative than humans? No one knows. But it makes you think, doesn't it?"
+  },
+  {
+   "t": "Adapted from Optimise by Malcolm Mann and Steve Taylore-Knowles"
+  },
+  {
+   "t": "1."
+  },
+  {
+   "t": "A.\nmake\nB.\nturn\nC.\nclose\nD.\nchange",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án B"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "1. It is definitely 'clever' in some ways, but it doesn't feel sad when you (1) turn it off. Giải thích: - turn off: tắt (máy, thiết bị) Tạm dịch: Nó chắc chắn 'thông minh' theo một số cách, nhưng nó không cảm thấy buồn khi bạn tắt nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "2."
+  },
+  {
+   "t": "A.\nlook\nB.\nsee\nC.\nwatch\nD.\nnotice",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án A"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "2. It doesn't (2) look forward to you using it. Giải thích:  - look forward to: mong chờ, mong đợi  Tạm dịch: Nó không mong chờ bạn sử dụng nó."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "3."
+  },
+  {
+   "t": "A.\nreliability\nB.\nnegativity\nC.\npopularity\nD.\npersonality",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "3. In other words, it doesn't have a (3) personality. Xét các đáp án: A. reliability /rɪˌlaɪ.əˈbɪl.ə.ti/ (n): sự đáng tin cậy B. negativity /ˌneɡ.əˈtɪv.ə.ti/ (n): sự tiêu cực C. popularity /ˌpɒp.jʊˈlær.ə.ti/ (n): sự phổ biến D. personality /ˌpɜː.sənˈæl.ə.ti/ (n): tính cách, nhân cách => \"Personality\" nghĩa là \"tính cách\" hoặc \"nhân cách,\" ám chỉ sự khác biệt cơ bản giữa con người và máy tính. Máy tính không có cảm xúc hoặc tính cách riêng, điều này phù hợp với nội dung đoạn văn. Câu này giải thích rằng máy tính, dù thông minh, không có cảm xúc hoặc đặc điểm riêng như con người. Tạm dịch: Nói cách khác, nó không có tính cách."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "4."
+  },
+  {
+   "t": "A.\nbelieves\nB.\nrecognises\nC.\nmeans\nD.\nseems",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án C"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "4. Humans have 'consciousness'. This (4) means that we can think and feel, but what about computers? Xét các đáp án: A. believes /bɪˈliːvz/ (v): tin tưởng B. recognises /ˈrek.əɡ.naɪz.ɪz/ (v): nhận ra C. means /miːnz/ (v): có nghĩa là D. seems /siːmz/ (v): dường như => Câu trước nhắc đến khái niệm \"consciousness\" (ý thức), và câu này đang giải thích khái niệm đó. \"Means\" phù hợp để nối liền hai câu trong vai trò giải thích. Tạm dịch: Con người có 'ý thức'. Điều này có nghĩa là chúng ta có thể suy nghĩ và cảm nhận, nhưng còn máy tính thì sao?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "5."
+  },
+  {
+   "t": "A.\nall\nB.\neach\nC.\nboth\nD.\nsome",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "5. Scientists are looking into this, and (5) some think that technology can become 'conscious'. Xét các đáp án: A. all: tất cả  B. each: mỗi  C. both: cả hai  D. some: một số, một vài  => Trong câu này, không phải tất cả các nhà khoa học đều đồng ý với quan điểm công nghệ có thể trở nên \"có ý thức.\" \"Some\" phù hợp để chỉ một nhóm người nhất định trong số các nhà khoa học, ám chỉ rằng \"một số\" nhà khoa học cho rằng công nghệ có thể trở nên \"có ý thức.\" Tạm dịch: Các nhà khoa học đang nghiên cứu điều này, và một số người nghĩ rằng công nghệ có thể trở nên 'có ý thức'."
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "6."
+  },
+  {
+   "t": "A.\nOther\nB.\nThe other\nC.\nAnother\nD.\nOthers",
+   "r": "radiogroup"
+  },
+  {
+   "t": "Đáp án D"
+  },
+  {
+   "t": "ID [0]"
+  },
+  {
+   "t": "Báo lỗi nội dung",
+   "r": "button"
+  },
+  {
+   "t": "6. They say: 'Maybe the internet can already think. How would we know?' (6) Others believe that only things that are alive can have consciousness. Xét các đáp án:  A. Other + danh từ số nhiều/ danh từ không đếm được: những cái khác  B. The other + danh từ số ít: cái còn lại trong hai cái =>  The other + danh từ số nhiều: những cái còn lại  C. Another + danh từ số ít: một cái nữa/ một cái khác  D. Others: những cái khác  => \"Others\" (những người khác) là đại từ dùng để chỉ một nhóm người khác với nhóm đã được đề cập trước đó. SaTrong ngữ cảnh này, \"others\" chỉ những người có ý kiến trái ngược với \"some\" ở câu trước. Tạm dịch: Họ nói: 'Có thể internet đã có thể suy nghĩ. Làm sao chúng ta biết được?' Những người khác tin rằng chỉ những thứ sống mới có thể có ý thức. Dịch đoạn văn: Think about your computer or your mobile phone. It is definitely 'clever' in some ways, but it doesn't feel sad when you (1) turn it off. It doesn't (2) look forward to you using it. It can't feel any emotions when you start using it. In other words, it doesn't have a (3) personality. Humans have 'consciousness'. This (4) means that we can think and feel, but what about computers? Scientists are looking into this, and (5) some think that technology can become 'conscious'. They say: 'Maybe the internet can already think. How would we know?' (6) Others believe that only things that are alive can have consciousness. In the future, if our computers turn into conscious machines, will they end up being more creative than humans? No one knows. But it makes you think, doesn't it? Hãy nghĩ về máy tính hoặc điện thoại của bạn. Nó chắc chắn 'thông minh' theo một số cách, nhưng nó không cảm thấy buồn khi bạn tắt nó. Nó không mong chờ bạn sử dụng nó. Nó không cảm nhận được bất kỳ cảm xúc nào khi bạn bắt đầu sử dụng nó. Nói cách khác, nó không có tính cách. Con người có 'ý thức'. Điều này có nghĩa là chúng ta có thể suy nghĩ và cảm nhận, nhưng còn máy tính thì sao? Các nhà khoa học đang nghiên cứu điều này, và một số người nghĩ rằng công nghệ có thể trở nên 'có ý thức'. Họ nói: 'Có thể internet đã có thể suy nghĩ. Làm sao chúng ta biết được?' Những người khác tin rằng chỉ những thứ sống mới có thể có ý thức. Trong tương lai, nếu máy tính của chúng ta trở thành những cỗ máy có ý thức, liệu chúng có kết thúc bằng việc trở nên sáng tạo hơn con người? Không ai biết cả. Nhưng điều này khiến bạn phải suy nghĩ, đúng không?"
+  },
+  {
+   "t": "Save",
+   "r": "button"
+  },
+  {
+   "t": "Bình luận",
+   "r": "button"
+  },
+  {
+   "t": "Passage 59"
+  },
+  {
+   "t": "Tổng Ôn Tiếng Anh 9 Tập 2 - 2k11",
+   "r": "button"
+  },
+  {
+   "t": "Cô Trà My"
+  },
+  {
+   "t": "Giáo viên đã xác minh"
+  },
+  {
+   "t": "Phần 1"
+  },
+  {
+   "t": "1. B",
+   "r": "button"
+  },
+  {
+   "t": "2. A",
+   "r": "button"
+  },
+  {
+   "t": "3. D",
+   "r": "button"
+  },
+  {
+   "t": "4. C",
+   "r": "button"
+  },
+  {
+   "t": "5. D",
+   "r": "button"
+  },
+  {
+   "t": "6. D",
+   "r": "button"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://asset.moon.vn/img/chat/picture/d6914638-47be-47a3-957e-5c6d54ab3ea6.jpg",
+   "visibleQ": [
+    1,
+    1
+   ],
+   "afterNode": 64
+  }
+ ]
+}
